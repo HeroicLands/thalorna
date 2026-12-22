@@ -1,0 +1,13 @@
+# SPDX-License-Identifier: CC-BY-SA-4.0
+#
+# The tapestryofdreamstile tile image, built from its master in the art repository
+# Work: the tapestryofdreamstile tile image of Thalorna
+# Rights: CC-BY-SA-4.0.
+
+kind: composed
+address: thalorna-none-image-tapestryofdreamstile
+format: webp
+size: { width: 1024, height: 1024 }
+longEdge: 1024
+master: assets/masters/ai/banner/tapestry-of-dreams-tile.png#sha256:26af1ef92a94e488e03c77d494daf2ca02df999bd1528c40d5580f0d62b86946
+profiles: [website, book]

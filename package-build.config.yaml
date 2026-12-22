@@ -698,7 +698,7 @@ site:
     # A relative `url` here is resolved against this site's own base, so it
     # survives a move.
     notfound:
-        heroimage: images/banners/tapestry-of-dreams.webp
+        heroimage: images/tapestryofdreamsbnr.webp
         tagline: This world has no page at
         sitenoun: world
         links:

@@ -1,0 +1,13 @@
+# SPDX-License-Identifier: CC-BY-SA-4.0
+#
+# The thalornabnr banner image, built from its master in the art repository
+# Work: the thalornabnr banner image of Thalorna
+# Rights: CC-BY-SA-4.0.
+
+kind: composed
+address: thalorna-none-image-thalornabnr
+format: webp
+size: { width: 1792, height: 768 }
+longEdge: 1792
+master: assets/masters/ai/banner/the-world-of-thalorna-banner.png#sha256:ec581f998f0dbb0600c11400e7853437e4388463c0cf554568d78df5d61035f9
+profiles: [website, book]

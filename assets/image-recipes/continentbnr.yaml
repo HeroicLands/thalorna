@@ -1,0 +1,13 @@
+# SPDX-License-Identifier: CC-BY-SA-4.0
+#
+# The continentbnr banner image, built from its master in the art repository
+# Work: the continentbnr banner image of Thalorna
+# Rights: CC-BY-SA-4.0.
+
+kind: composed
+address: thalorna-none-image-continentbnr
+format: webp
+size: { width: 1792, height: 768 }
+longEdge: 1792
+master: assets/masters/ai/banner/continents-banner.png#sha256:8dc669610a1bc466826de033e1b684cf831626e62b48d8e7c81a2f8dff4b60cd
+profiles: [website, book]

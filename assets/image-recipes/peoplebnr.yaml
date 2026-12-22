@@ -1,0 +1,13 @@
+# SPDX-License-Identifier: CC-BY-SA-4.0
+#
+# The peoplebnr banner image, built from its master in the art repository
+# Work: the peoplebnr banner image of Thalorna
+# Rights: CC-BY-SA-4.0.
+
+kind: composed
+address: thalorna-none-image-peoplebnr
+format: webp
+size: { width: 1792, height: 768 }
+longEdge: 1792
+master: assets/masters/ai/banner/peoples-banner.png#sha256:01cf63ff35e603559bebb81ca2f0feb502069de2d2a67ed7756ff3466af9957d
+profiles: [website, book]

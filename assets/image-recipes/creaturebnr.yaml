@@ -1,0 +1,13 @@
+# SPDX-License-Identifier: CC-BY-SA-4.0
+#
+# The creaturebnr banner image, built from its master in the art repository
+# Work: the creaturebnr banner image of Thalorna
+# Rights: CC-BY-SA-4.0.
+
+kind: composed
+address: thalorna-none-image-creaturebnr
+format: webp
+size: { width: 1792, height: 768 }
+longEdge: 1792
+master: assets/masters/ai/banner/creature-banner.png#sha256:1665edbce8a7e5150d85a34a822cb9e5e17808b0e0aebe349e401ff06b5439a7
+profiles: [website, book]

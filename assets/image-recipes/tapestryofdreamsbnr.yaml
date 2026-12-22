@@ -1,0 +1,13 @@
+# SPDX-License-Identifier: CC-BY-SA-4.0
+#
+# The tapestryofdreamsbnr banner image, built from its master in the art repository
+# Work: the tapestryofdreamsbnr banner image of Thalorna
+# Rights: CC-BY-SA-4.0.
+
+kind: composed
+address: thalorna-none-image-tapestryofdreamsbnr
+format: webp
+size: { width: 1792, height: 768 }
+longEdge: 1792
+master: assets/masters/ai/banner/tapestry-of-dreams-banner.png#sha256:f49b30f25fea18aba89f03a920baeba45787d3ca87abe8ce478907d44cd26b5a
+profiles: [website, book]

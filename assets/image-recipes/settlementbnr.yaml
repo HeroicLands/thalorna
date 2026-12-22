@@ -1,0 +1,13 @@
+# SPDX-License-Identifier: CC-BY-SA-4.0
+#
+# The settlementbnr banner image, built from its master in the art repository
+# Work: the settlementbnr banner image of Thalorna
+# Rights: CC-BY-SA-4.0.
+
+kind: composed
+address: thalorna-none-image-settlementbnr
+format: webp
+size: { width: 1792, height: 768 }
+longEdge: 1792
+master: assets/masters/ai/banner/settlements-banner.png#sha256:917aa32941c2beb2537d628c89d5ee994d4d13cc650397b50fa35eb3063757f9
+profiles: [website, book]

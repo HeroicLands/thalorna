@@ -1,0 +1,13 @@
+# SPDX-License-Identifier: CC-BY-SA-4.0
+#
+# The regionbnr banner image, built from its master in the art repository
+# Work: the regionbnr banner image of Thalorna
+# Rights: CC-BY-SA-4.0.
+
+kind: composed
+address: thalorna-none-image-regionbnr
+format: webp
+size: { width: 1792, height: 768 }
+longEdge: 1792
+master: assets/masters/ai/banner/regions-banner.png#sha256:a242487022751b09ed9d6746101093b877543ab1b350ded244030d6368e62788
+profiles: [website, book]

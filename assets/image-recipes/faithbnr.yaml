@@ -1,0 +1,13 @@
+# SPDX-License-Identifier: CC-BY-SA-4.0
+#
+# The faithbnr banner image, built from its master in the art repository
+# Work: the faithbnr banner image of Thalorna
+# Rights: CC-BY-SA-4.0.
+
+kind: composed
+address: thalorna-none-image-faithbnr
+format: webp
+size: { width: 1792, height: 768 }
+longEdge: 1792
+master: assets/masters/ai/banner/faith-banner.png#sha256:c0dd4cc69536b12d15d99cf1ad84e95926b5d7c8d8feb34a33ef2bc1eb48f6fd
+profiles: [website, book]

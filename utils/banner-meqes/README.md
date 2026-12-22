@@ -1,7 +1,8 @@
 # Khelathi temple banner
 
-`render.py` draws `assets/images/banners/khelathubnr.webp`, the Khelathi temple
-inscription of Meqes VI, entirely in code. It draws the starred ceiling, the
+`render.py` draws the Khelathi temple inscription of Meqes VI entirely in code.
+The recipe `assets/image-recipes/khelathubnr.yaml` runs it to build the banner.
+It draws the starred ceiling, the
 architrave and its painted band, the kheker frieze and two banded papyrus
 columns. Between the columns it draws a cream gypsum wall of registers, divided
 into episodes, above a dark red dado. The signs come from the Khelathi Zethu

@@ -1,0 +1,13 @@
+# SPDX-License-Identifier: CC-BY-SA-4.0
+#
+# The sitebnr banner image, built from its master in the art repository
+# Work: the sitebnr banner image of Thalorna
+# Rights: CC-BY-SA-4.0.
+
+kind: composed
+address: thalorna-none-image-sitebnr
+format: webp
+size: { width: 1792, height: 768 }
+longEdge: 1792
+master: assets/masters/ai/banner/locations-banner.png#sha256:71b798481f78ff5d10286792779c6e4ceb07759650babbb46bd309be1b35a48f
+profiles: [website, book]

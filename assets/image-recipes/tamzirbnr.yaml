@@ -1,0 +1,13 @@
+# SPDX-License-Identifier: CC-BY-SA-4.0
+#
+# The tamzirbnr banner image, built from its master in the art repository
+# Work: the tamzirbnr banner image of Thalorna
+# Rights: CC-BY-SA-4.0.
+
+kind: composed
+address: thalorna-none-image-tamzirbnr
+format: webp
+size: { width: 1792, height: 768 }
+longEdge: 1792
+master: assets/masters/ai/banner/tamzir-banner.png#sha256:75165a57be1b3ab34e66c2f57c4ccc16353a94a8fe4c678f5542343a72a6b640
+profiles: [website, book]

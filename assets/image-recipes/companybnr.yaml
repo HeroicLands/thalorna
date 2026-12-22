@@ -1,0 +1,13 @@
+# SPDX-License-Identifier: CC-BY-SA-4.0
+#
+# The companybnr banner image, built from its master in the art repository
+# Work: the companybnr banner image of Thalorna
+# Rights: CC-BY-SA-4.0.
+
+kind: composed
+address: thalorna-none-image-companybnr
+format: webp
+size: { width: 1792, height: 768 }
+longEdge: 1792
+master: assets/masters/ai/banner/company-banner.png#sha256:4c8827881d663f48f825e6856dbfe8ed48ba8242cc36b1880373130f0b22bab4
+profiles: [website, book]
