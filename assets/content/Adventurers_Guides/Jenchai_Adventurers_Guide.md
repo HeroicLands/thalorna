@@ -8,7 +8,7 @@ tags: []
 data:
   packFolder: adventurersguides
   culture: jenchaiclt
-  banner: artthalorna-none-image-easternstraitpoem
+  banner: thalorna-none-image-easternstraitpoem
 ---
 
 > On the third morning the snow lay deep enough on the retainer's shoulders to keep its shape when he breathed.
@@ -63,9 +63,9 @@ The islanders hold that heaven withdrew the [[lore-mandatehvn|Celestial Mandate]
 
 ## Images
 
-![[artthalorna-none-image-geesestanzapoem|Landscape with Flying Geese, with a Stanza of the Song of the Unnumbered Tower]]
+![[thalorna-none-image-geesestanzapoem|Landscape with Flying Geese, with a Stanza of the Song of the Unnumbered Tower]]
 
-![[artthalorna-none-image-tsaigenforgepoem|The Forge of Tsaigen]]
+![[thalorna-none-image-tsaigenforgepoem|The Forge of Tsaigen]]
 
 ## Eight Houses and a Court
 

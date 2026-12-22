@@ -8,7 +8,7 @@ tags: []
 data:
   packFolder: adventurersguides
   culture: khelathiclt
-  banner: artthalorna-none-image-khelathubnr
+  banner: thalorna-none-image-khelathubnr
 ---
 
 "I make toys. The last one I made was a little man with a hoe. My mother took him across the river yesterday to work for my father."

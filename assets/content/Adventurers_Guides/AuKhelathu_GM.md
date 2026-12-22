@@ -8,7 +8,7 @@ tags: [gm]
 data:
   packFolder: adventurersguides
   culture: khelathiclt
-  banner: artthalorna-none-image-khelathubnr
+  banner: thalorna-none-image-khelathubnr
 ---
 
 **[[doc-khelathuadvguide|What your players see]]** opens at a boatman's bedside. Share it with [[doc-khelathichargen|Creating a Khelathi Character]]. Ask each player who helped them learn their trade. Ask which of those people could get them out of bed before dawn.

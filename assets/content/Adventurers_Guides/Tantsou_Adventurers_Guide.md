@@ -8,7 +8,7 @@ tags: []
 data:
   packFolder: adventurersguides
   culture: tantsouclt
-  banner: artthalorna-none-image-tantsouguidebanner
+  banner: thalorna-none-image-tantsouguidebanner
 ---
 
 > The Pale had frozen nine days before, and that night the dead walked across it again.
@@ -364,7 +364,7 @@ His grandfather has influence.
 
 ### If you are a foreigner
 
-![[artthalorna-none-image-tantsouguidepoem|Inn and Travelers in Snowy Mountains]]
+![[thalorna-none-image-tantsouguidepoem|Inn and Travelers in Snowy Mountains]]
 
 : _Inn and Travelers in Snowy Mountains_. The first four columns of the inscription read as follows.
 
@@ -1299,7 +1299,7 @@ Account.
 
 #### Iron Gate of the Winter Mountain
 
-![[artthalorna-none-image-irongatepoem|Iron Gate]]
+![[thalorna-none-image-irongatepoem|Iron Gate]]
 
 : _Iron Gate_. The nine columns at the upper right are the closing verse of [[lore-lastrecordiron|The Last Record of Iron Gate of the Winter Mountain]].
 

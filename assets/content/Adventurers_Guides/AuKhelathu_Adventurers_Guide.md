@@ -8,7 +8,7 @@ tags: []
 data:
   packFolder: adventurersguides
   culture: khelathiclt
-  banner: artthalorna-none-image-khelathubnr
+  banner: thalorna-none-image-khelathubnr
 ---
 
 > The old boatman had enough breath left to blow a fly off his lip. His son bent close to hear what he wanted.

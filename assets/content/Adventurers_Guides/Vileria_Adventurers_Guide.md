@@ -8,7 +8,7 @@ tags: []
 data:
   packFolder: adventurersguides
   culture: vylarianclt
-  banner: artthalorna-none-image-vileriaguidebanner
+  banner: thalorna-none-image-vileriaguidebanner
 ---
 
 > The grain ship noses in to the [[place-wharvesorz|Wharves]] an hour after dawn, and [[place-orzara|Orzara City]] rises over you in tiers. Six hills of white marble, red tile and gilded bronze climb from the river, and the low sun sets the domes on the highest of them burning gold. Along the great avenue on the far slope the night's lamps still glow, cold and blue against the daylight, though no flame burns in them. The air is mild and already warm on your face. It smells of river mud and tar, of brine and gutted fish from the market sheds, of hot bread, and of the woodsmoke of a hundred thousand hearths.
