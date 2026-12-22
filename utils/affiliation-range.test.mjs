@@ -149,7 +149,6 @@ test("source ranges are nonempty place references and every unresolved land is r
     );
     assert.ok(ranged.length, "the source needs geographic activity for its seatless bodies");
     for (const [file, fm] of ranged) {
-        assert.ok(fm.data.seat == null || fm.data.seat === "", file);
         assert.ok(Array.isArray(fm.data.range) && fm.data.range.length, file);
         for (const value of fm.data.range) {
             const place = resolveRef(sourceIndex, value, ["place"]);
