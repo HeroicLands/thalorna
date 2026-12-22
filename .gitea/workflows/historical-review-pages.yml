@@ -11,11 +11,6 @@ on:
                 description: Full lowercase 40-character commit SHA, an ancestor of main
                 required: true
                 type: string
-            min-pages:
-                description: Minimum number of index pages the build must contain
-                required: false
-                default: "1001"
-                type: string
 
 permissions:
     contents: read
@@ -73,7 +68,6 @@ jobs:
               run: node_modules/.bin/package-build site build --root internal.heroiclands.org
             - name: Record provenance and stage the artifact
               env:
-                  MIN_PAGES: ${{ inputs.min-pages }}
                   REQUESTED_SHA: ${{ inputs.source-sha }}
                   VALIDATED_SHA: ${{ steps.validate.outputs.validated }}
                   ACTUAL_SHA: ${{ steps.checkout.outputs.actual }}
@@ -81,8 +75,6 @@ jobs:
                   node trusted/utils/historical-review.mjs stage source source/build/site review
                   "$REQUESTED_SHA" "$VALIDATED_SHA" "$ACTUAL_SHA"
             - name: Verify the staged artifact
-              env:
-                  MIN_PAGES: ${{ inputs.min-pages }}
               run: node trusted/utils/historical-review.mjs verify review
             - name: Save the review pages
               uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7

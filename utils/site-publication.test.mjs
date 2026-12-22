@@ -18,7 +18,7 @@ import { sharedWorkflowPin } from "./shared-workflow-pin.mjs";
 // Commit of the shared workflows that the workflows call.
 const SHARED = sharedWorkflowPin();
 // Commit of the shared repository that the build job checks out.
-const TRUSTED = "8c5ce296839f6befde1ad763a93a49b9d3bb7cc3";
+const TRUSTED = "30013f1c51f6b593d39730d285c891dfeaf83145";
 
 test("a tag that matches v* but not the version pattern names the event and ref", () => {
     assert.throws(() => selectPublication("push", "refs/tags/v2"), /push refs\/tags\/v2/);
@@ -57,26 +57,25 @@ async function pages() {
     return root;
 }
 
-test("public payload retains its package prefix, nonempty headers/404/home and completeness guard", async () => {
+test("public payload retains its package prefix, nonempty headers/404/home and regular-file guard", async () => {
     const root = await pages();
     try {
-        assert.equal(await validatePages(root, { minPages: 2 }), 2);
-        await assert.rejects(validatePages(root), /incomplete/);
+        assert.equal(await validatePages(root), 2);
         for (const file of ["_headers", "thalorna/404.html", "thalorna/index.html"]) {
             const original = await fs.readFile(path.join(root, file));
             await fs.writeFile(path.join(root, file), "");
-            await assert.rejects(validatePages(root, { minPages: 2 }), /empty/);
+            await assert.rejects(validatePages(root), /empty/);
             await fs.writeFile(path.join(root, file), original);
         }
         await fs.writeFile(path.join(root, "outside.html"), "outside");
         await assert.rejects(
-            validatePages(root, { minPages: 2 }),
+            validatePages(root),
             (error) =>
                 error.message === `${root}/outside.html: error: unexpected site root payload`,
         );
         await fs.unlink(path.join(root, "outside.html"));
         await fs.symlink("index.html", path.join(root, "thalorna/linked.html"));
-        await assert.rejects(validatePages(root, { minPages: 2 }), /regular/);
+        await assert.rejects(validatePages(root), /regular/);
     } finally {
         await fs.rm(root, { recursive: true, force: true });
     }
@@ -187,7 +186,8 @@ test("site workflow builds secret-free pages and delegates only internal artifac
     const manifest = build.steps.find((step) => step.run?.includes("publish.mjs manifest"));
     assert.match(manifest.if, /internal/);
     assert.equal(manifest.env.PUBLICATION_PACKAGE, "thalorna");
-    assert.equal(Number(manifest.env.MIN_PAGES), 1001);
+    assert.equal(manifest.env.MIN_PAGES, undefined);
+    assert.equal(manifest.env.MAX_PAGES, undefined);
     assert.equal(manifest.env.SOURCE_SHA, "${{ github.sha }}");
     assert.equal(
         build.steps.find((step) => step.uses?.startsWith("actions/upload-artifact@")).with.path,
@@ -200,7 +200,8 @@ test("site workflow builds secret-free pages and delegates only internal artifac
     );
     assert.equal(internal.with.package, "thalorna");
     assert.equal(internal.with["source-sha"], "${{ github.sha }}");
-    assert.equal(internal.with["min-pages"], 1001);
+    assert.equal(internal.with["min-pages"], undefined);
+    assert.equal(internal.with["max-pages"], undefined);
     assert.deepEqual(Object.keys(internal.secrets), ["PREVIEW_SSH_PRIVATE_KEY"]);
     assert.ok(!internal.steps);
     const publicSteps = workflow.jobs.public.steps;

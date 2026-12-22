@@ -17,6 +17,6 @@ jobs:
         name: Changeset review
         runs-on: light
         steps:
-            - uses: HeroicLands/.github/actions/changesets@f0b4919bba1abe59bfca280bca1405f5634ee36e # main
+            - uses: HeroicLands/.github/actions/changesets@30013f1c51f6b593d39730d285c891dfeaf83145 # main
               with:
                   token: ${{ github.token }}

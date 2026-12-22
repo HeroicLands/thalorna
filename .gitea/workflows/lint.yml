@@ -151,7 +151,7 @@ jobs:
                   fetch-depth: 0
 
             - name: Check canonical git hooks
-              uses: HeroicLands/.github/actions/githooks@f0b4919bba1abe59bfca280bca1405f5634ee36e # main
+              uses: HeroicLands/.github/actions/githooks@30013f1c51f6b593d39730d285c891dfeaf83145 # main
 
             - name: Setup Node
               uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7

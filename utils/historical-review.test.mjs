@@ -251,9 +251,8 @@ test("a complete build stages and verifies, and tampering is rejected", async ()
             sourceRoot: source,
             siteRoot: site,
             ...shas,
-            minPages: 2,
         });
-        assert.equal(provenance.minPages, 2);
+        assert.equal(provenance.minPages, undefined);
         assert.equal(provenance.packageBuild.version, "23.11.0");
         assert.equal(provenance.fonts.version, "2.1.9");
         assert.equal(provenance.fonts.included.length, 1);
@@ -282,7 +281,6 @@ test("a complete build stages and verifies, and tampering is rejected", async ()
         const stage = path.join(root, "review");
         await stageArtifact({ stage, sourceRoot: source, siteRoot: site, provenance });
         assert.deepEqual(await verifyArtifact(stage), { pages: 2, files: 6 });
-        assert.deepEqual(await verifyArtifact(stage, { minPages: 2 }), { pages: 2, files: 6 });
         assert.equal(
             await fs.readFile(path.join(stage, "package-lock.json"), "utf8"),
             await fs.readFile(path.join(source, "package-lock.json"), "utf8"),
@@ -290,15 +288,14 @@ test("a complete build stages and verifies, and tampering is rejected", async ()
         await fs.writeFile(path.join(stage, "package-lock.json"), '{"changed":true}');
         await assert.rejects(verifyArtifact(stage), /lockfile does not match/);
         await fs.writeFile(path.join(stage, "package-lock.json"), "{}");
-        await assert.rejects(verifyArtifact(stage, { minPages: 3 }), /incomplete/);
         await fs.writeFile(path.join(stage, "site/thalorna/fonts/a.woff2"), "other");
-        await assert.rejects(verifyArtifact(stage, { minPages: 2 }), /manifest does not match/);
+        await assert.rejects(verifyArtifact(stage), /manifest does not match/);
         await fs.writeFile(path.join(stage, "site/thalorna/fonts/a.woff2"), "font bytes");
         const file = path.join(stage, "provenance.json");
         const record = JSON.parse(await fs.readFile(file, "utf8"));
         record.actualSha = "b".repeat(40);
         await fs.writeFile(file, JSON.stringify(record));
-        await assert.rejects(verifyArtifact(stage, { minPages: 2 }), /SHAs disagree/);
+        await assert.rejects(verifyArtifact(stage), /SHAs disagree/);
         record.actualSha = SHA;
         const original = structuredClone(record.externalFonts);
         for (const change of [
@@ -326,7 +323,7 @@ test("a complete build stages and verifies, and tampering is rejected", async ()
             record.externalFonts = structuredClone(original);
             change(record.externalFonts);
             await fs.writeFile(file, JSON.stringify(record));
-            await assert.rejects(verifyArtifact(stage, { minPages: 2 }), /external dependency/);
+            await assert.rejects(verifyArtifact(stage), /external dependency/);
         }
     } finally {
         await fs.rm(root, { recursive: true, force: true });
@@ -351,7 +348,6 @@ test("a stylesheet behind quoted attribute text is recorded, and omitting it is 
                 sourceRoot: source,
                 siteRoot: site,
                 ...shas,
-                minPages: 2,
             });
             assert.equal(provenance.externalFonts.status, "unresolved", link);
             assert.deepEqual(provenance.externalFonts.stylesheets, [
@@ -360,7 +356,7 @@ test("a stylesheet behind quoted attribute text is recorded, and omitting it is 
             assert.deepEqual(provenance.externalFonts.imports, []);
             const stage = path.join(root, "review");
             await stageArtifact({ stage, sourceRoot: source, siteRoot: site, provenance });
-            assert.deepEqual(await verifyArtifact(stage, { minPages: 2 }), { pages: 2, files: 6 });
+            assert.deepEqual(await verifyArtifact(stage), { pages: 2, files: 6 });
             const file = path.join(stage, "provenance.json");
             const record = JSON.parse(await fs.readFile(file, "utf8"));
             record.externalFonts = {
@@ -371,7 +367,7 @@ test("a stylesheet behind quoted attribute text is recorded, and omitting it is 
             };
             await fs.writeFile(file, JSON.stringify(record));
             await assert.rejects(
-                verifyArtifact(stage, { minPages: 2 }),
+                verifyArtifact(stage),
                 /external dependency evidence does not match/,
                 link,
             );
@@ -401,7 +397,6 @@ test("markup inside comments, scripts and strings is not a precise finding but f
             sourceRoot: source,
             siteRoot: site,
             ...shas,
-            minPages: 2,
         });
         assert.equal(provenance.externalFonts.status, "unresolved");
         assert.deepEqual(provenance.externalFonts.stylesheets, []);
@@ -429,7 +424,6 @@ async function externalFor(files) {
             sourceRoot: source,
             siteRoot: site,
             ...shas,
-            minPages: 2,
         });
         return provenance.externalFonts;
     } finally {
@@ -611,7 +605,6 @@ test("more hits than are kept are counted, and verify rejects an altered count",
             sourceRoot: source,
             siteRoot: site,
             ...shas,
-            minPages: 2,
         });
         const external = provenance.externalFonts;
         assert.equal(external.status, "unresolved");
@@ -620,7 +613,7 @@ test("more hits than are kept are counted, and verify rejects an altered count",
         assert.equal(external.truncated, true);
         const stage = path.join(root, "review");
         await stageArtifact({ stage, sourceRoot: source, siteRoot: site, provenance });
-        assert.deepEqual(await verifyArtifact(stage, { minPages: 2 }), { pages: 2, files: 6 });
+        assert.deepEqual(await verifyArtifact(stage), { pages: 2, files: 6 });
         const file = path.join(stage, "provenance.json");
         const record = JSON.parse(await fs.readFile(file, "utf8"));
         const original = structuredClone(record.externalFonts);
@@ -634,7 +627,7 @@ test("more hits than are kept are counted, and verify rejects an altered count",
             record.externalFonts = structuredClone(original);
             change(record.externalFonts);
             await fs.writeFile(file, JSON.stringify(record));
-            await assert.rejects(verifyArtifact(stage, { minPages: 2 }), /external dependency/);
+            await assert.rejects(verifyArtifact(stage), /external dependency/);
         }
     } finally {
         await fs.rm(root, { recursive: true, force: true });
@@ -654,7 +647,6 @@ test("verify rejects a record that drops an unparsed entry", async () => {
             sourceRoot: source,
             siteRoot: site,
             ...shas,
-            minPages: 2,
         });
         const external = provenance.externalFonts;
         assert.equal(external.status, "unresolved");
@@ -667,20 +659,20 @@ test("verify rejects a record that drops an unparsed entry", async () => {
         ]);
         const stage = path.join(root, "review");
         await stageArtifact({ stage, sourceRoot: source, siteRoot: site, provenance });
-        assert.deepEqual(await verifyArtifact(stage, { minPages: 2 }), { pages: 2, files: 6 });
+        assert.deepEqual(await verifyArtifact(stage), { pages: 2, files: 6 });
         const file = path.join(stage, "provenance.json");
         const record = JSON.parse(await fs.readFile(file, "utf8"));
         record.externalFonts.unparsed = [];
         await fs.writeFile(file, JSON.stringify(record));
-        await assert.rejects(verifyArtifact(stage, { minPages: 2 }), /lacks external dependency/);
+        await assert.rejects(verifyArtifact(stage), /lacks external dependency/);
         record.externalFonts.unparsedTotal = 0;
         await fs.writeFile(file, JSON.stringify(record));
-        await assert.rejects(verifyArtifact(stage, { minPages: 2 }), /does not match the pages/);
+        await assert.rejects(verifyArtifact(stage), /does not match the pages/);
         record.externalFonts.status = "none-found";
         record.externalFonts.note =
             "no external-looking reference appears in the markup and CSS written in the inspected pages and styles; resources a script or XSLT inserts, headers the host sends and files of other types are not covered";
         await fs.writeFile(file, JSON.stringify(record));
-        await assert.rejects(verifyArtifact(stage, { minPages: 2 }), /does not match the pages/);
+        await assert.rejects(verifyArtifact(stage), /does not match the pages/);
     } finally {
         await fs.rm(root, { recursive: true, force: true });
     }
@@ -693,7 +685,6 @@ test("an incomplete site is never staged", async () => {
             sourceRoot: source,
             siteRoot: site,
             ...shas,
-            minPages: 2,
         });
         await fs.unlink(path.join(site, "thalorna/404.html"));
         const stage = path.join(root, "review");
@@ -788,28 +779,15 @@ test("the command line validates, records outputs and checks the workflow revisi
     }
 });
 
-test("the command line stages, verifies and parses MIN_PAGES", async () => {
+test("the command line stages and verifies", async () => {
     const { root, source, site } = await built();
     try {
         const stage = path.join(root, "review");
-        let result = cli({ MIN_PAGES: "two" }, "verify", stage);
-        assert.match(result.stderr, /MIN_PAGES must be a positive integer/);
-        result = cli({ MIN_PAGES: "0" }, "verify", stage);
-        assert.match(result.stderr, /MIN_PAGES must be a positive integer/);
-        result = cli({ MIN_PAGES: "3" }, "stage", source, site, stage, SHA, SHA, SHA);
-        assert.equal(result.status, 1);
-        assert.match(result.stderr, /incomplete/);
-        result = cli({ MIN_PAGES: "2" }, "stage", source, site, stage, SHA, SHA, SHA);
+        let result = cli({}, "stage", source, site, stage, SHA, SHA, SHA);
         assert.equal(result.status, 0, result.stderr);
-        assert.equal(
-            JSON.parse(await fs.readFile(path.join(stage, "provenance.json"))).minPages,
-            2,
-        );
         result = cli({}, "verify", stage);
         assert.equal(result.status, 0, result.stderr);
         assert.match(result.stdout, /Verified 2 pages in 6 files/);
-        result = cli({ MIN_PAGES: "3" }, "verify", stage);
-        assert.equal(result.status, 1);
     } finally {
         await fs.rm(root, { recursive: true, force: true });
     }

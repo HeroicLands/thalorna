@@ -93,13 +93,12 @@ the full site gate.
 The build job stages `publication/site/`, retaining `_headers` and the
 `thalorna/` prefix. It checks out the trusted shared artifact tools at the
 revision pinned in the workflow, on `https://git.pupluppy.org`, and calls their
-`manifest` command with package `thalorna`, the event source SHA and page-count
-bounds. No package content or deployment
+`manifest` command with package `thalorna` and the event source SHA. No package content or deployment
 credential is needed to inventory the generated artifact.
 
 The separate `internal` job calls
 `HeroicLands/.github/.gitea/workflows/deploy-internal-site.yml` with the artifact
-name, package, source SHA and the same bounds. It passes only the named
+name, package and source SHA. It passes only the named
 `PREVIEW_SSH_PRIVATE_KEY` secret. The shared job validates the complete artifact
 before its credential-bearing step and runs no build command, package lifecycle
 hook or script from the artifact. It uses the ordinary job token for read-only
@@ -181,8 +180,7 @@ without publishing. It is a single job with no secrets and no dependent job, so
 rerunning it cannot reach a deployment, a CDN or a release.
 
 Dispatch it from `main` with `source-sha`, one full lowercase 40-character
-commit SHA, and optionally `min-pages` (default 1001, the number of index pages
-the build must contain; the helper reads it as `MIN_PAGES`). The trusted workflow revision, which is `main`'s
+commit SHA. The trusted workflow revision, which is `main`'s
 checkout, validates the SHA against fetched history before any repository build
 code runs. It rejects a malformed, unavailable or non-ancestor-of-`main`
 commit. The source is then checked out separately with credentials not
@@ -197,7 +195,7 @@ The artifact `thalorna-review-pages-<sha>` is kept for three days and holds:
 - `manifest.json`, the path, size and SHA-256 of every file under `site/`.
 - `package-lock.json`, a copy of the source lockfile.
 - `provenance.json`, with the requested, validated and actual SHAs; the
-  `min-pages` threshold the build passed; the lockfile's path and hash; the
+  lockfile's path and hash; the
   installed `@heroiclands/package-build` version; the version of the fonts,
   pinned under `fonts:` in the configuration; the hash of every font file in
   `site/`; and an `externalFonts` record of what the pages and styles load from
@@ -285,9 +283,8 @@ files. It says nothing about:
   images, fonts, web manifests and every other file are not read.
 
 The build fails, and nothing is uploaded, when the SHA is rejected, the checkout
-differs, the build or its page-count and layout checks fail, a toolchain version
+differs, the build or its layout checks fail, a toolchain version
 or the lockfile is missing, the site contains no font files, or the manifest and
 provenance do not describe the pages. To inspect an artifact, download it and run
 `node utils/historical-review.mjs verify <directory>`, then read
-`provenance.json`. `verify` checks against the `min-pages` recorded in
-`provenance.json`; set `MIN_PAGES` to require a different count.
+`provenance.json`.

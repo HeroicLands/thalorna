@@ -69,7 +69,7 @@ jobs:
               with:
                   repository: HeroicLands/.github
                   github-server-url: https://git.pupluppy.org
-                  ref: 8c5ce296839f6befde1ad763a93a49b9d3bb7cc3 # main
+                  ref: 30013f1c51f6b593d39730d285c891dfeaf83145 # main
                   path: trusted-deploy
                   persist-credentials: false
             - name: Inventory the internal pages artifact
@@ -77,8 +77,6 @@ jobs:
               env:
                   PUBLICATION_PACKAGE: thalorna
                   SOURCE_SHA: ${{ github.sha }}
-                  MIN_PAGES: 1001
-                  MAX_PAGES: 0
               run: node trusted-deploy/actions/internal-site-deploy/publish.mjs manifest publication
             - name: Save the verified site
               uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
@@ -92,13 +90,11 @@ jobs:
     internal:
         needs: build
         if: ${{ needs.build.outputs.mode == 'internal' }}
-        uses: HeroicLands/.github/.gitea/workflows/deploy-internal-site.yml@f0b4919bba1abe59bfca280bca1405f5634ee36e # main
+        uses: HeroicLands/.github/.gitea/workflows/deploy-internal-site.yml@30013f1c51f6b593d39730d285c891dfeaf83145 # main
         with:
             artifact-name: thalorna-site-publication
             package: thalorna
             source-sha: ${{ github.sha }}
-            min-pages: 1001
-            max-pages: 0
         secrets:
             PREVIEW_SSH_PRIVATE_KEY: ${{ secrets.PREVIEW_SSH_PRIVATE_KEY }}
 

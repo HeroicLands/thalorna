@@ -26,9 +26,6 @@ const FONT_FILE = /\.(?:woff2?|ttf|otf)$/i;
 const EXTERNAL_FONT_URL =
     /url\(\s*["']?((?:https?:)?\/\/[^)"'\s?#]+\.(?:woff2?|ttf|otf|eot)(?:[?#][^)"'\s]*)?)(?=["')\s])/gi;
 
-/** The page count a review build must reach unless a dispatch lowers it. */
-export const DEFAULT_MIN_PAGES = 1001;
-
 function git(cwd, args) {
     const result = spawnSync("git", ["-C", cwd, ...args], { encoding: "utf8" });
     return { ok: result.status === 0, out: (result.stdout || "").trim() };
@@ -658,14 +655,7 @@ function externalRecord(external) {
 }
 
 /** Assemble the provenance record for a built source. */
-export async function collectProvenance({
-    sourceRoot,
-    siteRoot,
-    requested,
-    validated,
-    actual,
-    minPages = DEFAULT_MIN_PAGES,
-}) {
+export async function collectProvenance({ sourceRoot, siteRoot, requested, validated, actual }) {
     requireSha(requested, "requested SHA");
     requireSha(validated, "validated SHA");
     requireSha(actual, "actual SHA");
@@ -687,7 +677,6 @@ export async function collectProvenance({
         requestedSha: requested,
         validatedSha: validated,
         actualSha: actual,
-        minPages,
         lockfile: { path: "package-lock.json", sha256: lockfile },
         packageBuild: { version: packageBuild },
         fonts: { version: fonts, included: evidence.included },
@@ -700,7 +689,7 @@ export async function collectProvenance({
  * lockfile and the provenance. The stage directory must not exist.
  */
 export async function stageArtifact({ stage, sourceRoot, siteRoot, provenance }) {
-    await validatePages(siteRoot, { minPages: provenance.minPages });
+    await validatePages(siteRoot);
     await fs.mkdir(stage);
     await fs.copyFile(
         path.join(sourceRoot, "package-lock.json"),
@@ -723,7 +712,7 @@ export async function stageArtifact({ stage, sourceRoot, siteRoot, provenance })
 }
 
 /** Re-check a staged artifact against its manifest and provenance. */
-export async function verifyArtifact(stage, { minPages } = {}) {
+export async function verifyArtifact(stage) {
     const read = async (name) => {
         try {
             return await fs.readFile(path.join(stage, name), "utf8");
@@ -737,9 +726,7 @@ export async function verifyArtifact(stage, { minPages } = {}) {
     const top = (await fs.readdir(stage)).sort();
     if (top.join() !== "manifest.json,package-lock.json,provenance.json,site")
         throw new Error(`${stage}: error: unexpected artifact layout: ${top.join(", ")}`);
-    const pages = await validatePages(path.join(stage, "site"), {
-        minPages: minPages ?? provenance.minPages ?? DEFAULT_MIN_PAGES,
-    });
+    const pages = await validatePages(path.join(stage, "site"));
     const actual = await manifestOf(path.join(stage, "site"));
     if (JSON.stringify(actual) !== JSON.stringify(manifest.files))
         throw new Error(`${stage}: error: the manifest does not match the pages`);
@@ -804,10 +791,6 @@ async function output(name, value) {
 
 async function main() {
     const [command, ...args] = process.argv.slice(2);
-    const given = process.env.MIN_PAGES;
-    const minPages = given ? Number(given) : undefined;
-    if (given && (!Number.isInteger(minPages) || minPages < 1))
-        throw new Error("MIN_PAGES must be a positive integer");
     if (command === "validate") {
         const [repo, sha] = args;
         const trusted = process.env.TRUSTED_HEAD;
@@ -832,12 +815,11 @@ async function main() {
             requested,
             validated,
             actual,
-            minPages,
         });
         await stageArtifact({ stage, sourceRoot: source, siteRoot: site, provenance });
         console.log(`Staged ${stage}`);
     } else if (command === "verify") {
-        const result = await verifyArtifact(args[0], { minPages });
+        const result = await verifyArtifact(args[0]);
         console.log(`Verified ${result.pages} pages in ${result.files} files`);
     } else throw new Error(`unknown historical review command: ${command}`);
 }

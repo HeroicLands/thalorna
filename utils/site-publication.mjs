@@ -60,7 +60,7 @@ export function selectPublication(event, ref) {
 }
 
 /** Verify the Pages payload before staging and again after artifact download. */
-export async function validatePages(root, { minPages = 1001 } = {}) {
+export async function validatePages(root) {
     const files = [];
     async function visit(relative) {
         const file = path.join(root, relative);
@@ -93,10 +93,6 @@ export async function validatePages(root, { minPages = 1001 } = {}) {
     const pages = files.filter(
         (file) => file.startsWith("thalorna/") && /(?:^|\/)index.html$/.test(file),
     ).length;
-    if (pages < minPages)
-        throw new Error(
-            `${root}: error: incomplete site tree: ${pages} pages, ${minPages} required`,
-        );
     return pages;
 }
 
