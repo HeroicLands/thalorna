@@ -11,11 +11,32 @@ import { parse } from "yaml";
 import {
     collectProvenance,
     externalLooking,
+    requireReviewable,
     stageArtifact,
     validateSource,
     verifyArtifact,
     verifyCheckout,
 } from "./historical-review.mjs";
+
+const FONTS_SHA256 = "639ed45ed3da5ba37ef61c185b55f140c7acd057039b1b2a6c6272598c369c51";
+
+/** The `fonts` entry of a source configuration, in each form the review reads. */
+const FONTS_PINS = {
+    block:
+        "fonts:\n" +
+        "    # The fonts release.\n" +
+        "    url: https://github.com/HeroicLands/fonts/releases/download/v2.1.9/fonts-2.1.9.zip\n" +
+        `    sha256: "${FONTS_SHA256}"\n` +
+        "    mirrors:\n" +
+        "        - https://downloads.example.org/fonts/fonts-2.1.9.zip\n",
+    flow: `fonts: { url: "https://downloads.example.org/fonts/release.zip", sha256: ${FONTS_SHA256} }\n`,
+    broken: "fonts:\n    url: https://downloads.example.org/fonts/fonts-2.1.9.zip\n",
+};
+
+/** A source configuration with the given `fonts` entry. */
+function config(pin) {
+    return `contentPackage: thalorna\n${pin}stats:\n    lastModifiedBy: x\n`;
+}
 
 function run(cwd, ...args) {
     const result = spawnSync("git", ["-C", cwd, ...args], { encoding: "utf8" });
@@ -27,7 +48,10 @@ async function scratch() {
     return fs.mkdtemp(path.join(os.tmpdir(), "thalorna-review-"));
 }
 
-/** A repository with a merged ancestor and an unmerged side commit. */
+/**
+ * A repository with a merged ancestor and an unmerged side commit, each
+ * pinning a fonts zip.
+ */
 async function repository() {
     const root = await scratch();
     run(root, "init", "-q", "-b", "main");
@@ -35,7 +59,8 @@ async function repository() {
     run(root, "config", "user.name", "A");
     run(root, "config", "commit.gpgsign", "false");
     await fs.writeFile(path.join(root, "a"), "1");
-    run(root, "add", "a");
+    await fs.writeFile(path.join(root, "package-build.config.yaml"), config(FONTS_PINS.block));
+    run(root, "add", "a", "package-build.config.yaml");
     run(root, "commit", "-q", "-m", "first");
     const merged = run(root, "rev-parse", "HEAD");
     run(root, "switch", "-q", "-c", "topic");
@@ -86,6 +111,56 @@ test("malformed, unavailable and non-ancestor sources are rejected", async () =>
     }
 });
 
+/**
+ * A repository whose `main` holds, in order, a source with no fonts, one that
+ * takes its fonts from the npm package, and one that pins a fonts zip while
+ * its package.json still names the npm package.
+ */
+async function fontsHistory() {
+    const root = await scratch();
+    run(root, "init", "-q", "-b", "main");
+    run(root, "config", "user.email", "a@example.org");
+    run(root, "config", "user.name", "A");
+    run(root, "config", "commit.gpgsign", "false");
+    const commit = async (files, message) => {
+        for (const [name, text] of Object.entries(files))
+            await fs.writeFile(path.join(root, name), text);
+        run(root, "add", ...Object.keys(files));
+        run(root, "commit", "-q", "-m", message);
+        return run(root, "rev-parse", "HEAD");
+    };
+    const npm = JSON.stringify({ devDependencies: { "@heroiclands/fonts": "^2.1.7" } });
+    const none = await commit(
+        { "package.json": "{}", "package-build.config.yaml": config("") },
+        "no fonts",
+    );
+    const npmFonts = await commit({ "package.json": npm }, "npm fonts");
+    const zip = await commit({ "package-build.config.yaml": config(FONTS_PINS.flow) }, "zip");
+    run(root, "update-ref", "refs/remotes/origin/main", "main");
+    return { root, none, npmFonts, zip };
+}
+
+test("only a source that pins a fonts zip is reviewable, and the reason is named", async () => {
+    const { root, none, npmFonts, zip } = await fontsHistory();
+    try {
+        assert.equal(validateSource(root, zip), zip);
+        assert.doesNotThrow(() => requireReviewable(root, zip));
+        assert.throws(
+            () => validateSource(root, npmFonts),
+            new RegExp(
+                `^Error: source ${npmFonts} is not reviewable: it takes its fonts from the npm ` +
+                    "package @heroiclands/fonts, which is withdrawn, and pins no fonts release zip",
+            ),
+        );
+        assert.throws(
+            () => validateSource(root, none),
+            new RegExp(`^Error: source ${none} is not reviewable: it pins no fonts release zip`),
+        );
+    } finally {
+        await fs.rm(root, { recursive: true, force: true });
+    }
+});
+
 test("a checkout at another commit is rejected", async () => {
     const { root, merged, head } = await repository();
     try {
@@ -98,21 +173,6 @@ test("a checkout at another commit is rejected", async () => {
 });
 
 const SHA = "5aaab64f666c8125b3039b25e5e16eac04c44c08";
-
-const FONTS_SHA256 = "639ed45ed3da5ba37ef61c185b55f140c7acd057039b1b2a6c6272598c369c51";
-
-/** The `fonts` entry of a source configuration, in each form the review reads. */
-const FONTS_PINS = {
-    block:
-        "fonts:\n" +
-        "    # The fonts release.\n" +
-        "    url: https://github.com/HeroicLands/fonts/releases/download/v2.1.9/fonts-2.1.9.zip\n" +
-        `    sha256: "${FONTS_SHA256}"\n` +
-        "    mirrors:\n" +
-        "        - https://downloads.example.org/fonts/fonts-2.1.9.zip\n",
-    flow: `fonts: { url: "https://downloads.example.org/fonts/release.zip", sha256: ${FONTS_SHA256} }\n`,
-    broken: "fonts:\n    url: https://downloads.example.org/fonts/fonts-2.1.9.zip\n",
-};
 
 /**
  * A source tree with its toolchain installed and a built site. `pin` names
@@ -163,10 +223,7 @@ async function built({ fonts = true, toolchain = true, pin = "block", packageFon
         await fs.writeFile(path.join(pkg, "package.json"), '{"version":"23.11.0"}');
     }
     if (pin !== "none")
-        await fs.writeFile(
-            path.join(source, "package-build.config.yaml"),
-            `contentPackage: thalorna\n${FONTS_PINS[pin]}stats:\n    lastModifiedBy: x\n`,
-        );
+        await fs.writeFile(path.join(source, "package-build.config.yaml"), config(FONTS_PINS[pin]));
     if (packageFonts) {
         const pkg = path.join(source, "node_modules/@heroiclands/fonts");
         await fs.mkdir(pkg, { recursive: true });
@@ -180,7 +237,7 @@ const shas = { requested: SHA, validated: SHA, actual: SHA };
 test("missing toolchain or font evidence is rejected", async () => {
     for (const [options, message] of [
         [{ toolchain: false }, /package-build is not installed/],
-        [{ pin: "none" }, /@heroiclands\/fonts is not installed/],
+        [{ pin: "none", packageFonts: true }, /the source pins no fonts release zip/],
         [{ pin: "broken" }, /`fonts` entry names no HTTPS url and SHA-256/],
         [{ fonts: false }, /no font files/],
     ]) {
@@ -206,11 +263,10 @@ test("missing toolchain or font evidence is rejected", async () => {
     }
 });
 
-test("the fonts version comes from the pin, or from the installed package without one", async () => {
+test("the fonts version comes from the pin, never from an installed package", async () => {
     for (const [options, version] of [
         [{ pin: "block", packageFonts: true }, "2.1.9"],
         [{ pin: "flow" }, FONTS_SHA256.slice(0, 12)],
-        [{ pin: "none", packageFonts: true }, "1.4.1"],
     ]) {
         const { root, source, site } = await built(options);
         try {
@@ -776,6 +832,24 @@ test("the command line validates, records outputs and checks the workflow revisi
     } finally {
         await fs.rm(root, { recursive: true, force: true });
         await fs.rm(out, { force: true });
+    }
+});
+
+test("the command line rejects a source with npm fonts before recording an output", async () => {
+    const { root, npmFonts } = await fontsHistory();
+    const out = path.join(root, "..", `${path.basename(root)}-output`);
+    try {
+        const result = cli({ GITHUB_OUTPUT: out }, "validate", root, npmFonts);
+        assert.equal(result.status, 1);
+        assert.match(
+            result.stderr,
+            new RegExp(
+                `source ${npmFonts} is not reviewable: .*@heroiclands/fonts, which is withdrawn`,
+            ),
+        );
+        await assert.rejects(fs.access(out));
+    } finally {
+        await fs.rm(root, { recursive: true, force: true });
     }
 });
 

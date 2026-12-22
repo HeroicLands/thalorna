@@ -183,7 +183,19 @@ Dispatch it from `main` with `source-sha`, one full lowercase 40-character
 commit SHA. The trusted workflow revision, which is `main`'s
 checkout, validates the SHA against fetched history before any repository build
 code runs. It rejects a malformed, unavailable or non-ancestor-of-`main`
-commit. The source is then checked out separately with credentials not
+commit.
+
+It also rejects a revision that pins no fonts release zip under `fonts:` in its
+`package-build.config.yaml`. The review reads the pin from history, so it
+rejects the revision before installing anything. The error names the revision
+and the reason. A revision whose `package.json` depends on the npm package
+`@heroiclands/fonts` is rejected for that reason, because the package is
+withdrawn from npm. A revision with neither the pin nor the npm package is
+rejected because it pins no fonts. Each run builds the one revision it names,
+so a rejected revision fails its run. The first reviewable revision is the one
+that reads its fonts from the fonts 2.1.9 release zip.
+
+The source is then checked out separately with credentials not
 persisted, and its actual `HEAD` must equal the validated SHA. Dependencies come
 from the source's own lockfile (`npm ci`, `build:deps`), and the site builds with
 the same `--max-old-space-size=6144` limit and 60-minute timeout as the

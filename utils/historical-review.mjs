@@ -40,8 +40,8 @@ export function requireSha(sha, label = "source SHA") {
 
 /**
  * Validate a requested source against the trusted repository's fetched history.
- * Rejects malformed, unavailable and non-ancestor commits and returns the
- * commit's own full SHA.
+ * Rejects malformed, unavailable and non-ancestor commits and a commit that
+ * pins no fonts zip, and returns the commit's own full SHA.
  */
 export function validateSource(repo, sha, { trusted = TRUSTED_BRANCH } = {}) {
     requireSha(sha);
@@ -52,7 +52,42 @@ export function validateSource(repo, sha, { trusted = TRUSTED_BRANCH } = {}) {
         throw new Error(`source ${sha} is unavailable in the fetched history`);
     if (!git(repo, ["merge-base", "--is-ancestor", sha, trusted]).ok)
         throw new Error(`source ${sha} is not an ancestor of ${trusted}`);
+    requireReviewable(repo, sha);
     return commit.out;
+}
+
+/**
+ * Require a source that pins a fonts release zip under `fonts:` in its
+ * `package-build.config.yaml`, read from the repository's history before any
+ * of the source's code runs. A source without the pin takes its fonts from the
+ * npm package `@heroiclands/fonts`, which is withdrawn, or has no fonts at all,
+ * and the review builds neither.
+ *
+ * @param {string} repo - The trusted repository.
+ * @param {string} sha - The validated source commit.
+ * @throws {Error} When the source pins no fonts zip, naming the source and the
+ *   reason.
+ */
+export function requireReviewable(repo, sha) {
+    const config = git(repo, ["show", `${sha}:package-build.config.yaml`]);
+    if (config.ok && parseFontsPin(config.out)) return;
+    const manifest = git(repo, ["show", `${sha}:package.json`]);
+    let npmFonts = false;
+    try {
+        const { dependencies, devDependencies } = JSON.parse(manifest.out);
+        npmFonts = [dependencies, devDependencies].some(
+            (deps) => deps && Object.hasOwn(deps, "@heroiclands/fonts"),
+        );
+    } catch {
+        // A source with no readable package.json has no npm fonts dependency.
+    }
+    const pin = "fonts release zip under `fonts:` in package-build.config.yaml";
+    throw new Error(
+        npmFonts ?
+            `source ${sha} is not reviewable: it takes its fonts from the npm package ` +
+                `@heroiclands/fonts, which is withdrawn, and pins no ${pin}`
+        :   `source ${sha} is not reviewable: it pins no ${pin}`,
+    );
 }
 
 /** Verify that the checked-out source is exactly the validated commit. */
@@ -117,23 +152,17 @@ function yamlScalar(text, key) {
 }
 
 /**
- * The `url` and `sha256` of the fonts zip the source pins under `fonts:` in
- * its `package-build.config.yaml`. This script runs from a checkout with no
- * installed packages, so it reads the entry without a YAML library: in block
- * form, one key on each indented line, or in flow form on the `fonts:` line.
+ * The `url` and `sha256` of the fonts zip a `package-build.config.yaml` pins
+ * under `fonts:`. This script runs from a checkout with no installed packages,
+ * so it reads the entry without a YAML library: in block form, one key on each
+ * indented line, or in flow form on the `fonts:` line.
  *
- * @param {string} sourceRoot - The source checkout.
- * @returns {Promise<{url: string, sha256: string}|undefined>} The pin, or
- *   `undefined` when the source pins no fonts.
+ * @param {string} text - The configuration text.
+ * @returns {{url: string, sha256: string}|undefined} The pin, or `undefined`
+ *   when the configuration pins no fonts.
  * @throws {Error} When the entry names no HTTPS `url` or no SHA-256.
  */
-async function fontsPin(sourceRoot) {
-    let text;
-    try {
-        text = await fs.readFile(path.join(sourceRoot, "package-build.config.yaml"), "utf8");
-    } catch {
-        return undefined;
-    }
+function parseFontsPin(text) {
     const lines = text.split(/\r?\n/);
     const start = lines.findIndex((line) => /^fonts:/.test(line));
     if (start < 0) return undefined;
@@ -155,15 +184,21 @@ async function fontsPin(sourceRoot) {
 /**
  * The version of the fonts the source builds with. A pinned zip named
  * `fonts-<version>.zip` gives that version, and any other name the first
- * twelve digits of its SHA-256, as package-build names it. A source that pins
- * no zip gives the version of its installed `@heroiclands/fonts`.
+ * twelve digits of its SHA-256, as package-build names it.
  *
  * @param {string} sourceRoot - The source checkout.
  * @returns {Promise<string>} The version.
+ * @throws {Error} When the source pins no fonts zip.
  */
 async function fontsVersion(sourceRoot) {
-    const pin = await fontsPin(sourceRoot);
-    if (!pin) return installedVersion(sourceRoot, "@heroiclands/fonts");
+    let text = "";
+    try {
+        text = await fs.readFile(path.join(sourceRoot, "package-build.config.yaml"), "utf8");
+    } catch {
+        // Reported below as missing evidence.
+    }
+    const pin = parseFontsPin(text);
+    if (!pin) throw new Error("missing toolchain evidence: the source pins no fonts release zip");
     const name = path.posix.basename(new URL(pin.url).pathname);
     const version = /^fonts-(.+)\.zip$/.exec(name)?.[1];
     return version && /^[A-Za-z0-9][A-Za-z0-9.+_-]*$/.test(version) && !version.includes("..") ?
