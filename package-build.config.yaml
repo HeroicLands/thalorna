@@ -83,8 +83,8 @@ relationships:
 # The fonts release every face is set in. The digest is the one in the
 # release's `.sha256` file; `package-build deps fetch` extracts the zip.
 fonts:
-    url: https://github.com/HeroicLands/fonts/releases/download/v2.1.9/fonts-2.1.9.zip
-    sha256: "639ed45ed3da5ba37ef61c185b55f140c7acd057039b1b2a6c6272598c369c51"
+    url: https://github.com/HeroicLands/fonts/releases/download/v2.1.11/fonts-2.1.11.zip
+    sha256: "bbb5290fca98bdbc0951c26ac53e78ab7a53c3c8112a4faac6b175f7cf94b06f"
 
 # The art release whose masters the image recipes in `assets/image-recipes`
 # name by path and checksum. The digest is the one in the release's `.sha256`
