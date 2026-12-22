@@ -720,9 +720,16 @@ test("the workflow cannot publish: one job, no secrets, no dependents, hardened 
     assert.equal(job.uses, undefined);
     assert.equal(job.secrets, undefined);
     assert.match(job.if, /refs\/heads\/main/);
+    // The one secret allowed is the read-only GitHub token that lifts the API rate limit for the
+    // dependency fetch, and only that step may carry it.
+    const TOKEN = "PACKAGE_BUILD_GITHUB_API_TOKEN";
     assert.ok(
-        !/secrets\.|wrangler|pages deploy|PREVIEW_SSH|CLOUDFLARE|CDN_|deploy-internal/i.test(text),
+        !/secrets\.|wrangler|pages deploy|PREVIEW_SSH|CLOUDFLARE|CDN_|deploy-internal/i.test(
+            text.replaceAll(`secrets.${TOKEN}`, ""),
+        ),
     );
+    for (const step of job.steps.filter((step) => step.env?.[TOKEN]))
+        assert.ok(step.run?.includes("build:deps"), `${step.name} carries the token`);
     assert.ok(!/\$\{\{\s*inputs\./.test(job.steps.map((step) => step.run ?? "").join("\n")));
     const checkouts = job.steps.filter((step) => step.uses?.startsWith("actions/checkout@"));
     assert.equal(checkouts.length, 2);

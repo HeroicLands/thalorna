@@ -1,6 +1,7 @@
 # Builds the rendered pages of one approved historical revision for review and
 # uploads them as a short-lived artifact. The workflow has one job, receives no
-# secrets and has no dependent job, so it cannot publish.
+# deployment secrets, only the read-only GitHub API token on the dependency
+# fetch step, and has no dependent job, so it cannot publish.
 name: Build historical review pages
 
 on:
@@ -62,6 +63,8 @@ jobs:
               run: npm ci
             - name: Fetch declared dependencies
               working-directory: source
+              env:
+                  PACKAGE_BUILD_GITHUB_API_TOKEN: ${{ secrets.PACKAGE_BUILD_GITHUB_API_TOKEN }}
               run: npm run build:deps
             - name: Build the requested source
               working-directory: source

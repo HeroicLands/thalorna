@@ -50,6 +50,8 @@ jobs:
             - name: Check publishing fixtures
               run: node --test utils/site-publication.test.mjs
             - name: Fetch declared dependencies
+              env:
+                  PACKAGE_BUILD_GITHUB_API_TOKEN: ${{ secrets.PACKAGE_BUILD_GITHUB_API_TOKEN }}
               run: npm run build:deps
             - name: Build the selected site
               env:

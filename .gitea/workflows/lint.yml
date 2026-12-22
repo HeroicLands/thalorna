@@ -522,6 +522,7 @@ jobs:
                   # `sql.memoryLimit`, which is native memory outside the heap.
                   # Heap and DuckDB limit stay under the build slice's high-water mark.
                   NODE_OPTIONS: --max-old-space-size=4096
+                  PACKAGE_BUILD_GITHUB_API_TOKEN: ${{ secrets.PACKAGE_BUILD_GITHUB_API_TOKEN }}
               run: npm run build:db -- --sql-timings-file build/sql-timings.txt
 
             - name: Retain the SQL timings

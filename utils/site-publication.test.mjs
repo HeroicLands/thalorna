@@ -164,7 +164,12 @@ test("site workflow builds secret-free pages and delegates only internal artifac
     assert.equal(group("push", "refs/tags/v1.2.3"), group("workflow_dispatch", "refs/heads/main"));
     const build = workflow.jobs.build;
     assert.equal(build["runs-on"], "build");
-    assert.ok(!JSON.stringify(build).includes("secrets."));
+    // The one secret the build job may carry is the read-only GitHub token that lifts the API rate
+    // limit for the dependency fetch, and only that step may carry it.
+    const TOKEN = "PACKAGE_BUILD_GITHUB_API_TOKEN";
+    assert.ok(!JSON.stringify(build).replaceAll(`secrets.${TOKEN}`, "").includes("secrets."));
+    for (const step of build.steps.filter((step) => step.env?.[TOKEN]))
+        assert.ok(step.run?.includes("build:deps"), `${step.name} carries the token`);
     assert.ok(build.steps.some((step) => step.run?.includes('site build --root "$BUILD_ROOT"')));
     assert.ok(build.steps.some((step) => step.run?.includes("git merge-base --is-ancestor")));
     const siteBuild = build.steps.find((step) =>
