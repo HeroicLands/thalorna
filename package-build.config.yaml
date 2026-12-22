@@ -86,6 +86,15 @@ fonts:
     url: https://github.com/HeroicLands/fonts/releases/download/v2.1.9/fonts-2.1.9.zip
     sha256: "639ed45ed3da5ba37ef61c185b55f140c7acd057039b1b2a6c6272598c369c51"
 
+# The art release whose masters the image recipes in `assets/image-recipes`
+# name by path and checksum. The digest is the one in the release's `.sha256`
+# file. A release that outgrows one ZIP is published as several parts, and
+# every part is listed here.
+art:
+    archives:
+        - url: https://github.com/HeroicLands/art/releases/download/v0.1.5/artthalorna-originals-0.1.5.zip
+          sha256: "23d257fbbe22652cb2d5cac342ed61f79779080fc69aedc58df02bc4fd1ffc11"
+
 stats:
     lastModifiedBy: sohlbuilder00000
 
