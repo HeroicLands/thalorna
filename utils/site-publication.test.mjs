@@ -18,7 +18,7 @@ import { sharedWorkflowPin } from "./shared-workflow-pin.mjs";
 // Commit of the shared workflows that the workflows call.
 const SHARED = sharedWorkflowPin();
 // Commit of the shared repository that the build job checks out.
-const TRUSTED = "30013f1c51f6b593d39730d285c891dfeaf83145";
+const TRUSTED = "804819c755fbfac6518da4c695bca1a58016cbf8";
 
 test("a tag that matches v* but not the version pattern names the event and ref", () => {
     assert.throws(() => selectPublication("push", "refs/tags/v2"), /push refs\/tags\/v2/);

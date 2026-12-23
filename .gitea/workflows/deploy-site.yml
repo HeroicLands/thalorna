@@ -69,7 +69,7 @@ jobs:
               with:
                   repository: HeroicLands/.github
                   github-server-url: https://git.pupluppy.org
-                  ref: 30013f1c51f6b593d39730d285c891dfeaf83145 # main
+                  ref: 804819c755fbfac6518da4c695bca1a58016cbf8 # main
                   path: trusted-deploy
                   persist-credentials: false
             - name: Inventory the internal pages artifact
@@ -90,7 +90,7 @@ jobs:
     internal:
         needs: build
         if: ${{ needs.build.outputs.mode == 'internal' }}
-        uses: HeroicLands/.github/.gitea/workflows/deploy-internal-site.yml@30013f1c51f6b593d39730d285c891dfeaf83145 # main
+        uses: HeroicLands/.github/.gitea/workflows/deploy-internal-site.yml@804819c755fbfac6518da4c695bca1a58016cbf8 # main
         with:
             artifact-name: thalorna-site-publication
             package: thalorna

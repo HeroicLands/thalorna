@@ -38,7 +38,7 @@ jobs:
         if: >-
             needs.requested.outputs.run == 'true' &&
             needs.requested.outputs.ready == 'true'
-        uses: HeroicLands/.github/.gitea/workflows/e2e-full.yml@30013f1c51f6b593d39730d285c891dfeaf83145 # main
+        uses: HeroicLands/.github/.gitea/workflows/e2e-full.yml@804819c755fbfac6518da4c695bca1a58016cbf8 # main
         with:
             package: thalorna
             build-script: build:noci
