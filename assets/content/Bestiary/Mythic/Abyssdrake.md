@@ -287,7 +287,7 @@ The body is long and slender, scaled in a black that seems to swallow light, wit
 
 ## In the Land
 
-The abyssdrake keeps the drowned ruin off the Galváreni coast that the fishing towns call the sunken city: a few streets of fitted stone under the cliffs, uncovered at the lowest spring tides and drowned the rest of the month, with stairs that go down into flooded passages and sea-caves no one has followed to their end. Its lair is somewhere in those passages. It hunts the seal rocks and the fishing grounds round the ruin by night, and on dark nights it lifts out of the sea and glides along the cliffs, and boats coming home late have seen it against the stars. It does not go far from the ruin. Whatever the ruin held, the drake has outlived it, and it stays.
+The abyssdrake keeps the drowned ruin off the Galváreni coast that the fishing towns call the sunken city: a few streets of fitted stone under the cliffs, uncovered at the lowest spring tides and drowned the rest of the month, with stairs that go down into flooded passages and sea-caves no one has followed to their end. Its lair is somewhere in those passages. It hunts the seal rocks and the fishing grounds round the ruin by night, and on dark nights it lifts out of the sea and glides along the cliffs, and boats coming home late have seen it against the stars. It does not go far from the ruin. The drake has outlived whatever the ruin once held.
 
 ## Key Behaviors
 
@@ -378,10 +378,12 @@ Creativity
 
 1. **The lowest spring tide.** A fisherman's son of [[place-durvolka|Durvolka]] has been asking the harbor tellers what lies at the bottom of the stair, and he knows the date of the tide. His mother hires a party to go with him or ahead of him.
 2. **The lamps.** A Durvolka boat that worked the fishing grounds round the ruin after dark without lamps has come home with its nets cut as if by a blade, and the Pantheon priest who blesses the fleet asks a party to carry lamps out to those grounds before the dark of the moon.
-3. **The tide-tables.** A treasure-hunter from inland has bought a boat and wants the tellers' tide-tables for the sunken city. The tellers will not sell them, and the harbor wants a party to go with him so that the names told to the next young man do not grow longer.
+3. **The tide-tables.** A treasure-hunter from inland has bought a boat and wants the tellers' tide-tables for the sunken city. The tellers will not sell them, and the harbor wants a party to go with him so that his name is not added to the ones told at the harbor.
 
 :::secret
 
-- **Light.** A lit fleet is let alone.
-- **Going deep.** A wound does not end it, because it goes deep, heals in the dark and comes back.
-  :::
+The Long Lamp, the fire-tower at [[place-ezkoba|Ezkoba]], keeps the drake away from the northern cliffs of [[place-kaurema|Kaurema]], so it is seldom seen there. Nobody on the coast knows that the lamp keeps the drake away. If the lamp goes dark for a run of foggy nights, the drake hunts farther along the cliffs than anyone living has seen. Then the boats of Ezkoba begin to go missing in the town's cove.
+
+Nothing on the coast explains the stonework of the sunken city. What lies at the bottom of the stair is the GM's to decide.
+
+:::

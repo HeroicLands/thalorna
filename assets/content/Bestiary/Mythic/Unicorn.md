@@ -399,5 +399,5 @@ Morality
 ## Plot Hooks
 
 1. **A lord's writ.** Another party from the lowlands, with nets and a lord's writ, is on the road, and a Warden who wants no more blood in the forest hires a party to meet it first and turn it round without a fight.
-2. **A horn that passes.** The court physicians of the lowland kingdom test every horn they are shown, and every one has been false. One has now passed every test, and the physician who holds it hires a party to learn where it came from before its owner learns what the [[lore-aelendnppl|Áelendan]] say of a man who sells one.
-3. **The Thordimalon's question.** The [[affiliation-ordoarcanis|Thordimalon]] has not found out what a unicorn is, and the Áelendan will not say where one was last seen to anyone outside the tribe. A magister of the Order hires a party to carry a question into [[place-silvrfrsts|the Silver Forests]] that the tribes may choose to answer.
+2. **A horn that passes.** For the first time, a horn has passed every test the court physicians of the lowland kingdom set. The physician who holds it hires a party to learn where it came from. The answer is wanted before the horn's owner learns what the [[lore-aelendnppl|Áelendan]] say of a man who sells one.
+3. **The Thordimalon's question.** The [[affiliation-ordoarcanis|Thordimalon]] has not learned what a unicorn is. A magister of the Order hires a party to carry a question about the unicorn into [[place-silvrfrsts|the Silver Forests]]. The Áelendan tribes may answer it or not.

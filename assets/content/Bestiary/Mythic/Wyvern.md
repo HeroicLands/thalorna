@@ -381,13 +381,5 @@ Creativity
 ## Plot Hooks
 
 1. **The roost over the pass.** A roost above one of the passes the [[affiliation-hvarnguides|Hvarn]] keep has killed too often, and the guide-clan will smoke it out with fires lit under the cliff at night, which works only when the wind is right. The clan hires a party to guard the strings that must cross while it waits for the wind.
-2. **The venom-sac.** The [[lore-vedyariclt|Vedyari]] physicians at the foot of the passes pay a guide's year for the sac of a dead wyvern. A young guide who cannot wait for the clan's patience talks of going after one alone, and the elders hire a party to stop him or to go with him.
-3. **The hard winter.** A hard winter in the heights sends one down after the flocks, and the march villages below the wall remember the last time for a generation. This winter is hard, and the villages hire watchers for the ridge.
-
-:::secret
-
-- **Under the overhang.** Nobody stands and fights it in the open.
-- **Before the thermals.** It hunts by day, when the thermals are strongest. The guides cross an open saddle at dawn, close together and fast, with the mules' loads lashed to be cut free.
-- **The sting.** Once a man is stung it follows him, because the venom kills in minutes and it knows that. It makes pass after pass meant to wound and not to close.
-- **Smoke.** A roost is smoked out by fires lit under the cliff at night, when the wind is right. On the ground it fights only when starving or defending its young, and then it has nothing to lose.
-  :::
+2. **The venom-sac.** A young guide has lost patience with the clan and talks of hunting a wyvern alone. The [[lore-vedyariclt|Vedyari]] physicians pay a year's wages for its venom-sac. The elders hire a party to stop him or to go with him.
+3. **The hard winter.** This winter in the heights is hard, and the march villages below the wall remember the last wyvern that came down after the flocks. The villages hire watchers for the ridge.

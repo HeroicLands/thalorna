@@ -286,15 +286,6 @@ Creativity
 
 ## Plot Hooks
 
-1. **The road closed.** A wurm reported on a stretch closes it for a season, and the riders who hold the stage lose a season's income. A rider who has had the eastern stretch closed for three weeks suspects a report put about by a rival, and he hires a party to cross it at a walk and read the sand.
-2. **Sovid Well.** A wurm that has found a well where strings halt comes back to it. The tribe that holds [[place-sowidwell|Sovid Well]] has found a long trough across the face of a dune beside it, and it hires a party to learn what made it before the next string arrives.
-3. **The dead wurm.** A dead wurm, found after a fight with another, is stripped for its scales by the tribe that owns the ground, and the teeth are sold at [[place-qisomrktcmp|Qiiso]] as daggers. A tribe wants its stripping guarded in silence until it is done.
-
-:::secret
-
-- **Stand still.** It hunts by the tremor of feet. A party that stands still and silent gives it nothing to strike at, and a party that scatters and runs gives it a target for every man.
-- **Hard ground.** It needs deep loose sand or soft rock to move through, and is not found on the gravel reaches, on the salt or in the stone uplands. A string that keeps to the gravel, the salt or the stone is not hunted from below.
-- **A walk.** A string that must cross wurm country does it in the cold hours at a walk, with the camels' feet muffled in sacking.
-- **The wound.** No one at the wells can name a wurm killed on open sand.
-- **The cavern.** In a cavern it cannot sink, and it fights with everything it has. A passage with a wurm in it is a passage to leave, at a walk.
-  :::
+1. **The road closed.** A rider who has had the eastern stretch closed for three weeks suspects a report put about by a rival, and he hires a party to cross it at a walk and read the sand.
+2. **Sovid Well.** The tribe that holds [[place-sowidwell|Sovid Well]] has found a long trough across the face of a dune beside it, and it hires a party to learn what made it before the next string arrives.
+3. **The dead wurm.** A tribe has found a dead wurm on its ground after a fight with another wurm. It wants the stripping guarded in silence until the scales and the teeth are off. The teeth go to [[place-qisomrktcmp|Qiiso]] to be sold as daggers.

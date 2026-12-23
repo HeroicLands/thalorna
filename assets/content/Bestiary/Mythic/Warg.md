@@ -316,7 +316,7 @@ A howl pitched below hearing carries for miles, gathers and directs the pack acr
 
 ### Supernatural Endurance
 
-A warg runs for days without rest and follows a trail across a province. What drives it is not in its legs.
+A warg runs for days without rest and follows a trail across a province.
 
 ## Attributes
 
@@ -349,14 +349,6 @@ Creativity
 
 ## Plot Hooks
 
-1. **The thin band.** A pack that has been hunted once hunts the hunters, and a village on the Skathwald edge has already lost its outlying houses and its road to one. The elders will call out the hunting band on skis, but too few of its archers came through the autumn, and they hire a party to stand in the line.
-2. **The gate.** A pack scouts a village for days before it comes in, and learns the hour the gate is shut. A watchman has gone from the gate of a village near the Velanthian frontier with no sound and the stock untouched, and the headman hires a party to sit the gate through the winter.
-3. **Room.** The [[lore-grukarfolk|Grukar]] neither hunt the wargs nor are much hunted by them, and the two give each other room in a way the [[lore-varokhiclt|Varokh]] find worse than war. An elder deciding whether to abandon a village wants a party to watch a war-trail and learn what passes between a pack and the nearest nest.
-
-:::secret
-
-- **The line.** A shield-wall that does not break, a line of fire and deep snow under men on skis beat a pack. The archers stand in the middle of the line, not at its edge, because the first warg takes the archer.
-- **The dogs.** A pack lures the dogs out first. Dogs kept in, stock inside the palisade at dusk, two men on the gate and nobody on the forest paths alone in winter leave it little to take.
-- **The alone.** A warg alone is careful and follows a man for days.
-- **Gathering.** A pack that has been scattered gathers again by its low howl.
-  :::
+1. **The thin band.** A village on the Skathwald edge has already lost its outlying houses and its road to a pack. The elders will call out the hunting band on skis, but too few of its archers came through the autumn, and they hire a party to stand in the line.
+2. **The gate.** A watchman has gone from the gate of a village near the Velanthian frontier with no sound and the stock untouched, and the headman hires a party to sit the gate through the winter.
+3. **Room.** A [[lore-varokhiclt|Varokh]] elder deciding whether to abandon a village wants a party to watch a war-trail. The elder wants to learn what passes between a pack and the nearest [[lore-grukarfolk|Grukar]] nest.

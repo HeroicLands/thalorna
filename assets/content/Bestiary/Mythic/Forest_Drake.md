@@ -388,12 +388,4 @@ Creativity
 
 1. **The third night.** A village has staked a kid at dusk twice and lost it twice to a drake that dropped from a branch and went straight back up. The headman hires a party's archers to take the third night under cover.
 2. **A listener.** A herd-boy of a clearing in [[place-vethwald|Vethwald]] says the drake that watches the stream listens when he talks to it. The headman wants it kept from the children, and the boy will not stop going to the stream.
-3. **The wing-leather.** The wing-leather of a drake makes fine gloves and is traded downriver. A glover has ordered more than the [[lore-varokhiclt|Varokh]] villages have, and one headman short of coin is calling hunters up into the trees against the custom. A neighboring village asks a party to talk him out of it.
-
-:::secret
-
-- **The ground.** A drake that comes down to bait on the ground is killed there. One that drops from a branch and goes straight back up with the kid is not.
-- **The trees.** In the trees it chooses the place and the moment, and the hunters do not go after it there.
-- **The hollow.** In winter it dens in a hollow trunk and is seldom seen. Cornered there, or wounded so that it cannot climb, it fights to the end, with the tail-spine and the hind talons as much as the jaws.
-- **Memory.** A drake hurt in a fight it could leave, leaves, and remembers who hurt it.
-  :::
+3. **The wing-leather.** A glover downriver has ordered more drake wing-leather than the [[lore-varokhiclt|Varokh]] villages have. One headman short of coin is calling hunters up into the trees against the custom. A neighboring village asks a party to talk him out of it.

@@ -326,11 +326,11 @@ The eagle half is heavy: a head as large as a shield with amber eyes, a hooked b
 
 Gryphons nest where nothing else can: on the spires and hanging ledges of [[place-sthrnwall|the Southern Wall]] of the Grazian range, which the [[lore-vedyariclt|Vedyari]] hold to be the dwellings of their gods, and on the peaks above the caribou plateaus in the north, where the reclusive clans know the eyries by name. A pair holds a range that takes in several valleys and the passes between them, and the guides of the Grazian roads reckon a crossing by which pair's country it runs through. Unpaired gryphons wander, looking for a range of their own, and a wandering gryphon is the one a lowlander meets.
 
-The eyrie is a thing worth knowing about: a nest the size of a cart on a ledge no man can climb to, kept clean, and decorated with what the gryphon finds beautiful, polished stones, worked metal taken from the dead and from the living, and the bones of its best kills laid out in an order of its own.
+The eyrie is a nest the size of a cart on a ledge no man can climb to, kept clean, and decorated with what the gryphon finds beautiful: polished stones, worked metal taken from the dead and from the living, and the bones of its best kills laid out in an order of its own.
 
 ## Key Behaviors
 
-A gryphon hunts both as an eagle and as a lion. It drives a herd toward a cliff from the air and takes what goes over; it circles high and stoops; it stalks on foot across broken ground and springs. A kill feeds it for several days, and between kills it keeps its eyrie, grooms, watches its valleys and takes routes along the ridges that have nothing to do with hunting and everything to do with the view. Pairs mate for life, raise one young a year, and both parents fight for it. Rivals are driven out of the range, and two gryphons fighting for a range fight in the air for hours, which the mountain people watch from a long way off. They tolerate eagles and hawks, ignore goats when they are fed, and remember a man's face. A gryphon holds a grudge for life and knows gratitude for as long.
+A gryphon hunts both as an eagle and as a lion. It drives a herd toward a cliff from the air and takes what goes over; it circles high and stoops; it stalks on foot across broken ground and springs. A kill feeds it for several days, and between kills it keeps its eyrie, grooms, watches its valleys and flies the ridges for the view rather than to hunt. Pairs mate for life, raise one young a year, and both parents fight for it. Rivals are driven out of the range, and two gryphons fighting for a range fight in the air for hours, which the mountain people watch from a long way off. They tolerate eagles and hawks, ignore goats when they are fed, and remember a man's face. A gryphon holds a grudge for life and knows gratitude for as long.
 
 ## What the Mountain People Do
 
@@ -417,14 +417,14 @@ Creativity
 
 ## Plot Hooks
 
-1. **A pass no pair holds.** The guides of the Grazian roads reckon a crossing by which pair's country it runs through, and a wandering gryphon looks for a range of its own. A guide-clan's string has waited a week at the foot of a pass that a lone gryphon has taken to circling, and the guide-mother hires a party to learn whether it means to settle there or move on.
-2. **What the eyrie holds.** An eyrie keeps worked metal the gryphon took from the dead and from the living, and nobody robs one twice. A family in the [[place-nrdlndsrgn|Nordlands]] wants a drowned kinsman's sword-hilt back from a ledge no man can climb to, and the [[place-pssshrines|Pass-Shrines]] will not have the pair that holds it hunted.
-3. **The herder it watches.** A herder of the northern caribou clans says a gryphon has watched her from the same crag all season. The tales of the passes keep the names of bonded riders and nobody living has seen one, and a keeper of those tales hires a party to stay with her through the summer and see what the gryphon does.
+1. **A pass no pair holds.** A guide-clan's string has waited a week at the foot of a pass that a lone gryphon has taken to circling. The guide-mother hires a party to learn whether it means to settle there or move on.
+2. **What the eyrie holds.** A family in the [[place-nrdlndsrgn|Nordlands]] wants a drowned kinsman's sword-hilt back from an eyrie on a ledge no man can climb to, and the [[place-pssshrines|Pass-Shrines]] will not have the pair that holds it hunted.
+3. **The herder it watches.** A herder of the northern caribou clans says a gryphon has watched her from the same crag all season. A keeper of the tales of the passes, which name the bonded riders, hires a party to stay with her through the summer and see what the gryphon does.
 
 :::secret
 
-- **The eyrie.** It kills those who climb toward the eyrie and lets pass those who do not. A string kept to the road under the crag, with the goat left on the rock, is let through.
-- **Numbers.** Against many it stays high, strikes the weak and the separated, and leaves if the odds turn; it does not die for a meal. A party that keeps together and leaves no one at its edge gives it nothing to take, and it goes. Only in defense of the eyrie or the young does it fight until it cannot.
-- **The ground.** It lands for a foe it respects, and there it fights with both fore-talons, circling and using rock and slope, and takes to the air again when that serves it.
-- **Memory.** It remembers a face, and it holds a grudge for life and gratitude for as long. A man who wronged it is remembered for it, and so is a man who was kind to it.
-  :::
+A gryphon kills anyone who climbs toward its eyrie. A string that keeps to the road under the crag and leaves the goat on the rock is let through.
+
+If the party stays together and leaves no one at the edge, the gryphon flies off.
+
+:::
