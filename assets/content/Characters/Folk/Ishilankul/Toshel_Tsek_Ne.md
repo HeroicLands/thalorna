@@ -48,7 +48,7 @@ Toshel Ts'ek Ne' is the Keeper of the Paths of [[affiliation-xilanixlan|Faith of
 
 ## Background
 
-He walked every causeway of the plateau as a young priest with a cord and a counting-rod and has re-measured each since. The tables of stages his office issues are the standard that the River Houses and the Speaking Road both rely on, and neither admits it.
+He walked every causeway of the plateau as a young priest with a cord and a counting-rod and has re-measured each since. The tables of stages his office issues are the standard that the River Houses and the Swift Word both rely on, and neither admits it.
 
 ## Psyche
 
@@ -72,7 +72,7 @@ He counts a road as a number first and a danger second, and he sends pilgrims in
 
 ### Companions
 
-- [[being-ishklchpltsl|Ishkul Ch'upul Ts'ul]]: the Warden of the White Roads, whose reports he reconciles.
+- [[being-ishklchpltsl|Ishkul Ch'upul Ts'ul]]: the Warden of the Ember Roads, whose reports he reconciles.
 
 ### Patrons
 

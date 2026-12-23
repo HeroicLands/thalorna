@@ -85,7 +85,7 @@ He finished a road fair's race with a cramp and caught the attention of [[being-
 
 ### The shrine stages
 
-[[being-tshlishkpqm|Toshel Ishkul Puq'em]] gave him short journeys between shrines. Tsul practiced the spoken message before setting out and counted turns by the water stops. He knows the work paths below the white road as well as the common road he walks.
+[[being-tshlishkpqm|Toshel Ishkul Puq'em]] gave him short journeys between shrines. Tsul practiced the spoken message before setting out and counted turns by the water stops. He knows the work paths below the Ember Road as well as the common road he walks.
 
 ## Psyche
 
@@ -113,7 +113,7 @@ Puq'em supplies his training and expects an exact account of each journey. Toshe
 
 ### Affiliations
 
-He holds Trial Runner standing in the Speaking Road. Ordination into the fast relay is an ambition, not his present standing.
+He holds Trial Runner standing in the Swift Word. Ordination into the fast relay is an ambition, not his present standing.
 
 ## Plot Hooks
 
@@ -123,6 +123,6 @@ He holds Trial Runner standing in the Speaking Road. Ordination into the fast re
 
 :::secret
 
-In [[scenario-runnerbetween|Between the Two Shrines]], Tsul hides with a broken ankle below the white road. He recognizes a pilgrim as [[being-kshishtmchkl|K'ushi Ishtem Ch'akul]], whose voice he hears during training at the dispatch. He grabs her wrist when she reaches for his bundle; the hired carrier beside her shoves him toward the slope and falls with him. Tsul survives under an overhang. The carrier dies on the lower stones. Tsul sees K'ushi climb down, take the bundle and leave him there. He fears both her return and punishment for the lost post. Water, a splint and an explicit promise to bring him to Toshel make him willing to travel; a demand for a confession makes him fall silent.
+In [[scenario-runnerbetween|Between the Two Shrines]], Tsul hides with a broken ankle below the Ember Road. He recognizes a pilgrim as [[being-kshishtmchkl|K'ushi Ishtem Ch'akul]], whose voice he hears during training at the dispatch. He grabs her wrist when she reaches for his bundle; the hired carrier beside her shoves him toward the slope and falls with him. Tsul survives under an overhang. The carrier dies on the lower stones. Tsul sees K'ushi climb down, take the bundle and leave him there. He fears both her return and punishment for the lost post. Water, a splint and an explicit promise to bring him to Toshel make him willing to travel; a demand for a confession makes him fall silent.
 
 :::

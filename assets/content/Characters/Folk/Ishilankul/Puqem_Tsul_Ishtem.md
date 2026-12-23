@@ -3,7 +3,7 @@ shortcode: pqmtslishtm
 name: {full: "Puq'em Tsul Ishtem"}
 type: being
 subType: npc
-description: "The Master of Runners of the Speaking Road, a road priest who chooses runners at the trading fairs, trains them and posts them to the way-stations, and holds the schedule of every stage."
+description: "The Master of Runners of the Swift Word, a road priest who chooses runners at the trading fairs, trains them and posts them to the way-stations, and holds the schedule of every stage."
 tags: []
 data:
   icon: icon-delapouiteperson

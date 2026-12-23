@@ -46,7 +46,7 @@ Ish'bal Tsul Q'aptel is a 47-year-old man who stands 5' 10" tall with a medium b
 
 **Age 47. Captain of the Southern Garrison. Wants his bands to come back from the south.**
 
-Ish'bal Tsul Q'aptel is the Captain of the Southern Garrison of [[affiliation-tsumulob|the Blood-Workers]] at [[place-qptlulneok|Q'aptel'ul Ne'ok]], the border at the running water. He sends the order's bands south with the expeditions and leads the garrison's own band, and the cords of [[affiliation-chumishlan|the Speaking Road]] carry his reports north. The walls of the garrison are shared with [[affiliation-wallsworn|the Wall-Sworn]], and he does not eat with them.
+Ish'bal Tsul Q'aptel is the Captain of the Southern Garrison of [[affiliation-tsumulob|the Blood-Workers]] at [[place-qptlulneok|Q'aptel'ul Ne'ok]], the border at the running water. He sends the order's bands south with the expeditions and leads the garrison's own band, and the cords of [[affiliation-chumishlan|the Swift Word]] carry his reports north. The walls of the garrison are shared with [[affiliation-wallsworn|the Wall-Sworn]], and he does not eat with them.
 
 He is the order's chief enemy of [[affiliation-tzumaqkalanil|the Serpent Awakeners]] in the south, and he has put down more of the walking dead in the deep jungle than any priest of the hierarchy.
 

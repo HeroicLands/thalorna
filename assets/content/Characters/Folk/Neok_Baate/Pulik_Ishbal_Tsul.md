@@ -3,7 +3,7 @@ shortcode: plkishbltsl
 name: {full: "Pul'ik Ishbal Ts'ul"}
 type: being
 subType: npc
-description: "The Reckoner of Ages, who recites the four dead ages and their destructions in full and holds the count of days since the last realignment."
+description: "The Reckoner of Ages, who recites the dead ages and the ways they ended in full and holds the count of days since the last realignment."
 tags: []
 data:
   icon: icon-delapouiteperson
@@ -44,7 +44,7 @@ Pul'ik Ishbal Ts'ul is a 74-year-old man who stands 5' 6" tall with a medium bui
 
 **Age 74. Reckoner of Ages. Wants the count of days kept without a gap.**
 
-Pul'ik recites the four dead ages and their destructions in full for [[affiliation-puqilchaqun|Faith of P'uqil Ch'akun]] and holds the count of days since the last realignment. He is old and nearly blind, and the count lives in his head. He is carried to the great hall on the days he recites, and the priests of the other branches sit to hear him.
+Pul'ik recites the dead ages and the ways they ended in full for [[affiliation-puqilchaqun|Faith of P'uqil Ch'akun]] and holds the count of days since the last realignment. He is old and nearly blind, and the count lives in his head. He is carried to the great hall on the days he recites, and the priests of the other branches sit to hear him.
 
 ## Background
 

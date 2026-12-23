@@ -49,7 +49,7 @@ Ne'ok Ish Ts'ultel is the Kindler of [[affiliation-kayikchalix|the Faith of K'ay
 
 ## Background
 
-He was a runner on the Speaking Road before he entered the temple, and the priests chose him for his legs and for his silence under pain. He practices each dawn with a torch that he is not allowed to light.
+He was a runner of the Swift Word before he entered the temple, and the priests chose him for his legs and for his silence under pain. He practices each dawn with a torch that he is not allowed to light.
 
 ## Psyche
 

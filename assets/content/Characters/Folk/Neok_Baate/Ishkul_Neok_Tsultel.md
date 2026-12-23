@@ -108,4 +108,4 @@ Distrust of the dispatch
 2. **The weighing houses.** A merchant complains that the weighing houses on the great plaza took twice their share of his load. Ishkul Ne'ok Ts'ultel asks the party to weigh it again. If the weighers were wrong, he repays the merchant before the whole plaza, and the weighers are men of his own household.
 3. **What the isthmus sends.** Ishkul Ne'ok Ts'ultel asks the party to learn what Ish'ilankul means to ask of the isthmus in the new round.
 4. **A ransom by sea.** A captive taken in Toshel Ishtem Ts'ultel's next hunt is a kinsman of Ishkul's sister, and Ishkul's sealed gourd carries a ransom offer that does not pass through the Kul'taq'an dispatch.
-5. **A letter in answer.** Ts'ultel Ishkul K'ushi asks the party to carry a letter to him by any road but the Speaking Road, and Ishkul answers it on the same day.
+5. **A letter in answer.** Ts'ultel Ishkul K'ushi asks the party to carry a letter to him by any route but the Swift Word, and Ishkul answers it on the same day.

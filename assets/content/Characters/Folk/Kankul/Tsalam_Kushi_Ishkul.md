@@ -3,7 +3,7 @@ shortcode: tslmkshishkl
 name: {full: "Ts'alam K'ushi Ishkul"}
 type: being
 subType: npc
-description: "The Master of the Cords at the Star House, who has each city's tables knotted into k'otsel cord for the Speaking Road and records which cord went to which city on which day."
+description: "The Master of the Cords at the Star House, who has each city's tables knotted into k'otsel cord for the Swift Word and records which cord went to which city on which day."
 tags: []
 data:
   icon: icon-delapouiteperson
@@ -45,7 +45,7 @@ Ts'alam K'ushi Ishkul is a 45-year-old man who stands 5'6" tall with a medium bu
 
 **Age 45. Master of the Cords. Wants every cord to reach its city exactly as it was tied.**
 
-Ts'alam K'ushi Ishkul is the Master of the Cords of [[affiliation-ishilanshulum|the Star House]]. Once the First signs a city's table, he has it knotted into _k'otsel_ cord and handed to [[affiliation-chumishlan|the Speaking Road]], and he keeps the record of which cord went to which city on which day. The tables travel as conclusions, and a cord is the only form in which a city ever receives its days.
+Ts'alam K'ushi Ishkul is the Master of the Cords of [[affiliation-ishilanshulum|the Star House]]. Once the First signs a city's table, he has it knotted into _k'otsel_ cord and handed to [[affiliation-chumishlan|the Swift Word]], and he keeps the record of which cord went to which city on which day. The tables travel as conclusions, and a cord is the only form in which a city ever receives its days.
 
 ## Background
 

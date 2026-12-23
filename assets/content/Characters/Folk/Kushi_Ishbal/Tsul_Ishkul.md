@@ -52,7 +52,7 @@ He also keeps the town's custom that nobody in the secular companies is asked wh
 
 ## Background
 
-Tsul Ishkul is one of the Sun's kin of K'ushi Ish'bal and was named Sh'ukelmah of Q'aptel'ul Ne'ok after years in the garrison, where he learned to count what a town holds. He has stayed because the last cord of the Speaking Road is read at his town, and every expedition south must pass through his storehouses first.
+Tsul Ishkul is one of the Sun's kin of K'ushi Ish'bal and was named Sh'ukelmah of Q'aptel'ul Ne'ok after years in the garrison, where he learned to count what a town holds. He has stayed because the last cord of the Swift Word is read at his town, and every expedition south must pass through his storehouses first.
 
 He counts everything he is responsible for, and the habit is why the expeditions leave his town fully outfitted.
 
@@ -72,7 +72,7 @@ A count in his head
 : He can say how many cloaks are in each storehouse from memory.
 
 The last cord
-: The Speaking Road's last cord is read at his town, so he knows what the north is sending south.
+: The Swift Word's last cord is read at his town, so he knows what the north is sending south.
 
 Unhurried steadiness
 : He does not alarm the town or the brothers.
