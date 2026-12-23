@@ -6,7 +6,7 @@ subType: npc
 description: "The Warden of the Iron at Ardalis, a knight of Asturath who counts every smelting from her tower above the main forge and takes the king's bloom in ten, and who has begun counting the blooms twice."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Warden of the Iron

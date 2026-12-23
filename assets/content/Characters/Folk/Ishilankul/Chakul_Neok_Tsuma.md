@@ -6,7 +6,7 @@ subType: npc
 description: "The Master of the Word-Offering of the Faith of Nal'ik Ts'uqal at Ish'ilankul, who receives the composed prayers and spoken poems that are the goddess's preferred offering and judges which are worth keeping."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, artisan]
   occupation: "Master of the Word-Offering"

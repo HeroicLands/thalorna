@@ -6,7 +6,7 @@ subType: npc
 description: "The herald of the Warden of the Talote at Durvalis, who carries the march's word over the passes to settle ransoms and truces."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Herald

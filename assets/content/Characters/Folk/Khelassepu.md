@@ -6,7 +6,7 @@ subType: npc
 description: "Senior Accountant and Principal Auditor, whose right hand did the work that exposed a great deal and whose position shielded her while it was done"
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, courtier]
   occupation: "Senior Accountant and Principal Auditor"

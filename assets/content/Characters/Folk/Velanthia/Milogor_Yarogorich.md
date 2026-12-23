@@ -6,7 +6,7 @@ subType: npc
 description: "The prince of the river-port, who rules Velanthia's one city by tolls and a mint, lives on what the merchant houses pay, and wants the grain trade in his own barges."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: Prince

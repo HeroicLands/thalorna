@@ -6,7 +6,7 @@ subType: npc
 description: "A boatman of the northern river-ports who goes up the forest's black rivers after the bronze of the drowned ruins."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [skirmisher, mariner]
   occupation: Salvager

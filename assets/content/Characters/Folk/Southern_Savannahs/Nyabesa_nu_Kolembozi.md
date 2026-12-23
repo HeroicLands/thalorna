@@ -6,7 +6,7 @@ subType: npc
 description: "Paramount of the Kolembozi, who answers for the river's flow and the ferrying of every clan's herds and asks the other three clans to choose between the crocodile-clan and the Convener."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, mariner]
   occupation: Paramount

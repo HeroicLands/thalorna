@@ -10,7 +10,7 @@ subType: character
 description: "A mendicant priestess and fire reader of the Black Flame, a grain merchant's daughter of Belekos who preaches in the towns of Alessa by conversation and travels with the fire-mage Kalestratos Zarkedis."
 tags: [heroes-and-knaves, hero, clergy]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: Priest

@@ -6,7 +6,7 @@ subType: npc
 description: "A Ritrija who teaches in a temple school at Sangema and wears the cord of the Quiet Song over his wrist-line."
 tags: [clergy]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Temple-school master

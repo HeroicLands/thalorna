@@ -6,7 +6,7 @@ subType: npc
 description: "Head of the Qizikuni of Besikar, the oldest banking house on the quay and the Confederation's first lender in the war, who presses the Grand Council for an audit of the treasury and talks among the houses of closing the councils to new names."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, courtier, guildsperson]
   occupation: Banker

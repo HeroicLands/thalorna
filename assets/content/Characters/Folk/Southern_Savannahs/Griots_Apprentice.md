@@ -6,7 +6,7 @@ subType: npc
 description: "A young apprentice of a griot who holds part of what his master holds."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Apprentice Griot

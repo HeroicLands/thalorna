@@ -6,7 +6,7 @@ subType: npc
 description: "Captain of the City Guard of the Tellumi quarter of Kethramír, the watch the Atarzád magistrate permits the quarter to keep, a hard man of forty-four who has made begging and vagrancy a personal crusade and counts the poet Kamid Khavandar a troublemaker to be driven out."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Captain of the City Guard

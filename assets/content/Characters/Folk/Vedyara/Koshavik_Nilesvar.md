@@ -6,7 +6,7 @@ subType: npc
 description: "Koshadyoksha of Vyalendra, who wants the hire with Chendrapur argued each season to a new year's terms."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: Koshadyoksha

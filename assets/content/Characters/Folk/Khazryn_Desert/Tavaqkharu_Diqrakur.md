@@ -6,7 +6,7 @@ subType: npc
 description: "Stone-Setter of the Diqrakur, the elder who raises a stone for every kill the moot has heard witnessed and knows every row by name."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: Stone-Setter

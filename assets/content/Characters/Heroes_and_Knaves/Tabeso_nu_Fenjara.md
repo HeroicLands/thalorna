@@ -6,7 +6,7 @@ subType: character
 description: "A Fénjara tracker and hunter who follows spiritual disturbances and joins Kiroba's quest."
 tags: [heroes-and-knaves, hero, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [skirmisher, woodsman]
   occupation: Hunter

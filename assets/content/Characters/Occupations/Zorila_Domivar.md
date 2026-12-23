@@ -6,7 +6,7 @@ subType: npc
 description: "The huntswoman of Lord Zurgade of Thornhill Manor, an expert archer and woodland guide who hunts with the lord and his guests."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [skirmisher, woodsman]
   occupation: Hunter

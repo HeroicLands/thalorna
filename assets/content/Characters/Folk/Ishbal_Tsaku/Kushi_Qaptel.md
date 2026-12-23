@@ -6,7 +6,7 @@ subType: npc
 description: Captain of the Storm Fleet, a quiet, heavy-shouldered priest who reads cords better than any Keeper of the Levy the temple has had.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, mariner]
   occupation: Captain of the Storm Fleet

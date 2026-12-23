@@ -6,7 +6,7 @@ subType: npc
 description: "The officer who commands the watch that keeps the quays of Mirtelos for the magistrate allotted to them, and sets its men on the quays each night."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Watch Captain

@@ -7,7 +7,7 @@ description: "Translucent disc of force deflects blows and scatters hostile magi
 tags: []
 data:
   kind: spell
-  icon: icon-circle
+  icon: icon-delapouitecircle
   assocAffiliation: thalorna-note-affiliation-kentra
   templatePriority: null
   packFolder: spells

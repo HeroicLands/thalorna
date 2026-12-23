@@ -6,7 +6,7 @@ subType: npc
 description: "The Warden of the Severed of the Severers, who holds the order's own under sentence until the sentence is carried out."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, cleric]
   occupation: Warden of the Severed

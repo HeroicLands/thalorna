@@ -6,7 +6,7 @@ subType: npc
 description: "The Halzi'a of the healing-temples and birth-shrines of the mother-goddess."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, cleric]
   occupation: Halzi'a

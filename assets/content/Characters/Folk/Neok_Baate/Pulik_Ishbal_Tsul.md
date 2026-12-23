@@ -6,7 +6,7 @@ subType: npc
 description: "The Reckoner of Ages, who recites the four dead ages and their destructions in full and holds the count of days since the last realignment."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, cleric]
   occupation: Reckoner of Ages

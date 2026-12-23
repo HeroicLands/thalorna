@@ -6,7 +6,7 @@ subType: npc
 description: "The deposed heir of Belsaren's Tanevar house, outlawed on a charge of treason, who leads the vale's bandits from a cave below the ridge and promises the Tanevar their old lord's justice."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, skirmisher]
   occupation: Bandit Captain

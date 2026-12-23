@@ -6,7 +6,7 @@ subType: npc
 description: A jarl of Targud who holds the eastern province by the king's grant and keeps the beacon line at Draskborg lit.
 tags: [nordlands]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Jarl

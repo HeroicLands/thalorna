@@ -6,7 +6,7 @@ subType: npc
 description: "A herdwife whose boy went up to the Singing Tarn after a stray and did not come down, and who sits at the shore every evening outside the Wardens' line."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Herdwife

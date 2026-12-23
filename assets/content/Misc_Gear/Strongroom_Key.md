@@ -6,7 +6,7 @@ description: "One of the three keys that secure the strongroom of the Tarmeks Or
 tags: []
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   weight: 0.5
   value: 0
   quality: 0

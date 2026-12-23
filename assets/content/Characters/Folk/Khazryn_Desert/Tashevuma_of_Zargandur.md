@@ -6,7 +6,7 @@ subType: npc
 description: "Keeper of the Riders' Roll of the House of Zargandur, an Elder who keeps the tablet of the riders who died in the sortie from the north gate."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, cleric]
   occupation: Elder of the House

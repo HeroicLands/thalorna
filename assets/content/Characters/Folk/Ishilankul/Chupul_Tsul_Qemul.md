@@ -6,7 +6,7 @@ subType: npc
 description: "The Master of the Sacrifice of the Itsani priesthood at Kul'taq'an, who marshals the great rites at the turning of the cosmic cycles and sets the order in which the branches take part."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, warrior]
   occupation: "Master of the Sacrifice"

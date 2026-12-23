@@ -6,7 +6,7 @@ subType: npc
 description: "A courtesan of the Moon City's lamp-street who keeps her own house, refuses a standing offer from the Twilight House and reads what her clients leave in her rooms."
 tags: [underworld]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [entertainer, courtier]
   occupation: Courtesan

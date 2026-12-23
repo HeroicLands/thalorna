@@ -6,7 +6,7 @@ subType: npc
 description: "A river pilot of Sirlathen, next on the fellowship's roll for the Vilérian hull off the bar."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner]
   occupation: Pilot

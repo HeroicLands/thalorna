@@ -6,7 +6,7 @@ subType: npc
 description: A woman of the year-round camp at Turquoise Hill, who keeps the pits braced, knows which are safe, and says the quiet pits on the eastern hill only sound strange.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Pit keeper

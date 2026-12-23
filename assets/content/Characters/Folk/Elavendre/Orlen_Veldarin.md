@@ -6,7 +6,7 @@ subType: npc
 description: "A tally-clerk of Liranel who was paid to move a block's bounds on the roll."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, courtier]
   occupation: Tally-Clerk

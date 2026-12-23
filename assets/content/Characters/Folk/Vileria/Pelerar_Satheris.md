@@ -6,7 +6,7 @@ subType: npc
 description: "An old and celebrated swordmaster of the dueling circles of Salkalon, the teacher who trained Koremdanis Barkratis from the age of twelve and the one person she truly respects."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Swordmaster

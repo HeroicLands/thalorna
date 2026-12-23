@@ -6,7 +6,7 @@ description: "The notice a Taruzelian merchant house sends to every counting hou
 tags: []
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: scribe
   weight: 0.02
   value: 0

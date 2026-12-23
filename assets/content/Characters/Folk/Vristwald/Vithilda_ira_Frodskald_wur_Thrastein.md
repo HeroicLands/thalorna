@@ -6,7 +6,7 @@ subType: npc
 description: "The Shaman of Thrastein, who holds that the standing stone marks ground to stay unopened and tells her people not to cross the gorge north of the passes after dark."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mage, cleric]
   occupation: Shaman

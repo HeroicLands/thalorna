@@ -6,7 +6,7 @@ subType: npc
 description: "Keeper of the Tables of the Reckoners' College, who wants every figure published under the college's name correct to the last digit."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, mage]
   occupation: Keeper of the Tables

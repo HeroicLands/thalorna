@@ -6,7 +6,7 @@ subType: character
 description: "A Sabhasadaka of the Suvargeri sabhra and head of the Padmadiksha house, who governs two estates and works to reform Vedyaran society."
 tags: [heroes-and-knaves, administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: Sabhasadaka (Member of the Sabhra)

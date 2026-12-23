@@ -6,7 +6,7 @@ subType: npc
 description: "Cord-keeper of an Osket lineage, who wants the lineage's knotted route-record kept whole and read by nobody outside the blood."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman, scholar]
   occupation: Cord-keeper

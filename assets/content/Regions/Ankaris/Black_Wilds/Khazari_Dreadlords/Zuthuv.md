@@ -6,7 +6,7 @@ subType: npc
 description: "A Khazár woman of Clan Dullák, a councillor of Nuuvakoldi destroyed in the battles."
 tags: [gm, draft]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Dreadlord

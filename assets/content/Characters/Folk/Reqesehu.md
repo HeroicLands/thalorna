@@ -6,7 +6,7 @@ subType: npc
 description: "A scribe whose estate, when it fell in, proved to contain rather more than anyone had expected, and rather more than one party wanted found"
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: "Scribe"

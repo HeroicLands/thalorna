@@ -6,7 +6,7 @@ subType: npc
 description: The fifteen-year-old chief of Shuqwil on Bead Island, whose beads her counter held for her through three winters and whose canoe masters test her every spring.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Chief of Shuqwil

@@ -6,7 +6,7 @@ subType: npc
 description: "Ralthira Naltharuk keeps order among the market stalls below the hall at Stormveil."
 tags: [soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Town Guard

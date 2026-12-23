@@ -6,7 +6,7 @@ subType: npc
 description: "Captain of a crossbow company of the High King's own valley, who waits on Valthari's quay for a ship the seamen's strike will not sail."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Mercenary Captain

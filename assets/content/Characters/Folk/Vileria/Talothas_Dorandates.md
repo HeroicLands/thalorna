@@ -6,7 +6,7 @@ subType: npc
 description: "Commander of the Imperial Guard at Orzara, trying to keep the watches under one command while the succession’s promised donative divides their loyalties."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: ["warrior", "courtier"]
   occupation: "Thaurusos"

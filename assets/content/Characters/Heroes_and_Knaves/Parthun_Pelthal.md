@@ -6,7 +6,7 @@ subType: character
 description: "The keeper of the sheriff's rolls at Valdun, the most powerful man in the hall who does not hold its seal."
 tags: [heroes-and-knaves, guilded, administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, courtier]
   occupation: Bureaucrat

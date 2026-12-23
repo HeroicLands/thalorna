@@ -6,7 +6,7 @@ subType: character
 description: "A champion of Svartbrandur who journeys to the heart of a volcano to fight the Frost Giants."
 tags: [paragon, heroes-of-asguard, soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Champion

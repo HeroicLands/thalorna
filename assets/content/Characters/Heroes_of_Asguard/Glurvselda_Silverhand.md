@@ -6,7 +6,7 @@ subType: character
 description: "A merchant and diplomat who bargains with a dragon for a share of its hoard."
 tags: [hero, heroes-of-asguard, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, courtier]
   occupation: Merchant and Diplomat

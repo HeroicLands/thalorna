@@ -6,7 +6,7 @@ subType: npc
 description: "A P'eshalmah of Ish'ilankul, one of the four lords of the city's quarters, who commands his quarter's levy and sits with the other three as the council that chooses the Ts'enmah."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: "P'eshalmah"

@@ -6,7 +6,7 @@ subType: npc
 description: "A lord of Nelpesto, raised for things done on the edge of the wood, who speaks for the hearths' archers and scouts when the empire asks for them and is the one Senalo an imperial Wohou officer has learned to ask first."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, skirmisher]
   occupation: Lord of the Hearths' Archers

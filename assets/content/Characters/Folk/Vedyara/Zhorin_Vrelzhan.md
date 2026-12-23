@@ -6,7 +6,7 @@ subType: npc
 description: "Winter-speaker of the Hvarn, presiding over the council that sits at Nurvharn, who wants the crossings shared out fairly through the closed months and the debts between hearths settled."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman, courtier]
   occupation: Winter-speaker

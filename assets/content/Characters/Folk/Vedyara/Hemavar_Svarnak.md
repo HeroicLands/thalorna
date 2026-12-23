@@ -6,7 +6,7 @@ subType: npc
 description: "The head of Hiranyadara and the senior of the nine panning families that live there."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Panning-family elder and village head

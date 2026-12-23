@@ -6,7 +6,7 @@ subType: npc
 description: "High Priestess of the great fire-temple of Ataros at Shirvan, a woman of seventy-eight who has served the god for sixty years, raised the foundling Sharminah Tahvan from the age of six and remains the highest authority in the temple."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: High Priestess

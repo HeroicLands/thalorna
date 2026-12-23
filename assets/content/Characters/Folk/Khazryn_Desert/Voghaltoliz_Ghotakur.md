@@ -6,7 +6,7 @@ subType: npc
 description: "Wall-Sworn of the Ghotakur, a man who has gone north to the wall and returned and is seated first at the moot."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, woodsman]
   occupation: Wall-Sworn

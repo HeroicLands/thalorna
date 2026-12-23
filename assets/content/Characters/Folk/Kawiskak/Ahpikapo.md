@@ -6,7 +6,7 @@ subType: npc
 description: "The trail-breaker of the Loon band, who finds the caribou when no one else can and has taken no side in the quarrel over the starving strangers at the Loon Lake."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Trail-breaker

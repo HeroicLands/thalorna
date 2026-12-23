@@ -6,7 +6,7 @@ subType: npc
 description: "The priestess who keeps the temple of Árdavon in the holy city of Nartun, who has declared the alchemist Domrithas Vishardas's search for deathlessness a heresy and works to bring him down."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: Priestess

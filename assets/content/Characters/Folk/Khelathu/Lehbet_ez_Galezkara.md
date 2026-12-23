@@ -6,7 +6,7 @@ subType: npc
 description: "The Overseer of Scribes who heads Gar-Gezanu, the Exaction Service, from the capital, a Zelar raised by the scribal schools who holds the reckonings of the dues its assessors take."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, courtier]
   occupation: Overseer of Scribes

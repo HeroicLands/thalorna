@@ -6,7 +6,7 @@ subType: npc
 description: "The crown's sheriff of Lísere, who holds his hall at the top of Sarmelis, tries the crown's pleas along the northern shore and collects the road toll and the duty entered at the tally-house."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, warrior]
   occupation: Sheriff

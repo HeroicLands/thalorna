@@ -6,7 +6,7 @@ subType: npc
 description: "A Ts'obmah of Q'aptel Tsa'kul, chosen head of twenty households of the lower half, who counts them each year for the cord-keepers and leads them in the labor turn."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: "Ts'obmah"

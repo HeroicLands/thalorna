@@ -7,7 +7,7 @@ description: "A four-foot-bodied web-hunter spinning three-dimensional silken ma
 tags: [animal]
 data:
   packFolder: animals
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: animal
   templatePriority: null
   archetypes: []

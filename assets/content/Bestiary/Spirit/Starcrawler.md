@@ -7,7 +7,7 @@ description: "A rare celestial being of stellar essence given flesh, appearing w
 tags: [spirit]
 data:
   packFolder: spirit
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: spirit
   templatePriority: null
   archetypes: []

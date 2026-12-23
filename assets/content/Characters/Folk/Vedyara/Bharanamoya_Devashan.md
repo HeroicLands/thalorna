@@ -6,7 +6,7 @@ subType: npc
 description: "Sabhapavi of the Lower Mahanodi Janpoda and senior priest of the Mahajaya temple at Bharanya, who wants the landing rebuilt where both temple and janpoda can agree to rebuild it."
 tags: [clergy]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: Sabhapavi

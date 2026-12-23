@@ -6,7 +6,7 @@ subType: npc
 description: "A Warden of the Dhárgandi who keeps Siralonke, warns trespassers once and turns them out."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, skirmisher]
   occupation: Warden

@@ -6,7 +6,7 @@ subType: npc
 description: A merchant-master who trusts Dorashkar Tredis completely on kitchen matters and has invested significantly in the kitchen.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: Merchant-Master

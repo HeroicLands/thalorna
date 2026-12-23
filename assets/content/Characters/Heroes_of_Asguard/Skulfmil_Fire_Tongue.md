@@ -6,7 +6,7 @@ subType: character
 description: "An agitator and orator who brings the city of Tvurnholm to its knees with stories."
 tags: [hero, heroes-of-asguard, underworld]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Agitator and Orator

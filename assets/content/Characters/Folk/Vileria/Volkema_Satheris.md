@@ -6,7 +6,7 @@ subType: npc
 description: "The Seamen’s Guild’s Keeper of the Roll at Elissara, trusted for her arithmetic while the fleet pays for copies of her members’ names."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: ["mariner", "guildsperson"]
   occupation: "Korvelos"

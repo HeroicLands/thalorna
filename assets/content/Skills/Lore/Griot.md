@@ -6,7 +6,7 @@ subType: lore
 description: "The keeping of a people's record where there is no writing—genealogies, standing pacts, and the memory-songs that carry them."
 tags: [nyaluba]
 data:
-  icon: icon-unicorn
+  icon: icon-delapouiteunicorn
   templatePriority: null
   parent: sohl-note-skill-folklr
   packFolder: lore

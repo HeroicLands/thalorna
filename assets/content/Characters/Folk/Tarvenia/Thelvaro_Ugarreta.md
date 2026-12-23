@@ -6,7 +6,7 @@ subType: npc
 description: "The Warden of the Plateau Gate, a mountain lord who holds the king of Asturath's gate and road at Lezkora for life and counts every man who climbs."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Warden of the Plateau Gate

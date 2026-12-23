@@ -6,7 +6,7 @@ subType: npc
 description: "A Bizarian merchant of the harbor town of Kostaros who buys grain for the harbor's bread, from the plateau villages by way of Krusteikhos or from any ship that will sell, with the harbor council's blessing."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: Merchant

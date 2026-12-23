@@ -6,7 +6,7 @@ subType: npc
 description: "The crown's Butler, who holds the crown's right in wine and cider and its levy on them from a house on the wine quay at Péravel, and who has taken the cider of the Éllive orchards into the levy within living memory."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: Butler

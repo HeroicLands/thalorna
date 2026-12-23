@@ -6,7 +6,7 @@ subType: npc
 description: "The chieftain of a tribe of the Áelendan, who sits at the great council at Ésalosa Lodge and relies on Ranthor Párdalen for counsel on matters both spiritual and martial."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Chief

@@ -6,7 +6,7 @@ subType: npc
 description: "War-Leader of the Bradhar of the Haiwùd, a hill-clan war-chief who burned two of Ondareth's watch-burgs north of Kaermauth in the autumn of 639 and means to meet the legion in the pines."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [skirmisher, woodsman]
   occupation: War-Leader of the Bradhar

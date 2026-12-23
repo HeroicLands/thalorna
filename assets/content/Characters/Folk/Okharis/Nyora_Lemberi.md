@@ -6,7 +6,7 @@ subType: npc
 description: "Chieftain of the Kirofa, whose dates and figs must reach the market at Lumbari before the heat spoils them."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Chieftain

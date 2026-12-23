@@ -6,7 +6,7 @@ subType: npc
 description: "The keeper's senior apprentice at the Measure, who carries the Reader's tally-board when the Reader cannot go down the stair."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Apprentice

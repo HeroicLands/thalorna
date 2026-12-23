@@ -6,7 +6,7 @@ subType: npc
 description: "A feast keeper of the Rapids People at First Sugar, who names the nights of the Sap Feast and boils the first sugar of the First Grove that opens every great council."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: Feast keeper

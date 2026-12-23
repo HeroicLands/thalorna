@@ -6,7 +6,7 @@ subType: npc
 description: The commander of Greiwater's harbor guard, named in Audri Harding.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Lord Captain

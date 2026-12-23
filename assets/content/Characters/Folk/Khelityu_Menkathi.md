@@ -6,7 +6,7 @@ subType: npc
 description: "Master of the Zeghet'Nelgu, whose pronouncements have grown difficult to parse"
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: "Master of the Zeghet'Nelgu"

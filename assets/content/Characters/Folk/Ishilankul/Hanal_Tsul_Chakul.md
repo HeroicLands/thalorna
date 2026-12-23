@@ -6,7 +6,7 @@ subType: npc
 description: "The Examiner of Ledgers of the Severers, who inspects the Blood-Workers' field ledgers on their return and every working spoken on a day the tables could not vouch for."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, guildsperson]
   occupation: Examiner of Ledgers

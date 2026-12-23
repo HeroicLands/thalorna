@@ -6,7 +6,7 @@ subType: npc
 description: "The headwoman of Gudagram, who runs the largest boiling-shed on the Mahanodi floodplain."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan, trader]
   occupation: Sugar-boiler and headwoman

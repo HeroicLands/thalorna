@@ -7,7 +7,7 @@ description: "A made rodent-thing that hunts deep caverns in hive-minded packs, 
 tags: [dreadspawn]
 data:
   packFolder: dreadspawn
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: dreadspawn
   templatePriority: null
   archetypes: []

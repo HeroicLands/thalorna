@@ -6,7 +6,7 @@ subType: npc
 description: "A Wohou officer at the foot of one of the two bridges to the enclave at Zhowen, who keeps the day's list of those permitted to cross."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Bridge Officer

@@ -6,7 +6,7 @@ subType: npc
 description: "The Keeper of the Codex Ts'uqal at Ne'ok Ba'ate, who holds the archive of recorded dreams ordered by symbol, outcome and reliability and rules what may be entered in it."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, cleric]
   occupation: "Keeper of the Codex Ts'uqal"

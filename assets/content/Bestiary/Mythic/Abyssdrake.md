@@ -7,7 +7,7 @@ description: "A rare, intelligent draconic ambush predator of lightless depths t
 tags: [dreadspawn, mythic]
 data:
   packFolder: mythic
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: mythic
   templatePriority: null
   archetypes: []

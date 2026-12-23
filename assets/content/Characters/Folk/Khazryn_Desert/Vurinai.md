@@ -6,7 +6,7 @@ subType: npc
 description: "A Tellumi perfumer of the ancient age, styled Saint and the Ascendant, said to have made a fragrance so perfectly balanced that smelling it brought spiritual clarity; fragments of his formula are said to have surfaced in a crumbling monastery in the Kuran Mountains."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan, cleric]
   occupation: Perfumer

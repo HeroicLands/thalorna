@@ -6,7 +6,7 @@ subType: npc
 description: "A copyist of Zhowen, twenty-nine, the third son of a copyist, who takes copying commissions in a city whose largest single trade is the paperwork of the imperial administration."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Copyist

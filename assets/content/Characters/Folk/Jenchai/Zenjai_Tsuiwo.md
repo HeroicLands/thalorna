@@ -6,7 +6,7 @@ subType: npc
 description: "Great Lord of Zenjai, who holds the cold north from Buiwu, brought it through a winter on half rations and will put his spears behind whichever bloc feeds his province."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Dauzhwo

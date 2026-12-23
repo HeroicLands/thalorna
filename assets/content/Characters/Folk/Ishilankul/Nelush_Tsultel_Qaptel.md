@@ -6,7 +6,7 @@ subType: npc
 description: "The First Severer, who holds the law of the closed day for the whole hierarchy and brings to the Q'emul Tq'an every case that touches more than one city."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: First Severer

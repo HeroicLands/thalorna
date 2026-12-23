@@ -6,7 +6,7 @@ subType: npc
 description: "Dutsa of the Rajepur Janpoda, who wants the sabhra's word carried to neighboring halls and the indictment of the upper-river villages answered."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: Dutsa

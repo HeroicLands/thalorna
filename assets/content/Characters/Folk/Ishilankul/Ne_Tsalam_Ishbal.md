@@ -6,7 +6,7 @@ subType: npc
 description: "The Keeper of the Traveler Rolls of the road priests at Tsa'mash, who gathers the shrine registers and the slow post's contents into the branch's rolls and sells portions of them to kings, merchants and temples."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, trader]
   occupation: Keeper of the Traveler Rolls

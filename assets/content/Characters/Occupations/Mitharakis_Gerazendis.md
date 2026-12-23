@@ -6,7 +6,7 @@ subType: npc
 description: "A jester of Tirellan who has kept the halls of Moktur's therkoi and border lords laughing for thirty years, and has kept his head by knowing how far a fool may go."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Jester

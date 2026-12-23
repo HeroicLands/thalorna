@@ -6,7 +6,7 @@ subType: npc
 description: "A bonded cup-bearer no older than fifteen, who stands behind the gate-ward with her wrist wrapped in cloth and her bond-token on a cord."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Cup-Bearer

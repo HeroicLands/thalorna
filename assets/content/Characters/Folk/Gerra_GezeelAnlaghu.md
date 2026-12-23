@@ -6,7 +6,7 @@ subType: npc
 description: "The Halzi'a of Lenen-Nezut, head of the house of three old Gar-Auu, with a claim in the succession crisis whose supporters are more numerous than his prospects."
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Halzi'a

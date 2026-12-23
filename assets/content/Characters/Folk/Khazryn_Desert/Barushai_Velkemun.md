@@ -6,7 +6,7 @@ subType: npc
 description: "Keeper of the Feud of the Tellumi houses, a Delkoshekh who records the blood owed and blood paid between the houses and against the Atarzád."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: Delkoshekh

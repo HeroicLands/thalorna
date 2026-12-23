@@ -6,7 +6,7 @@ subType: npc
 description: "The Blood-Workers' captain at Q'aptel'ul Ne'ok, who holds the order's southern garrison, sends its bands south with the expeditions and leads the garrison's own band."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, cleric]
   occupation: Captain of the Southern Garrison

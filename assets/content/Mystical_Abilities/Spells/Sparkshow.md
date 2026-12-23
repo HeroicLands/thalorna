@@ -7,7 +7,7 @@ description: "Creates brilliant light display; dazzles vision with color."
 tags: []
 data:
   kind: spell
-  icon: icon-firebdg
+  icon: icon-badgesfire
   assocAffiliation: thalorna-note-affiliation-pirethos
   templatePriority: null
   packFolder: spells

@@ -6,7 +6,7 @@ description: "A clay disc pressed with ash from the altar of the Temple of Two F
 tags: []
 data:
   kind: miscgear
-  icon: icon-firebdg
+  icon: icon-badgesfire
   category: religious
   weight: 0.02
   value: 0.25

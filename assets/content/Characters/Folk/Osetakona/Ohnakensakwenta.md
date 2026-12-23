@@ -6,7 +6,7 @@ subType: npc
 description: The blind old rememberer of First Sugar, who knows the Founding better than any rememberer at the Kettle and sends the others home corrected.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Rememberer

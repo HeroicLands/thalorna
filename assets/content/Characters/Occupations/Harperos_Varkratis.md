@@ -6,7 +6,7 @@ subType: npc
 description: "A veteran archer of the legion at Korvenara who keeps a plot along the road and teaches the bow to the boys who come to take the oath."
 tags: [soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [skirmisher]
   occupation: Yeoman Archer

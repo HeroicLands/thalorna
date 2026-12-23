@@ -6,7 +6,7 @@ subType: npc
 description: "The Chancellor of Élavendre, a noble of the University's training who keeps the crown's writs and charters at Péravel, and whose household issues the Order's leaves to survey."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: Chancellor

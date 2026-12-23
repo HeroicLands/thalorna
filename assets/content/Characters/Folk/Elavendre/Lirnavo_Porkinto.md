@@ -6,7 +6,7 @@ subType: npc
 description: "A shaper of the living wood at Aelirosse who works the enclave's dwellings into the silver birch over the course of centuries, and who has felt the cut on the Waking Stand."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan, mage]
   occupation: Shaper of the Living Wood

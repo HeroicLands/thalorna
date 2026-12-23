@@ -6,7 +6,7 @@ subType: npc
 description: Lord of the sea of Ts'alam Ne', a tall, cheerful man who keeps the city's fleet and its cords himself.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner, trader]
   occupation: Ne'kalmah of Ts'alam Ne'

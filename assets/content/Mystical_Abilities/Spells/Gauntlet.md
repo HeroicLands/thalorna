@@ -7,7 +7,7 @@ description: "Caster's fists harden; strikes with supernatural force and damage.
 tags: []
 data:
   kind: spell
-  icon: icon-firebdg
+  icon: icon-badgesfire
   assocAffiliation: thalorna-note-affiliation-pirethos
   templatePriority: null
   packFolder: spells

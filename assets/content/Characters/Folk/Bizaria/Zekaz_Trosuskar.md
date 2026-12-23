@@ -6,7 +6,7 @@ subType: npc
 description: Once a fellow knight of the Blazing Oath, who turned traitor and now leads a faction within a rival Black Flame, named in Drazha Vezhnur, Knight of the Black Flame.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Black Flame Knight

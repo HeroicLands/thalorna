@@ -6,7 +6,7 @@ subType: npc
 description: The court skald of Malagna, a Grimvar-born skald who recites the Málstead wergild's account at the king's table and has never been caught bending it.
 tags: [nordlands]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [entertainer, scholar]
   occupation: Court skald

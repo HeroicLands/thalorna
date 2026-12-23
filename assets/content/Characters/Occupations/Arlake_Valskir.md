@@ -6,7 +6,7 @@ subType: npc
 description: "A houndsman of Aurelane who trains the old families' hunting dogs, and who has kept a dead lord's pack that two houses are suing for."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Animal Trainer

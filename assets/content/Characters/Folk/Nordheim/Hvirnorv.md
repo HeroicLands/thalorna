@@ -6,7 +6,7 @@ subType: npc
 description: A bundi of the Marvstead district and strict moralist who views jesters as dangerous corruptors of virtue, named in Tvalgthann Bletholl.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Bundi

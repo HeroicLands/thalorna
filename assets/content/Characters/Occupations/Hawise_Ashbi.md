@@ -6,7 +6,7 @@ subType: npc
 description: "Hawise Ashbi is a household guard at Thornburi, a freeman who sells her trained service to a shipping household and serves in no legion."
 tags: [soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Household Guard

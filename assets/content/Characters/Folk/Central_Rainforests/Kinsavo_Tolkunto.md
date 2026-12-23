@@ -6,7 +6,7 @@ subType: npc
 description: "The keeper of the eastern edge of the Senali enclave of Solmeristo, young for his people, who has listened to a hungry tribe sing at the edge every night for a month and wants its bands let in to hunt."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman, skirmisher]
   occupation: Keeper of the Eastern Edge

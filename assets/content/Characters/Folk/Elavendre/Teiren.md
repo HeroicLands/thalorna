@@ -6,7 +6,7 @@ subType: npc
 description: "The head of the lowland House of Hálvireth of the Berav's river-meadows, whose standing rests on a claim to the old blood that the house's bard must sing again before the Dhárgandi at the Elanmere fair."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Lord

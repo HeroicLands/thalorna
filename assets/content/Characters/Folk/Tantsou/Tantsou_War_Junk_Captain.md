@@ -6,7 +6,7 @@ subType: npc
 description: The captain of a war junk of the Empire of Tantsou that lies at anchor off the coves of Rinjai under orders nobody ashore has read.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, mariner]
   occupation: Ship Captain

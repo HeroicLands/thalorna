@@ -6,7 +6,7 @@ description: "Physical eighth of an Ardin; the everyday small-denomination imper
 tags: [jewelry_cash]
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: cash
   weight: 0.0004
   value: 0.125

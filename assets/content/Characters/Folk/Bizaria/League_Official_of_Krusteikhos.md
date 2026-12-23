@@ -6,7 +6,7 @@ subType: npc
 description: "An official in the service of the Bizarian League's council at Krusteikhos, sent out to hear a claim, take testimony under seal and report exactly what he was shown."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, courtier]
   occupation: League Official

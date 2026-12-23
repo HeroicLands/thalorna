@@ -6,7 +6,7 @@ subType: npc
 description: "Master of the Epistémion chapterhouse of Veldareth and by the city's charter Speaker of its Table, who keeps Dúnavarre and Ondareth at one table while Ondareth asks whose Speaker he is."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, courtier]
   occupation: Master of the Chapterhouse

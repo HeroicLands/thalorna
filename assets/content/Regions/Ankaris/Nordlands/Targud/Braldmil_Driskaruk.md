@@ -6,7 +6,7 @@ subType: npc
 description: The king of Targud, second of his name in the Driskaruk, who holds the crown on the eastern wall at Tvalgard and takes counsel from his jester that he denies in public.
 tags: [nordlands]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: King

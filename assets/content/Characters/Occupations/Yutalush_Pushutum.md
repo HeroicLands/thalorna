@@ -6,7 +6,7 @@ subType: npc
 description: "A healer-priest of Lizelas in Bazunel who treats every patient, keeps their confidences and faces a magistrate’s pressure to surrender the clinic’s independence."
 tags: [clergy]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: Priest

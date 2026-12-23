@@ -6,7 +6,7 @@ subType: npc
 description: "A master sewer of the Canoe Kin at Kulaiwil, who shapes the bow planks behind the reed screen and sits with the other master sewers to judge a holder."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan, guildsperson]
   occupation: Master sewer of the Canoe Kin

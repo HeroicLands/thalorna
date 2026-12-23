@@ -6,7 +6,7 @@ subType: npc
 description: "A marendos of the Order's Fisera fellowship who chairs its examination board, and who has never forgiven Azato Damzanis for taking apart her theory of mineral essences in print."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mage, scholar]
   occupation: Marendos

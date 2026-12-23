@@ -6,7 +6,7 @@ subType: npc
 description: "A woodcarver by Valdun's east gate who sells keepsakes to pack-masters and to the Order's fellows bound for the interior."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Woodcrafter

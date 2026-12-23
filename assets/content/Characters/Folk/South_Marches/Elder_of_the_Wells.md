@@ -6,7 +6,7 @@ subType: npc
 description: "The Dorumbe elder who keeps every claim to water in the tribe's country and says which clan waters where and in what order."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, woodsman]
   occupation: Elder of the Wells

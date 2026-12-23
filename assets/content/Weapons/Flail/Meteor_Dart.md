@@ -6,7 +6,7 @@ description: "Rope-spiked dart for ranged pierce and entangle; cavalry raider's 
 tags: []
 data:
   kind: weapon
-  icon: icon-flail
+  icon: icon-delapouiteflail
   category: Flail
   weight: 1
   value: 36

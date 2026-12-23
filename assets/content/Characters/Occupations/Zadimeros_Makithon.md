@@ -6,7 +6,7 @@ subType: npc
 description: "A Helionite cartographer and former artist of Thirenae whose detailed maps of the surrounding region are sought by merchants, explorers and nobles."
 tags: [guilded, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, artisan]
   occupation: Cartographer/Artist

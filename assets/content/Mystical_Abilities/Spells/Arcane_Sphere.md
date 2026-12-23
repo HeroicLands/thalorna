@@ -7,7 +7,7 @@ description: "Crystalline arcane bubble encloses target; blocks magic and preven
 tags: []
 data:
   kind: spell
-  icon: icon-circle
+  icon: icon-delapouitecircle
   assocAffiliation: thalorna-note-affiliation-kentra
   templatePriority: null
   packFolder: spells

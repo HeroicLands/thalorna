@@ -6,7 +6,7 @@ subType: character
 description: "A sergeant of the Vithgard levy at Dvarnvík, who lost his mother to a raider band at fifteen and holds the district's raiders to account."
 tags: [heroes-and-knaves, soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Yeoman Infantry

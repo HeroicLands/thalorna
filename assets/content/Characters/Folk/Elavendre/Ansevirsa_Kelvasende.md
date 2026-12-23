@@ -6,7 +6,7 @@ subType: npc
 description: "The Treasurer of Élavendre, a gentlewoman of the book quarter who takes the river toll at Péravel, the crown's share of every pilot's fee and the road tolls the sheriffs send her, and who wants every coin of them counted twice."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: Treasurer

@@ -6,7 +6,7 @@ subType: npc
 description: "The Dedicator of Captives of Ts'en'ul Tq'an at Kul'taq'an, who receives the vows of warriors over the captives they have taken and assigns each to a coming rite."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, warrior]
   occupation: Dedicator of Captives

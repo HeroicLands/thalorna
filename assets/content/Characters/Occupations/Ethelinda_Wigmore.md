@@ -6,7 +6,7 @@ subType: npc
 description: "Ethelinda Wigmor keeps the bailiff's lockup at Kings-hollow."
 tags: [soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Jailer

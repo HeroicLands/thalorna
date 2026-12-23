@@ -6,7 +6,7 @@ subType: npc
 description: "Chancellor of the Dúnavarre Synod and Archivist of the realm, keeper of the Synod's seal and of its records at Reivònmuur."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mage, scholar]
   occupation: Chancellor of the Synod

@@ -7,7 +7,7 @@ description: "Mends broken objects; restores structures to working condition."
 tags: []
 data:
   kind: spell
-  icon: icon-anvilbdg
+  icon: icon-badgesanvil
   assocAffiliation: thalorna-note-affiliation-sideris
   templatePriority: null
   packFolder: spells

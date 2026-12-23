@@ -6,7 +6,7 @@ subType: npc
 description: "The king of Provénzia from 608 to 629 AF, who strengthened the crown by resuming the Gefavel princes' grants and taking the great seal from them, and who died without a son."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: King

@@ -6,7 +6,7 @@ subType: npc
 description: "A Ts'ekulbal of Ish'ilankul, a K'anulmah judge who sits in the lord's hall from dawn to dusk under the Ch'ikalmah, in the noble court or the commoners' court."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: "Ts'ekulbal"

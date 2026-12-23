@@ -6,7 +6,7 @@ description: "The gold chain of office of the princes of Zargandur, buried with 
 tags: [artifact, khazryn]
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   weight: 2
   value: 0
   quality: 0

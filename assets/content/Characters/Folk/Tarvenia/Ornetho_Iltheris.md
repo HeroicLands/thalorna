@@ -6,7 +6,7 @@ subType: npc
 description: A bishop of the formal priesthood of Polthamis who visited Nebralis, was scandalized by Alethra Ornetis's unstructured way with her duties and has recommended closer oversight.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: Bishop

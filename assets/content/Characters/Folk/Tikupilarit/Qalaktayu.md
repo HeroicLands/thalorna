@@ -6,7 +6,7 @@ subType: npc
 description: A woman of Weir Place who trades with the forest hunters across the channel each spring and wants to go up the river past the first spruce.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, woodsman]
   occupation: Fisher and trader

@@ -6,7 +6,7 @@ subType: npc
 description: "The Chamberlain of Provénzia, who has kept Kralen Lédravren's household since he was a prince with a small one and now decides who reaches the king's door."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Chamberlain

@@ -6,7 +6,7 @@ subType: npc
 description: A younger, jealous cartographer who cultivates relationships with the city guard and spreads insinuations against Damáklios, named in Damáklios Bridutis and The Cartographers' Guild of the Bizarian League.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Cartographer

@@ -6,7 +6,7 @@ subType: npc
 description: "Sabhapavi of the Rajepur Janpoda and senior priest of the Vyalendra temple, who wants the sabhra presided over for as many years as the temple will allow."
 tags: [clergy]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: Sabhapavi

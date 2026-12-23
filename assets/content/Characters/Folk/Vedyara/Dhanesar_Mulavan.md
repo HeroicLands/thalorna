@@ -6,7 +6,7 @@ subType: npc
 description: "Koshadyoksha of Bhumipal, who wants the crown's revenue read out against its charges without a figure the companies can dispute."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: Koshadyoksha

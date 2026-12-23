@@ -6,7 +6,7 @@ subType: npc
 description: Head of a river house of Ts'alukul, a narrow, quiet woman whose family has fewer dugouts than its rivals and the best factor in Tsa'mash.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: P'ik'ulmah of a river house of Ts'alukul

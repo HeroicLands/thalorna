@@ -6,7 +6,7 @@ subType: npc
 description: "A Skraldborg shipwright who keeps her yard in the cove below the hill fort and builds ships to new designs."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Shipwright

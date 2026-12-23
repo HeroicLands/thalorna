@@ -6,7 +6,7 @@ subType: npc
 description: "Jarl of Drasknes, the one harbor of the Nordfells, who swore the cattle pact with the jarl of Vuldstead in 638, lost his coasting trade to the inlet pact in 639, and has called for the High Jarl's seat to be put to the jarls."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, mariner]
   occupation: Jarl

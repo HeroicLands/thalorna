@@ -6,7 +6,7 @@ description: "A standardized letter redeemable at any Merchant Collective member
 tags: []
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: scribe
   weight: 0.02
   value: 0

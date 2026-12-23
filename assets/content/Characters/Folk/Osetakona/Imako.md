@@ -6,7 +6,7 @@ subType: npc
 description: "The Weigher of Ha'nal Shi'lan, a One Fire man trusted by both sides, who weighs copper, shell and grain at every bargain on the landing and whose count is not disputed."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, artisan]
   occupation: Weigher

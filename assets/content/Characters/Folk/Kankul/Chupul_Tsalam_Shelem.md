@@ -6,7 +6,7 @@ subType: npc
 description: "The Keeper of the Ash of the Faith of K'ayik Ch'alish at K'ankul, who gathers and grades the ash and issues it to healers and to the painters of sacred pigment."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, trader]
   occupation: "Keeper of the Ash"

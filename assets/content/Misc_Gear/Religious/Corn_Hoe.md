@@ -6,7 +6,7 @@ description: "The old hoe of bison bone in Tanshe Yawa's bundle, which breaks op
 tags: []
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: religious
   weight: 1
   value: 0

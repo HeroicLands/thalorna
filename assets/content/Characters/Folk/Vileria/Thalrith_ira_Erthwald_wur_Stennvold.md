@@ -6,7 +6,7 @@ subType: npc
 description: "Owner of three furnaces at Stennvold and the smelt-masters’ voice to Tirellan, pressed by fuel shortages, a stalled furnace and the crews’ fear for their children."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: ["artisan", "trader"]
   occupation: "Smelt-master"

@@ -6,7 +6,7 @@ subType: npc
 description: "Master of the merchant ship Tempest's Mercy out of Delalara, who took the orphan Goremadanis Herendanis off the docks instead of handing her to the watch, and carries passengers who ask no questions."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner, trader]
   occupation: Ship Captain

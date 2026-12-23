@@ -6,7 +6,7 @@ description: "Short heavy-headed bludgeon for close-quarters; sell-sword's prefe
 tags: []
 data:
   kind: weapon
-  icon: club
+  icon: badgesclub
   category: Club
   weight: 3
   value: 12

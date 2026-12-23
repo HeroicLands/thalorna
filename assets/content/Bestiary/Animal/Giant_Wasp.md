@@ -7,7 +7,7 @@ description: "A vicious aerial carnivore with a devastating sting, forming aggre
 tags: [animal]
 data:
   packFolder: animals
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: animal
   templatePriority: null
   archetypes: []

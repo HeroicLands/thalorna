@@ -6,7 +6,7 @@ subType: npc
 description: "A sealer and ice-fisher of a coast band of Ghotaqor, a broad, slow-spoken man of thirty-three who owes the Ghotakur a guest-debt from a hungry spring."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner]
   occupation: Sealer

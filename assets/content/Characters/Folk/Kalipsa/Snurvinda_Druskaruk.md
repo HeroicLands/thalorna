@@ -6,7 +6,7 @@ subType: npc
 description: "The hereditary keeper of the Lantern of Kalipsa, who has trimmed its olive-oil lamps every night for twenty years and refuses the fish oil the Council's treasurers want burned in their place."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Lantern-Keeper

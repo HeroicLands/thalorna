@@ -6,7 +6,7 @@ subType: character
 description: "The innkeeper of the Serpent's Hearth at Odholm in Nordheim, a brewmaster's son whose fair judgment and good ale make his inn the center of the pilgrim town."
 tags: [heroes-and-knaves, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [guildsperson]
   occupation: Innkeeper

@@ -6,7 +6,7 @@ subType: character
 description: "A heavy-handed teamster of Amradad who drives caravans between Tahrodan and the coast and turns away cargo he distrusts."
 tags: [heroes-and-knaves, guilded, common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: Teamster

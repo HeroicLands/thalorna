@@ -6,7 +6,7 @@ subType: npc
 description: The baron whose men keep Kemthoza, the fort at the head of the war pass, and who gathers the Western March's hosts in its yard before they go down into Provénzia.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Baron of Kemthoza

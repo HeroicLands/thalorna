@@ -6,7 +6,7 @@ subType: npc
 description: "Head of a Vurakur clan, who takes his yearly share of the silver from the dovaq's hand and rides to the moot to ask for more."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Clan Head

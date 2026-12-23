@@ -6,7 +6,7 @@ subType: npc
 description: "One of the six living thralls of Jarl Svilthmil Gnarthidrok's hall at Thraldholl, who haul the lamp-oil down the shaft and keep their eyes down among the drowned."
 tags: [gm]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Thrall

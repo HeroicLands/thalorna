@@ -6,7 +6,7 @@ subType: npc
 description: "Rojni of Chendrapur, who wants the queen's household revenues kept clear of the Nine Houses' charters."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: Rojni

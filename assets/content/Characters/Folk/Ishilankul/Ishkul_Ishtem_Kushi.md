@@ -7,7 +7,7 @@ subType: npc
 description: "A levy veteran of Kul'taq'an who drills returning frontier fighters for the treaty fields."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Levy veteran

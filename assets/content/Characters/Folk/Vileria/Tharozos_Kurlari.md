@@ -6,7 +6,7 @@ subType: npc
 description: "A fishing-boat owner of Kastamar's fish harbor beside the empire's war-port, whose son rows in the fleet for notes nobody will cash, and who knows the open sea east of the coast better than the admiralty's charts."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner, trader]
   occupation: Fishing-boat owner

@@ -6,7 +6,7 @@ subType: npc
 description: "Guide of the Voghalur, who holds the routes of the stone desert and takes no caravan that has bought passage from a garrison."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman, scholar]
   occupation: Guide

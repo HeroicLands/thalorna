@@ -6,7 +6,7 @@ subType: npc
 description: "A Helionite master who sails a patron family's chartered grain ship between the grain ports overseas and the quays of Kostaros and Mirtelos, and answers to the house for every sack in the hold."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner, trader]
   occupation: Ship's Master

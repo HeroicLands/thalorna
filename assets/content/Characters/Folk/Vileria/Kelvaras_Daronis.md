@@ -6,7 +6,7 @@ subType: npc
 description: "The anointed king of Nartun, eleven years crowned, who owes his throne to the Holy Mother's refusal of his cousin, and who hears the lower city say that the high priesthood means to sit in judgment on him."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, warrior]
   occupation: King

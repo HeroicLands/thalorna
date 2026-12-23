@@ -6,7 +6,7 @@ subType: npc
 description: "The body-washer of the Walled City, a calm woman who prepares the dead of the harbor town and is paid in coin for her silence."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [healer]
   occupation: Body-washer

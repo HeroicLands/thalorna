@@ -6,7 +6,7 @@ subType: npc
 description: "The master of the granaries of Tazhinakhend, who holds the keys to the stores and the count against which the town's governor answers."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Granary-Master

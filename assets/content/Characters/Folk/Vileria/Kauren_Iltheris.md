@@ -6,7 +6,7 @@ subType: npc
 description: "The garrison's senior irregular-war officer in Alessa, a grizzled centurion of the commoner track who values competence above everything, sees the empire's decline as plain fact, and shields the rider Brakos Harlanis for the sake of his intelligence."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, skirmisher]
   occupation: Captain

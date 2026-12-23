@@ -7,7 +7,7 @@ description: "A master toymaker of the seventh generation of the Let'Gerau famil
 tags: [heroes-and-knaves, tradesfolk]
 data:
   banner: khelathubnr
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Toymaker

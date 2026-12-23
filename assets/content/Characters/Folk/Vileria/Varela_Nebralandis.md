@@ -6,7 +6,7 @@ subType: npc
 description: "An ambitious sarnor (ordained priestess) of the Temple of Lizelas in Orzara, of its conservative party, who has marked the circuit priest Revothar Baremzator as a heretic in waiting and is gathering the evidence against him."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, courtier]
   occupation: Sarnor

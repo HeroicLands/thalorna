@@ -6,7 +6,7 @@ description: "Temple-attested silver weight-piece of one qelu; the wage and mark
 tags: [jewelry_cash]
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: cash
   weight: 0.005
   value: 2

@@ -6,7 +6,7 @@ subType: npc
 description: "A lay baron of the Nartun uplands, who holds the forest above the woodcrafters' village of Dremenna of the temple of Sélmoros, hunts with the king, and says in the king's hall that the priors' cutting is killing the forest."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, woodsman]
   occupation: Baron

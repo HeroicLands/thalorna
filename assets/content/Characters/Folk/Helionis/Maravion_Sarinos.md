@@ -6,7 +6,7 @@ subType: npc
 description: A younger officer commanding one of the merchant navy vessels that operate under the Helionite military, named in Habidon Ghanides.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner, warrior]
   occupation: Merchant Navy Captain

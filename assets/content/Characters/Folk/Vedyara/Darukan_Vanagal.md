@@ -6,7 +6,7 @@ subType: npc
 description: "The head of Vanastoli, whose sawyers cut the beams of the academy halls."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman, artisan]
   occupation: Sawyer and village head

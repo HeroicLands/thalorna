@@ -6,7 +6,7 @@ subType: npc
 description: "The therkos of Salkalon, a senator of an old house of the capital in his second year at Delalara, sent by a Senate that wanted the province governed by a man with no ships of his own."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Therkos

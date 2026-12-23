@@ -6,7 +6,7 @@ subType: npc
 description: "The Master Pilot of Sirlathen, elected for life by the pilots' fellowship, who assigns hulls, keeps the roll and answers for the fifteen miles of channel up to Péravel."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner, guildsperson]
   occupation: Master Pilot

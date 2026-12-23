@@ -6,7 +6,7 @@ subType: npc
 description: "A soft-spoken scribe of the Horgsvangur district who keeps a clerk's tallies for the farms below the pass road."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Tally-Clerk

@@ -6,7 +6,7 @@ subType: character
 description: "A master glassworker of the Glassworkers' Guild, known for clear, precisely formed vessels and for holding to traditional methods."
 tags: [heroes-and-knaves, guilded, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Glassworker

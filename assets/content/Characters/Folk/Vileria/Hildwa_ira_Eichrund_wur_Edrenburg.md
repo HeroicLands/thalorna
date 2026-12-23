@@ -6,7 +6,7 @@ subType: npc
 description: "A Varokh trapper of Edrenburg's hedge-town, who sells furs on the road to both peoples, guides the garrison's patrols a day into the pines for coin, and will not see a gate cut through the hedge."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman, trader]
   occupation: Trapper and guide

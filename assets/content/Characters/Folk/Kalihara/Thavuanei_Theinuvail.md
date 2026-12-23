@@ -6,7 +6,7 @@ subType: npc
 description: "The Delegate of the Theinuvail, a saddle-walker who speaks in the west-coast assembly for the households that keep the road past Thal-ari and walk the wind-stone with its custodians."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Delegate of Theinuvail

@@ -6,7 +6,7 @@ subType: npc
 description: "A young trader of the Nartun forests who runs charcoal works on a great scale from the dead stands the contract crews cut, and whose cheap charcoal undercuts Branakis Kaseranis's prices and name."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: Merchant Prince

@@ -6,7 +6,7 @@ subType: npc
 description: "Elder of the House of the Twilight House, who wants the curriculum, the intelligence tiers and the terms of sale set for the next generation."
 tags: [underworld]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: Elder of the House

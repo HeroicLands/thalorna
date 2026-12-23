@@ -6,7 +6,7 @@ subType: npc
 description: "The Halzi'a of Anlagh-Zetun, a soldier-lord of house Anlaghet'Zaru, involved in the scandal of Thamiyra Geza'Uzu and openly resentful of her continued elevation."
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Halzi'a

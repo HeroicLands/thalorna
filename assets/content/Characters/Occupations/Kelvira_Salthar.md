@@ -6,7 +6,7 @@ subType: npc
 description: "A treasury clerk of Péravel posted to Valdun to audit the wall levy, who trusts none of the rolls the sheriff's hall has given her."
 tags: [guilded, administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, courtier]
   occupation: Bureaucrat

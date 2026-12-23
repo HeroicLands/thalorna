@@ -6,7 +6,7 @@ subType: npc
 description: "A gatherer of the forest's edge who has lost kin to the interior, and who guides a party along the causeway of lamps and no farther."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Gatherer

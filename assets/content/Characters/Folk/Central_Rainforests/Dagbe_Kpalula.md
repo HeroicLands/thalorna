@@ -6,7 +6,7 @@ subType: npc
 description: "The Speaker of the Court, a calm gray-haired woman who gives the Leopard King's judgments in his name and chooses what she tells."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Speaker of the Court

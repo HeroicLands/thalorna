@@ -6,7 +6,7 @@ subType: character
 description: "A feared necromancer whose desecration of the Senali enclave of Haulonna is the most notorious of his sagas."
 tags: [demigod, heroes-of-asguard, unguilded, mages]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mage]
   occupation: Necromancer

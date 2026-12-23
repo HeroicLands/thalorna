@@ -6,7 +6,7 @@ subType: character
 description: "A scholar of lost languages and ancient magic in Bizaris whose treatises on the fall of the Helionite kingdoms divide the Academy's chapterhouse."
 tags: [heroes-and-knaves, guilded, mages]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mage, scholar]
   occupation: Mage (Lore)

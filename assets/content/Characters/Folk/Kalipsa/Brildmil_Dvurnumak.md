@@ -6,7 +6,7 @@ subType: npc
 description: "The elder of Dvonvík, the largest village of Kalipsa's South Shore, who sold his village's spring-water to the city's carts in the dry summer and is called the city's man along the shore for it."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner, trader]
   occupation: Village Elder and Boat-Owner

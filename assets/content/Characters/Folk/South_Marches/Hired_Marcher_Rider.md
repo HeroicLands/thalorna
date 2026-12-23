@@ -6,7 +6,7 @@ subType: npc
 description: "A young horseman of the Marches hired by the season or the drive."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, woodsman]
   occupation: Hired Rider

@@ -6,7 +6,7 @@ subType: npc
 description: "Nyasapala of the Adanshreni, keeper of the deposit, who wants the surety pool full and every underwritten loss paid on the day it is proved."
 tags: [guilded]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [guildsperson, trader]
   occupation: Nyasapala

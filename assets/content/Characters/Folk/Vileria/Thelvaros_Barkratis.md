@@ -6,7 +6,7 @@ subType: npc
 description: "The head of House Barkratis, an old noble house of Salkalon whose fortunes had faded, and the father of the swordmaster Koremdanis Barkratis, whose renown has restored them."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Lord

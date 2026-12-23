@@ -6,7 +6,7 @@ subType: npc
 description: "A noble spice merchant of Kalidria who imports exotic goods for the cooks and eating-houses of the town."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: Merchant

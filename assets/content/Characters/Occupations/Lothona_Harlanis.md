@@ -6,7 +6,7 @@ subType: npc
 description: "The night-patrol supervisor the shipping houses of Delalara hire for their quays, who keeps the balance between the houses' quay-masters and the cohort while a new cohort commander orders her to break it."
 tags: [soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Town Guard

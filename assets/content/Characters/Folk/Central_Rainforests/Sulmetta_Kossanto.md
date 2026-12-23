@@ -6,7 +6,7 @@ subType: npc
 description: "The member of the Senali enclave of Solmeristo who keeps the tract's guest-right, gentle and good at silence, and the best speaker of the forest tongue among its hearths."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, healer]
   occupation: Keeper of Guest-right

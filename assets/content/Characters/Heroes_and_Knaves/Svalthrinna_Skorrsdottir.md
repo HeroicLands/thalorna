@@ -7,7 +7,7 @@ description: "A shieldmaiden born at Knalthstead in Nordheim, half Nordman and h
 tags: [heroes-and-knaves, tamzir-crew, soldiery]
 data:
   banner: tamzirbnr
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Warrior

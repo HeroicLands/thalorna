@@ -6,7 +6,7 @@ subType: npc
 description: "An old fire dragon of the Ash Country, past a thousand years, who flew in the war in the west and lives under the Dead Mountain; the priests who bring her offerings carry her messages north."
 tags: []
 data:
-  icon: icon-dragonheadft
+  icon: icon-faithtokendragonhead
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: null

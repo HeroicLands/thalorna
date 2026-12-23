@@ -6,7 +6,7 @@ subType: npc
 description: "Reeve of the Vardain Valleys, a factor of Vargeit carried up from the plain as a child in 580 and speaks for the free Vardain at the Weighing Yard below Vorgald's Gate."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, courtier]
   occupation: Reeve of the Valleys

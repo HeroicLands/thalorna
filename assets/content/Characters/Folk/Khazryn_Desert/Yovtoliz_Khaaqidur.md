@@ -6,7 +6,7 @@ subType: npc
 description: "Cup-Holder of the Khaaqidur, a rider who has brought home an enemy's head and drinks from its gold-rimmed skull at every moot."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, skirmisher]
   occupation: Cup-Holder

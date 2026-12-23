@@ -6,7 +6,7 @@ subType: npc
 description: "The Other Chief of Thornhaven, an old woman whose seat witnesses a village's bargains with outsiders and who asks who feeds a garrison in a season without silver."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: Other Chief

@@ -6,7 +6,7 @@ subType: npc
 description: "The Presiding Ch'alish Tq'an of Kul'taq'an, high priest of the solar pyramid and first hierarch of the city, whose reading of the cycle fixes when every other temple may act."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, courtier]
   occupation: "Presiding Ch'alish Tq'an"

@@ -6,7 +6,7 @@ subType: npc
 description: "The year-robe keeper of the Cairn band, who painted last year as the Winter the Meat Spoiled and must decide what picture this winter earns."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Year-robe keeper

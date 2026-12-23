@@ -6,7 +6,7 @@ subType: npc
 description: "Harbor-master of Delalara, appointed by the town council to berth its ships, fine its quarreling crews and keep its pilots, who tells Branalenis Barkalas which incoming ships are short of hands."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner, courtier]
   occupation: Harbormaster

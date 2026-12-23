@@ -6,7 +6,7 @@ subType: npc
 description: "Danhija landholder of the Valaka, who held an estate on the plain outside the Janpoda of the Gold Mountain and owed service to the Maharava of Bharyastan."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Landholder

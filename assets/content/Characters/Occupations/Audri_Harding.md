@@ -6,7 +6,7 @@ subType: npc
 description: "Audri Harding is a priest of Ólvenia in Greiwater, where she witnesses contracts and mediates cargo disputes."
 tags: [clergy]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: Priest

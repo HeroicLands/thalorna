@@ -6,7 +6,7 @@ subType: npc
 description: The head of one of the harbor consortia of Krisamar, who guards Sedikon Manedes jealously.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Consortium Head

@@ -6,7 +6,7 @@ subType: npc
 description: "The scholar chosen by the Epistémion's common assembly at Thirenae to keep the Library of Thirenae, who admits readers by letter, enters the library's finds and answers to the assembly for every book in it."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Head Librarian

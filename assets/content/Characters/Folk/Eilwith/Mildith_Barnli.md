@@ -6,7 +6,7 @@ subType: npc
 description: A quiet novice of the Silent Watch, sent to inquire after the stopped returns from Threnhallow.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: Novice of the Silent Watch

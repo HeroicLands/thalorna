@@ -8,7 +8,7 @@ subType: npc
 description: "A former senior Grammatissa of the Bethuan Fleet's records office, born to the lettered House Safiron of Bethura, who has fled south into the South Marches with a sealed roll of the Purple Warrant and been renounced by her House."
 tags: [heroes-and-knaves, hero, administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Grammatissa (Records-Keeper)

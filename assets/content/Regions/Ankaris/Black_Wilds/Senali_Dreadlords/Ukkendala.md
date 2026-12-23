@@ -6,7 +6,7 @@ subType: npc
 description: "A Senali lord of the far north, beyond the Palewall."
 tags: [gm, draft]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Lord of the council

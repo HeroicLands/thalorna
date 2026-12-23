@@ -6,7 +6,7 @@ subType: npc
 description: "A woodworker and carver of Velisara, who makes and mends furniture for the city's old families and carves for its masons."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Woodcrafter

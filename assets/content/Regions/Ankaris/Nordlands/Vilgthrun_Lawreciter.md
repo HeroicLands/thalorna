@@ -6,7 +6,7 @@ subType: npc
 description: "A Logthul law-reciter who recites the principles of Eidgar to suitors at the Court of Justice and prepares their witnesses."
 tags: [nordlands]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Law-reciter

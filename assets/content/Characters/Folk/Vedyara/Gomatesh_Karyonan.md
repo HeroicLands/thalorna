@@ -6,7 +6,7 @@ subType: npc
 description: "Maharava of the Cattle-Road, who wants the wells' guarantee kept and the herd lineages content."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, woodsman]
   occupation: Maharava

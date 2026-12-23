@@ -6,7 +6,7 @@ subType: npc
 description: "Reckoner of the Weighing for the Reckoners' College at Suvargeri, who wants the beam and the weights checked against the college's constants and the assay signed true."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, artisan]
   occupation: Reckoner of the Weighing

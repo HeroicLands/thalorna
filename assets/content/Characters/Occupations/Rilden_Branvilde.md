@@ -6,7 +6,7 @@ subType: npc
 description: "The lord of Palnebris, the richest and most precarious manor of the Barony of Zuravlen, who runs it like a besieged fort and fights all his neighbors at once."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, warrior]
   occupation: Nobility (Manor Lord)

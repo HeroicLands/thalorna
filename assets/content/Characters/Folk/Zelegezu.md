@@ -6,7 +6,7 @@ subType: npc
 description: "The Halzi'a of the old assize-courts of Khelenet-Zu, a calculating noble of middling talent who compensates with calculation."
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Halzi'a

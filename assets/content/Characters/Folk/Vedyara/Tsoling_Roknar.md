@@ -6,7 +6,7 @@ subType: npc
 description: "Speaker of the Cols of the Osket, who convenes the meeting at the cols, who wants the meeting at the cols held in peace and no lineage insulted."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman, courtier]
   occupation: Speaker of the Cols

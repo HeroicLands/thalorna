@@ -6,7 +6,7 @@ description: "A polished disk of volcanic glass held to the sun; it draws the ne
 tags: []
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: religious
   weight: 0.6
   value: 150

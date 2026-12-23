@@ -6,7 +6,7 @@ subType: npc
 description: "Harbor-reeve of Stormveil, who keeps the High Jarl's haven, its tolls and its disputes, and holds the crew of the Thornburi coaster in her sheds until their ransom is paid."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [guildsperson, trader]
   occupation: Harbor-reeve

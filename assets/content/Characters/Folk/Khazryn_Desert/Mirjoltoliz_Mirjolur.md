@@ -6,7 +6,7 @@ subType: npc
 description: "The dovaq of the Mirjolur, a man past seventy who has held the elder horde for thirty years and wants neither a feud nor a banner."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, warrior]
   occupation: Dovaq

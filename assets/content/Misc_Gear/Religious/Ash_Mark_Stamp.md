@@ -6,7 +6,7 @@ description: "A small stamp for tracing Rasikara's ash-mark on the brow before r
 tags: []
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: religious
   weight: 0.1
   value: 4

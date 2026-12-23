@@ -7,7 +7,7 @@ description: "A curator and scholar of the Lut-Zethu at Khelunu, expert in ancie
 tags: [heroes-and-knaves, hero, guilded, tradesfolk]
 data:
   banner: khelathubnr
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, mage]
   occupation: Scholar

@@ -6,7 +6,7 @@ subType: npc
 description: "A nephew of the master of House Varkalenis and the Imperial Cult's Keeper of the Masks: poor, devout, descended from five Orzoi, and the claimant the old houses would rather see adopted than any man of the new."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, courtier, scholar]
   occupation: Keeper of the Masks

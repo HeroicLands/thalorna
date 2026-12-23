@@ -6,7 +6,7 @@ subType: npc
 description: "The Keeper of the Death-Walkers of Ts'uqil Ish'bal at K'ushi Ish'bal, head of the funerary branch who holds the descending stair and the pool chamber beneath it."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: Keeper of the Death-Walkers

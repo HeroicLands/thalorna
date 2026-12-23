@@ -6,7 +6,7 @@ subType: npc
 description: "Head of the Woodworkers' Guild of Nartun, whose hall on the market square judges the carvers, turners, joiners and charcoal-burners of the kingdom, and who keeps Branakis Kaseranis in the guild against the younger masters."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [guildsperson, artisan]
   occupation: Guild Master

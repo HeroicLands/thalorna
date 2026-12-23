@@ -6,7 +6,7 @@ subType: npc
 description: "The Lihola's trade-keeper, who holds the hereditary friendships that carry the forest's honey and ivory down to the gorge and brings back metal."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: Trade-keeper

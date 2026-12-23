@@ -6,7 +6,7 @@ subType: npc
 description: "Elder of an Uruvolur band and Keeper of the Feud, who records the few blood-debts the bands carry and keeps the bands out of them."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: "Elder, Keeper of the Feud"

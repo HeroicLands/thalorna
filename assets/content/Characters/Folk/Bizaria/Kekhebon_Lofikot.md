@@ -6,7 +6,7 @@ subType: npc
 description: "A keeper of the tombs of Nikhtion and the senior keeper on the council that governs the city of the dead, whose keepers make the midday round of the oldest quarter with lamps and are out of it before dusk."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Tomb-Keeper

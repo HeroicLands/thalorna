@@ -6,7 +6,7 @@ subType: npc
 description: The boy of Oak Place who keeps the first watch fire ready from spring to autumn, apprentice to Hiluqyush, whose cousin Sitiqkal was taken by the Bear House canoes.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Keeper of the first watch fire

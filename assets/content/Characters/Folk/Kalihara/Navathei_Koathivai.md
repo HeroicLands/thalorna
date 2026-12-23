@@ -6,7 +6,7 @@ subType: npc
 description: "The master of the Scribes' Guild of Vasuran, who grows rich on high fees from wealthy clients, discourages scribes from working for the poor, and means to end Ilumanei Naoliru's work outside his control."
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [guildsperson, infiltrator]
   occupation: Guild Master

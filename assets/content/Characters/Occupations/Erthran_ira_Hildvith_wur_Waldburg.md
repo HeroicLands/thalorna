@@ -6,7 +6,7 @@ subType: npc
 description: "A solitary trapper of Waldburg who sells furs to local traders and is hired by farmers to deal with problem animals."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Trapper

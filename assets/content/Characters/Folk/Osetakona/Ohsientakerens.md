@@ -6,7 +6,7 @@ subType: npc
 description: A girl of First Sugar who sits nearest the blind rememberer every spring and knows the opening of the Founding, and whom her kettle holder means to put forward as his third apprentice.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Child of a longhouse

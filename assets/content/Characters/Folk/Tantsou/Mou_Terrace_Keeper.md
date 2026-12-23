@@ -8,7 +8,7 @@ subType: npc
 description: "The Nouwen heir who keeps the Third Terrace of the Mou Clan at Zhengnou, above Weichai, whose hearth account to his household's dead is the one the Leigen of Weichai teach every terrace heir from."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Terrace farmer

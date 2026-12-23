@@ -6,7 +6,7 @@ subType: npc
 description: The house head of the Grandmother House, who keeps the canyon's greatest storerooms and has said nothing in public about her brother's call for a Dry Search.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: House head of the Grandmother House

@@ -6,7 +6,7 @@ subType: npc
 description: "A priestess of Árdavon at Thornhaven who organizes help for the vulnerable at the landing and serves the few followers of the faith on the Velanthian frontier."
 tags: [clergy]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: Priest

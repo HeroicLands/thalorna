@@ -6,7 +6,7 @@ subType: npc
 description: The militia commander who employs Qelatha Melu'Khelariu and has developed real respect for her skills.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Militia Commander

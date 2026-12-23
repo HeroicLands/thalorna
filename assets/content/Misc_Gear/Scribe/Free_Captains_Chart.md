@@ -6,7 +6,7 @@ description: "A Free Captain's own chart of the Taruzelian channels on oiled lin
 tags: []
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: scribe
   weight: 0.5
   value: 0

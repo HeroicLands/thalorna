@@ -6,7 +6,7 @@ description: "The bronze bell that sounds at first light on the first day of the
 tags: [artifact, regalia, jenchai, rite]
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   weight: 40
   value: 0
   quality: 0

@@ -6,7 +6,7 @@ subType: npc
 description: "The Ch'alish Ts'umaq'ob, head of the binding branch at Ne' Ts'umul and the priest charged with keeping the city's fear at a working temperature."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: "Ch'alish Ts'umaq'ob"

@@ -6,7 +6,7 @@ subType: npc
 description: "The Orvakkanno, the Keeper of the Living Wood of Orvakkasto, raised by every voice of the hearths and ranked Wohou by the empire, who holds the standing half of the forest against the Chaizho of the torn half."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, woodsman]
   occupation: Keeper of the Living Wood

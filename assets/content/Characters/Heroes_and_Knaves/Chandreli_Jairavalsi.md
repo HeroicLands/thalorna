@@ -6,7 +6,7 @@ subType: character
 description: "A Companion of the Twilight House in Vyalendra, born to a Vedyari courtesan and a Bizarian merchant, who also serves the Adanshreni and answers to three masters at once."
 tags: [heroes-and-knaves, underworld]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Companion

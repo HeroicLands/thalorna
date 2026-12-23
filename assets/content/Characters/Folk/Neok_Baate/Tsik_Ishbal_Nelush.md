@@ -6,7 +6,7 @@ subType: npc
 description: "A scribe of the royal house of Ne'ok Ba'ate, who chooses what each new stone records of the Ts'enmah's reign and raises one at every turn of the count."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, artisan]
   occupation: Keeper of the stones

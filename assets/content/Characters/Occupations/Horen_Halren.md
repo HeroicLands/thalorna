@@ -6,7 +6,7 @@ subType: npc
 description: "The crown's serjeant at Liranel, a veteran of the Lirve levy who keeps the peace of the forest court."
 tags: [soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Yeoman Infantry

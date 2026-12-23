@@ -6,7 +6,7 @@ subType: npc
 description: A runner of the Grandmother House who recited the rain chief's own unkept promise beside his call for a Dry Search on the night of the opening, and whose company has had no corn since.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [entertainer]
   occupation: Runner

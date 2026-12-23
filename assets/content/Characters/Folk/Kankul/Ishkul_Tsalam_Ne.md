@@ -6,7 +6,7 @@ subType: npc
 description: "The Keeper of the Great Tables at the Star House, who holds the master tables from which every city's copy is made and the list of corrections entered against them."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Keeper of the Great Tables

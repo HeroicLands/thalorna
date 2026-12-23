@@ -6,7 +6,7 @@ subType: npc
 description: "The Keeper of the Spring at Kélpasi, the sorhand who keeps the cold spring at the head of the hill village and leads what is done there, and who does not discuss it."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: Keeper of the Spring

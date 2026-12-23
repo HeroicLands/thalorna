@@ -6,7 +6,7 @@ subType: npc
 description: "A rider of the legion at Korvenara and the best of Kauren Iltheris's irregular riders, whose honest bandit report has made an enemy of the Imperial prefect."
 tags: [soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Man-at-Arms

@@ -6,7 +6,7 @@ subType: npc
 description: "A freckled officer of the barred fort at Gharzadez, born to the Dunhari tribes, who rose from volunteer to the commander's second by merit."
 tags: [soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Man-at-Arms

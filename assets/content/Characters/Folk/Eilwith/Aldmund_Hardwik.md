@@ -6,7 +6,7 @@ subType: npc
 description: The captain of Sùndòrwiind, keeper of its daybook and commander of its upland garrison.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Watch-Post Captain

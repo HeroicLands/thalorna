@@ -6,7 +6,7 @@ subType: npc
 description: "Dovaq of the Jobizur, the largest tribe of the central steppe, the first of a taken-in family to lead it, who consults the shaman Razanash Mervaran before the elders and is in quiet talks to take the Koserur under the tribe's protection."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, woodsman]
   occupation: Dovaq

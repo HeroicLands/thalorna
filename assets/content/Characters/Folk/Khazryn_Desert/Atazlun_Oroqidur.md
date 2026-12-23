@@ -6,7 +6,7 @@ subType: npc
 description: "Keeper of the Feud of the Oroqidur, who records the few debts of blood the small tribe owes and is owed."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, cleric]
   occupation: Keeper of the Feud

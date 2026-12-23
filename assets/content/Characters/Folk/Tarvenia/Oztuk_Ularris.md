@@ -6,7 +6,7 @@ subType: npc
 description: "The Warden of the Strand at Durvolka, a shipmaster who holds the harbor for the king, keeps its bell and harbor mouth, and hears the waterfront's quarrels at his bench in the fish market at dawn."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner, courtier]
   occupation: Warden of the Strand

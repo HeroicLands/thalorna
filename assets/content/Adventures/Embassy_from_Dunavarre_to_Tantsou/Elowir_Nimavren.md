@@ -6,7 +6,7 @@ subType: npc
 description: "Clerk of Dúnavarre’s embassy to Tantsou, who keeps its register of correspondence and copies its letters."
 tags: [embassy-to-tantsou]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Scribe

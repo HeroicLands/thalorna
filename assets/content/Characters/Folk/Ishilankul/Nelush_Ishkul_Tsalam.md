@@ -6,7 +6,7 @@ subType: npc
 description: "The old Patterned Cloak who keeps both Taking Societies' tally of who took whom, checked against the Dedicator's lists after every war month."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, warrior]
   occupation: Keeper of the Count of Captives

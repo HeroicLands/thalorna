@@ -6,7 +6,7 @@ subType: npc
 description: "An Inspector of the Sealed Chambers for the Severers at Kul'taq'an, who brings the Witnesses from two other branches to each inspection and records that the seals were whole."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: Inspector of the Chambers

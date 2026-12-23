@@ -6,7 +6,7 @@ subType: npc
 description: "The quaymaster of Bharavamukha, who sets the price of forest goods at the landing."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: Quaymaster

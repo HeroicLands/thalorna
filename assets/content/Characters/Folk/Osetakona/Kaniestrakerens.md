@@ -6,7 +6,7 @@ subType: npc
 description: An old kettle holder of the Elk camp at Birches, who took in a boy of the Grass People, at whose kettle he is chosen speaker.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Elder kettle holder

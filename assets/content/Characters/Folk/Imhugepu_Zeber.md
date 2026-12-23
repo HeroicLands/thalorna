@@ -6,7 +6,7 @@ subType: npc
 description: "Ritualist and warrior of the Zeghet'Nelgu, keeper of the old rites"
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, warrior]
   occupation: "Ritualist of the Zeghet'Nelgu"

@@ -6,7 +6,7 @@ subType: npc
 description: "The First Speaker of the Provénzia Theater Collective, a playwright of Jalnasdal celebrated for his political comedies and feared for the precision of his satire."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [entertainer, courtier]
   occupation: Playwright

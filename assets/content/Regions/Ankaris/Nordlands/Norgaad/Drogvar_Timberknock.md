@@ -6,7 +6,7 @@ subType: npc
 description: "An old hand at the Skulfheim galleries who teaches new miners to knock on the timber and wait before going in."
 tags: [nordlands]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Miner

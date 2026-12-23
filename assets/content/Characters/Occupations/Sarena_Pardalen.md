@@ -6,7 +6,7 @@ subType: npc
 description: "A young itinerant priestess of Lizelas who walks a healing circuit around Sóurimel."
 tags: [clergy]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, healer]
   occupation: Priest

@@ -6,7 +6,7 @@ subType: npc
 description: "Skipstjori of the jarl of Drasknes's ship, who commands her crew at sea and answers for her in the levy, and has been told to bring a coaster into Drasknes past the High Jarl's ships."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner]
   occupation: Skipstjori

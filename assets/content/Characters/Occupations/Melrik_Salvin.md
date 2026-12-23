@@ -6,7 +6,7 @@ subType: npc
 description: "A violet-eyed alchemist of Liranel who harvests where the Grove Council forbids, watched by a grove-elder and warned by the Wardens."
 tags: [guilded, mages]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mage, scholar]
   occupation: Alchemist

@@ -6,7 +6,7 @@ subType: npc
 description: "Ganoka of the Rajepur Janpoda, who wants every village's share of the water computed and written where all can read it."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, mage]
   occupation: Ganoka

@@ -6,7 +6,7 @@ subType: npc
 description: "A lord of the Senali enclave of Talvesto, careful and protective, who tends the ridge side of the fog and wants nobody hurt on the ridge path above the valley."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mage, woodsman]
   occupation: Lord of Talvesto

@@ -6,7 +6,7 @@ subType: npc
 description: The Buvordur of Kraldstead, steward of a royal estate answerable for its yield and for the king's rights within it, a careful, exacting woman who seats the hall's honored old at Veturnetur.
 tags: [nordlands]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, courtier]
   occupation: Steward of a royal estate

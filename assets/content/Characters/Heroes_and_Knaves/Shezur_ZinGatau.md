@@ -7,7 +7,7 @@ description: "A master armorer and weaponsmith of the Imperial forge in the merc
 tags: [heroes-and-knaves, guilded, tradesfolk]
 data:
   banner: khelathubnr
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Weaponcrafter (Armorer)

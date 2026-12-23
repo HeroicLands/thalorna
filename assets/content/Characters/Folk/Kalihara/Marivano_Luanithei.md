@@ -6,7 +6,7 @@ subType: npc
 description: "A delegate of Sorinei in the east-coast assembly, a stone-dresser who speaks for the gravel market and keeps the river lineages from selling at their own bars."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, artisan]
   occupation: Delegate of Sorinei

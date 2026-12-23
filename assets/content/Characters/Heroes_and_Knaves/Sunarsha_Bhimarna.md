@@ -6,7 +6,7 @@ subType: npc
 description: "The Samonta of the lowest valley of Bharyastan, who also holds estates on the plain below Suvargeri and is sent for by both courts to settle matters quietly."
 tags: [heroes-and-knaves, administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, warrior]
   occupation: Samonta

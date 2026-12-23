@@ -6,7 +6,7 @@ subType: npc
 description: "Harbor-master of Reimauth, who runs the busiest quays on Eilwìth for the Warden of the Ports, and is asked by the Order of the Just Blade to search outbound ships for Seilvri furs."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner, guildsperson]
   occupation: Harbor-Master

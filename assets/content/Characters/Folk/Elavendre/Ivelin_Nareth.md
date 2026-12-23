@@ -6,7 +6,7 @@ subType: npc
 description: "A fellow of the Order's Neumenos house at Péravel who is hiring guards to take one of the made things out of the Wrought Hollow with nets and a cart."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, mage]
   occupation: Order Fellow

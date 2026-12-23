@@ -6,7 +6,7 @@ subType: creature
 description: "A tall woman made of water who smiles in the voices of the sleepers at the bottom of the Sweet Well, and who has given the fort its water for three generations."
 tags: [gm]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: []
   occupation: Khezmel

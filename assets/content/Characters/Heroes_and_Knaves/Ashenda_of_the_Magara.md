@@ -6,7 +6,7 @@ subType: character
 description: "A Magara swordmaster who carries the Spirit Blade and joins Kiroba to restore the balance between the living and the spirits."
 tags: [heroes-and-knaves, hero, soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Swordmaster

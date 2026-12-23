@@ -6,7 +6,7 @@ subType: npc
 description: "A former war-band fighter of Falkenstein, lamed by a Grukar's forelimb blade, who carves jointed wooden animals for the fort's children and the river-traders."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Toymaker

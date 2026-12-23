@@ -6,7 +6,7 @@ subType: npc
 description: "Pinnhald’s first headman, an old raftsman whose authority rests on thirty spring runs and the crews he chooses for the timber-lords."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: ["mariner", "courtier"]
   occupation: "First of the headmen"

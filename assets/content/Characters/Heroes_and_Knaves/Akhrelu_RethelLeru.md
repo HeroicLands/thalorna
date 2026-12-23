@@ -7,7 +7,7 @@ description: "A beast-trainer and Master Hunter of Gar-Anlaghet, pupil of the ol
 tags: [heroes-and-knaves, tradesfolk]
 data:
   banner: khelathubnr
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Animal Trainer

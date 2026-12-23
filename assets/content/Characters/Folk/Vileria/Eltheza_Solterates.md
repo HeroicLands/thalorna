@@ -6,7 +6,7 @@ subType: npc
 description: "The new commanding officer of Delalara's urban cohort on the quays, an ambitious captain set on turning the docks patrol into hard enforcement, with searches, arrests and pressure on the merchants and dock workers."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: City Guard Captain

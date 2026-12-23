@@ -6,7 +6,7 @@ subType: npc
 description: "The Rector of the University of Péravel, a Master of the Oldest Court who holds the charter in trust for the crown and answers every petition with an invitation to submit it formally."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, courtier]
   occupation: Rector

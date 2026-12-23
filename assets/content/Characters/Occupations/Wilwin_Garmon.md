@@ -6,7 +6,7 @@ subType: npc
 description: "Wilwin Garmon is a household man of Wilwald Dùnwell at Kings-hollow."
 tags: [soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Household Guard

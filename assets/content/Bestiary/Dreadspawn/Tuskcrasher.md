@@ -7,7 +7,7 @@ description: "A made, colossal wild boar of suicidal ferocity that rules deep fo
 tags: [dreadspawn]
 data:
   packFolder: dreadspawn
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: dreadspawn
   templatePriority: null
   archetypes: []

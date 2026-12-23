@@ -6,7 +6,7 @@ subType: npc
 description: "A lord of Ilkaivesto, the southern Senali conclave of Kì'ìch'chik, cool-eyed and patient, who wears a white heron's feather behind her ear and stands in water as readily as on a bank."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, woodsman]
   occupation: Lord of Ilkaivesto

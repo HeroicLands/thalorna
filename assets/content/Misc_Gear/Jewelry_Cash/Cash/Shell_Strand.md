@@ -6,7 +6,7 @@ description: "A cord of drilled shell beads as long as a grown forearm; the unit
 tags: [jewelry_cash]
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: cash
   weight: 0.2
   value: 10

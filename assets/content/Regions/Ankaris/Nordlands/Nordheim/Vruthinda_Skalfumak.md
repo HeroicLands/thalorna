@@ -6,7 +6,7 @@ subType: npc
 description: The court skald of Nordheim, whose verse is the realm's memory and whose praise or scorn makes reputations at the king's table.
 tags: [nordlands]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [entertainer, scholar]
   occupation: Court skald

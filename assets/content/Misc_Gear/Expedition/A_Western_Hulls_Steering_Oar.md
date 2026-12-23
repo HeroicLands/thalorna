@@ -6,7 +6,7 @@ description: "The broad-bladed steering oar of a Kaliharan hull, cut by the ship
 tags: [kalihara]
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: expedition
   weight: 6
   value: 40

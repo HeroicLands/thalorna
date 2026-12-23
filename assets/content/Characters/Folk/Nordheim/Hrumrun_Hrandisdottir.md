@@ -6,7 +6,7 @@ subType: npc
 description: "The seeress of Horgsvangur, an old velva who knows the fell above the pass road and gives leave for a wake on it."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mage, cleric]
   occupation: Seeress

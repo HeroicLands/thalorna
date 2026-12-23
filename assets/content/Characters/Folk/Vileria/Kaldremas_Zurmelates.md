@@ -6,7 +6,7 @@ subType: npc
 description: "Orzara’s Veramus of Law, an exacting senator who wants cases heard before witnesses vanish or the throne removes them from his courts."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: Veramus of Law

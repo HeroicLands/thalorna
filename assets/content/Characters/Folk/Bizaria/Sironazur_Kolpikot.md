@@ -6,7 +6,7 @@ subType: npc
 description: "The Harbormaster of Thessalon, who runs the harbor day to day for its board and decides which ships are fit to sail, which need repair and who gets the work of repairing them."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, mariner]
   occupation: Harbormaster

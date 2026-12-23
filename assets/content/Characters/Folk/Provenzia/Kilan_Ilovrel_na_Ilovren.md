@@ -6,7 +6,7 @@ subType: npc
 description: "The calculating lord of Ilovren, who offers the Marshal his men and his advice against the vale's outlaws and wants his neighbor's lordship of Belsaren for himself."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, infiltrator]
   occupation: Lord of Ilovren

@@ -6,7 +6,7 @@ description: "Temple-attested gold weight-piece of one qelu, a tenth of a gezan.
 tags: [jewelry_cash]
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: cash
   weight: 0.005
   value: 20

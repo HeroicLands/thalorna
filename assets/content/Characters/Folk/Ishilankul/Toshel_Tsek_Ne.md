@@ -6,7 +6,7 @@ subType: npc
 description: "The Keeper of the Paths of Shilan Ish'lan at Ish'ilankul, head of the road branch in the city and the astronomer who holds the measured stages between cities."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: Keeper of the Paths

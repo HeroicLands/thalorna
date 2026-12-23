@@ -6,7 +6,7 @@ subType: npc
 description: "A member of the Lihola who walks the tribe's gift of smoked fish and river-salt up the trail to the Leopard King's Court."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Gift-Bearer

@@ -6,7 +6,7 @@ subType: npc
 description: "An elderly scholar of old faiths and old battles living at Torvila Keravel, who knows more of the Black Flame's history in the vale than anyone and offers his help freely."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, infiltrator]
   occupation: Scholar

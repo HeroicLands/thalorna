@@ -6,7 +6,7 @@ subType: npc
 description: "A merchant captain of Delalara who sails for the shipping houses and comes looking for Branalenis Barkalas whenever he has a voyage to crew, in the hope that she will one day sign on for good."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner, trader]
   occupation: Merchant Vessel Captain

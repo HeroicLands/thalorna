@@ -6,7 +6,7 @@ subType: npc
 description: "Keeper of Delara’s post-house, trying to keep the market road supplied with horses while missing bags and delayed wagons put every carrier’s word in doubt."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: ["commoner"]
   occupation: "Post-house keeper"

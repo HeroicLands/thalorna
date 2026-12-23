@@ -6,7 +6,7 @@ subType: npc
 description: The war leader of the Coyote band of the Long Grass, who has brought home more deeds from the One Fire's towns than any man alive and whose raid brought the One Fire down on the Forks.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, skirmisher]
   occupation: War leader

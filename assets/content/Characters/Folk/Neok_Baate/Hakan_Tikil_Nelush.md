@@ -6,7 +6,7 @@ subType: npc
 description: "The Keeper of the Craft Rolls, who holds the register of masons, plasterers, carvers and carpenters admitted to sacred work and strikes from it."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, guildsperson]
   occupation: Keeper of the Craft Rolls

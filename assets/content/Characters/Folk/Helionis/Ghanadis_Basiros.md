@@ -6,7 +6,7 @@ subType: npc
 description: "The arsir of Ghenthos, who gives the year his name, presides over a city-state that spends Rakiria's gold on its fleet and mint, and wants his year remembered for beating Marthelea at the Games."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: Arsir

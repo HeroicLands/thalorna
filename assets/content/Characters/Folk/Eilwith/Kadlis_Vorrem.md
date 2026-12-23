@@ -6,7 +6,7 @@ subType: npc
 description: "A master mason of Stonihaa's quarry in the Vardain Valleys, whose terrace walls are taken for Khazari work by every visitor, and who is rebuilding the walls the autumn frost brought down above Kalm."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan, guildsperson]
   occupation: Master Mason

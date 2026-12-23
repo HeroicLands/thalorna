@@ -6,7 +6,7 @@ subType: npc
 description: "A smith of Vellik in the Vardain Valleys, taught something of Khazari technique and forbidden to teach it onward, whom a lowland smith has offered a fortune to come down the mountain."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Smith

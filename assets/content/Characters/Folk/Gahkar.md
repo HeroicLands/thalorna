@@ -6,7 +6,7 @@ subType: npc
 description: "A timber-dealer who buys on volume and treats a supplier's refusal to ship inferior wood as an insult rather than a standard"
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: "Timber Dealer"

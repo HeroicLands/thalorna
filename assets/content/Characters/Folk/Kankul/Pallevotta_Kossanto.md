@@ -6,7 +6,7 @@ subType: npc
 description: "The seer of Lirnasto, the central Senali conclave of Kì'ìch'chik, who reads the sacred pools in the limestone where no priest has poured an offering."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, mage]
   occupation: Seer of the Pools

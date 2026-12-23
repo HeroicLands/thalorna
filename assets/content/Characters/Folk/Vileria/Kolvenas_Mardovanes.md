@@ -6,7 +6,7 @@ subType: npc
 description: "The younger brother of the master of House Mardovanes, a former chief magistrate and governor of Hilen: the Senate's choice and the grain's, and the man the court expects the old Orzas to name."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: Senator

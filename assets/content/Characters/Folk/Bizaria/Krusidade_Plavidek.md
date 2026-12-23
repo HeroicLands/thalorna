@@ -6,7 +6,7 @@ subType: npc
 description: Captain of the Citadel garrison, a gruff military officer who has relied on Stemios Hodikot for word of smuggling.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Captain of the Citadel garrison

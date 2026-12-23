@@ -6,7 +6,7 @@ subType: npc
 description: "The Ékunda officer who keeps the peace and the fair price on the ground beside the spring."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, warrior]
   occupation: Warden of the Trading Ground

@@ -6,7 +6,7 @@ subType: npc
 description: "The fisher-wife of Semukarov whose son died at the net-stakes and who wants the death-price and the rider's name spoken at the feast."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Fisher-Wife

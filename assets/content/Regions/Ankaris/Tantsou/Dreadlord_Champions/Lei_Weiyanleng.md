@@ -6,7 +6,7 @@ subType: npc
 description: "A warrior-sage without equal in healing or the sword."
 tags: [draft]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Dreadlord

@@ -6,7 +6,7 @@ subType: npc
 description: "A carter of a Bethuan Great House who loads and drives its grain and fodder, at home and on the long roads."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Carter

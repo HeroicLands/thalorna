@@ -6,7 +6,7 @@ subType: npc
 description: A Jenchai pilot who takes a hull's coin for the set of the water in the Eastern Strait and knows every cove, shoal and headland shrine on the crossing.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner]
   occupation: Pilot

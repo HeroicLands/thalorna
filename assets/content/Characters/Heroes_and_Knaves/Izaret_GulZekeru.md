@@ -7,7 +7,7 @@ description: "An agent of the shadow-trade known as Whispers, born in the warren
 tags: [heroes-and-knaves, hero, underworld]
 data:
   banner: khelathubnr
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [infiltrator]
   occupation: Intelligence Agent

@@ -6,7 +6,7 @@ subType: npc
 description: "The headwoman of Vrishatir, which keeps the draft oxen the terraces and the smelters depend on."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Drover and headwoman

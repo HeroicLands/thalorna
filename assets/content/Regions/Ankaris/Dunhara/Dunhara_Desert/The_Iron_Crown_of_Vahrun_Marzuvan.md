@@ -6,7 +6,7 @@ description: "The iron crown the storm-walker Vahrun Marzuvan forged for himself
 tags: [artifact, regalia, dunhara, storm]
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   weight: 2
   value: 0
   quality: 0

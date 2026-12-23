@@ -7,7 +7,7 @@ description: "A dog-sized burrower with broad forelimbs and soft gray fur that w
 tags: [animal, creature, image-needed]
 data:
   packFolder: animals
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: animal
   templatePriority: null
   archetypes: []

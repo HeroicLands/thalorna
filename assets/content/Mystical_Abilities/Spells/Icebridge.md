@@ -7,7 +7,7 @@ description: "Freezes paths across water; forms traversable bridge for travel."
 tags: []
 data:
   kind: spell
-  icon: icon-water
+  icon: icon-badgeswater
   assocAffiliation: thalorna-note-affiliation-hidalis
   templatePriority: null
   packFolder: spells

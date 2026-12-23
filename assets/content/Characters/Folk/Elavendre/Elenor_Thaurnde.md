@@ -6,7 +6,7 @@ subType: npc
 description: "The captain commanding Élavendre's border militia, a professional soldier with her garrison at Valdun, who has protected Melrik Tárvenel from reassignment."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Captain of the Border Militia

@@ -6,7 +6,7 @@ subType: npc
 description: "Orzara’s Veramus of Works and Waters, who follows disputed water shares down the hills to the houses left dry."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: Veramus of Works and Waters

@@ -6,7 +6,7 @@ subType: npc
 description: "The head shepherd of Estivren, elected by the shepherd families, who means to raise the price of folding at the Eltrembis fair."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman, courtier]
   occupation: Head Shepherd

@@ -6,7 +6,7 @@ subType: npc
 description: "The cord-weaver of Lirnasto, the central Senali conclave of Kì'ìch'chik, who spins living vine into cord and knots it without looking."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan, woodsman]
   occupation: Weaver of Living Cord

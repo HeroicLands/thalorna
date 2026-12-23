@@ -6,7 +6,7 @@ subType: npc
 description: A noblewoman of conscience who uses her influence to connect Fileze Stenikot with communities in need of protection.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Noblewoman

@@ -6,7 +6,7 @@ subType: npc
 description: A merchant captain of Herthema who credits Pálina Sánriseth's counsel and blessing with the child he fathered after years of childlessness, and whose family is fiercely loyal to her.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner, trader]
   occupation: Merchant Captain

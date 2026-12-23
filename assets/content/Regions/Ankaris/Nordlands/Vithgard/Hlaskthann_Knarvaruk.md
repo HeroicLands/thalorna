@@ -6,7 +6,7 @@ subType: npc
 description: The king's reeve of the Knarvík district, who collects his dues and holds his courts through the whaling season.
 tags: [nordlands]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: King's reeve

@@ -6,7 +6,7 @@ subType: npc
 description: The chief of Kiroba of the Shókuma's tribe, who sees great potential in him and has tasked him with protecting the tribe.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Chieftain

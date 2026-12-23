@@ -6,7 +6,7 @@ subType: npc
 description: "Sabhapavi of the Middle Sarveda Janpoda, who wants the sabhra's quarrel over the style of the copyists settled without a split."
 tags: [clergy]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: Sabhapavi

@@ -6,7 +6,7 @@ subType: character
 description: "A common seaman of Nesthiros who specializes in ship repair and the preservation of a crew's victuals, and works seasonal commissions along the League's coast."
 tags: [heroes-and-knaves, common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner]
   occupation: Common Seaman

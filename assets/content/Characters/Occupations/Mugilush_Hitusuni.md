@@ -6,7 +6,7 @@ subType: npc
 description: "An apothecary of the Hitusuni's own name in the lane behind Sazumun's warehouses, across whose counter the rare goods of the bonded stores pass on the way to their buyers."
 tags: [guilded, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [healer]
   occupation: Apothecary

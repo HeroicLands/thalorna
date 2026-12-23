@@ -6,7 +6,7 @@ subType: npc
 description: "The Teacher of Dissolution of the Owl Keepers, who instructs the Sitters chiefly by sitting with them and judges when one may profess."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, cleric]
   occupation: Teacher of Dissolution

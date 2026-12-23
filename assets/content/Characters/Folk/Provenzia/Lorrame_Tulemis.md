@@ -6,7 +6,7 @@ subType: npc
 description: "The head of a Válaren merchant house and a client of the Earl of Degavel, who lends short, holds his silver close and is buying while every other house in the city sells."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, courtier]
   occupation: Merchant

@@ -6,7 +6,7 @@ subType: npc
 description: "A Sentija who refused a king's call and was put out of the order, and who now takes tolls on the droveways of the barren country with forty riders at his back."
 tags: [underworld]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, skirmisher]
   occupation: Highway chief

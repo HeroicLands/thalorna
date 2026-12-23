@@ -6,7 +6,7 @@ subType: npc
 description: Hersvald of the district of Marvstead and the primary patron who employs Tvalgthann Bletholl for hall entertainment.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Hersvald

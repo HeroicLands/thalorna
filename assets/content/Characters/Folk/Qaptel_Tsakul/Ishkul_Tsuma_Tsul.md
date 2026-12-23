@@ -6,7 +6,7 @@ subType: npc
 description: "The Ch'almah of Q'aptel Tsa'kul, lord of the lower half of the fortress-temple's town, who leads its kin groups in the labor turn on the walls and wants a larger share of the wells."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: "Ch'almah of Q'aptel Tsa'kul"

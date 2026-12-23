@@ -6,7 +6,7 @@ subType: npc
 description: "The Speaker of the Council of Kostaros Harbor, elected by her fellow councilors for the year, who presides over their sittings and wants every ship's anchorage dues paid."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: Speaker of the Council

@@ -6,7 +6,7 @@ subType: npc
 description: "The lord's steward at Dúrgalis, a free man of the valley named by the lord of the castle to speak for him in the valley's assembly, where his voice is weighed as one among the rest."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Steward

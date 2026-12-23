@@ -6,7 +6,7 @@ subType: npc
 description: "The reed-reeve of Koldmir, the free village on Lake Eilìssa's north-western shore, chosen by the village to set its reed-cutting and keep its boats, who is in the quarrel with Brinwold over the reed-beds at the lake's northern end."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Reed-Reeve

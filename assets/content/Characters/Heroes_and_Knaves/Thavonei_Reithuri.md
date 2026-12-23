@@ -6,7 +6,7 @@ subType: character
 description: "A caravan guard captain of Kudumel, born in the Kaliharan port of Vasuran, known for slow, safe routes and a clean record on the road."
 tags: [heroes-and-knaves, soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Caravan Guard

@@ -6,7 +6,7 @@ subType: npc
 description: "The head of Uttaratir, the only village of the Rajepur Janpoda north of the river."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner]
   occupation: Ferry-keeper and village head

@@ -6,7 +6,7 @@ subType: npc
 description: "The head of the oldest noble family of Lizela and a traditionalist of its charter council, who blocks Arnela Kórisvar at every turn."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Lord

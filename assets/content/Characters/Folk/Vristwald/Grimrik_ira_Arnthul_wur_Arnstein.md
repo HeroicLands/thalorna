@@ -6,7 +6,7 @@ subType: npc
 description: "The Other Chief of Arnstein, who offered a storm-struck family timber from his own stores and set a household debt against the Shaman's word."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: Other Chief

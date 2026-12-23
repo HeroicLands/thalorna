@@ -7,7 +7,7 @@ description: "A thousand-pound apex boar of northern forests, standing five feet
 tags: [animal]
 data:
   packFolder: animals
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: animal
   templatePriority: null
   archetypes: []

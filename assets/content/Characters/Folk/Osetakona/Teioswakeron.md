@@ -6,7 +6,7 @@ subType: npc
 description: "A young runner of the Maple People's great council, who carries its word from the Kettle to the villages and to the One Fire's northern gate, and may say only what the council agreed."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [skirmisher, courtier]
   occupation: Runner of the great council

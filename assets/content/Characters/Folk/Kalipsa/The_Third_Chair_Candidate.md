@@ -6,7 +6,7 @@ subType: npc
 description: "A master arbitrator proposed for the third chair at the hearing on the lost Norodari hulls."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Master Arbitrator

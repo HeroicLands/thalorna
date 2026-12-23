@@ -6,7 +6,7 @@ subType: npc
 description: The kettle holder of First Sugar who has offered her village, beside the First Grove, as the new seat of the great council.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Kettle holder

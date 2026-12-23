@@ -6,7 +6,7 @@ subType: npc
 description: "An ordained warrior-priest of the temple at the Wild Flame who rides with a Tribute-Warden's escort."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, cleric]
   occupation: Soldier of Fire

@@ -6,7 +6,7 @@ description: "The cast-bronze rams of the Vilérian squadron destroyed in the Ta
 tags: [artifact, taruzel]
 data:
   kind: miscgear
-  icon: icon-anvilbdg
+  icon: icon-badgesanvil
   weight: 900
   value: 0
   quality: 0

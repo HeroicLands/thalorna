@@ -6,7 +6,7 @@ subType: npc
 description: "The head of Lipigram and the master of its largest scriptorium."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, artisan]
   occupation: Master copyist and village head

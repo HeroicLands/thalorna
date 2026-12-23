@@ -6,7 +6,7 @@ subType: npc
 description: "Purohata of Bharyastan, who wants the tribute escort sent out in a good hour with every rite performed."
 tags: [clergy]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: Purohata

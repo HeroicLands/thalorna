@@ -6,7 +6,7 @@ subType: character
 description: "The aged storm-shaman of Ghavulavad, whose rituals, herbs and divinations the Paresak tribe and its chieftain rely on."
 tags: [heroes-and-knaves, clergy]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: Shaman

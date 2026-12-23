@@ -6,7 +6,7 @@ subType: npc
 description: A walrus hunter and provider of Kavrumiq, an orphan raised on other men's catches, whose first share goes to the village's orphans and widows.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner, woodsman]
   occupation: Provider

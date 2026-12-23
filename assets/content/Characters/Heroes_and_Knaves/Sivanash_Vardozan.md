@@ -6,7 +6,7 @@ subType: npc
 description: "A Dunhari factor at Sandyapur who holds the Collective's only letter of credit issued to a man of the sand and brokers between the tribes and the Maharava's court."
 tags: [heroes-and-knaves, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: Factor

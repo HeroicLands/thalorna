@@ -6,7 +6,7 @@ subType: npc
 description: "A Limor of the Faith of Sélmoros at Nikhtion, one of the priests who keep the chambers, before whom families renew their keepings and who buries paupers and the unclaimed without fee."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: Limor

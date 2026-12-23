@@ -6,7 +6,7 @@ subType: npc
 description: "Keeper of a veterans' hall in Yamuzel's Veterans' Quarter, an archer of the harbor boats at the Shoals, and the voice the harbor's veterans listen to when they talk of land, the guild, the pension and the voice they were promised."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, infiltrator]
   occupation: Hall Keeper

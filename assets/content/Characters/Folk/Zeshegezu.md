@@ -6,7 +6,7 @@ subType: npc
 description: "A master scribe and former rival who has come to respect the man he competed with, and collaborates with him on matters of legal interpretation"
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: "Master Scribe"

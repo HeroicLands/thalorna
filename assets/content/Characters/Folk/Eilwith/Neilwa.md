@@ -6,7 +6,7 @@ subType: npc
 description: "The Elder of the Seilvri, chosen for life, who keeps the people's gathering and the rites of their dead in the forest of Teilvari, and means to reach the Hùshwùd to settle the dead the Order killed there."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, woodsman]
   occupation: Elder of the Seilvri

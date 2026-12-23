@@ -6,7 +6,7 @@ subType: npc
 description: "The Shok'almah of Ne'ok Ba'ate, a war-leader named for one campaign who keeps apart from his household for its length and is set aside when it ends."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, mariner]
   occupation: "Shok'almah"

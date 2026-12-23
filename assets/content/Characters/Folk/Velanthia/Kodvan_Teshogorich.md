@@ -6,7 +6,7 @@ subType: npc
 description: "The clan head who keeps the Sevret Host's patrol rosters for the pass roads and the signals between the posts, and who knows where every rider is on any given day."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman, warrior]
   occupation: Warden of the Passes

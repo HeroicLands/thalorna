@@ -7,7 +7,7 @@ description: "A litigant of Amqelu-Legez, trained under the master litigant Aqen
 tags: [heroes-and-knaves, guilded, administration]
 data:
   banner: khelathubnr
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, courtier]
   occupation: Litigant

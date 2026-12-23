@@ -6,7 +6,7 @@ subType: npc
 description: "The Justiciar of Provénzia, the chief justice who presides over the high courts at Aurelane and would rule as regent if the king could not."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, courtier]
   occupation: Justiciar

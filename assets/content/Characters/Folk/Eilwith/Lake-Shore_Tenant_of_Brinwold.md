@@ -6,7 +6,7 @@ subType: npc
 description: "A tenant of the Brinwold manors at the north end of Lake Eilìssa, who fishes and cuts reed off the shore under the manor's old terms and answers Koldmir's boats from the shingle."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner]
   occupation: Fisher and Reed-Cutter

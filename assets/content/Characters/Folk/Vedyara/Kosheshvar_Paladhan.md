@@ -6,7 +6,7 @@ subType: npc
 description: "Koshadyoksha of the Rajepur Janpoda, who wants the granary full and the endowments' interest paid to the school."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: Koshadyoksha

@@ -7,7 +7,7 @@ description: "An extraordinarily rare serpent from the spaces between worlds, ol
 tags: [spirit]
 data:
   packFolder: spirit
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: spirit
   templatePriority: null
   archetypes: []

@@ -6,7 +6,7 @@ subType: npc
 description: "A veteran yeoman of the Kalidria militia who trains younger yeomen in melee and defense for a patron family of the town."
 tags: [soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Yeoman Infantry

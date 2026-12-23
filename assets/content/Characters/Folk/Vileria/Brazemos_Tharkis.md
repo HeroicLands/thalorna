@@ -6,7 +6,7 @@ subType: npc
 description: "Master of the Golds and a patron of the horse order, seeking the accession games contract without losing control of his divided board."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Master of the Golds

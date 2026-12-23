@@ -8,7 +8,7 @@ subType: npc
 description: Abbess of a local convent dedicated to fertility, growth and mercy, named in Arkhea Kourkásios.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: Abbess

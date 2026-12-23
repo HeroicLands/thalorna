@@ -6,7 +6,7 @@ subType: npc
 description: "A gray, tired Warden of the Silver Forests whose own paths have turned him away from one hollow for three seasons, and who cannot ask a lowlander in but can fail to notice one walking past."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman, warrior]
   occupation: Warden

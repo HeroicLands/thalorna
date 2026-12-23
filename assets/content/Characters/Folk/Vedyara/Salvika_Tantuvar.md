@@ -6,7 +6,7 @@ subType: npc
 description: "The headwoman of Karpasagram and the head of its largest weaving house."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan, trader]
   occupation: Weaving-mistress and headwoman

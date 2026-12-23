@@ -6,7 +6,7 @@ subType: npc
 description: An aging woman of the merchant-princes' circle with considerable power who is Fodios Timiakit's most steadfast patron.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Merchant-princess

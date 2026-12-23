@@ -6,7 +6,7 @@ subType: npc
 description: "A pilot of the Shoals Brotherhood, an old fisherwoman of Khamisar who came to the lagoon after her son died in the battle, and who takes ships through the Tamzir Shoals at dusk for a share that is not bargained."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner]
   occupation: Pilot

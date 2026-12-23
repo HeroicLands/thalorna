@@ -6,7 +6,7 @@ subType: npc
 description: "Bethua's chief engineer-priestess, the Overseer of the Waters, who sits in the Sacred College by right of office and writes its count from the Order's gate-rolls."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, cleric]
   occupation: Izet-Mu

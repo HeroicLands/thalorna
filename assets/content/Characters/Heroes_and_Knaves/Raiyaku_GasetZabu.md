@@ -7,7 +7,7 @@ description: "A noblewoman of Galezkara, daughter of a celebrated diplomat, who 
 tags: [heroes-and-knaves, administration]
 data:
   banner: khelathubnr
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Nobility (Courtier)

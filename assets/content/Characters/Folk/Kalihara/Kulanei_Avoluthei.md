@@ -6,7 +6,7 @@ subType: npc
 description: "The Elder of the Avoluthei at the Cloud Pass, a former Weaver of the Band who keeps the gate shut a little longer each year and lays the failing at the door of the ports."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, artisan]
   occupation: Elder of Avoluthei

@@ -6,7 +6,7 @@ subType: npc
 description: "Steward of the Exile Court of the House of Shirvan, who runs the court's household, revenues and clients in Amradad."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: Steward of the Exile Court

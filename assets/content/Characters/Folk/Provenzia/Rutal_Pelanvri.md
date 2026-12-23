@@ -6,7 +6,7 @@ subType: npc
 description: "The Earl of Degavel, leading lord of the south and First Peer of the Council of Peers, who holds the Council against the crown's prerogative and the Count of Atavel."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, warrior]
   occupation: Earl

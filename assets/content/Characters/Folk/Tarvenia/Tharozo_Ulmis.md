@@ -6,7 +6,7 @@ subType: npc
 description: "The Warden of Wrecks of Galvaren, a knight who claims for the crown what the sea brings ashore unclaimed and holds the inquest on the drowned, and who quarrels with the harbor tellers over when a crew is counted dead."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Warden of Wrecks

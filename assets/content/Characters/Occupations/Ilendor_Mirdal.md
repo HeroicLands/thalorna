@@ -6,7 +6,7 @@ subType: npc
 description: "An astrologer of Jalnasdal who reads the stars for the Earl of Degavel's household and has cast the day the First Peer will be chosen."
 tags: [guilded, mages]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mage, scholar, courtier]
   occupation: Astrologer

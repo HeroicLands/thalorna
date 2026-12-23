@@ -6,7 +6,7 @@ subType: npc
 description: "The mistress of the Gilded Cage at Gnaldurholm, who decides who receives an invitation to the salon and what its guests carry to her."
 tags: [nordlands]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Mistress of the Gilded Cage

@@ -6,7 +6,7 @@ subType: npc
 description: "A Kulmah of Shelem, installed by the Ts'enmah over the cacao slopes above the city, who takes their tribute and sends their warriors when he is called."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, warrior]
   occupation: Kulmah of the cacao slopes

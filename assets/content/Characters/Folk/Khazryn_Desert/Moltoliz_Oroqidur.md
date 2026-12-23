@@ -6,7 +6,7 @@ subType: npc
 description: "Guide and Water-Warden of the Oroqidur, who keeps the hidden oasis and leads the few who are brought to it."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman, trader]
   occupation: "Guide, Water-Warden"

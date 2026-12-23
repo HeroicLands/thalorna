@@ -6,7 +6,7 @@ subType: npc
 description: "Chieftain of the Fénjara, whose trackers have seen the herds and the turned channel and who keeps the tribe useful to every clan and dependent on none."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman, courtier]
   occupation: Chieftain

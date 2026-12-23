@@ -6,7 +6,7 @@ subType: npc
 description: "Handler of the Twilight House, who wants each night's talk weighed and its worth judged before it reaches the Ledger."
 tags: [underworld]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, infiltrator]
   occupation: Handler

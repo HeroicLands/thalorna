@@ -6,7 +6,7 @@ subType: npc
 description: The speaker of the Pine People who has asked a band's water-reader to sit the night at the river below his village, and goes down at dawn to hear what the water said.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, woodsman]
   occupation: Speaker

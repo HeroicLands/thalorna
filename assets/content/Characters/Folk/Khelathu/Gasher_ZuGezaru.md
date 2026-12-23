@@ -6,7 +6,7 @@ subType: npc
 description: "The Captain of the Necropolis Guard, who commands the guard of Zu-Gezer and the royal dead across the river."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Captain of the Necropolis Guard

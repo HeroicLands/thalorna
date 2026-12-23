@@ -7,7 +7,7 @@ description: "A small but deadly plague-bearing scavenger whose venomous spines 
 tags: [dreadspawn]
 data:
   packFolder: dreadspawn
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: dreadspawn
   templatePriority: null
   archetypes: []

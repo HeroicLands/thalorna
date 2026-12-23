@@ -6,7 +6,7 @@ subType: npc
 description: "Guide of the Budakur, who holds the tribe's stretch of road and wells and takes caravans as far as the Tantsou patrols."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman, trader]
   occupation: Guide

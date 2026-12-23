@@ -6,7 +6,7 @@ description: "A palm-sized jade disk with a serpent's eye cut through it; the se
 tags: []
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: religious
   weight: 0.3
   value: 400

@@ -6,7 +6,7 @@ subType: npc
 description: "An Élavendren elder of Bataren City whose family's warehouses on the north quay pass by the elders' custom to his sister's son, and whose house is where the elders meet behind closed doors."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, courtier]
   occupation: Merchant

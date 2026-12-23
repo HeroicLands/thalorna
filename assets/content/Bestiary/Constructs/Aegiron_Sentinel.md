@@ -7,7 +7,7 @@ description: "An eight-foot construct of interlocking iron plates, forged by arc
 tags: [construct]
 data:
   packFolder: constructs
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: construct
   templatePriority: null
   archetypes: []

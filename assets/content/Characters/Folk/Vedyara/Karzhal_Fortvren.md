@@ -6,7 +6,7 @@ subType: npc
 description: "Fort-carrier of the Hvarn, holder of the contract that feeds the garrison on the col, who wants the garrison on the col fed through every closed month."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman, trader]
   occupation: Fort-carrier

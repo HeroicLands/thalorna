@@ -6,7 +6,7 @@ subType: character
 description: "The Silent Talon's Áelendan tracker and archer, come down from the Drenavar Spine to learn the lowland world, and quartered with the company at Belsaren."
 tags: [heroes-and-knaves, hero, silent-talon, unguilded, soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [skirmisher, woodsman]
   occupation: Hunter / Scout

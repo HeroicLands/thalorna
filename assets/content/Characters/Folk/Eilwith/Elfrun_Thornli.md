@@ -6,7 +6,7 @@ subType: npc
 description: "The First Seer of Aldorath's court, who reads Lake Eilìssa's mists for the king and the barons and has given no reading on the king's son."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mage, scholar]
   occupation: Seer

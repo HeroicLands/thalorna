@@ -6,7 +6,7 @@ subType: npc
 description: A canny trader of the Bizarian League who has secured access to Eichengrund's furs and amber, named in Athalwa ira Vithrúnd wur Eichengrund.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: Merchant Prince

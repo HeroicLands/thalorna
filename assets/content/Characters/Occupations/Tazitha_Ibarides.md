@@ -6,7 +6,7 @@ subType: npc
 description: "A charcoaler of Pelagora, one of few women in the trade, whose clean-burning charcoal supplies local forges and herbalists."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan, woodsman]
   occupation: Charcoaler

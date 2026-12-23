@@ -6,7 +6,7 @@ subType: npc
 description: "A warden of a Halzi'a who walks the granary wall and keeps the door bricked."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Warden

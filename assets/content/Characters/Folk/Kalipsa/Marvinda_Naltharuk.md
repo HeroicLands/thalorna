@@ -6,7 +6,7 @@ subType: npc
 description: The Thordimalon’s Kalipsan factor, seeking time to copy the newly exposed carving on the Old Mole before repairs cover it.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, scholar]
   occupation: Factor of the Thordimalon

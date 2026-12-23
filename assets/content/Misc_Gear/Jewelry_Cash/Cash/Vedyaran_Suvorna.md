@@ -6,7 +6,7 @@ description: "Chendrapur's gold coin, struck from Suvargeri gold bought at the W
 tags: [jewelry_cash]
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: cash
   weight: 0.0267
   value: 128

@@ -7,7 +7,7 @@ description: "An enormous flightless desert bird up to ten feet tall, a social h
 tags: [animal]
 data:
   packFolder: animals
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: animal
   templatePriority: null
   archetypes: []

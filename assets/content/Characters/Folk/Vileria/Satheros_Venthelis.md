@@ -6,7 +6,7 @@ subType: npc
 description: "Zetmarendos of the Thordimalon, holding its divided council together through a dispute over the Orrery’s accounts."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mage, courtier]
   occupation: Zetmarendos

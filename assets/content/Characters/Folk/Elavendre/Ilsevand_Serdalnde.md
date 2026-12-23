@@ -6,7 +6,7 @@ subType: npc
 description: "A Thordimalon surveyor and fellow of the University of Péravel, newly up from Kalipsa, who is hiring guards on the Lísere coast to watch the Fen Door through the dark nights."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, mage]
   occupation: Surveyor

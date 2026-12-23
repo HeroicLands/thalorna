@@ -6,7 +6,7 @@ subType: npc
 description: "The sun watcher of the Grandmother House, who reads the noon shadow of the great house across the stones of its plaza and names the days of the sealing, the planting and the rites."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: Sun watcher

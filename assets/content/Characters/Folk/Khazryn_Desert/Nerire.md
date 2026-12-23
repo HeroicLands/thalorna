@@ -6,7 +6,7 @@ subType: npc
 description: "A Delkoshekh of Azravan, the last living student of the Expositor's master, who believes she can end the tower's trouble and cannot go to it alone."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: "Delkoshekh"

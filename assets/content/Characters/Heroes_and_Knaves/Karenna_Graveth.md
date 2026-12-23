@@ -6,7 +6,7 @@ subType: character
 description: "A Herald of the Crown of Tarvénia from Thórgila, a skilled mediator whose ambition and private alliances have given her enemies at court."
 tags: [heroes-and-knaves, guilded, administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: Herald

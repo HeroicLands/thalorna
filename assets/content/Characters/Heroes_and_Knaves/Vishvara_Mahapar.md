@@ -6,7 +6,7 @@ subType: character
 description: "A common seaman and mate for hire, a fisherman's son from the shore below Nilatir, whom merchant captains defer to on seamanship and whom crews follow."
 tags: [heroes-and-knaves, common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner]
   occupation: Common Seaman

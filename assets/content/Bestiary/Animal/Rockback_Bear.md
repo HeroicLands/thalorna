@@ -7,7 +7,7 @@ description: "A solitary mountain apex bear standing ten feet tall and topped wi
 tags: [animal]
 data:
   packFolder: animals
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: animal
   templatePriority: null
   archetypes: []

@@ -6,7 +6,7 @@ subType: npc
 description: An austere priest of Herthema's temple of Ólvenia, who agitates for stricter oversight of the temple's work and for the curbing of the priest Pálina Sánriseth.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: Priest

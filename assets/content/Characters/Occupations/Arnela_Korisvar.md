@@ -6,7 +6,7 @@ subType: npc
 description: "The head of the Kórisvar house of Lizela, who founded a school, chairs the harbor commission and must give the town's answer to the crown's salt loan."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Nobility (Manor Lord)

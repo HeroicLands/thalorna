@@ -6,7 +6,7 @@ subType: npc
 description: "The Warden of the Moon-Houses of the Faith of Ish'ilan Ch'alish at Ish'ilankul, who keeps the ch'umbal ts'uqal and their record of the lunar cycle on which all ritual timing depends."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, cleric]
   occupation: "Warden of the Moon-Houses"

@@ -6,7 +6,7 @@ subType: npc
 description: "A young priestess of Lizelas who treats the poor of Liranel's lower town from a room above a chandler's shop."
 tags: [clergy]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: Priest

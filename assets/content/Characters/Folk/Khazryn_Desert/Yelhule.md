@@ -6,7 +6,7 @@ subType: npc
 description: "The prince's seventeen-year-old daughter, who can say what the bargain is and is afraid to."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: "Prince's Daughter"

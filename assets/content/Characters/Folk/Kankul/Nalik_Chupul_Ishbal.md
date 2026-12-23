@@ -6,7 +6,7 @@ subType: npc
 description: "A seller of mourning cloth at the market of the Walled City, who dyes the white and grey bands the bereaved wear and is trusted with the confidences of the grieving."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: Seller of mourning cloth

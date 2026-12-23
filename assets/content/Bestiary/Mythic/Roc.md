@@ -7,7 +7,7 @@ description: "A mountain-nesting bird of prey with a hundred-foot wingspan and b
 tags: [mythic]
 data:
   packFolder: mythic
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: mythic
   templatePriority: null
   archetypes: []

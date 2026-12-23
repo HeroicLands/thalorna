@@ -6,7 +6,7 @@ subType: npc
 description: The lady of Wildwood Manor, the seat above Thraldfjord whose forest climbs from the manor to the high ground, named in Gnarthorv Snarvaruk and Wildwood Manor.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Lady of Wildwood Manor

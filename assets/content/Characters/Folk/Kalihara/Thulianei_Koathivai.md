@@ -6,7 +6,7 @@ subType: npc
 description: "The Speaker of Kulanoa, a granary-keeper of the Koathivai who presides over the assembly of the southern lake shore in her town's year and carries the rising water to the Meeting of Speakers."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Speaker of Kulanoa

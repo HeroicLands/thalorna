@@ -7,7 +7,7 @@ description: "A senior accountant and principal auditor of the Imperial Treasury
 tags: [heroes-and-knaves, guilded, administration]
 data:
   banner: khelathubnr
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, courtier]
   occupation: Bureaucrat

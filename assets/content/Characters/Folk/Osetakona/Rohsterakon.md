@@ -6,7 +6,7 @@ subType: npc
 description: "The Keeper of the Kettle, who opens and closes every great council of the Maple People at Ostakaten, tends its fire and states each agreement, and may argue for no side."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Keeper of the Kettle

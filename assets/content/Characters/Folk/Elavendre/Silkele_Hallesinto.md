@@ -6,7 +6,7 @@ subType: npc
 description: "A lord of Serenthale and its singer of the long songs, raised for keeping the enclave's songs whole through a winter that took three of its singers."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [entertainer, scholar]
   occupation: Lord

@@ -6,7 +6,7 @@ subType: character
 description: "A mercenary of Kostaros and member of the Mercenaries' Guild who chooses clients by merit, hired each year by the Village Council of Marshfeld against bandits and raiders."
 tags: [heroes-and-knaves, soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Mercenary

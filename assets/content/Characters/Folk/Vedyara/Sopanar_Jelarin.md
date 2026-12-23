@@ -6,7 +6,7 @@ subType: npc
 description: "The head of Nilakshetra, whose rice terraces are the largest block of watered ground in the janpoda."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Terrace-keeper and village head

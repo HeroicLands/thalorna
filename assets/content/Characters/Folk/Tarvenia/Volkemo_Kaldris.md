@@ -6,7 +6,7 @@ subType: npc
 description: The Marshal of Lyenrik, a powerful lord of the lowland host who has engaged the herald Kárenna Graveth repeatedly in mediating disputes with the neighboring kingdoms.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, warrior]
   occupation: Marshal of Lyenrik

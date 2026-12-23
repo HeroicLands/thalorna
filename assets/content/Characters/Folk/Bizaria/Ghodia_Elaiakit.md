@@ -6,7 +6,7 @@ subType: npc
 description: A wealthy widow and patron of the arts who is Kreneze Vokoghis's most consistent and generous patron.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Patron of the Arts

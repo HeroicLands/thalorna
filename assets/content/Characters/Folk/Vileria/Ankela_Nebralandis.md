@@ -6,7 +6,7 @@ subType: npc
 description: "The High Hand of the Imperial Scribal Guild, defending the procedures that make the throne’s documents trustworthy."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: ["scholar", "guildsperson", "courtier"]
   occupation: "High Hand"

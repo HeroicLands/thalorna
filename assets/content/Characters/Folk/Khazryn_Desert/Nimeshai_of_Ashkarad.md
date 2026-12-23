@@ -6,7 +6,7 @@ subType: npc
 description: "Heir-in-exile of the House of Ashkarad, a merchant prince grown rich on the Vilérian Sea trade who lends his silver to the craft families of Ashkarad and quietly funds Tellumi agitation in the held cities."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, courtier]
   occupation: Merchant Prince

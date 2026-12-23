@@ -6,7 +6,7 @@ subType: npc
 description: "Keeper of the Songs of the Tigh'Savaran, who holds the band's history in memory and names the dead and the brave at its fire."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [entertainer, scholar]
   occupation: "Keeper of the Songs of the Tigh'Savaran"

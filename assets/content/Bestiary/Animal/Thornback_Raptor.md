@@ -7,7 +7,7 @@ description: "A five-to-six-foot bipedal reptilian pack hunter that coordinates 
 tags: [animal]
 data:
   packFolder: animals
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: animal
   templatePriority: null
   archetypes: []

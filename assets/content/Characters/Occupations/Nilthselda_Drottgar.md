@@ -6,7 +6,7 @@ subType: npc
 description: "The apothecary of Raltholm, who treats the hersvald's men and the poor alike and often gives her remedies away."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [healer]
   occupation: Apothecary

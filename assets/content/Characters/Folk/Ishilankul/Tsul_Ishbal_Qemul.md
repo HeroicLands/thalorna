@@ -6,7 +6,7 @@ subType: npc
 description: "The Ch'alish Ch'ayik of the Faith of K'ayik Ch'alish at Ish'ilankul, head of the fire-keepers, who must find the expiation if an eternal flame goes out."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: "Ch'alish Ch'ayik"

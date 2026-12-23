@@ -6,7 +6,7 @@ subType: npc
 description: "A shepherd of Elanmere whose grazing runs past the burned shrines of the lake road."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Herder

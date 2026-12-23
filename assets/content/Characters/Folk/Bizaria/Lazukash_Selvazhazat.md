@@ -6,7 +6,7 @@ subType: npc
 description: "The First of the Council of Karvashion, a caravansary master who holds the seal for his term and keeps the Dunhara road open by bargaining with the village councils of the Southern March and its great landholder, Lord Vaskan."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, courtier]
   occupation: First of the Council

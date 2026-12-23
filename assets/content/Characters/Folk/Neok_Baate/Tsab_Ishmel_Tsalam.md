@@ -6,7 +6,7 @@ subType: npc
 description: "The Kulmah installed by the Ts'enmah of Q'o Kul'qat over its quarry seat, who takes its tribute to the Sun Lord and sends its warriors when he is called."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, warrior]
   occupation: "Kulmah of Q'o Kul'qat"

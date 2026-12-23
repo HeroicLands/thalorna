@@ -6,7 +6,7 @@ subType: npc
 description: "The Warden of the Sealed Chambers at Kul'taq'an's binding temple, who keeps the serpent-skin calculation of the age's ending and the second account of the south written beside it."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, cleric]
   occupation: Warden of the Sealed Chambers

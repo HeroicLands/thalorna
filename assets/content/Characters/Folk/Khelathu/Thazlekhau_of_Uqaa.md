@@ -6,7 +6,7 @@ subType: npc
 description: "The High Priest of the Faith of Uqa'a at the Great Temple, who proclaims the Measure's number at the crest and is chosen by the Gar-Au."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: Thaz'Lekhau

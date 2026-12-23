@@ -6,7 +6,7 @@ subType: npc
 description: "Aldwald Greiling begs beside the inspection quay at Reivònmuur."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Beggar

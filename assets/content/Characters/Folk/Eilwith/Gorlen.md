@@ -6,7 +6,7 @@ subType: npc
 description: War-chief of the forest clans of the nine fords, who tells his warriors to leave Nethermuut Hollow alone.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: War-Chief of the Nine Fords

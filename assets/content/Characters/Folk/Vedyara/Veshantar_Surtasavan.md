@@ -6,7 +6,7 @@ subType: npc
 description: "Purohata of Chendrapur, who wants the first sailing's hour fixed by the temple's sighting and not by the reckoners' table."
 tags: [clergy]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: Purohata

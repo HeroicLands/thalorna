@@ -6,7 +6,7 @@ subType: npc
 description: "The Hiora who keeps the head gate at Sehela for the Order of the Waters."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: Hiora

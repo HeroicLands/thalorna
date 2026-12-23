@@ -6,7 +6,7 @@ description: "Cardamom pods packed in a sealed gourd, the island's principal exp
 tags: [kalihara]
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: expedition
   weight: 1.5
   value: 90

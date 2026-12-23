@@ -7,7 +7,7 @@ description: "A leathery-hided forest and swamp predator about 300 pounds, its f
 tags: [animal]
 data:
   packFolder: animals
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: animal
   templatePriority: null
   archetypes: []

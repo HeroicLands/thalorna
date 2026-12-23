@@ -6,7 +6,7 @@ subType: npc
 description: "War Captain of the Qodirur, who leads the riders that hold the mesas against the Diqrakur's raids on the client families."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, skirmisher]
   occupation: War Captain

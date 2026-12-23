@@ -6,7 +6,7 @@ subType: npc
 description: "Prior of the largest temple-estate of Sélmoros in the Nartun uplands, around the lumber settlement of Kalderenna, who sells the cutting of whole valleys to contract crews while the Withering kills stands across his forest."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, trader]
   occupation: Prior

@@ -6,7 +6,7 @@ subType: npc
 description: "Shaman of the Ghotakur, keeper of the storm rites and the wall-oath, who swears each new man to the wall at the first frost."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, mage]
   occupation: Shaman

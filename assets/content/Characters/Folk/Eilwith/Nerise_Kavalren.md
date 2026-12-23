@@ -6,7 +6,7 @@ subType: npc
 description: "Master of Kosthemoi of the Dúnavarre Synod, who governs the Synod's students at Reivònmuur and its chapterhouse, and finds the island's children of talent for the Arcane Order."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mage, scholar]
   occupation: Master of Kosthemoi

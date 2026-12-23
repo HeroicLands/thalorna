@@ -6,7 +6,7 @@ subType: npc
 description: "A mercenary of Thórgila who takes discreet contracts from nobles and wealthy clients, works mostly alone and is known for stealth and precision."
 tags: [soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, infiltrator]
   occupation: Mercenary

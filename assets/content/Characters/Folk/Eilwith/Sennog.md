@@ -6,7 +6,7 @@ subType: npc
 description: "War-Leader of the Lonagar of the Nordmuur, the tribe's oldest war-chief, named at midwinter 639 after Stormveld's ships burned his clan's boats on its strand."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner, trader]
   occupation: War-Leader of the Lonagar

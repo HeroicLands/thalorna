@@ -6,7 +6,7 @@ subType: npc
 description: "The keeper of the paths at the foot of the ridge the upper Bharava calls the Standing Lights, who turns the gatherers back down the forest without their knowing they were turned."
 tags: [gm]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mage, woodsman]
   occupation: Keeper of the Paths

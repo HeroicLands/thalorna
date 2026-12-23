@@ -6,7 +6,7 @@ subType: npc
 description: "A warden of the Senali enclave on the ridge the upper Bharava calls the Standing Lights, who walks the glowvine hollows below it and led two lost gatherers out of the deepest one."
 tags: [gm]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, woodsman]
   occupation: Warden of the Hollows

@@ -6,7 +6,7 @@ subType: npc
 description: "Keeper of the Two Accounts of the Council of the Princes, a Delkoshekh who gives both Tellumi accounts of the coming down in one voice."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, cleric]
   occupation: Delkoshekh

@@ -6,7 +6,7 @@ subType: npc
 description: "The head of the oldest line of Harnasel and the keeper of its beacon-house, who sits on the council of the Beacon Families and sells the Wardens of the Fen Door their bread."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Beacon Keeper

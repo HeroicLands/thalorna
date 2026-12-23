@@ -6,7 +6,7 @@ subType: npc
 description: "Moneylender and First of Shamular’s Guild Board, whose harvest loans bind the still-houses to his family’s place in the scent trade."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: ["trader", "courtier"]
   occupation: "First of the Board"

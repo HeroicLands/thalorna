@@ -6,7 +6,7 @@ subType: npc
 description: "Dovaq of the Budakur, a man of sixty who spent four years at the Tantsou garrison as a boy and speaks the Empire's tongue better than any rider on the road."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: Dovaq

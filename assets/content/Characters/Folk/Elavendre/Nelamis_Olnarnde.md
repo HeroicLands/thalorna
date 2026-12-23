@@ -6,7 +6,7 @@ subType: npc
 description: "A noblewoman of Valdun of considerable wealth and refined taste, patron of a company of players and of Veldor Pelthal."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, infiltrator]
   occupation: Noblewoman

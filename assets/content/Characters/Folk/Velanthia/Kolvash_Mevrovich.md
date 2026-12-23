@@ -6,7 +6,7 @@ subType: npc
 description: "The master mill-wright whom the prince of Brelavesh sends up the river to buy oak for the wheels and sluice gates of his new mills."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan, trader]
   occupation: Master Mill-Wright

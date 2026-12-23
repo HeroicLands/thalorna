@@ -6,7 +6,7 @@ subType: npc
 description: "Yuvarava of Shikhalaya, who wants his acclamation fixed in the open season with the far chieftains behind him."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, warrior]
   occupation: Yuvarava

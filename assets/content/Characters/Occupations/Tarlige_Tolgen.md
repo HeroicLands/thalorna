@@ -6,7 +6,7 @@ subType: npc
 description: "The thatcher of Blavera, a careful old craftsman whom the manor's tenants have asked to speak for them in the quarrel over the dung money."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Thatcher

@@ -6,7 +6,7 @@ subType: npc
 description: "The eldest son of King Zenoth Oltris and Heir of Lyenrik, who sits in the Court of Pleas at Torvaleth to learn the kingdom's law where its lords argue it."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: Heir of Lyenrik

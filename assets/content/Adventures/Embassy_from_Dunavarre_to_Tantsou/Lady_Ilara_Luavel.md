@@ -6,7 +6,7 @@ subType: npc
 description: "Daughter of the steward of Dúnavarre’s embassy to Tantsou, who travels in her father’s household to see the eastern courts."
 tags: [embassy-to-tantsou]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Noblewoman

@@ -6,7 +6,7 @@ subType: npc
 description: "The Elder of the Red Cords, the society of takers who have captured from one to three men alive, who admits each new taker and ties his first knot."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Elder of the Red Cords

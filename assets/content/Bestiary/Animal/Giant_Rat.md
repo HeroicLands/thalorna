@@ -7,7 +7,7 @@ description: "A dog-sized rodent born of magical contamination, infesting sewers
 tags: [animal, image-needed]
 data:
   packFolder: animals
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: animal
   templatePriority: null
   archetypes: []

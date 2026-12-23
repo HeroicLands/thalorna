@@ -7,7 +7,7 @@ description: "Detects magical auras; senses active sorcery and presences."
 tags: []
 data:
   kind: spell
-  icon: icon-circle
+  icon: icon-delapouitecircle
   assocAffiliation: thalorna-note-affiliation-kentra
   templatePriority: null
   packFolder: spells

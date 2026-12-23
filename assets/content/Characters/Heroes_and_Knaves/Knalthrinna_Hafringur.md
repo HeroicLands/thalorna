@@ -6,7 +6,7 @@ subType: character
 description: "A teamster of Hvarnvík in Norgaad who built her father's two wagons into a fleet of sixteen and hauls the winter harbor's cargo to the inland roads when the frozen rivers cannot."
 tags: [heroes-and-knaves, guilded, common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: Teamster

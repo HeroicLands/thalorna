@@ -6,7 +6,7 @@ subType: npc
 description: "The trail-breaker of the Fish band at the Fish Lake, a careful man who keeps the sturgeon falls and must say before the spring run whether the northern families camped on the lake may fish them."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman, courtier]
   occupation: Trail-breaker

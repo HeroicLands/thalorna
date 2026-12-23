@@ -6,7 +6,7 @@ subType: npc
 description: "Hégissa of the coastal canton at Oshira, who holds its courts and levy in the Metrissa's name beside the greatest House on the coast."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: Hégissa

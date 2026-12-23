@@ -6,7 +6,7 @@ subType: npc
 description: "A toymaker of Jalnasdal whose one-of-a-kind toys are being undersold by imported ones and whose workshop the harbor quarter's doubled rents are pricing out."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Toymaker

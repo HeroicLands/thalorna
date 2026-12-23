@@ -6,7 +6,7 @@ subType: npc
 description: "An influential critic of the theater, whose notices can make or unmake a season and who knows it"
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [guildsperson]
   occupation: "Theater Critic"

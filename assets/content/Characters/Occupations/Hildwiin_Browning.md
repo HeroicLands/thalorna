@@ -6,7 +6,7 @@ subType: npc
 description: "Hildwiin Brauning works in a brothel at Ashford, entertaining merchants, drovers and members of the retinues passing toward the council at Dùnmir."
 tags: [underworld]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [infiltrator]
   occupation: Prostitute

@@ -6,7 +6,7 @@ subType: character
 description: "A mercenary captain of Krisamar who leads a small, highly paid company and takes only contracts he can defend."
 tags: [heroes-and-knaves, soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Mercenary

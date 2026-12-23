@@ -6,7 +6,7 @@ subType: npc
 description: The quiet healer of Nethermuut Hollow, who names a price before she opens a jar.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mage, woodsman]
   occupation: Healer and Witch

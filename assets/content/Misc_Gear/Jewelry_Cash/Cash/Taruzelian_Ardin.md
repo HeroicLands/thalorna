@@ -6,7 +6,7 @@ description: "Confederation silver coin struck to the full imperial standard; pa
 tags: [jewelry_cash]
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: cash
   weight: 0.0033
   value: 1

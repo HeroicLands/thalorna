@@ -6,7 +6,7 @@ subType: character
 description: "A Guildmaster scribe of Alessar whose illuminated and archival work commands premium prices, and whose perfectionism has begun to feel like a cage."
 tags: [heroes-and-knaves, guilded, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Scribe

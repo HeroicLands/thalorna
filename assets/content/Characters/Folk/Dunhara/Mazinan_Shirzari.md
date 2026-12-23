@@ -6,7 +6,7 @@ subType: npc
 description: "A Delkoshekh of Law at the Great Fire-Temple, styled Inquisitor, who reads the village astrology of Fakhrad Tamaran as a heresy and is building a case against it."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: Delkoshekh of Law

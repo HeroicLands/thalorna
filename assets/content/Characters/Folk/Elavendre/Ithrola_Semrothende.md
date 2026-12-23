@@ -6,7 +6,7 @@ subType: npc
 description: "A young noblewoman whose domain lies on the grain and cattle roads above Ruthelmar, three days' ride from the cottage of Álira Kálmereth, and who hopes the toymaker can capture her daughter's nightmares."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: Noblewoman

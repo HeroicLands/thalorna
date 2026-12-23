@@ -6,7 +6,7 @@ subType: npc
 description: "The trader who poles a flat boat up the slow brown rivers from the forts to the villages of the forest edge, carrying salt, iron and needles and asking at each landing where the marsh has moved."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, mariner]
   occupation: River-Trader

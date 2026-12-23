@@ -6,7 +6,7 @@ subType: npc
 description: "A Senalo of Eikkasto, one of its youngest hearths, who carves bows, boxes and combs from fallen yew and sells them at the forest's edge for the hearths, and is the only Senalo the villages know by name."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan, woodsman]
   occupation: Yew Carver

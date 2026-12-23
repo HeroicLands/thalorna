@@ -6,7 +6,7 @@ subType: npc
 description: Captain and leader of a slavering organization operating throughout the Bizarian League, who has marked Fileze Stenikot for death.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Trafficking Syndicate Captain

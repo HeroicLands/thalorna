@@ -6,7 +6,7 @@ subType: npc
 description: "The reeve of Hélithron, a village of the licensed forest behind Liranel, who keeps its coppice rights and its hauling roster and wants the strangers watching the village road gone before the hauling season."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Reeve

@@ -6,7 +6,7 @@ subType: npc
 description: "A One Fire trader entrusted with the compact's summons, who carries it to a nation or a stranger, brings those who answer across to the island and breaks a slab for them at dawn after their night there."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, courtier]
   occupation: Stone Bearer

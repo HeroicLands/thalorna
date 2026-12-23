@@ -6,7 +6,7 @@ subType: npc
 description: "The eldest voice of the Council of Elders at Mirgon Lodge, the Áelendan clan's lodge above the Western March, who has held the clan's young men back from the cairn once this spring."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, healer]
   occupation: Elder

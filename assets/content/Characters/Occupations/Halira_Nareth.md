@@ -6,7 +6,7 @@ subType: npc
 description: "A scribe of Valdun who writes drove contracts and escort bonds and cannot leave a page undecorated."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Scribe

@@ -6,7 +6,7 @@ subType: npc
 description: "A locksmith of Yamuzel who has made the locks of the admirals' houses, the strongrooms of the harbor streets and the Naval Yards for thirty years, and teaches his trade to the young."
 tags: [guilded, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Locksmith

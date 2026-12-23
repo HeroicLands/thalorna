@@ -6,7 +6,7 @@ subType: npc
 description: "A rider of the Vezhnur holds who rides ahead of a clan party or a hired caravan on the road above Vezhrelion and reads the road, the weather and the other riders."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [skirmisher, woodsman]
   occupation: Outrider

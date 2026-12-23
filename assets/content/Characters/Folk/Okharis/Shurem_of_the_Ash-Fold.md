@@ -6,7 +6,7 @@ subType: npc
 description: "One of the shurem who live in the old bondsmen's yard at the Ash-Fold, put out of the Flame and outside every temple and village roll."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Shurem

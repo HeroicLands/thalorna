@@ -6,7 +6,7 @@ subType: npc
 description: "The Keeper of the Hall, who lives in two rooms behind the High Hall's west door and keeps its benches, its roof, its hearth and the chest of its roll."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Keeper of the Hall

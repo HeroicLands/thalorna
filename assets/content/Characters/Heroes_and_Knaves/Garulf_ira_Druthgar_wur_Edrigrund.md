@@ -7,7 +7,7 @@ description: "A huge Varokh sellsword who has served as the Tamzir's muscle for 
 tags: [heroes-and-knaves, tamzir-crew, soldiery]
 data:
   banner: tamzirbnr
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Sellsword

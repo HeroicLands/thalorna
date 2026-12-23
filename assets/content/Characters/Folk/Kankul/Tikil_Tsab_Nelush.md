@@ -6,7 +6,7 @@ subType: npc
 description: "The Warden of the Drifting of the Owl Keepers, who watches those whose philosophy is moving from acceptance toward acceleration."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: Warden of the Drifting

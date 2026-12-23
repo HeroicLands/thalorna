@@ -6,7 +6,7 @@ subType: character
 description: "The Imperial treasurer, whose hands are on the empire's accounts and whose patronage is worth more than most titles"
 tags: [heroes-and-knaves, generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: "Imperial Treasurer"

@@ -6,7 +6,7 @@ subType: npc
 description: "Dovaq of the Koserur, an old man who has held a three-well tribe together by patience and is weighing whether to buy the Jobizur's protection with the tribe's independence while his war captain rides for the captives the Kenodur hold."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, woodsman]
   occupation: Dovaq

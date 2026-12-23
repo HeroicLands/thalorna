@@ -6,7 +6,7 @@ subType: npc
 description: The First of the Council of Herthema, a merchant who presides over the walled town's council and speaks for it in the quarrel between its old trades and its new money.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: First of the Council

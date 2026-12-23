@@ -6,7 +6,7 @@ subType: character
 description: "A paid watchman of Nalthmark on the Nordheim frontier, a veteran of the northern passes who escorts caravans and looks for a cause greater than the pay."
 tags: [heroes-and-knaves, guilded, soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Guard

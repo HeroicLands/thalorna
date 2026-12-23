@@ -6,7 +6,7 @@ subType: npc
 description: "The elder of the Otsanena, who draws from Ibotsain's spring out of its turn on the strength of an older order he cannot prove."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Elder

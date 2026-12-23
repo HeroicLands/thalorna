@@ -6,7 +6,7 @@ subType: npc
 description: "A swordmaster of Tirellan who keeps a fencing yard in the garrison lanes below the Horse Yards, teaching the sword and the thrown blade to merchants' sons, border households and garrison officers."
 tags: [guilded, soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Swordmaster

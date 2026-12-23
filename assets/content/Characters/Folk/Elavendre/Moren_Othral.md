@@ -6,7 +6,7 @@ subType: npc
 description: "The Castellan of Durmelen, a knight whose father held the fort before him, who keeps the crown's fort at the head of Lísere Bay, the Great Fire and the shore's muster."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Castellan

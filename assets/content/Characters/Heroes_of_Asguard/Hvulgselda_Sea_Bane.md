@@ -6,7 +6,7 @@ subType: character
 description: "A sailor and warrior, a shipbuilder's daughter, who sails to win back the Ship of Thunder from sea giants."
 tags: [paragon, heroes-of-asguard, soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner, warrior]
   occupation: Sailor and Warrior

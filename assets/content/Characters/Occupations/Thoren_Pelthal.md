@@ -6,7 +6,7 @@ subType: npc
 description: "A shipwright of Port Aelion who believes Tralkar Hérselnde's lost ship was rotten when it was laid."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Shipwright

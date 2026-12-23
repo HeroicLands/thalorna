@@ -6,7 +6,7 @@ subType: npc
 description: "A student of the College of the Wood-Song who crossed the Dusk Ford in search of the last verse of the ballad of the Forfeit-Men, and has not come back."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [entertainer, scholar]
   occupation: Bardic Student

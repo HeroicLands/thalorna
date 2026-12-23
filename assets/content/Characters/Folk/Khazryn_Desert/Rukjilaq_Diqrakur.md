@@ -6,7 +6,7 @@ subType: npc
 description: "War Captain of the Diqrakur, who leads the warband on the southern slopes where the Atarzád herds come up from Mount Burqal."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, skirmisher]
   occupation: War Captain

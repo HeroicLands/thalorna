@@ -6,7 +6,7 @@ subType: npc
 description: "Dutsa of the Lower Mahanodi Janpoda, who wants the sabhra's word carried to the Melka and to the neighboring halls without delay."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: Dutsa

@@ -6,7 +6,7 @@ subType: character
 description: "An apothecary of Anlagh-Zetun who served the city's poor for decades and went out as a caravan head scout as far as the Nordlands into her old age—the mentor of Shegas Retha'Mogau and Linta Zu'Zereketu, dead now at an extraordinary age."
 tags: [heroes-and-knaves, khelathu]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [healer, woodsman]
   occupation: null

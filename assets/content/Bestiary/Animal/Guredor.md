@@ -7,7 +7,7 @@ description: "The feral two-humped bull camel of the deep sands, a placid grazer
 tags: [animal, image-needed]
 data:
   packFolder: animals
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: animal
   templatePriority: null
   archetypes: []

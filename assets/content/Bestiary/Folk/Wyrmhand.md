@@ -7,7 +7,7 @@ description: "The body of a Wyrmhand, the folk who hold the dragons' households:
 tags: [folk]
 data:
   packFolder: folk
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: folk
   templatePriority: null
   archetypes: []

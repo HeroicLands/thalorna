@@ -6,7 +6,7 @@ subType: npc
 description: "The crown's charter-reeve of Gandelis, who holds the gate-house where the last royal road ends, collects the market dues and keeps the peace inside the walls."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: Charter-Reeve

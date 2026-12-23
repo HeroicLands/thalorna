@@ -6,7 +6,7 @@ subType: npc
 description: "The Keeper of the Sleepers of the Faith of Nal'ik Ts'uqal at Ne' Ts'umul, who attends those who dream badly or will not wake, and the bereaved sent here by the death-walkers."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [healer, cleric]
   occupation: "Keeper of the Sleepers"

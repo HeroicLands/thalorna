@@ -6,7 +6,7 @@ subType: npc
 description: "Escort of the Diqrakur, a rider hired out to caravans bound for the Tellumel or Amradad."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman, skirmisher]
   occupation: Escort

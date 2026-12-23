@@ -6,7 +6,7 @@ subType: creature
 description: "A long gray thing of the Shadow that waits at an open way and feeds on whatever holds it open."
 tags: [gm]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: []
   occupation: Khezmel

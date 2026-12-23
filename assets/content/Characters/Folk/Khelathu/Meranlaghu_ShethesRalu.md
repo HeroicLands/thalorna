@@ -6,7 +6,7 @@ subType: npc
 description: "The Halzi'a of a half-empty temple-city that is still lived in."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, cleric]
   occupation: Halzi'a

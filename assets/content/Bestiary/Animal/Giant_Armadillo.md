@@ -7,7 +7,7 @@ description: "A solitary armored mammal exceeding twelve feet, a living fortress
 tags: [animal]
 data:
   packFolder: animals
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: animal
   templatePriority: null
   archetypes: []

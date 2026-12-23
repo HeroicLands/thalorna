@@ -6,7 +6,7 @@ subType: npc
 description: A Shell-Bead girl of about twelve, taken from the Oak Valleys and carried over the Grease Trail for sale at Falling Water, who wants word sent home and will not go back down the trail.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Captive

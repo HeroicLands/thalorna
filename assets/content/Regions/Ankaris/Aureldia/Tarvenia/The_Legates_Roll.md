@@ -6,7 +6,7 @@ description: "The imperial legate's roll of the occupied march of Lyenrik, given
 tags: [artifact, tarvenia]
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   weight: 4
   value: 0
   quality: 0

@@ -6,7 +6,7 @@ subType: character
 description: "A former knight of the march turned healer and spirit-worker at Valdun, counselor to an Áelendan chieftain and the crown's go-between at the margin."
 tags: [heroes-and-knaves, clergy]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, warrior]
   occupation: Shaman

@@ -7,7 +7,7 @@ description: "A hyper-evolved insect soldier up to five feet long, defending its
 tags: [animal]
 data:
   packFolder: animals
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: animal
   templatePriority: null
   archetypes: []

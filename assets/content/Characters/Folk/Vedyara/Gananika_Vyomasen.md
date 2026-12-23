@@ -6,7 +6,7 @@ subType: npc
 description: "Ganoka of the Middle Sarveda Janpoda, who wants the ritual calendar and the canal shares computed well enough that no village argues."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, mage]
   occupation: Ganoka

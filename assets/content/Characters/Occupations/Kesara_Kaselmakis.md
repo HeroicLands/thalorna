@@ -6,7 +6,7 @@ subType: npc
 description: "A player of Tirellan, a city with no theater, who acts, sings and dances in the inn yards of the North Gate, at the wool fair and in the border lords' winter halls."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [entertainer]
   occupation: Thespian

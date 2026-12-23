@@ -6,7 +6,7 @@ subType: npc
 description: "The head of Puranagram, whose houses are built of the old kingdom's brick."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan, scholar]
   occupation: Brick-layer and village head

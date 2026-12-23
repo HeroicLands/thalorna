@@ -6,7 +6,7 @@ subType: npc
 description: "A crown guide of Liranel, courteous and expert, who conducts licensed expeditions to the margins of the tribal country and sees to it that they return having found nothing that matters."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman, courtier]
   occupation: Crown Guide

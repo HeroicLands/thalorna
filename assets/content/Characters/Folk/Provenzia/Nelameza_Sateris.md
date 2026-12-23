@@ -6,7 +6,7 @@ subType: npc
 description: "The Rector of the Academy of Philosophy and Rhetoric at Aurelane, who lets her masters write for both sides of the salt loan and keeps her own opinion to herself."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, courtier]
   occupation: Rector of the Academy of Philosophy and Rhetoric

@@ -6,7 +6,7 @@ subType: npc
 description: "A lord of Orvakkasto, raised for things done on the edge of the torn half, who leads the scouts that map the broken country and is the Senalo imperial companies ask to guide them into it."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, skirmisher]
   occupation: Lord of the Scouts

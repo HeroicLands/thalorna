@@ -6,7 +6,7 @@ subType: character
 description: "A potter of about forty whose plain, durable vessels are favored by farmers, merchants and wealthy families, and who trains apprentices in the traditional manner."
 tags: [heroes-and-knaves, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Potter

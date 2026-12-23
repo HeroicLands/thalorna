@@ -6,7 +6,7 @@ subType: npc
 description: "A master potter of Elissara whose green-glazed bowls reach the tables of the capital, and who cannot sell, speak to strangers or stop someone forging her seal."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Potter

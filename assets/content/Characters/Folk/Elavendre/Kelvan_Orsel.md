@@ -6,7 +6,7 @@ subType: npc
 description: "A fellow of the University of Péravel who holds a crown license to bring a living cutting out of the Silver Forests, which gives him no leave from anyone who keeps the stand."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, mage]
   occupation: University Fellow

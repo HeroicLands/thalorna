@@ -6,7 +6,7 @@ subType: npc
 description: "The wife of a guide of Liranel who went into the wood after the Order's scouts and has not come home, who asks a party to find him."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [guildsperson]
   occupation: Goodwife

@@ -6,7 +6,7 @@ subType: npc
 description: "The Reeve of the Harbor at Sarmelis, a stout and shrewd boat-master who gives the Kalipsan ships their berths and gives the sheriff's clerk a place to stand beside them."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner, trader]
   occupation: Reeve of the Harbor

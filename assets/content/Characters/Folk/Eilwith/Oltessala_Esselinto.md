@@ -6,7 +6,7 @@ subType: npc
 description: "The Lonkunno, the Keeper of the Wood, raised by every voice of Seirasto's hearths, who was old when the joint crown was raised and holds the wood and nothing beyond it."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, mage]
   occupation: Keeper of the Wood

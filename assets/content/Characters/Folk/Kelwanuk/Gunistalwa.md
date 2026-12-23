@@ -6,7 +6,7 @@ subType: npc
 description: A commoner Keeper of the Count at Malkisis, chosen to call the count at the village's debt nights, who called aloud a debt the Eagle House owes a slave boy.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: Keeper of the Count and caller of the debt nights

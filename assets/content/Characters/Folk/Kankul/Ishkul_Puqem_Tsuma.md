@@ -6,7 +6,7 @@ subType: npc
 description: "The gravekeeper of the Thrice-Built city, a stout man who tends the old burial ground behind the lowest platform and keeps its keys."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Gravekeeper

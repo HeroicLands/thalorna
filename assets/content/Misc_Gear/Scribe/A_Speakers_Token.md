@@ -6,7 +6,7 @@ description: "The carved ring an Envoy carries abroad, the only credential a for
 tags: [kalihara]
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: scribe
   weight: 0.1
   value: 0

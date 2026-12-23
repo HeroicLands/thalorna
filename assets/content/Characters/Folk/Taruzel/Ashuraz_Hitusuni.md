@@ -8,7 +8,7 @@ subType: npc
 description: "Merchant prince of Sazumun and head of the Hitusuni, the bonded-warehouse house of the Merchantry of the Veil, whose warehouses hold half the city's goods under seal and whose dealings no court has made a charge against."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, courtier]
   occupation: Merchant Prince

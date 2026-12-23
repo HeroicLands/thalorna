@@ -6,7 +6,7 @@ subType: npc
 description: "The First of the Star House at K'ankul, a salt-boiler's daughter elected on her record of prediction, who signs every city's day-tables and answers for them to the Q'emul Tq'an."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, cleric]
   occupation: First of the Star House

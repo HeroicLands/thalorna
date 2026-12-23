@@ -6,7 +6,7 @@ subType: npc
 description: "The Princess of Gefavel, of the royal blood through a Lédravren cadet branch, who petitions the Council of Peers for the lands and the great seal that Vélarik III took from her father."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Princess

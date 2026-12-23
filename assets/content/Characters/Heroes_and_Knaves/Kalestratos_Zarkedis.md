@@ -6,7 +6,7 @@ subType: character
 description: "A fire-mage of the Thordimalon's chapter at Velisara, the heir of the fallen House Zarkedis of Soraks, known for his talent, his temper and his research into the fire-work of the age before the Order."
 tags: [heroes-and-knaves, hero, mages]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mage]
   occupation: Mage (Fire)

@@ -6,7 +6,7 @@ subType: npc
 description: "Mistress of a Satellite House of the Twilight House in the Moon City, who wants the satellite house's shares of the House's knowledge sold to the right buyers."
 tags: [underworld]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, entertainer]
   occupation: Mistress of a Satellite House

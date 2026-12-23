@@ -8,7 +8,7 @@ subType: npc
 description: "The Wohou officer of the Prince of Wongsen, fifty-two, who keeps the walls and the gates of the Foreign Quarter of Wongsen and taxes and watches the merchants inside them."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Warden of the Foreign Quarter

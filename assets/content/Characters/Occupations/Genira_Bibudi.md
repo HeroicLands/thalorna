@@ -6,7 +6,7 @@ subType: npc
 description: "A gladiator of Pashinar who boxes and fences for purses in the caravanserai yards on winter evenings, fast and close, and the one the caravan men bet on."
 tags: [soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Gladiator

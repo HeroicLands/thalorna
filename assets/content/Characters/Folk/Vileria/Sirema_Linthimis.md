@@ -6,7 +6,7 @@ subType: npc
 description: "An elderly priestess of Lizelas in the Temple's hierarchy, who keeps the Temple's sanction and support behind Revothar Baremzator's circuit around Polthara despite her private doubts about his radical sympathies."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, healer]
   occupation: Priestess

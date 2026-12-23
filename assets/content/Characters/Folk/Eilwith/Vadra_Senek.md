@@ -6,7 +6,7 @@ subType: npc
 description: "Watch-Warden of Dorrin, the highest Vardain village, who keeps the watch over the eastern approaches and the sea cliffs and found the tracks of the Grukar band that reached Vorgald's outer workings in the autumn."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [skirmisher, woodsman]
   occupation: Watch-Warden

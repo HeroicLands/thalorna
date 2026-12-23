@@ -6,7 +6,7 @@ subType: npc
 description: "The senior drove-master of Shorvakhend, who speaks for the drovers' companies in the market and mediates between them and the town's officers."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: Drove-Master

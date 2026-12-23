@@ -7,7 +7,7 @@ description: "Creates temporary duplicate; copy mimics appearance and mannerism.
 tags: []
 data:
   kind: spell
-  icon: icon-circle
+  icon: icon-delapouitecircle
   assocAffiliation: thalorna-note-affiliation-kentra
   templatePriority: null
   packFolder: spells

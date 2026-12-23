@@ -6,7 +6,7 @@ subType: npc
 description: The Merkberi of Malagna, bearer of the king's standard in battle, a post of the highest honor and the shortest life, held by a veteran who has outlasted his predecessors.
 tags: [nordlands]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Standard-bearer

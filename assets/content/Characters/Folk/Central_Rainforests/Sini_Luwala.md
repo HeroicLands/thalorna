@@ -6,7 +6,7 @@ subType: npc
 description: "Leader of the Luwala at the last camp on the Dark River, whose elders hold the water above him forbidden."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Leader of the Luwala

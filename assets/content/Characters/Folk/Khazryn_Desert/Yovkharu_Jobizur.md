@@ -6,7 +6,7 @@ subType: npc
 description: "Guide and Water-Warden of the Jobizur, who keeps the tribe's wells and owned oases and the order in which the herds are watered."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman, trader]
   occupation: "Guide, Water-Warden"

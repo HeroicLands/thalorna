@@ -6,7 +6,7 @@ subType: npc
 description: "Bralvik’s smokehouse mistress and keeper of the Old Coal, defending the town’s shared fire and barrel brand against buyers who want both detached from it."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: ["artisan"]
   occupation: "Keeper of the Old Coal"

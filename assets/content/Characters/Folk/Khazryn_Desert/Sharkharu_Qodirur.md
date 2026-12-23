@@ -6,7 +6,7 @@ subType: npc
 description: "Elder of the Qodirur, who sits in the moot inside the ring and gives the dovaq its counsel."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: Elder

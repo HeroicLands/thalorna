@@ -6,7 +6,7 @@ subType: npc
 description: "The Master of the College of the Wood-Song at Elanmere, who decides which workings of the old magic of voice are shown to which pupil, and whose petition to the Grove Council has waited a year for a ruling."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mage, entertainer]
   occupation: Master of the College

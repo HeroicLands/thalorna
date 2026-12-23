@@ -6,7 +6,7 @@ subType: npc
 description: "A kaan-vaar of Thal-ari who comes down to Ilovanu's foreign quarter at dawn to tend the Dry Room, which the House of Factors lets by the day."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: Kaan-vaar

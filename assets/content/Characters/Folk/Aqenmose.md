@@ -6,7 +6,7 @@ subType: npc
 description: "A cleric of middling rank in the house of Saq'aru, competent and unremarkable, and content to be both"
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: "Cleric in the House of Saq'aru"

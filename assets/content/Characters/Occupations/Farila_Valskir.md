@@ -6,7 +6,7 @@ subType: npc
 description: "A physician of Kalveza who serves the harbor and the Faith of Lizelas's house of healing, and has three sailors off one ship sick with a fever she does not know."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [healer]
   occupation: Physician

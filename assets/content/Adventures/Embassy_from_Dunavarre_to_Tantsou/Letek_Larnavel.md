@@ -6,7 +6,7 @@ subType: npc
 description: "Temple judge of Árdavon and chaplain of Dúnavarre’s embassy to Tantsou, who conducts its rites and counsels it on law and justice."
 tags: [embassy-to-tantsou]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: Chaplain

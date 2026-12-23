@@ -6,7 +6,7 @@ subType: npc
 description: "The Shaman of Erthhaven, who keeps the bear den above the terrace undisturbed even in a lean spring."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mage, cleric]
   occupation: Shaman

@@ -6,7 +6,7 @@ subType: npc
 description: "Freedman keeper of the Yormalen counting-room at Messora, seeking independent witnesses for a strongbox he will not open before his patron’s men."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: ["scholar"]
   occupation: "Counting-room keeper"

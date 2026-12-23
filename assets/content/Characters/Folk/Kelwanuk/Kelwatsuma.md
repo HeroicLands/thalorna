@@ -6,7 +6,7 @@ subType: npc
 description: The master canoe builder of the Adze House at Gwemlasis, a commoner who has built more war canoes than any man living and has no seat at any feast.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan, mariner]
   occupation: Master canoe builder

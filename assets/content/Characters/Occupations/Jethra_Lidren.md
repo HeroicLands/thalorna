@@ -6,7 +6,7 @@ subType: npc
 description: "The sky-reader of Kélpasi, who told the Speaker to the Lowlands his day to go down to Valdun."
 tags: [guilded, mages]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mage, scholar]
   occupation: Astrologer

@@ -6,7 +6,7 @@ description: "The year-sighting instrument of the Surta temple's forecourt, read
 tags: []
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: instruments
   weight: 3
   value: 0

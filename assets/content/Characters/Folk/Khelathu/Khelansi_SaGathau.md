@@ -6,7 +6,7 @@ subType: npc
 description: "The Gar-Au's appointed Halzi'a of the Capital Selat, who keeps the granaries, canals and guard of Galezkara while the river comes in low."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: Halzi'a

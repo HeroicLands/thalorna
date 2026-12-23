@@ -6,7 +6,7 @@ subType: npc
 description: "A master jeweler of Qarvelakhend, the conservative voice of the town's master jewelers, who holds the old patterns above the new and doubts the classical foundation of Paryan Barmandan's work."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [guildsperson, artisan]
   occupation: Master Jeweler

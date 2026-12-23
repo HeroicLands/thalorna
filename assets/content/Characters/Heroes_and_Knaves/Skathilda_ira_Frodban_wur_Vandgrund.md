@@ -10,7 +10,7 @@ subType: character
 description: "The Blackpine Wolves' scout and knife-fighter, a small, pale Varokh woman the gang calls the Weasel behind her back."
 tags: [heroes-and-knaves, blackpine-wolves, brigand, vrystwald, underworld]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [skirmisher, woodsman]
   occupation: Brigand

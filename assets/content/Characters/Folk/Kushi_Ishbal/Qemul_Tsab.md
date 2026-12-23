@@ -6,7 +6,7 @@ subType: npc
 description: "A brother of the Wall-Sworn of Q'aptel'ul Ne'ok, who guides parties across the flats to the south gate and answers only to his wall-name."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman, warrior]
   occupation: Wall-Sworn brother

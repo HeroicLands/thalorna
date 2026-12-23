@@ -6,7 +6,7 @@ subType: character
 description: "The relief carver of Dremenna and master of the six-generation Damates workshop, whose altar-panels go to the temples of Nartun and who is too shy to sell his own work."
 tags: [heroes-and-knaves, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Woodcrafter

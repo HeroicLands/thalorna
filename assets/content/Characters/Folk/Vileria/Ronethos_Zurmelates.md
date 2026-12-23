@@ -8,7 +8,7 @@ subType: npc
 description: "A sekeros of the Arcane Inquisition known for dogged persistence, who is following thefts from the Epistémion's mineral stores and new alchemical compounds on the black market, and keeps meeting Azato Damzanis on the way."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, mage]
   occupation: Field Investigator

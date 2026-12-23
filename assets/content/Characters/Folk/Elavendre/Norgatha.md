@@ -6,7 +6,7 @@ subType: npc
 description: "A Death-Speaker of the Thanandi, the shaman who asks the White Owl of the Hollow whether the recently dead have gone, and who sits for her tribe at the Moot of the Silver Forests."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, healer]
   occupation: Death-Speaker

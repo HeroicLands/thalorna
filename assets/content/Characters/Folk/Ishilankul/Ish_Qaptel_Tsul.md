@@ -6,7 +6,7 @@ subType: npc
 description: "A Caller of the Count of the Keepers of the Court at Ishtal'hun who calls the points from the marker stones and cuts each judgment into the court's walls."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: Caller of the Count

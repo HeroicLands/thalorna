@@ -6,7 +6,7 @@ subType: npc
 description: "The Eikkanno, the Keeper of the Yew of Eikkasto, raised by every voice of the hearths, who answers for the sages the enclave sends to advise human halls and has not said what she thinks of the chroniclers' claim."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, courtier]
   occupation: Keeper of the Yew

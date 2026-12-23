@@ -6,7 +6,7 @@ subType: character
 description: "A shaman of the Jobizur and its best-known healer and diviner in the south, who learned the water-shrine lore of Zúrathra from Zevarad Dathvarun and keeps her tent by the seep outside Kethramír."
 tags: [heroes-and-knaves, clergy]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: Shaman

@@ -6,7 +6,7 @@ subType: npc
 description: A wealthy widow of Valthari and the head of her late husband's house, who collects original works and pays premium prices for the glass of Eldira Garrundeta.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, courtier]
   occupation: Merchant Collector

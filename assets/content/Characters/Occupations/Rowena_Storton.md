@@ -6,7 +6,7 @@ subType: npc
 description: "Rowina Storton trains birds for a wealthy household in Reivònmuur."
 tags: [guilded, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Animal Trainer

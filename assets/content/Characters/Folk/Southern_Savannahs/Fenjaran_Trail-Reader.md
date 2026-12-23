@@ -6,7 +6,7 @@ subType: npc
 description: "A tracker of the Fénjara who reads a channel bed, a bank and a landing for what passed."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman, skirmisher]
   occupation: Trail-Reader

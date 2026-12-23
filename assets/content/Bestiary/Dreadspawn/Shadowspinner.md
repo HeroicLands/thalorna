@@ -7,7 +7,7 @@ description: "An infernally intelligent apex arachnid that engineers light-drink
 tags: [dreadspawn]
 data:
   packFolder: dreadspawn
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: dreadspawn
   templatePriority: null
   archetypes: []

@@ -6,7 +6,7 @@ subType: npc
 description: "Bethua's state treasurer, the Overseer of the Account, who writes the Council of Houses' count of the realm's grain from the bonded warehouses' receipts."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: Izet-Halzi

@@ -6,7 +6,7 @@ subType: npc
 description: "An Elder Warden of the Kárandi, a captain whose leadership of a territory's Wardens falls to him by the recognition of his peers, and who meets the senior Wardens in the Wardens' Yard at Ésalosa Lodge."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, skirmisher]
   occupation: Warden-Captain

@@ -6,7 +6,7 @@ subType: npc
 description: "The Delegate of the Hamlets around Manoroa, a farmer who speaks in the east-coast assembly for the farms no list names and carries their goods to market on her own back."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: Delegate of the Hamlets of Manoroa

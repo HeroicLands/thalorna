@@ -6,7 +6,7 @@ subType: npc
 description: "A bounty hunter of Kudumel who takes the Thordimalon's silver for Vilérian runaways in the islands, despises the Order that pays her, and has never handed it a child."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [skirmisher, infiltrator]
   occupation: Bounty hunter

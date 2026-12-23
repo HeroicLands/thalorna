@@ -7,7 +7,7 @@ description: "White-hot supernatural flame consuming stone and metal; spreads in
 tags: []
 data:
   kind: spell
-  icon: icon-firebdg
+  icon: icon-badgesfire
   assocAffiliation: thalorna-note-affiliation-pirethos
   templatePriority: null
   packFolder: spells

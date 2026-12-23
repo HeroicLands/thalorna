@@ -6,7 +6,7 @@ subType: npc
 description: "A bat-driver of Zargonara who clears the screechbats out of the old galleries above the worked adits with smoke, drums and a spear, so that the gangs can go in behind her."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [skirmisher, woodsman]
   occupation: Bat-driver

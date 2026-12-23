@@ -6,7 +6,7 @@ subType: npc
 description: "The War-Leader chosen by the Magara chieftain and elders to take the tribe's horsemen out."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: War-Leader

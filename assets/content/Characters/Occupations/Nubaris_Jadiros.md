@@ -6,7 +6,7 @@ subType: npc
 description: "A noblewoman of a minor house in Theradon whom the greater houses send for when a quarrel must be settled quietly."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Nobility (Courtier)

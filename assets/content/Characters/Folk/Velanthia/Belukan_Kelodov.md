@@ -6,7 +6,7 @@ subType: npc
 description: "The ataman of the Khorad Host, who breeds the crossbred horses, speaks for the prince of Zhitavesh to the steppe tribes and has told the river communities to stop paying them."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, skirmisher]
   occupation: Ataman

@@ -6,7 +6,7 @@ subType: npc
 description: "The head of Setugram, who keeps the causeway on the Rajepur road."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Causeway-keeper and village head

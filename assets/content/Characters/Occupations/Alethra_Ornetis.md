@@ -6,7 +6,7 @@ subType: npc
 description: "A field priestess of Lizelas at Nebralis who blesses nets, attends births and mediates disputes for the fishing families, and whose hair grayed young."
 tags: [clergy]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: Priest

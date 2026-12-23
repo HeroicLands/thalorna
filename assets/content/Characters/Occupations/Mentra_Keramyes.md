@@ -6,7 +6,7 @@ subType: npc
 description: "A glassworker of Belekos whose colored windows, in patterns the guild's masters disdain, hang in the counting halls of houses that buy art to be seen buying it."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Glassworker

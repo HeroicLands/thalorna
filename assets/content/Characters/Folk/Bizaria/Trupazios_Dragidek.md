@@ -6,7 +6,7 @@ subType: npc
 description: A conservative Hammer-Priest of The Sacred Forge who views Bazia Lokios's changes to ritual as heretical.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: Hammer-Priest

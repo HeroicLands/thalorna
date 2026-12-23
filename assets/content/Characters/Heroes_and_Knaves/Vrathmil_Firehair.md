@@ -10,7 +10,7 @@ subType: character
 description: "A shipwright of Thraskvík in Norgaad, a yard family's son with a latent talent for fire magic, who travels with the seid Tvarninda and learns to control his gift."
 tags: [heroes-and-knaves, hero, guilded, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Shipwright

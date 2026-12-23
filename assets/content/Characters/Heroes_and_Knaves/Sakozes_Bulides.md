@@ -6,7 +6,7 @@ subType: character
 description: "A dignified, ceremonious herald of Bizaris who has spoken for the town's government for thirty-three years and holds fiercely to the old forms."
 tags: [heroes-and-knaves, guilded, administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Herald

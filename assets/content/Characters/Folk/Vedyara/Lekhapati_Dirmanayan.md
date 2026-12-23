@@ -6,7 +6,7 @@ subType: npc
 description: "Smiritibhara of the Middle Sarveda Janpoda, who wants the precedent-roll kept complete and its copies correct."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Smiritibhara

@@ -6,7 +6,7 @@ subType: npc
 description: "Dovaq of the Kenodur, a woman past sixty whose given name means patience, who has never sent a rider after a ransom that was late and never lowered a price."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, warrior]
   occupation: Dovaq

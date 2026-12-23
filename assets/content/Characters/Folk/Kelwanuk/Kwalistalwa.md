@@ -6,7 +6,7 @@ subType: npc
 description: "The Speaker of the Bear House at Lamekis, a big-voiced noble who speaks for its chief at every feast and has invited the whole coast to the third."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, entertainer]
   occupation: Speaker of the Bear House

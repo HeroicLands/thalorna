@@ -6,7 +6,7 @@ subType: npc
 description: "War Captain of the Oroqidur, who leads the rangers that go out to find the lost."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, woodsman]
   occupation: War Captain

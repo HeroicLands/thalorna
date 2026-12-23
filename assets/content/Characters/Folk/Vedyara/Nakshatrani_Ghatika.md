@@ -6,7 +6,7 @@ subType: npc
 description: "Ganoka of the Gold Mountain Janpoda, who wants the panning seasons fixed to the hours and the disputes over the water settled by the numbers."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, mage]
   occupation: Ganoka

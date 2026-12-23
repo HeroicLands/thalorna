@@ -6,7 +6,7 @@ subType: npc
 description: "A timberwright who chooses and shapes timber near Falkenstein for builders and boatwrights and prefers to work alone."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Timberwright

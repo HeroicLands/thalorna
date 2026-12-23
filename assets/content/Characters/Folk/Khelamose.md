@@ -6,7 +6,7 @@ subType: npc
 description: "A master smith and rival, who has taken on an apprentice he should not have and is teaching what he should not teach"
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: "Master Smith"

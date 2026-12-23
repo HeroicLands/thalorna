@@ -6,7 +6,7 @@ subType: character
 description: "A young potter of the Bizarian League with her own atelier in the artisan quarter, known for a glaze of unmatched depth that seems to move across the vessel."
 tags: [heroes-and-knaves, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Potter

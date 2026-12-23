@@ -6,7 +6,7 @@ subType: character
 description: "A potter of Dvarnvik, known for ash glazes and for refusing any work that does not suit her vision."
 tags: [heroes-and-knaves, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Potter

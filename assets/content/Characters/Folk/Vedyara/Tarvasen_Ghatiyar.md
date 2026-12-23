@@ -6,7 +6,7 @@ subType: npc
 description: "The head of Taranaghat, who keeps the ford and the two flat ferries of the Sarveda crossing."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner, trader]
   occupation: Ferry-master and village head

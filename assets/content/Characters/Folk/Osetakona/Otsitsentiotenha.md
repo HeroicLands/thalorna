@@ -6,7 +6,7 @@ subType: npc
 description: The Sturgeon kettle holder of New Clearing, who refuses to consent to a sweetening raid for the village the One Fire burned.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Kettle holder

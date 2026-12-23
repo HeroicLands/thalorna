@@ -6,7 +6,7 @@ subType: npc
 description: "An ostler of Theradon who runs the stable of an inn with long experience of horse breeds and trains younger ostlers."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Ostler

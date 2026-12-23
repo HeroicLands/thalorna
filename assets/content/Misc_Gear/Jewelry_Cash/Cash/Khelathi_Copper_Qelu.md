@@ -6,7 +6,7 @@ description: "Sealed bronze piece at qelu weight; the smallest Khelathi denomina
 tags: [jewelry_cash]
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: cash
   weight: 0.005
   value: 0.2

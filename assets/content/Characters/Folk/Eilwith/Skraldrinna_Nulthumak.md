@@ -6,7 +6,7 @@ subType: npc
 description: "Skald of the jarl's hall at Drasknes, who keeps its memory and is making scorn-verses against the High Jarl for every hall that will hear them before the Midsomar moot."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [entertainer]
   occupation: Skald

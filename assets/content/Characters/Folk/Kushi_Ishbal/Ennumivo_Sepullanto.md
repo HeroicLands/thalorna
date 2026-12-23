@@ -6,7 +6,7 @@ subType: npc
 description: "A lord of Ilkaivesto, the southern Senali conclave of Kì'ìch'chik, raised by every voice for a flood season, warm and forthright and as often in a canoe as on a bank."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, woodsman]
   occupation: Lord of Ilkaivesto

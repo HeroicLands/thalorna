@@ -6,7 +6,7 @@ description: "A heavy oiled cloak cut for the coast's wet season, worn by anyone
 tags: []
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: expedition
   weight: 3
   value: 18

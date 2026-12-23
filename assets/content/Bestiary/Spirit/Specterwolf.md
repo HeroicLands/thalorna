@@ -7,7 +7,7 @@ description: "A spirit in the shape of a big wolf, seen in packs on blood-fields
 tags: [spirit]
 data:
   packFolder: spirit
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: spirit
   templatePriority: null
   archetypes: []

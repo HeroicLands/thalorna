@@ -6,7 +6,7 @@ subType: npc
 description: "A young horseman of the Dorumbe Tribe who rides the drives and the western belt."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, woodsman]
   occupation: Rider

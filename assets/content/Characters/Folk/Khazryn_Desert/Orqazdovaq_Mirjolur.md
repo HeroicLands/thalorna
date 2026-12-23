@@ -6,7 +6,7 @@ subType: npc
 description: "The nineteen-year-old son of the younger horde's head, a rider who works the western cuttings beside the salt-cutters and is raised to hold them."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [skirmisher]
   occupation: "Rider"

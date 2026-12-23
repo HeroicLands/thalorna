@@ -6,7 +6,7 @@ subType: npc
 description: "A lord of Hersellonku, the northern Senali conclave of Kì'ìch'chik, white-haired, barefoot on the moss and sparing of words."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, woodsman]
   occupation: Lord of Hersellonku

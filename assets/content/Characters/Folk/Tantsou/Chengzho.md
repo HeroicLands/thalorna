@@ -6,7 +6,7 @@ subType: npc
 description: "The Prince of Doulwen, thirty-one, a younger Prince of Tantsou, rising fast: a reformer with the young Emperor's ear, who sponsors the Dúnavarre embassy at court for the foreign weight it adds to his hold."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Prince

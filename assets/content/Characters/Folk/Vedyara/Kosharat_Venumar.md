@@ -6,7 +6,7 @@ subType: npc
 description: "Koshadyoksha of the Sarveda Mouth Janpoda, who wants the anchorage dues paid on arrival and the sabhra's largest revenue kept whole."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: Koshadyoksha

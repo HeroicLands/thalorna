@@ -6,7 +6,7 @@ subType: npc
 description: "A master clothier of Pelagora who has served the town's nobility for decades with luxurious garments and the latest fashions of the other city-states."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Clothier

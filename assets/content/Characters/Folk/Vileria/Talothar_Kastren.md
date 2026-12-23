@@ -6,7 +6,7 @@ subType: npc
 description: "The senior veteran of a legion's stair on Nerval in Orzara's Warrens, whose word settles the stair's quarrels before the Watch hears of them, and who means to keep the stair for his legion's men."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Senior of a legion's stair

@@ -6,7 +6,7 @@ subType: npc
 description: "The late husband of Lyenna Kardeth, fifteen years her senior, who held the house's estates and its seat on the Town Council of Port Aelion until he was killed on the road to Elanmere."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Lord

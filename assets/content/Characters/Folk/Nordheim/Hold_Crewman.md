@@ -6,7 +6,7 @@ subType: npc
 description: "A deckhand of Hvalgmil Svaltharuk's ship at the third berth of Knalthstead, who loads salt fish by day and guards what lies under the false deck by night."
 tags: [gm]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner, warrior]
   occupation: Deckhand

@@ -6,7 +6,7 @@ subType: npc
 description: "Master of the Lin'Zamlu elu Au'Khelathu and patron to a celebrated performer, whose recommendation carries across the empire"
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: "Master of the Lin'Zamlu elu Au'Khelathu"

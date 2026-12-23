@@ -6,7 +6,7 @@ subType: npc
 description: "War Captain of the Chuyelur, who leads each raid and is followed because the riders want their names sung."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, skirmisher]
   occupation: War Captain

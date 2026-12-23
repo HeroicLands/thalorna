@@ -7,7 +7,7 @@ description: "The dead who freeze on the black ice of Dvilgvatan and stand up ag
 tags: [shadowspawn, image-needed]
 data:
   packFolder: shadowspawn
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: shadowspawn
   templatePriority: null
   archetypes: []

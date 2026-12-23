@@ -6,7 +6,7 @@ subType: npc
 description: "Keeper of the Codes of the Council of the Princes, a Delkoshekh who keeps the codes by which the Tellumi quarters of the four held cities govern themselves."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, cleric]
   occupation: Delkoshekh

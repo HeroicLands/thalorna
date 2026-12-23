@@ -6,7 +6,7 @@ subType: npc
 description: The Buvordur of the royal estate at Tvalgard, steward of the king's granaries and furs, who seats the hall's honored old at Veturnetur.
 tags: [nordlands]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, courtier]
   occupation: Steward of a royal estate

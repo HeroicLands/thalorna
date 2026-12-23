@@ -6,7 +6,7 @@ subType: npc
 description: A clerk of Muwojai's toll-keepers at the ferry at Zuju, who enters the name, size and stated errand of every party that crosses and does not break seals.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, courtier]
   occupation: Toll Clerk

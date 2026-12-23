@@ -6,7 +6,7 @@ subType: character
 description: "An alchemist and scholar of the Dreadspawn who tries to fuse two of them into a more perfect creature."
 tags: [paragon, heroes-of-asguard, mages]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mage, scholar]
   occupation: Alchemist and Scholar

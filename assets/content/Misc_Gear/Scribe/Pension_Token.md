@@ -6,7 +6,7 @@ description: "The bronze token a Vilérian veteran-citizen shows at his ward's p
 tags: []
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: scribe
   weight: 0.02
   value: 0

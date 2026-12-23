@@ -6,7 +6,7 @@ subType: npc
 description: "Priest of the fortress-temple at Q'aptel Tsa'kul who sells guides, provisions and blessings to those about to cross into the wastes."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: Priest of the passage

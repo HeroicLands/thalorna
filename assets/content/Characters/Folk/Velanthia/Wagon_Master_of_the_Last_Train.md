@@ -6,7 +6,7 @@ subType: npc
 description: "The lowland wagon master with the last grain of a grain-town house, who needs to cross the pass before the snow."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: Wagon Master

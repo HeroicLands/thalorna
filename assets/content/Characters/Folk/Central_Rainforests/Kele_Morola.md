@@ -6,7 +6,7 @@ subType: npc
 description: "Leader of the Morola, a gorge-folk man who has run the fairest portage in the gorge for a few seasons."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: Leader of the Morola

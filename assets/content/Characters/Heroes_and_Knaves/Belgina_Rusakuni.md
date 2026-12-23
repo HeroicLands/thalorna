@@ -7,7 +7,7 @@ description: "The Tamzir’s shipwright, raised in a Pashinar timber yard, whose
 tags: [heroes-and-knaves, tamzir-crew, tradesfolk]
 data:
   banner: tamzirbnr
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Shipwright

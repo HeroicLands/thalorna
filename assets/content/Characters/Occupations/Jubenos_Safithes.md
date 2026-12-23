@@ -6,7 +6,7 @@ subType: npc
 description: "A courtesan of Thirenae, once an actor with a theater troupe, who accompanies wealthy patrons to society events with his wit and charm."
 tags: [guilded, administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Courtesan

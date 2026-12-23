@@ -6,7 +6,7 @@ subType: npc
 description: "Kuthstan Harden keeps the Forge & Flame Inn at Kaerwiind."
 tags: [guilded, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [guildsperson]
   occupation: Innkeeper

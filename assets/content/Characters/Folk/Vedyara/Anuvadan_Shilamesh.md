@@ -6,7 +6,7 @@ subType: npc
 description: "Rajagorva of Bhumipal, who wants a king who keeps one promise a season, and keeps it where the captains can see."
 tags: [clergy]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: Rajagorva

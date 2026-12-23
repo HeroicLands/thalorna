@@ -6,7 +6,7 @@ subType: creature
 description: An antlered figure of gray wood and bone at the oldest oak in Nethermuut Hollow.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: []
   occupation: Ancestor of the Nine Fords

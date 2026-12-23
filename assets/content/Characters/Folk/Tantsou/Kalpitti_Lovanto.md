@@ -6,7 +6,7 @@ subType: npc
 description: "A Senalo of Orvakkasto who makes the enclave's arrows and blades, the few weapons that pierce a Chaizho's hide reliably, and who is asked for them by every imperial company that comes north."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan, warrior]
   occupation: Arrowsmith

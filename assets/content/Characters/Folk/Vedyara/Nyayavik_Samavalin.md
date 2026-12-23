@@ -6,7 +6,7 @@ subType: npc
 description: "Chair of the Disputes Committee of the Assembly of the Compact, who wants the members' quarrels settled in private so that none reaches a ruler's court."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, scholar]
   occupation: Disputes Committee

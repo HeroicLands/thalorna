@@ -6,7 +6,7 @@ subType: npc
 description: The current head of the Timberwrights' Guild, named in Morzáhr Zilakit.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [guildsperson]
   occupation: Guild Master

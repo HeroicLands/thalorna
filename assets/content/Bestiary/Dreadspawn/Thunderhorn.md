@@ -7,7 +7,7 @@ description: "A massive, storm-infused beast of territorial fury that roams ligh
 tags: [dreadspawn]
 data:
   packFolder: dreadspawn
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: dreadspawn
   templatePriority: null
   archetypes: []

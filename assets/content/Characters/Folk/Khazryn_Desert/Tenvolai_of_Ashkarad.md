@@ -6,7 +6,7 @@ subType: npc
 description: "Keeper of the Adze of the House of Ashkarad, an Elder who keeps the bronze adze the second lineage brought down."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan, scholar]
   occupation: Elder of the House

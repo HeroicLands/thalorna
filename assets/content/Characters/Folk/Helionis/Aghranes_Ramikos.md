@@ -6,7 +6,7 @@ subType: npc
 description: "The arsir of Kalidria, a patron-family man who presides over a city-state that competes by spending, and who wants his year remembered for its festival while the hired swords of Zarakia worry him."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Arsir

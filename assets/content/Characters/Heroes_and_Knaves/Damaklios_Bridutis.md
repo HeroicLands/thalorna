@@ -6,7 +6,7 @@ subType: character
 description: "A skilled but withdrawn cartographer of Órashion whose maps are the most accurate in the League and whose fortunes and reputation have been failing."
 tags: [heroes-and-knaves, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan, scholar]
   occupation: Cartographer/Artist

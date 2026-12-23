@@ -6,7 +6,7 @@ subType: npc
 description: "The miller whose stones grind the town's grain beside the river, who weighs a customer's sack before and after and is trusted by the growers more than by the barns."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Miller

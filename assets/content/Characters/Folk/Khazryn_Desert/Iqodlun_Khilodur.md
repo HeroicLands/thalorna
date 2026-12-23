@@ -6,7 +6,7 @@ subType: npc
 description: "The dovaq of the Khilodur, a woman in her thirties, the youngest dovaq on the central sands, who wants her tribe out of the Mirjolur's quarrel and into the union."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, woodsman]
   occupation: Dovaq

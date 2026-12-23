@@ -6,7 +6,7 @@ subType: npc
 description: "A young common seaman of Nebralis who does the heavy deck work of the harbor's ships and hopes for a berth on a ship bound for distant lands."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner]
   occupation: Common Seaman

@@ -6,7 +6,7 @@ subType: npc
 description: "The River Warden of Lyenrik, who keeps the Thalsira's fords, ferries, quays and flood banks below Ornetho, levies the river tolls and calls the villages out to the banks when the snowmelt comes."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman, courtier]
   occupation: River Warden

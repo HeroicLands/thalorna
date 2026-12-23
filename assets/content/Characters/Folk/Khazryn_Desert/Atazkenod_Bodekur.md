@@ -6,7 +6,7 @@ subType: npc
 description: "Word-Keeper of the Bodekur, an old man who holds the clans' code by heart and says it at every moot."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, cleric]
   occupation: Word-Keeper

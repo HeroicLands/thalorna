@@ -6,7 +6,7 @@ subType: npc
 description: The king of Lyenrik, of the house of Oltris, who keeps his court at Torvaleth and means to stand at the next election to the High Kingship.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: King of Lyenrik

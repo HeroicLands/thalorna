@@ -6,7 +6,7 @@ subType: npc
 description: "The Blood-Workers' officer who receives a warrior's vow over a captive taken in the field and assigns him to a working the band will speak on its next opened day."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, warrior]
   occupation: Dedicator of the Field

@@ -6,7 +6,7 @@ subType: npc
 description: "Alchemist of Dúnavarre’s embassy to Tantsou, who prepares its medicines and the remedies a long journey needs."
 tags: [embassy-to-tantsou]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mage, healer]
   occupation: Alchemist

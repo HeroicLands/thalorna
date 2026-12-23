@@ -7,7 +7,7 @@ description: "Opens gateway between two distant locations; enables instant trave
 tags: []
 data:
   kind: spell
-  icon: icon-circle
+  icon: icon-delapouitecircle
   assocAffiliation: thalorna-note-affiliation-kentra
   templatePriority: null
   packFolder: spells

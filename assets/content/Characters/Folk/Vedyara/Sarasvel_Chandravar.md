@@ -6,7 +6,7 @@ subType: npc
 description: "Yuvarava of Chendrapur, who wants the customs of the river mouth run so well that the Nine cannot find fault."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, mariner]
   occupation: Yuvarava

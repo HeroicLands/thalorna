@@ -6,7 +6,7 @@ subType: npc
 description: "The Tanchei who receives foreigners at the frontier way-station of Kwisen, the station registrar's second daughter, who names herself by her description and opens a fresh page in the register for each newcomer."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, courtier]
   occupation: Registry clerk

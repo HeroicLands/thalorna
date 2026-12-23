@@ -6,7 +6,7 @@ subType: npc
 description: "A mercenary captain of two hundred, who equips them better than her contracts strictly require"
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: "Mercenary Captain"

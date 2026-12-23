@@ -7,7 +7,7 @@ description: "A made arachnid ambusher that fills whole chambers with nearly inv
 tags: [dreadspawn]
 data:
   packFolder: dreadspawn
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: dreadspawn
   templatePriority: null
   archetypes: []

@@ -6,7 +6,7 @@ subType: npc
 description: "A knight of the king of Asturath's household who keeps the kingdom's muster roll as Keeper of the Roll and manages the king's own valleys as Steward of the King's Valleys."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, warrior]
   occupation: Keeper of the Roll

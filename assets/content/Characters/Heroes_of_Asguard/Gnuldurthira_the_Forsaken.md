@@ -6,7 +6,7 @@ subType: character
 description: "A wanderer and warrior of fused human and monstrous nature, abandoned by her maker, whom her saga names as the god Mótefnir."
 tags: [demigod, heroes-of-asguard, unguilded, soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Wanderer and Warrior

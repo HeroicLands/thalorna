@@ -6,7 +6,7 @@ subType: npc
 description: The harbor teller of Ezkoba and senior teller of the Drowned Road, a woman of sixty who has kept the coast's roll of the drowned for twenty-two years.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, cleric]
   occupation: Teller

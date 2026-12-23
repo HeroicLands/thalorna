@@ -6,7 +6,7 @@ subType: npc
 description: Mother of Agélara Stetes, who stays close to her daughter though Agélara is estranged from her father.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Noblewoman

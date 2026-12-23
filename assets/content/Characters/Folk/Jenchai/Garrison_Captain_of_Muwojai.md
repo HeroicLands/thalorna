@@ -6,7 +6,7 @@ subType: npc
 description: A retainer of Muwojai who holds a garrison of the passes beyond the Zuju ferry, one of the three whom the lord has named as a possible successor.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Garrison Captain

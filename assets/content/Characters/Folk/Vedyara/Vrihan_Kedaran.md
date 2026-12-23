@@ -6,7 +6,7 @@ subType: npc
 description: "The head of Vrihistal, the largest rice village of the Rajepur Janpoda."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Rice-grower and village head

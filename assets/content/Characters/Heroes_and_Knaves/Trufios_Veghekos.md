@@ -6,7 +6,7 @@ subType: character
 description: "The master shipwright of Krisamar, whose yard builds warships for the Bizarian League's joint fleet and fast merchant vessels for the wealthy houses."
 tags: [heroes-and-knaves, guilded, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Shipwright

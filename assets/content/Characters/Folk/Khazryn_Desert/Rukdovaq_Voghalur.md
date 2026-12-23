@@ -6,7 +6,7 @@ subType: npc
 description: "War Captain of the Voghalur, who leads the riders of the hardest tribe on the eastern road."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, skirmisher]
   occupation: War Captain

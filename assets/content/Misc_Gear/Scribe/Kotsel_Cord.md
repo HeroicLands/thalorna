@@ -6,7 +6,7 @@ description: "A cord of colored threads knotted in a system only trained readers
 tags: []
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: scribe
   weight: 0.2
   value: 15

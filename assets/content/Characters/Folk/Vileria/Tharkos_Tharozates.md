@@ -6,7 +6,7 @@ subType: npc
 description: "Political administrator of Kezrora at Ulthora, dependent on the prison’s warden and jailer for the accounts he must explain to the province."
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Overseer

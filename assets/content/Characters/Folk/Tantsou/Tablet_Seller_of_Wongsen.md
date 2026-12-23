@@ -8,7 +8,7 @@ subType: npc
 description: "A dockside seller of thirty-eight in the court behind the warehouses of the Foreign Quarter of Wongsen, who offers a tablet that no bureau issued for a price and asks no names."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Seller

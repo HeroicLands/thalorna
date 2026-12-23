@@ -6,7 +6,7 @@ subType: npc
 description: "A Ritrija and Dorshaka of Svapnastambha, the westernmost house of the Svapnasari-sameja, who keeps the dream-record of the caravans that sleep there before crossing the sand."
 tags: [heroes-and-knaves, clergy]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: Dorshaka (Keeper of the Dream-Record)

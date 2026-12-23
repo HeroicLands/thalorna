@@ -6,7 +6,7 @@ description: "Brass-bossed circular shield; prestige and practical deflection."
 tags: []
 data:
   kind: weapon
-  icon: icon-roundshield
+  icon: icon-willdabeastroundshield
   category: Shield
   weight: 5
   value: 72

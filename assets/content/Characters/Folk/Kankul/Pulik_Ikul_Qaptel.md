@@ -6,7 +6,7 @@ subType: npc
 description: "A healing priestess of Shaq'ik Ha'nal at K'ankul who keeps the medicinal gardens and issues remedies to the branch's healers."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [healer, scholar]
   occupation: Healing priestess

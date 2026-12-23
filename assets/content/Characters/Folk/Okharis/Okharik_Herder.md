@@ -6,7 +6,7 @@ subType: npc
 description: "A herder of an Okharik clan, who keeps a household's cattle on the clan's grazing and knows its rights, its cairns and its tracks."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Herder

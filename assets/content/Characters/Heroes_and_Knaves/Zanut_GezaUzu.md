@@ -7,7 +7,7 @@ description: "An alchemist and herbalist of the river country of Au'Khelathu, bo
 tags: [heroes-and-knaves, guilded, mages]
 data:
   banner: khelathubnr
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mage, healer]
   occupation: Alchemist

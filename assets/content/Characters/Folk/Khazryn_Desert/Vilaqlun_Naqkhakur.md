@@ -6,7 +6,7 @@ subType: npc
 description: "Dovaq of the Naqkhakur, a woman in her forties who has been to Velanthia twice and sits as easily in a Velanthian factor's hall as at her own fire."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: Dovaq

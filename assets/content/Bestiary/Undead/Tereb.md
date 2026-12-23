@@ -7,7 +7,7 @@ description: "The cloaked one—the sentient, self-directed undead that wears it
 tags: [undead]
 data:
   packFolder: helspawn
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: helspawn
   templatePriority: null
   archetypes: []

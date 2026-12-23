@@ -6,7 +6,7 @@ subType: npc
 description: "The Meikhathi clan's most respected tracker, keeper of sacred hunting grounds, and father to a daughter who outshot him by thirteen"
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman, skirmisher]
   occupation: "Tracker"

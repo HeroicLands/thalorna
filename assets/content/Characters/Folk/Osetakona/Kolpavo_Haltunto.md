@@ -6,7 +6,7 @@ subType: npc
 description: "A warden and bowman of Hersellonku, the northern Senali conclave of Kì'ìch'chik, who walks the far ridges in every season and moves through the pines without a sound."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, woodsman]
   occupation: Warden of the Far Ridges

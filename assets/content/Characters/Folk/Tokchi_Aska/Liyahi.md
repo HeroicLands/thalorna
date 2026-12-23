@@ -6,7 +6,7 @@ subType: npc
 description: The Mound Chief of Two Rivers, the One Fire's northern gate, who shares the island's spring with the Maple People and sends war parties up their valleys.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, warrior]
   occupation: Mound Chief

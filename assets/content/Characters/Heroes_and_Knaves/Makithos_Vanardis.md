@@ -6,7 +6,7 @@ subType: character
 description: "A playwright and director of the Theater District at Orzara, called a genius by half the critics of the capital and a pretender by the other half, whose most ambitious works the widow Pramiza Thelvaris pays for."
 tags: [heroes-and-knaves, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [entertainer]
   occupation: Thespian

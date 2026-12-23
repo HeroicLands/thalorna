@@ -6,7 +6,7 @@ subType: npc
 description: "A miner of the Vruthborg workings in the Flarnfjall, who knows the galleries under the fortress by touch."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Miner

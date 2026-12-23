@@ -6,7 +6,7 @@ subType: npc
 description: "The Keeper of Errors at the Star House, who holds the record of every failed prediction with the reckoner's name beside it, the book the house values most."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Keeper of Errors

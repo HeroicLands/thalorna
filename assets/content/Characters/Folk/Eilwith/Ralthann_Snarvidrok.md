@@ -6,7 +6,7 @@ subType: npc
 description: "Host-Caller of Stormveld, who bears the war-arrow that summons the jarldoms to a common muster and keeps it at Stormveil while the jarls quarrel."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [skirmisher]
   occupation: Host-Caller

@@ -7,7 +7,7 @@ description: "A chaotic fire elemental of animate volcanic devastation, born fro
 tags: [elemental]
 data:
   packFolder: elementals
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: elemental
   templatePriority: null
   archetypes: []

@@ -6,7 +6,7 @@ subType: npc
 description: "A smith of the Steel Kin who carries a covered jar up the temple stair to the fire-keepers when one of her kin's forges goes out, and brings the coal down again."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan, guildsperson]
   occupation: Bearer of the Coal

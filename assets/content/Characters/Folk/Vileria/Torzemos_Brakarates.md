@@ -6,7 +6,7 @@ subType: npc
 description: "High Flame-Warden of Viléria at the Ashen Temple in Orzara: a former legion officer who holds the Black Flame's temples in the empire by the weight of his standing, and has the accession petition for the Forge-Lord's niche drafted."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, warrior, courtier]
   occupation: High Flame-Warden of Viléria

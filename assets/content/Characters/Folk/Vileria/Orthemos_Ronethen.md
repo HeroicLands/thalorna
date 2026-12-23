@@ -6,7 +6,7 @@ subType: npc
 description: "An Olivenna press foreman who wants genuine oil and genuine work kept distinct from the stamps and favors traded above his head."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: ["artisan"]
   occupation: "Oil-press foreman"

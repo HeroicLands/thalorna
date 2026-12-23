@@ -6,7 +6,7 @@ subType: npc
 description: "Envoy of the Council of the Princes, an Attendant who carries the Council's single position to a foreign court and nothing else."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: Envoy of the Council

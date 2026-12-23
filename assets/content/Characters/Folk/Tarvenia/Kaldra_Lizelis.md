@@ -6,7 +6,7 @@ subType: npc
 description: "A Towerkeeper of the Thalsira chain between Ornetho and Bruthena, who keeps her family's watchtower and beacon by inheritance and takes the light-due from every village in sight of it."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Towerkeeper

@@ -6,7 +6,7 @@ subType: npc
 description: "A cooper and wright of Durvalis whose marked staves can prove the spoiled barrels in the winter store are not his."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Woodcrafter

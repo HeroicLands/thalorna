@@ -6,7 +6,7 @@ subType: npc
 description: "The dying head of a Danhija trading house of Naughat, whose household waits for him to come home and name who holds its keys."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: Head of a Trading House

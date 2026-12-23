@@ -6,7 +6,7 @@ subType: npc
 description: "The Keeper of Lut-Zethu, who holds the Imperial Library at Khelunu for the scribes' guild and grants or refuses every reader's permission."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, courtier]
   occupation: Keeper of Lut-Zethu

@@ -6,7 +6,7 @@ subType: npc
 description: "The miller of Koldbek in the Vardain Valleys, who grinds the valleys' grain and fulls their cloth on the fast water, and has the first sight of every sack that goes up to the Gate."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan, trader]
   occupation: Miller

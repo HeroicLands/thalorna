@@ -6,7 +6,7 @@ subType: character
 description: "A bodyguard of Dvarnvík in Vithgard, a jarl's third son and veteran of border skirmishes, who guards the merchants of the open-door port and will not raise his hand against those who cannot defend themselves."
 tags: [heroes-and-knaves, soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Bodyguard

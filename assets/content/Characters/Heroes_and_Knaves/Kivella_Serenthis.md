@@ -7,7 +7,7 @@ description: "A seventeen-year-old ward aboard the Tamzir, a prodigy broken by t
 tags: [heroes-and-knaves, tamzir-crew, dependents]
 data:
   banner: tamzirbnr
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mage, scholar]
   occupation: Ward

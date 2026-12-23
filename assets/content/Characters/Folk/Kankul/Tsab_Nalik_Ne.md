@@ -6,7 +6,7 @@ subType: npc
 description: "A herdsman who grazes goats on the high pastures above Lishep'ikum and lives alone in a stone hut from spring to the first snow."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Herdsman

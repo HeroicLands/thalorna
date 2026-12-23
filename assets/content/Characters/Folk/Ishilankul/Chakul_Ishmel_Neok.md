@@ -6,7 +6,7 @@ subType: npc
 description: "The Keeper of the Temple Gardens of the Faith of K'anish Ha'kan at Ishtal'hun, who runs the experimental grounds where new methods of cultivation are tried and records failures as carefully as successes."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: "Keeper of the Temple Gardens"

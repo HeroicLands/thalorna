@@ -6,7 +6,7 @@ subType: npc
 description: "The Count of Atavel and Chancellor of Provénzia, who keeps the great seal for the crown, fights the Earl of Degavel in the Council of Peers, and fights his own brother over the Atavel inheritance."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: Chancellor

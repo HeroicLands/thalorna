@@ -6,7 +6,7 @@ subType: npc
 description: "Physician of Dúnavarre’s embassy to Tantsou, who treats its sick and wounded and studies what the road does to travelers."
 tags: [embassy-to-tantsou]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [healer]
   occupation: Physician

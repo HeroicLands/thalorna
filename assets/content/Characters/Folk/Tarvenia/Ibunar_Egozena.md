@@ -6,7 +6,7 @@ subType: npc
 description: "The Lawkeeper of the Galtsurath, an elder of Ibotsain who recites the customs the clans of Eskarath hold in common and settles the sitting's question where two clans' customs differ."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, courtier]
   occupation: Lawkeeper

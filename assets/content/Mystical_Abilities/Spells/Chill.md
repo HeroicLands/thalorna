@@ -7,7 +7,7 @@ description: "Radiates unnatural cold; freezes moisture and dulls warmth nearby.
 tags: []
 data:
   kind: spell
-  icon: icon-water
+  icon: icon-badgeswater
   assocAffiliation: thalorna-note-affiliation-hidalis
   templatePriority: null
   packFolder: spells

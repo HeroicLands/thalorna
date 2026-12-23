@@ -6,7 +6,7 @@ subType: character
 description: "A blunt, burn-scarred ostler outside Tahrodan who trains the cavalry's remounts and refuses clients who mistreat their animals."
 tags: [heroes-and-knaves, guilded, common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Ostler

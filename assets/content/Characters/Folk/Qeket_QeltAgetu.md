@@ -6,7 +6,7 @@ subType: npc
 description: "An elder noblewoman whose memory of who owes what to whom is longer than the records, and better organized"
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: ""

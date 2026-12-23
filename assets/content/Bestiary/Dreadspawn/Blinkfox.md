@@ -7,7 +7,7 @@ description: "A made predator that hunts enchanted forests by slipping through d
 tags: [dreadspawn]
 data:
   packFolder: dreadspawn
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: dreadspawn
   templatePriority: null
   archetypes: []

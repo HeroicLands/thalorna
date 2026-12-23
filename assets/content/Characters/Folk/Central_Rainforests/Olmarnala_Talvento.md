@@ -6,7 +6,7 @@ subType: npc
 description: "The Talvenno of the Senali enclave of Talvesto, raised by every voice of its hearths, who keeps the valley's fog and its silence and wants the band camped short of the ridge gone on to the shore."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, mage]
   occupation: Talvenno of Talvesto

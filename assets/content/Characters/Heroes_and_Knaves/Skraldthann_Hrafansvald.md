@@ -6,7 +6,7 @@ subType: character
 description: "A clothier of the Kingdom of Norgaad whose garments mark the wealth and taste of nobles and high merchants."
 tags: [heroes-and-knaves, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Clothier

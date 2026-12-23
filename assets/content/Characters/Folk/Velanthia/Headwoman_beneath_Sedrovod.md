@@ -6,7 +6,7 @@ subType: npc
 description: "The headwoman of the village under Sedrovod Fort, who keeps each household's share of a ransom on a tally-stick and answers to the village for it."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Headwoman

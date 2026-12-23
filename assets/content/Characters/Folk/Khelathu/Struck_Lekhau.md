@@ -6,7 +6,7 @@ subType: npc
 description: "A practitioner of the Khelunu Lekhau whose name a House has struck from its roll, who keeps the forms in memory and answers to no temple."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mage]
   occupation: Struck Lekhau

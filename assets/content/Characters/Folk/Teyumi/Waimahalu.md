@@ -6,7 +6,7 @@ subType: npc
 description: The rain chief of the Grandmother House, who has asked for the first Dry Search at the canyon feast since the Year of Shut Doors.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, courtier]
   occupation: Rain chief

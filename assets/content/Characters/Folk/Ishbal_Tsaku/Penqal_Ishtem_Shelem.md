@@ -6,7 +6,7 @@ subType: npc
 description: "A seller of funeral cords at the river-junction market of Ne' P'ashel, who stands at the end of every funeral procession with a kind word and a price."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [infiltrator, trader]
   occupation: Seller of funeral cords

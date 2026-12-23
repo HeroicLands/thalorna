@@ -6,7 +6,7 @@ subType: npc
 description: "The Ngonzi eagle-shaman who holds the enclosure of Heto Lubemo, makes the offerings and says who may pass the wall."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: Guardian of Heto Lubemo

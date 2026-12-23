@@ -6,7 +6,7 @@ subType: npc
 description: "A licensed pilot aboard Kalipsa's guild boat and the son of its guild master."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner]
   occupation: Pilot

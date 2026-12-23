@@ -6,7 +6,7 @@ subType: npc
 description: "A Thrastein guide who takes a party north over the gorge for less than the job is worth; his brother went that way last autumn and did not come home."
 tags: [gm]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Guide

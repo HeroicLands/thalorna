@@ -5,7 +5,7 @@ type: being
 subType: character
 tags: [heroes-and-knaves, guilded, mages]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mage, scholar]
   occupation: Alchemist

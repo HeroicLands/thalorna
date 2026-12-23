@@ -6,7 +6,7 @@ subType: npc
 description: "The song-keeper of the Outcaste hamlet below Rajepur, whose grandmother learned the Quiet Song from its founder."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: Song-Keeper

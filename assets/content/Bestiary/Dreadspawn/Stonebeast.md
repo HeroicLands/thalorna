@@ -7,7 +7,7 @@ description: "An ancient earth-and-stone guardian that lies dormant in caverns u
 tags: [dreadspawn]
 data:
   packFolder: dreadspawn
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: dreadspawn
   templatePriority: null
   archetypes: []

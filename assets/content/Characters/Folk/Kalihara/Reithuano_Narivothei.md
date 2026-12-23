@@ -6,7 +6,7 @@ subType: npc
 description: "The Keeper of the Agreements of Luorei, a man of the Narivothei who holds the west-shore assembly's record word for word and recites each turning the share of labor and grain his own village receives."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Keeper of the Agreements

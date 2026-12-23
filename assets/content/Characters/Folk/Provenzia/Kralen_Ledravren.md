@@ -6,7 +6,7 @@ subType: npc
 description: "The reigning king of Provénzia, nephew of Vélarik III, who took the crown without a quarrel and holds it by bargaining with the Council of Peers, the great houses and the chartered cities."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: King

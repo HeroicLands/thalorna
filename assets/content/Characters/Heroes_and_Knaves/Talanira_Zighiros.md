@@ -6,7 +6,7 @@ subType: character
 description: "The heir-presumptive of House Zighiros, a Lesser House of the Bethuan Trade-Houses at Bethura, a sharp-tongued negotiator who rides with the thief-taker Lámbira Pédhinion and means to see her House rise to a Great House on her own terms."
 tags: [heroes-and-knaves, hero, guilded, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, courtier]
   occupation: Merchant

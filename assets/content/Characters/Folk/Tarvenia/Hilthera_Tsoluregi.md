@@ -6,7 +6,7 @@ subType: npc
 description: A Crown Councilor of Lyenrik and the kingdom's chief advisor on trade, who is the close confidant and patron of the herald Kárenna Graveth.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: Master of Commerce

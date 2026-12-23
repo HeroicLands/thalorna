@@ -6,7 +6,7 @@ subType: npc
 description: "The imperial freedman who has kept the throne’s seal for nineteen years, making powerful petitioners wait for their victories to become law."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: ["courtier", "scholar"]
   occupation: "Keeper of the Seal"

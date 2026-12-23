@@ -6,7 +6,7 @@ subType: npc
 description: "The Reader of Symbols of the Faith of Nal'ik Ts'uqal at K'ankul, who interprets a recorded dream against the archive's patterns and states the reliability along with the reading."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, cleric]
   occupation: "Reader of Symbols"

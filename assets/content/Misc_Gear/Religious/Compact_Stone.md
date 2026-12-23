@@ -6,7 +6,7 @@ description: "A piece of red stone from the compact's island quarry, broken from
 tags: []
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: religious
   weight: 0.4
   value: 20

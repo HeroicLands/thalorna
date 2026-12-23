@@ -6,7 +6,7 @@ subType: character
 description: "A veteran yeoman infantryman and Master-at-Arms of a border garrison, known for the discipline of the soldiers he trains."
 tags: [heroes-and-knaves, soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Yeoman Infantry

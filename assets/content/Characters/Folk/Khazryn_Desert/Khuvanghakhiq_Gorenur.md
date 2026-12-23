@@ -6,7 +6,7 @@ subType: npc
 description: "A white-beard of the fifth line of the Gorenur, an old man who remembers the winter after the last steppe union broke and whose line has said nothing at Khelid while the other four speak for the gathering man."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, woodsman]
   occupation: White-Beard

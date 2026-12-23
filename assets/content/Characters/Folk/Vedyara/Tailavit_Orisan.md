@@ -6,7 +6,7 @@ subType: npc
 description: "The head of Tilaban, who presses the janpoda's lamp-oil."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan, trader]
   occupation: Oil-presser and village head

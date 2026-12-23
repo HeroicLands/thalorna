@@ -6,7 +6,7 @@ subType: npc
 description: "Caller of the Shoals Brotherhood, elected to command its boats in a fight or chase while each crew keeps its own voice at anchor."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: ["warrior", "mariner"]
   occupation: "Caller"

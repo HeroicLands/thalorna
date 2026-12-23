@@ -6,7 +6,7 @@ subType: npc
 description: "The Keeper of the Conclave at Kul'taq'an, who is summoning the Presiding Ch'alish Tq'an of every city for the next Living Flame and fixing the order in which they speak."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, cleric]
   occupation: Keeper of the Conclave

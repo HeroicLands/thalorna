@@ -6,7 +6,7 @@ subType: npc
 description: "A Thrastein guide who led a fur party north on the Legions' Road last autumn and did not come home, and whose voice the Choir carries."
 tags: [gm]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Guide

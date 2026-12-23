@@ -6,7 +6,7 @@ description: "A valley's households, harvests, herds and stores knotted into cor
 tags: []
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: scribe
   weight: 3
   value: 60

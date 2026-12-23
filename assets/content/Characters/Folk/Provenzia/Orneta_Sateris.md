@@ -6,7 +6,7 @@ subType: npc
 description: "A mule-guide of Bataren City who led pilgrims up Mount Hidraven for good money, came down in the spring without speaking, and has not spoken since."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Guide

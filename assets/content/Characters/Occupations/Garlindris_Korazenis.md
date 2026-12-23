@@ -6,7 +6,7 @@ subType: npc
 description: "The herald of Tirellan, of a minor noble house of Moktur, who cries the province's proclamations from the forum steps and calls the border lords to their places at the state's offerings."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Herald

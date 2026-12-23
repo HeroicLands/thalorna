@@ -6,7 +6,7 @@ subType: npc
 description: "A Delkoshekh of the Zhoqarod garrison at Zargandur, sent to watch a grave he is forbidden to enter, honest and ashamed, with a burned hand."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: "Delkoshekh"

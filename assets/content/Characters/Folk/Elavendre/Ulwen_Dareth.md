@@ -6,7 +6,7 @@ subType: npc
 description: "A copyist of the book quarter of Péravel who holds a page of cipher he was paid to copy and never collected."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Copyist

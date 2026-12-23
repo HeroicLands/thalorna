@@ -6,7 +6,7 @@ subType: npc
 description: "A Khelathi envoy of the Empire of Au'Khelathu who asks the Court of the Veil for an audience about the grain."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Envoy

@@ -7,7 +7,7 @@ description: "Calms emotions and mind; grants peace and serenity."
 tags: []
 data:
   kind: spell
-  icon: icon-water
+  icon: icon-badgeswater
   assocAffiliation: thalorna-note-affiliation-hidalis
   templatePriority: null
   packFolder: spells

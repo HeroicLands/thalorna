@@ -6,7 +6,7 @@ subType: npc
 description: "An archimandrite of the Sacred Forge in Orzara and the fervent voice of the Forge's case against the Black Flame, who presses the city's magistrates against its preaching and pays for counter-sermons on the Circles."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, courtier]
   occupation: Archimandrite

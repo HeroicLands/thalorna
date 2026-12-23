@@ -6,7 +6,7 @@ subType: npc
 description: "The Ch'alish Ne'tq'an, head of the nourishing branch of the serpent-keepers at Ne' Ts'umul, who answers to the city when the rains do not come."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: "Ch'alish Ne'tq'an"

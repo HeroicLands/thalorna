@@ -6,7 +6,7 @@ description: "The bag of silver a Vilérian merchant train hands to the Áelenda
 tags: [jewelry_cash]
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: cash
   weight: 0.33
   value: 100

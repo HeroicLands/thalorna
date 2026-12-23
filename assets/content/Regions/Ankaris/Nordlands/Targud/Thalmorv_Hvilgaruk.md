@@ -6,7 +6,7 @@ subType: npc
 description: A master of the river boats below Tvalgard who commands her crew and answers for her in the king's levy.
 tags: [nordlands]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner]
   occupation: Boat master

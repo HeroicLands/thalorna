@@ -6,7 +6,7 @@ description: "Copper token coin struck by every Vedyaran kingdom, Chendrapur and
 tags: [jewelry_cash]
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: cash
   weight: 0.004
   value: 1

@@ -6,7 +6,7 @@ subType: npc
 description: "Keeper of the Register of the Threshold-keepers, who wants every consultation recorded and the register shown only to the court that issued the warrant."
 tags: [clergy]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Keeper of the Register

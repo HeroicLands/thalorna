@@ -6,7 +6,7 @@ subType: npc
 description: "A shaman of the forest clans around Nethermuut Hollow, who judges inheritance, bloodprice and ritual for her clan and keeps the seasonal gathering at the stone circle."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, healer]
   occupation: Shaman

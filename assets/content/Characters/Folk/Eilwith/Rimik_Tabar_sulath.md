@@ -6,7 +6,7 @@ subType: npc
 description: "Elder of the house of the pouring of the deep water and Master of Works of Vorgald Hold, who keeps the Vardain valleys' conduits, flues and granaries and sends the Khazari engineers down to mend them."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan, scholar]
   occupation: Master of Works

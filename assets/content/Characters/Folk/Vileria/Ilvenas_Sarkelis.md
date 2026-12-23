@@ -6,7 +6,7 @@ subType: npc
 description: "The Holy Mother of Nartun, high priestess of the holy city for nineteen years, who anointed its king, sits above him in the Mother's Hall, and is the one hand that can take the oil back."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, courtier]
   occupation: Holy Mother

@@ -6,7 +6,7 @@ subType: npc
 description: "The Treasurer of the Free City of Valthari, a councilor of the Konsezarath who keeps the customs, the tolls and the loans the city raises against them."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, courtier]
   occupation: Treasurer

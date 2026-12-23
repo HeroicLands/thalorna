@@ -6,7 +6,7 @@ subType: npc
 description: "Keeper of the Dead at Threndeil, the burial valley of the Vardain, ten years old when the Nordmen took the plain and one of the last of the generation born free in Vardanriich."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, healer]
   occupation: Keeper of the Dead

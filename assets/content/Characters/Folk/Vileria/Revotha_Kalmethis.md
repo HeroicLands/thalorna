@@ -6,7 +6,7 @@ subType: npc
 description: "A magistrate of the province's bench at Tirellan, called the Strict for the harshness of her sentences, who values the jailer Zerofon Kalmakanes because the punishments she gives are carried out exactly as given."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Magistrate

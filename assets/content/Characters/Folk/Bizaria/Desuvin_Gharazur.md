@@ -6,7 +6,7 @@ subType: npc
 description: A landholder of the hills inland of the coast, named in Ghimaráhr Rores.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Landholder

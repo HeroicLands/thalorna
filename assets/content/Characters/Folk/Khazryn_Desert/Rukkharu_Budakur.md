@@ -6,7 +6,7 @@ subType: npc
 description: "Head of one of the four Budakur clans, who holds its wells, its riders and its share of the Empire's pay."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, warrior]
   occupation: Clan Head

@@ -6,7 +6,7 @@ subType: npc
 description: "The Fiscal Court’s cautious chief officer, weighing a limited tax reform while its auditor prosecutes eight great tax-farmers."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: ["courtier", "scholar"]
   occupation: "Talkor of the Tolvan"

@@ -6,7 +6,7 @@ subType: npc
 description: "A bookkeeper on the Vrithholm wharves who counts the consortium's silver against each season's felling."
 tags: [nordlands]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: Wharf bookkeeper

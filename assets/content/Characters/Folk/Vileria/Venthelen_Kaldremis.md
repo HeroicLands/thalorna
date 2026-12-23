@@ -6,7 +6,7 @@ subType: npc
 description: "The gruff, fair-minded captain of the merchant ship Seaflower out of Delalara, who took Branalenis Barkalas aboard at six, made a seaman of her, and died of a wasting illness ashore."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner]
   occupation: Merchant Captain

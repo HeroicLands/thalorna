@@ -6,7 +6,7 @@ subType: npc
 description: "The head of a Bujalur winter camp in the Eastern March's foothills, who answers for every rider of the camp to the dovaq and to the League's truce, and with the other camp heads chooses the dovaq and judges a camp that breaks the truce."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, woodsman]
   occupation: Camp Head

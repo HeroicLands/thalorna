@@ -6,7 +6,7 @@ subType: npc
 description: "A lord of Serenthale who goes out when the withdrawn enclave chooses to speak, and the one Senalo of Serenthale an Áelendan elder of Lirve may have met."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, woodsman]
   occupation: Lord

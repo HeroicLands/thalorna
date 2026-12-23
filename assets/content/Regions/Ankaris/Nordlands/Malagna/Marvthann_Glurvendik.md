@@ -6,7 +6,7 @@ subType: npc
 description: The jarl who speaks for the Grimvar of Malagna at the ting, living at Braldheim beside the howe where the clan keeps the Crown of the Wyrm.
 tags: [nordlands, draft]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Jarl

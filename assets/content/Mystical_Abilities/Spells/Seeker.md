@@ -7,7 +7,7 @@ description: "Seeks hidden objects; reveals location of sought-after item."
 tags: []
 data:
   kind: spell
-  icon: icon-firebdg
+  icon: icon-badgesfire
   assocAffiliation: thalorna-note-affiliation-pirethos
   templatePriority: null
   packFolder: spells

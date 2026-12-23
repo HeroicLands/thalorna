@@ -6,7 +6,7 @@ subType: npc
 description: "A senior kaan-thari of Visvaan who holds the recitations of the first records, a Companion of the Silkari Circle sent to take rubbings of the slabs, and the one keeper who counts how many marks no living keeper can call up."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, cleric]
   occupation: Kaan-thari

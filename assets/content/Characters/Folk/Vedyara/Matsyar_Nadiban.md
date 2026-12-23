@@ -6,7 +6,7 @@ subType: npc
 description: "The head of Nadipada, a fisherman whose village follows the Mahanodi's channel."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner]
   occupation: Fisherman and village head

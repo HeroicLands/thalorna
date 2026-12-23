@@ -6,7 +6,7 @@ subType: npc
 description: "The supreme naval commander of Élavendre's maritime forces, who keeps his flag at Port Aelion and employs Tárella Pelthal for predictions."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, mariner]
   occupation: Admiral

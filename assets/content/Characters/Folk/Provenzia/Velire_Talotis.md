@@ -6,7 +6,7 @@ subType: npc
 description: "The head of a border family of the Talote that holds high pastures above Pirnebris under the passes, and has fought the family across the pass for longer than anyone remembers."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, woodsman]
   occupation: Herdsman

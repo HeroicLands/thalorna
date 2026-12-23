@@ -6,7 +6,7 @@ subType: npc
 description: "Dovaq of the Qodirur, whose name means red, a woman of about fifty who holds the stone ring at Beyuk, the store and the clients."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, warrior]
   occupation: Dovaq

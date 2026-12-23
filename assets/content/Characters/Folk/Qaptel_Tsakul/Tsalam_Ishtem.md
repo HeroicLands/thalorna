@@ -6,7 +6,7 @@ subType: npc
 description: "A Nalashmah of Q'aptel Tsa'kul, head of a kin group of the upper half, who allots its few fields of sweet ground each year by the size of each household and answers for its labor turn."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Nalashmah

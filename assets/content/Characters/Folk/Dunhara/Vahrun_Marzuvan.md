@@ -6,7 +6,7 @@ subType: npc
 description: "The storm-walker who took the title Master of the Tower and wore an iron crown of his own forging, whom the Council of Elders denounced, and of whom the elders of the Lightning-Marked say only that he went into the storm."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mage]
   occupation: Storm-Walker

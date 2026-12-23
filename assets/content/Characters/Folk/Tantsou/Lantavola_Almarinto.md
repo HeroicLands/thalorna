@@ -6,7 +6,7 @@ subType: npc
 description: "One of the youngest elders of Orvakkasto, a watcher of the edge between the standing half and the torn, who counts the packs each dawn and gives the count to the Orvakkanno before she gives it to anyone else."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, woodsman]
   occupation: Watcher of the Edge

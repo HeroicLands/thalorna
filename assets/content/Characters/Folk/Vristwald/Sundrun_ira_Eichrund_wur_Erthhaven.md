@@ -6,7 +6,7 @@ subType: npc
 description: "A young Varokh woman of Erthhaven whose body the mage Siremos took two summers ago, and the thin girl with the lamp at the guesthouse in the black pines."
 tags: [gm]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: null

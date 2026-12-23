@@ -6,7 +6,7 @@ subType: npc
 description: "A wealthy merchant of considerable influence who employs the Guildmaster scribe Ailema Keramyes to keep her personal correspondence and records, and has become something of a patron to her."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: Merchant-Lady

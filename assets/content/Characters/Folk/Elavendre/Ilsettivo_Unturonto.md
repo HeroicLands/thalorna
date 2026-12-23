@@ -6,7 +6,7 @@ subType: npc
 description: "A hunter of Serenthale who keeps the paths at the enclave's edge of Lirve's deep forest and turns away whoever walks too far into it."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Hunter

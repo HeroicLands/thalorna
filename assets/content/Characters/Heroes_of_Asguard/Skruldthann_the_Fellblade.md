@@ -6,7 +6,7 @@ subType: character
 description: "A raider turned Helspawn warlord in Nahild's service who hunts a holy order of Eidgar."
 tags: [demigod, heroes-of-asguard, unguilded, soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Helspawn Warlord

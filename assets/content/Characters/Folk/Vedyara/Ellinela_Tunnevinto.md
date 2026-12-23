@@ -6,7 +6,7 @@ subType: npc
 description: "A lord and singer of the Senali enclave at the head of the valley the upper Bharava calls the Hermits' Hollow, who wants the hollow closed to everyone until the crowd waiting at the hostel has gone home."
 tags: [gm]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [entertainer, courtier]
   occupation: Lord of Helsaisto

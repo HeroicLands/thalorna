@@ -6,7 +6,7 @@ subType: npc
 description: "Smiritibhara of the Sarveda Mouth Janpoda, who wants the landing's boundary and the tide records kept dry through the rains."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Smiritibhara

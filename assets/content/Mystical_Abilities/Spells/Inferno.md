@@ -7,7 +7,7 @@ description: "Wreathed in roaring magical flame; burning and radiating intense h
 tags: []
 data:
   kind: spell
-  icon: icon-firebdg
+  icon: icon-badgesfire
   assocAffiliation: thalorna-note-affiliation-pirethos
   templatePriority: null
   packFolder: spells

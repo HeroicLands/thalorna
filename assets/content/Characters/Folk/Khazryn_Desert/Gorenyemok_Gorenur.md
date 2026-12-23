@@ -6,7 +6,7 @@ subType: npc
 description: "Dovaq of the Gorenur, a man of about thirty-five who has led the tribe's spring raids on the Eastern March for six years, has never come home without horses and wants his tribe to ride with the man gathering the northern tribes."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, skirmisher, woodsman]
   occupation: Dovaq

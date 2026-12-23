@@ -6,7 +6,7 @@ subType: character
 description: "A courtesan of Chendrapur from the House of Jayavarda, a courtier family of four generations, who counsels merchants and some of the Kulena."
 tags: [heroes-and-knaves, administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Courtesan

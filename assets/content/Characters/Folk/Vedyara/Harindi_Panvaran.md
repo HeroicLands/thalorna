@@ -6,7 +6,7 @@ subType: npc
 description: "The headwoman of Haritagram, who carries the village's take to the quarterly meeting of the Twenty-Eight while her brother holds the family's seat."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Panning-woman and headwoman

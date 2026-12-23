@@ -6,7 +6,7 @@ subType: character
 description: "A master tentmaker of Thraldfjord in Nordheim, a devotee of Svartbrandur whose seams and fireproofing outlast cheaper work, and who faces a younger generation that prizes speed."
 tags: [heroes-and-knaves, guilded, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Tentmaker

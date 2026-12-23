@@ -6,7 +6,7 @@ description: "Weighted cord-balls entangle and trip; herder's disabled-cavalry t
 tags: []
 data:
   kind: weapon
-  icon: icon-bolas
+  icon: icon-lorcbolas
   category: Thrown
   weight: 2
   value: 15

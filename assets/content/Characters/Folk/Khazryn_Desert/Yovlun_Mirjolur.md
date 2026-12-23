@@ -6,7 +6,7 @@ subType: npc
 description: "Salt-Master of the Mirjolur, who keeps the count of the salt the younger horde cuts and sells to the market-camp at Qiiso."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, artisan]
   occupation: Salt-Master

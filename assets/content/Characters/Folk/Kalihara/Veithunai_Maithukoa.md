@@ -6,7 +6,7 @@ subType: npc
 description: "The Speaker of Luorei, a forest guide of the Maithukoa who presides over the assembly of the lake's western shore and the Deep Forest in her town's year, and who knows a guide's agreement is the guide's own."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, woodsman]
   occupation: Speaker of Luorei

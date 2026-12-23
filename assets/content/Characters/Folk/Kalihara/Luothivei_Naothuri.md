@@ -6,7 +6,7 @@ subType: npc
 description: "A delegate of Soravari in the lake-shore assembly, a wall-gang leader of the Naothuri who speaks for the town that sends labor up the walls whenever the storms come over the crest."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Delegate of Soravari

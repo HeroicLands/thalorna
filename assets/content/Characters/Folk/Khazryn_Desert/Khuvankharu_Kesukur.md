@@ -6,7 +6,7 @@ subType: npc
 description: "Dovaq of the Kesukur, a man in his fifties chosen from among the sons of the last dovaq's sisters, whose name means deer-patience."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, cleric]
   occupation: Dovaq

@@ -6,7 +6,7 @@ subType: npc
 description: "A master arbitrator of Kalipsa's Sea-Law Hall, forty years at the hearings, whom no house has ever bought, and whom both parties to the hearing on the lost Norodari hulls want in the third chair and neither trusts."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, courtier]
   occupation: Master Arbitrator

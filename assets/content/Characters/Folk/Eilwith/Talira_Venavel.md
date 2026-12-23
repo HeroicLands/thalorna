@@ -6,7 +6,7 @@ subType: npc
 description: "Warden of the Ports of Dúnavarre, who keeps the compulsory call at Reivònmuur's inspection quay and decides which relics may cross between Eilwìth and the mainland."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner, courtier]
   occupation: Warden of the Ports

@@ -6,7 +6,7 @@ description: "The polished silver disc a Dorshaka reads for a petitioner during 
 tags: []
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: religious
   weight: 1
   value: 180

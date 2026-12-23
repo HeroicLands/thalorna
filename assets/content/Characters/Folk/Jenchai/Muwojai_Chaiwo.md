@@ -6,7 +6,7 @@ subType: npc
 description: "The Dauzhwo of Muwojai, sixty-one, a loyalist lord with no grown heir who holds every road and the ferry that lead to the Emperor."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Dauzhwo

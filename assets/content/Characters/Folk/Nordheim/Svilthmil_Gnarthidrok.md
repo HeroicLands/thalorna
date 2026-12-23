@@ -6,7 +6,7 @@ subType: npc
 description: "The jarl of a headland hall above the sea-cave of Thraldholl, a cold, tallow-pale man who has not been seen to eat in three winters."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, mage]
   occupation: Jarl

@@ -6,7 +6,7 @@ subType: npc
 description: "The widowed head of House Kardeth of Port Aelion, who sits on the town council and whose husband was killed on the Elanmere road."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Noblewoman / Head of House Kardeth

@@ -6,7 +6,7 @@ subType: character
 description: "The towering Kamruz chieftain of Ghavulavad, whom the storm cults recognize as a vessel of Bazhrámish and whose riders hold the largest share of the escort trade."
 tags: [heroes-and-knaves, administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Chieftain
@@ -109,7 +109,7 @@ sohl:
     - key: quiver
       name: Quiver (leather, tribal design)
       type: miscgear
-      data: {icon: icon-quiver}
+      data: {icon: icon-delapouitequiver}
       system: {shortcode: quiver, weight: 1, value: 100, durability: 3}
     - key: drinkinghorn
       name: Drinking horn (carved bone, personal)

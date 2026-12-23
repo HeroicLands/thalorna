@@ -7,7 +7,7 @@ description: "Siphons life force; weakens target while invigorating caster gradu
 tags: []
 data:
   kind: spell
-  icon: icon-circle
+  icon: icon-delapouitecircle
   assocAffiliation: thalorna-note-affiliation-kentra
   templatePriority: null
   packFolder: spells

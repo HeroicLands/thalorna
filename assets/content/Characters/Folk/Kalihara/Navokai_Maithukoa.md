@@ -6,7 +6,7 @@ subType: npc
 description: "A delegate of Ilorei in the west-shore assembly, a guide of the forest's edge who speaks for the town where the Western Saddle road ends and no traveler goes on without a guide."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman, trader]
   occupation: Delegate of Ilorei

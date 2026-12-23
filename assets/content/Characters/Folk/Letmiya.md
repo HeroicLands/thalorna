@@ -6,7 +6,7 @@ subType: npc
 description: "Head of a major trading concern, whose discretion is worth as much to her clients as her prices"
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: "Head of a Trading Concern"

@@ -6,7 +6,7 @@ subType: npc
 description: "Dovaq of the Chuyelur, a man of about forty whose name the singer gave him for a raid on the March's herds that every Chuyelur child can sing."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, skirmisher]
   occupation: Dovaq

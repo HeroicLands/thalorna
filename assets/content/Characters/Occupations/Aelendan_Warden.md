@@ -6,7 +6,7 @@ subType: npc
 description: A boundary keeper of the Áelendan Wardens, trained in woodcraft, archery and the protocols of sacred ground.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman, skirmisher]
   occupation: Warden

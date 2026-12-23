@@ -6,7 +6,7 @@ subType: npc
 description: "A Factor of the Twilight House, a courtesan in gray-green silk who writes down what she hears and sells it to the right buyers."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Factor

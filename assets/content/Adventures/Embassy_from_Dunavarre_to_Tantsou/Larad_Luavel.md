@@ -6,7 +6,7 @@ subType: npc
 description: "Steward of Dúnavarre’s embassy to Tantsou, who keeps its chest and accounts and pays its way from Reivònmuur to the eastern court."
 tags: [embassy-to-tantsou]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Steward

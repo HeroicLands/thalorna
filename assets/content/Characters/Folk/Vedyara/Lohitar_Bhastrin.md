@@ -6,7 +6,7 @@ subType: npc
 description: "The head of Tamraban, the smelting village of the mountain stream."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan, warrior]
   occupation: Smelter and village head

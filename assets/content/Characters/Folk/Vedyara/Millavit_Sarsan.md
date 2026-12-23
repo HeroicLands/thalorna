@@ -6,7 +6,7 @@ subType: npc
 description: "The head of Danyagram, whose dry terraces feed the janpoda's famine store."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Millet-grower and village head

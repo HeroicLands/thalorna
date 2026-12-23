@@ -6,7 +6,7 @@ subType: npc
 description: Lord of the upper half of the pass-fortress of Ts'alam Ts'ultel, a gray, exacting man who walks both walls twice a day.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Ts'ikmah of Ts'alam Ts'ultel

@@ -6,7 +6,7 @@ subType: npc
 description: "A veteran measurer on Kelborara’s Counting Floor, trusted by sack-carriers whose villages depend on the harvest he calls aloud."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: ["artisan"]
   occupation: "Grain measurer"

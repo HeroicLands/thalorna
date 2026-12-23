@@ -7,7 +7,7 @@ description: "Desiccates target, causing severe thirst and weakening."
 tags: []
 data:
   kind: spell
-  icon: icon-firebdg
+  icon: icon-badgesfire
   assocAffiliation: thalorna-note-affiliation-pirethos
   templatePriority: null
   packFolder: spells

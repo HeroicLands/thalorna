@@ -6,7 +6,7 @@ subType: npc
 description: "A giant Helionite marine of Ghenthos, the oldest in his detachment, who has refused every promotion to officer."
 tags: [soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, mariner]
   occupation: Man-at-Arms

@@ -6,7 +6,7 @@ subType: npc
 description: "A Consul Abroad of the Free City of Valthari, a factor of the house of Ikentsis who keeps the city's seal at Besikar and settles the trade disputes of Valthari's merchants there."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, courtier]
   occupation: Consul Abroad

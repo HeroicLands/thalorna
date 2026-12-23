@@ -6,7 +6,7 @@ description: "Small light shield for rapid parries; duelist's off-hand ward."
 tags: []
 data:
   kind: weapon
-  icon: roundshield
+  icon: willdabeastroundshield
   category: Shield
   weight: 3
   value: 30

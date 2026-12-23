@@ -6,7 +6,7 @@ subType: npc
 description: "The arsir of Theradon, a philosopher drawn from the wealthiest and most educated citizens, who presides over a city-state that treats government as a branch of philosophy and wants the silver of Nafrithos brought safely down the mountain."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, courtier]
   occupation: Arsir

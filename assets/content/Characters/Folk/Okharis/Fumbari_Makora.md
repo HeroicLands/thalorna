@@ -6,7 +6,7 @@ subType: npc
 description: "Master of the Market at Kaljekor, who keeps the Scales on which trade oaths are sworn and holds that an open harbor is the city's best argument."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, trader]
   occupation: Master of the Market

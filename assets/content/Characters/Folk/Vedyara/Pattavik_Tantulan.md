@@ -6,7 +6,7 @@ subType: npc
 description: "Loom-Master of a chartered weaving shrena of Vyalendra, who wants the dye-books and pattern-books of his line kept in his own hand and passed on whole."
 tags: [guilded]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [guildsperson, artisan]
   occupation: Loom-Master

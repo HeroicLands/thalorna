@@ -6,7 +6,7 @@ subType: npc
 description: "A Charvad person at four that counts wagons at the river gate of Zhitavesh by ear, one body short since a trapper's box-trap, whose first litter in years was taken from its den this summer, and which cannot give a body to the assembly that will hear it."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Counter of wagons at the river gate

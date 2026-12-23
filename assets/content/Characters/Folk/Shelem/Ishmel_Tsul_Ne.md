@@ -6,7 +6,7 @@ subType: npc
 description: "The Keeper of the river way-station at Ts'alukul, an old runner of the Speaking Road who keeps the tally of cords in and out and takes the River Houses' payments for the relay."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [skirmisher]
   occupation: Keeper of the Way-Station

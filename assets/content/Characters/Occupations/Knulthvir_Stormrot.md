@@ -6,7 +6,7 @@ subType: npc
 description: "A noble-born litigant of Thraldfjord and member of the Litigants' Guild, who argues contract disputes and property law."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, courtier]
   occupation: Litigant

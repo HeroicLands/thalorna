@@ -6,7 +6,7 @@ subType: npc
 description: "The Master of the Terraces at Koathivai, who answers for the island's terraces and the granaries of the interior, and whose count of the drowned terraces lays the loss on the wind-stones and not on the lake."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Master of the Terraces

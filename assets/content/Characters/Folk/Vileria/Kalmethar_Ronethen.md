@@ -6,7 +6,7 @@ subType: npc
 description: "The aging hereditary commander of the Unpaid Fort in Hellád, who keeps its imperial commission and needs the chancery to confirm it before his heir will accept it."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   archetypes: [warrior]
   occupation: Commander
   culture: vylarianclt

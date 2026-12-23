@@ -6,7 +6,7 @@ subType: npc
 description: "A band's Bearer of the Tables, who carries its copied day-tables, reads the day at each dawn and records every working spoken on a day the tables could not vouch for."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, cleric]
   occupation: Bearer of the Tables

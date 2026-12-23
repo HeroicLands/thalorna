@@ -6,7 +6,7 @@ subType: npc
 description: "Master of House Thalurates, the Elevated house of the Imperial Offices: a former clerk of the seal who buys the debts of the old houses through factors, and counts their votes in the Seldan as his."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: Master of House Thalurates

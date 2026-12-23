@@ -6,7 +6,7 @@ subType: character
 description: "The renegade spear-sister of Bethua who leads the Jackals of the South Marches from the old Khelathi wells of Khuqet-Zalu, scarred brow to jaw and known on both sides of the frontier for her grudge against the thief-taker Lámbira Pédhinion."
 tags: [heroes-and-knaves, hero, soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, skirmisher]
   occupation: Raider Warlord

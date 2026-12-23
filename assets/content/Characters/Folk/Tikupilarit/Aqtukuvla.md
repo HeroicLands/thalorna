@@ -6,7 +6,7 @@ subType: npc
 description: "A hunter of the Ice-Edge People who came south through the trees with his family and winters at the Loon Lake, where nobody speaks his tongue and he has been asked nothing."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Hunter

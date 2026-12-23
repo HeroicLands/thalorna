@@ -6,7 +6,7 @@ subType: npc
 description: "The registrar of the council of Tvurnholm, who keeps its rolls and reads the bounty on Skulfmil Fire-Tongue into them at every new year."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, courtier]
   occupation: Registrar

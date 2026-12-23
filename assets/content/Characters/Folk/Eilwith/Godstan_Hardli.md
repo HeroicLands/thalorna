@@ -6,7 +6,7 @@ subType: npc
 description: "The Vandraks of the Republic of Ondareth's frontier legion at Kaermauth, a career soldier who wants another legion and the money to feed it after the tribes of the Peshtar forest burned two of his watch-burgs."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, skirmisher]
   occupation: Vandraks

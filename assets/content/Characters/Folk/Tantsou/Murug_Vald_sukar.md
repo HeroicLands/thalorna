@@ -6,7 +6,7 @@ subType: npc
 description: "Elder of the house of the binding of iron and Warden of the Watch of Tanv-durákh Hold, a Wohou who commands the stronghold's people at the gate on the western pass and keeps the watch on the passes beyond it."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, woodsman]
   occupation: Warden of the Watch and Wohou captain of the gate

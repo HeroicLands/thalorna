@@ -6,7 +6,7 @@ subType: npc
 description: "Eldest singer of the Oroqidur, Shaman and Elder, who sings the star-prophecies of the deep desert."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, mage]
   occupation: "Shaman, Elder"

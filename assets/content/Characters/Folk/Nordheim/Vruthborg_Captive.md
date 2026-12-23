@@ -6,7 +6,7 @@ subType: npc
 description: "The last traveler the frozen watch of Vruthborg took off the pass, chained alive in the binding chamber under the furnace and praying."
 tags: [gm]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Traveler

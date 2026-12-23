@@ -6,7 +6,7 @@ subType: npc
 description: "The villager taken from the watch below the bell hill, who wore a warden's coat and stood a warden's post."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Villager

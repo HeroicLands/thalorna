@@ -6,7 +6,7 @@ subType: npc
 description: "The Halzi'a of the great mortuary selat, who stands between the temple and the tomb-workers' guilds."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Halzi'a

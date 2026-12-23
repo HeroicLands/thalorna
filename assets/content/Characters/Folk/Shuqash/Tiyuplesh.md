@@ -6,7 +6,7 @@ subType: npc
 description: The chief of Hipal Halaq, the Crossing Shore, who keeps the path to the shelf where the priests send strands after the dead and takes a bead in ten of every mourner's gift.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, cleric]
   occupation: Chief of Hipal Halaq

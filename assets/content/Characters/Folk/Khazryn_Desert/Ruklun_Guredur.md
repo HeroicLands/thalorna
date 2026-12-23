@@ -6,7 +6,7 @@ subType: npc
 description: "Head of a Guredur camel-camp, who sits at the moot and wants the tribe to keep selling camels to every side."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman, trader]
   occupation: Camp Head

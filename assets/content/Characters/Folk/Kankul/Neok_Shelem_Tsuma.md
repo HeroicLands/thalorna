@@ -6,7 +6,7 @@ subType: npc
 description: "The Examiner of Predictions at the Star House, who sets each candidate's observations, holds the sealed prediction until its night and opens it before the house."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, cleric]
   occupation: Examiner of Predictions

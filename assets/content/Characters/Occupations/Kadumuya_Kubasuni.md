@@ -6,7 +6,7 @@ subType: npc
 description: "The perfumer of Shamular whose shop holds the oldest license on the market square, who blends scents for a single wearer and keeps no books, and whose debts someone has quietly bought."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Perfumer

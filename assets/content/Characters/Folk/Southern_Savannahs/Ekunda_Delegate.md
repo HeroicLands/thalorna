@@ -6,7 +6,7 @@ subType: npc
 description: "The Ékunda officer who carries the elders' answer to the Great Lubemo and speaks for the open water."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Delegate

@@ -6,7 +6,7 @@ subType: npc
 description: "The Keeper of the Agreements of Luanoa, a woman of Reithovani who holds every agreement of the east-coast assembly word for word and keeps her own village's empty seat in the hall as a thing she recites."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Keeper of the Agreements

@@ -6,7 +6,7 @@ subType: npc
 description: "A cellar master of the wine guild of Oinelena who presses the terrace villages' grapes for a share, seals the casks under the guild's mark and sells by the cask in the town's market."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan, guildsperson]
   occupation: Cellar Master

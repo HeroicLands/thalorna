@@ -6,7 +6,7 @@ subType: npc
 description: "A locksmith of Shamular who makes the strongbox locks in which the town's merchants keep attar, ambergris and silver, and whose name is in question since one of his locks opened without a mark."
 tags: [guilded, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Locksmith

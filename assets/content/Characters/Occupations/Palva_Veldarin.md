@@ -6,7 +6,7 @@ subType: npc
 description: "A housekeeper of Kélpasi, twenty years in Valdun's great houses, who keeps the hearth of her brother the missing Speaker to the Lowlands."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Domestic Servant

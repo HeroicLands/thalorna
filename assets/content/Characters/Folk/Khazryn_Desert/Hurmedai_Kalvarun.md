@@ -6,7 +6,7 @@ subType: npc
 description: "Captain of the Household Guard of the House of Mernagord, who commands the hundred men of the largest guard of the three free houses."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Captain of the Household Guard

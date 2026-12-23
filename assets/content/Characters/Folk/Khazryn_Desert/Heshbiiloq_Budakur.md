@@ -6,7 +6,7 @@ subType: npc
 description: "War Captain of the Budakur, whom the riders follow because he has never lost a rider on the pass."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, skirmisher]
   occupation: War Captain

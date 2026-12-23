@@ -6,7 +6,7 @@ subType: npc
 description: "A huscarl of a provincial jarl's hall who rides out on the jarl's errands and is trusted with the quiet ones."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Huscarl

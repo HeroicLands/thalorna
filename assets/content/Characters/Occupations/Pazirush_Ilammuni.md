@@ -6,7 +6,7 @@ subType: npc
 description: "The footman of a factor's house on Pashinar's slope, who keeps its door and waits at its table among the caravan masters, and knows every one of them by sight."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Domestic Servant

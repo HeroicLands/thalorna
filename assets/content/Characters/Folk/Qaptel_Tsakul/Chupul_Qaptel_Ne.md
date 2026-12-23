@@ -6,7 +6,7 @@ subType: npc
 description: "The Q'aptelmah of Q'aptel Tsa'kul, Presiding Ch'alish Tq'an of the fortress-temple at the realm's seat, who holds the realm in the sun's name and sets the fee for every party that passes south."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, courtier]
   occupation: "Q'aptelmah"

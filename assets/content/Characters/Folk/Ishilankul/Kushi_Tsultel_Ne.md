@@ -6,7 +6,7 @@ subType: npc
 description: "The Reckoner of the Harvest of the Faith of K'anish Ha'kan at Tsa'mash, who assesses the tithe each holding owes and hears the appeals of those who say they cannot pay."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: "Reckoner of the Harvest"

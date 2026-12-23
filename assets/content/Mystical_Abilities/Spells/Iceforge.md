@@ -7,7 +7,7 @@ description: "Shapes ambient moisture into solid, durable ice structures and too
 tags: []
 data:
   kind: spell
-  icon: icon-water
+  icon: icon-badgeswater
   assocAffiliation: thalorna-note-affiliation-hidalis
   templatePriority: null
   packFolder: spells

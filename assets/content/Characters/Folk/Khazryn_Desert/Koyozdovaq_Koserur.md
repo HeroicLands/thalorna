@@ -6,7 +6,7 @@ subType: npc
 description: "Second of the Tigh'Savaran, blood-brother of the war captain, whose daughter Jilaqlun is held by the Kenodur."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, skirmisher]
   occupation: "Second of the Tigh'Savaran"

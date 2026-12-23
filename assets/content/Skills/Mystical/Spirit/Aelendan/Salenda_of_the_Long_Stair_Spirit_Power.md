@@ -6,7 +6,7 @@ subType: mystical
 description: "Standing with Sálenda of the Long Stair—how exactly this Kindred's requirements are met at the lowest pool."
 tags: [first-gods, spirit-power]
 data:
-  icon: icon-psychicwaves
+  icon: icon-lorcpsychicwaves
   templatePriority: null
   parent: sohl-note-skill-spirit
   packFolder: spiritskillsaelendan

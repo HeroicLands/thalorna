@@ -6,7 +6,7 @@ subType: npc
 description: "The Ts'enmah's brother and first counselor at Ne'ok Ba'ate, who stood beside the throne as Ts'enilbal until the Ts'enmah named his own son heir in his place."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, warrior]
   occupation: Counselor of the Ts'enmah

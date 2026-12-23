@@ -6,7 +6,7 @@ subType: npc
 description: "The most respected underwriter of Bataren City, whose house insures the hulls of the Élavendren and the Provénzian shipping houses alike and has raised its rates with regret this season."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: Underwriter

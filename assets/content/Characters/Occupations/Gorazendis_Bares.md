@@ -6,7 +6,7 @@ subType: npc
 description: "A young locksmith of Korvenara who fits the locks of the legion camp's store-rooms and strongboxes, and makes fine locks with hidden wards for anyone who can pay."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan, infiltrator]
   occupation: Locksmith

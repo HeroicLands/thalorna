@@ -6,7 +6,7 @@ subType: npc
 description: "A huscarl of Kalidria in the retinue of Lady Nimaris, who leads scouting missions to keep her lord's territory safe."
 tags: [soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Huscarl

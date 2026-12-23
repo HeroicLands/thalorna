@@ -6,7 +6,7 @@ subType: npc
 description: "The crown's Sheriff of Lirve, a knight of an old Liranel house who holds the crown's pleas on the western seaboard from Port Aelion, in a shire where much of the ground is the Wardens' and the crown's law stops at the trees."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Sheriff

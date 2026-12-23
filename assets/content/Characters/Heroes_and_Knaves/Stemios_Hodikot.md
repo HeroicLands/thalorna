@@ -6,7 +6,7 @@ subType: character
 description: "The aging proprietor of the Starlight Crown, an inn of the Argirteikhos pass where caravan masters, garrison officers and eastern-rite monks share the common room."
 tags: [heroes-and-knaves, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [guildsperson]
   occupation: Innkeeper

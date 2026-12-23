@@ -6,7 +6,7 @@ subType: npc
 description: "Woodcrafter of Rajepur and the most celebrated in Vedyara, who teaches that every wooden thing is a covenant with the people who will use it."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Woodcrafter

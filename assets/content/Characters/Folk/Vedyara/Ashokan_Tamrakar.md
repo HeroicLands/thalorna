@@ -6,7 +6,7 @@ subType: npc
 description: "Rajagorva of Bharyastan, who wants the Yuvarava taught what the old king would have wanted him to know."
 tags: [clergy]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, cleric]
   occupation: Rajagorva

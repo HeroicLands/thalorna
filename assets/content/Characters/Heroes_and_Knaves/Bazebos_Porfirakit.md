@@ -6,7 +6,7 @@ subType: character
 description: "A charming, restless cartographer of Karvashion who funds his own expeditions into unmapped country and returns with maps prized as works of art."
 tags: [heroes-and-knaves, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, artisan]
   occupation: Cartographer/Artist

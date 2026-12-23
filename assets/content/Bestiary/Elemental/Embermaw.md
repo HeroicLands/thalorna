@@ -7,7 +7,7 @@ description: "A powerful elemental of molten heat drawn to volcanic regions, fee
 tags: [elemental]
 data:
   packFolder: elementals
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: elemental
   templatePriority: null
   archetypes: []

@@ -6,7 +6,7 @@ subType: npc
 description: "Elder Kin of the Khaaqidur, an elder brother of the last dovaq, whose word the riders need to ride under another's banner."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: Elder Kin

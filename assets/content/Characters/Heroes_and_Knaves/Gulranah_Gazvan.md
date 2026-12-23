@@ -6,7 +6,7 @@ subType: character
 description: "A solitary charcoaler of Amradad whose kilns supply smiths, fire-temples and the herbalists who burn charcoal in the fertility rites of Zúrathra."
 tags: [heroes-and-knaves, common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan, woodsman]
   occupation: Charcoaler

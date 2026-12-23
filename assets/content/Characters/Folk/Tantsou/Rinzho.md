@@ -6,7 +6,7 @@ subType: npc
 description: "The Prince of Wongsen, fifty-four, strongest and most feared of the four Princes of Tantsou, whose water-gifted Wandwo bring rain to the delta while the rain fails elsewhere and whose granaries sell rice to the dry provinces at the price he names."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Prince

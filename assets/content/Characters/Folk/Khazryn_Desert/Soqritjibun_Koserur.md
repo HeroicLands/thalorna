@@ -6,7 +6,7 @@ subType: npc
 description: "Scout of the Tigh'Savaran, a limping veteran who tracks better than anyone in the band except Jiboqyemok and trusts caution more than speed."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman, warrior]
   occupation: "Scout of the Tigh'Savaran"

@@ -6,7 +6,7 @@ subType: npc
 description: "A farm laborer of Raltholm who works the inland fields each summer and is known for her strength and reliability."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Laborer (farm)

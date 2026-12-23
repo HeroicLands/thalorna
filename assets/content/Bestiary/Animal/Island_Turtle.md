@@ -7,7 +7,7 @@ description: "A sea turtle of seven to nine feet and half a ton, its green-black
 tags: [animal, creature, image-needed]
 data:
   packFolder: animals
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: animal
   templatePriority: null
   archetypes: []

@@ -6,7 +6,7 @@ subType: npc
 description: "The Chancellor of the Free City of Valthari and Keeper of the Konsezarath's Roll of Great Houses, who keeps the royal charter, the city's treaties and its letters in the charter room of the Charter Hall."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: Chancellor

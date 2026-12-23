@@ -6,7 +6,7 @@ subType: npc
 description: The courteous host of Wenlorne Stage, with a lantern, a ledger and a bed for every traveler.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Road-Reeve

@@ -6,7 +6,7 @@ subType: npc
 description: "A guard of the serpent-keepers' household at Ne' Ts'umul, sent with the Warden Ish'mel to the Red Steps and told to keep its stair."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Household guard of the serpent-keepers

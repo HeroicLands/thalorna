@@ -7,7 +7,7 @@ description: "A heavily armored cavern arthropod and living battering ram that b
 tags: [dreadspawn]
 data:
   packFolder: dreadspawn
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: dreadspawn
   templatePriority: null
   archetypes: []

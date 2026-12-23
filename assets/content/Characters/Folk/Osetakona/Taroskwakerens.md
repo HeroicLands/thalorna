@@ -6,7 +6,7 @@ subType: npc
 description: A Crane man of the Falls People with Island blood, one of the three saplings at the Kettle, raised to the great council for carrying the compact's summons through the Grass People's country in a war year.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, woodsman]
   occupation: Sapling of the great council

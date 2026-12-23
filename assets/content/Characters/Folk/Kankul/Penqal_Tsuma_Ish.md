@@ -6,7 +6,7 @@ subType: npc
 description: "The Scribe-Master of the Faith of Ish'ilan Ch'alish at K'ankul, who trains the hands that render the glyphs and rules which copies of a damaged codex are to be trusted."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, artisan]
   occupation: "Scribe-Master"

@@ -7,7 +7,7 @@ description: "Sets conditional trigger on prepared spell; fires when condition m
 tags: []
 data:
   kind: spell
-  icon: icon-circle
+  icon: icon-delapouitecircle
   assocAffiliation: thalorna-note-affiliation-kentra
   templatePriority: null
   packFolder: spells

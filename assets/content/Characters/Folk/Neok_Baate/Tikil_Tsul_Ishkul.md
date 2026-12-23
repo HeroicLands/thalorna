@@ -6,7 +6,7 @@ subType: npc
 description: "The Ch'alish Pu'its of the builders' branch at Q'o Kul'qat, a master mason who heads the priests that set the lines, quarry the stone and raise the temples."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, artisan]
   occupation: "Ch'alish Pu'its"

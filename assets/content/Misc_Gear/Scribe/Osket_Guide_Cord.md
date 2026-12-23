@@ -6,7 +6,7 @@ description: "A knotted length of hide recording a route across the wall; unread
 tags: []
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: scribe
   weight: 0.1
   value: 5

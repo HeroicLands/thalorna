@@ -6,7 +6,7 @@ subType: npc
 description: "A magistrate of the royal court at Valdun who asks first whether a complainant was warned, and who has clashed with Parthun Pelthal on numerous occasions over the interpretation of law and regulation."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, courtier]
   occupation: Magistrate

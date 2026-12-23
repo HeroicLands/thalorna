@@ -6,7 +6,7 @@ subType: npc
 description: "The Speaker of Thuari, a stair-builder of the Avothani who presides over the south-coast assembly in her town's year and carries the storms and the lake to the Meeting of Speakers."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, artisan]
   occupation: Speaker of Thuari

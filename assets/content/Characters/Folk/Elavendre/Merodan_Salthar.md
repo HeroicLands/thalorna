@@ -6,7 +6,7 @@ subType: npc
 description: "The Proctor of the gate to the Oldest Court at Péravel, who has been told to turn a grove-elder's petition back."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Proctor

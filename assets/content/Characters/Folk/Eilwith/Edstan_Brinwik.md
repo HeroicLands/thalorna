@@ -6,7 +6,7 @@ subType: npc
 description: "Prefect of the Fleet of the Republic of Ondareth, who commands its ships from Thornburi and wants to take them north against the Stormveld jarls who seized a Thornburi coaster."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner, warrior]
   occupation: Prefect of the Fleet

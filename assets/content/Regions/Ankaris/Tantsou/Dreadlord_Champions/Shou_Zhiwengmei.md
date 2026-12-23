@@ -6,7 +6,7 @@ subType: npc
 description: "The greatest seer-champion of her generation, who read the north in dreams and went to meet it."
 tags: [draft]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Dreadlord

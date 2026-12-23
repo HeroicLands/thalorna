@@ -6,7 +6,7 @@ subType: npc
 description: "The vornos of the Republic of Ondareth for the year, who declares the law and hears the suits that matter in the Senate house at Thornburi, and whose rulings are known to have a price."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, courtier]
   occupation: Vornos

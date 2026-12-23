@@ -6,7 +6,7 @@ subType: npc
 description: "Herald of Dúnavarre’s embassy to Tantsou, who announces the ambassador at every court and keeps the mission’s precedence."
 tags: [embassy-to-tantsou]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Herald

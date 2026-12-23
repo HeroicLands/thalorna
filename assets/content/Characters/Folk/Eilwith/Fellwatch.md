@@ -6,7 +6,7 @@ subType: npc
 description: "A Grukar-Sha of the Hornhall nest in the Aiòrnfells heights, seen on the crest above Haifold's summer pastures by the Vardain herders, who is watching the valleys of Vorgald Hold for a way in the hold does not guard."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [infiltrator]
   occupation: Sha of the Hornhall nest

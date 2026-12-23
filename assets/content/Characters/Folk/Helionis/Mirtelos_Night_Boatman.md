@@ -6,7 +6,7 @@ subType: npc
 description: "A boatman of the Mirtelos waterfront who rows a lighter for hire, ferrying cargo and messages between ships in the roads and the quays at any hour."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner]
   occupation: Boatman

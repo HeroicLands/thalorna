@@ -6,7 +6,7 @@ subType: npc
 description: "A charm-maker of the Smoke outside Orzara's line, who sells the foundry-men luck for their crucibles from a stall beside the Sacred Forge's shrine, and whose charms are said to work."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [healer, artisan]
   occupation: Charm-maker

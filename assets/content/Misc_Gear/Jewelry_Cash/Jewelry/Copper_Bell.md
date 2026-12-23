@@ -6,7 +6,7 @@ description: "A small cast copper bell of southern make; it reaches the One Fire
 tags: []
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: jewelry
   weight: 0.1
   value: 60

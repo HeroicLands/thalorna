@@ -6,7 +6,7 @@ subType: character
 description: "A young and famous pilot of Valmakhend who takes the passages other captains refuse, from the Tamzir Shoals to the reefs of the corsair coast."
 tags: [heroes-and-knaves, guilded, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner]
   occupation: Pilot

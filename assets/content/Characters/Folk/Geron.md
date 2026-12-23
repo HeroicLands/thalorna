@@ -6,7 +6,7 @@ subType: npc
 description: "An alchemist hostile to independent practitioners, and to women practicing outside male supervision in particular"
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mage, scholar]
   occupation: "Alchemist"

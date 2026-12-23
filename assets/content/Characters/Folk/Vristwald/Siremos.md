@@ -6,7 +6,7 @@ subType: npc
 description: "A Vilérian mage struck from his order's rolls, who takes travelers apart in the cellars at Dunkelholt and lives above stairs in the body of a young Varokh woman."
 tags: [gm]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mage, scholar, healer]
   occupation: Mage

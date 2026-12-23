@@ -6,7 +6,7 @@ subType: npc
 description: "The last prince of the cadet house of Nimeshun, who sits at the head of a long table in a ruined palace of fused glass and cannot turn a guest away."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: "Prince"

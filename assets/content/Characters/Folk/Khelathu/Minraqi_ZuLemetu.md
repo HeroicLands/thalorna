@@ -6,7 +6,7 @@ subType: npc
 description: "The Halzi'a of the river-island fortress at the second cataract, who tolls every barge that passes."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, scholar]
   occupation: Halzi'a

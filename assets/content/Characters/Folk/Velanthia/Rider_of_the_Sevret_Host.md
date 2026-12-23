@@ -6,7 +6,7 @@ subType: npc
 description: "A pass rider of the Sevret Host, who patrols the approaches of Karvogora and rides escort for the wagon trains, and who is owed the harvest pay."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, skirmisher]
   occupation: Pass Rider

@@ -7,7 +7,7 @@ description: "An impossibly rare and elusive mythic beast of incorruptible purit
 tags: [mythic, image-needed]
 data:
   packFolder: mythic
-  icon: icon-unicorn
+  icon: icon-delapouiteunicorn
   category: mythic
   templatePriority: null
   archetypes: []

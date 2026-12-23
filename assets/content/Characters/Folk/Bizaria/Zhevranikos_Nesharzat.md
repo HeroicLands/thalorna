@@ -6,7 +6,7 @@ subType: npc
 description: A younger, reform-minded herald who has begun to introduce informal elements into ceremonial conduct, named in Sakozes Bulides.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Herald

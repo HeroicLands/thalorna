@@ -6,7 +6,7 @@ subType: npc
 description: "Keeper of the Zerazendis Inn two streets back from Elissara's Long Quay, whose kitchen is the best in the lower town and whose tables hear the news of the estates, the quay and the river."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [guildsperson]
   occupation: Innkeeper

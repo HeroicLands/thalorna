@@ -6,7 +6,7 @@ subType: npc
 description: "The resident bailiff whom the three houses that farm the iron of Siderash choose to sit in the town's gatehouse and count the iron they buy."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [guildsperson, trader]
   occupation: Bailiff

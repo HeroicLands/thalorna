@@ -6,7 +6,7 @@ subType: npc
 description: "The Prince of Kwozheng, fifty-two, who holds the cold north of Tantsou and its marches against the steppe riders of Wogen Henzhwo, and is the bitter rival of the Prince of Mwonou."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Prince

@@ -6,7 +6,7 @@ subType: npc
 description: "The senior Temple Judge of Árdavon who keeps the Temple of the Twelve in Orzara for her priesthood, and who will answer the Black Flame's accession petition for the Forge-Lord's niche as every keeper before her has answered it."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, courtier, scholar]
   occupation: Keeper of the Temple of the Twelve

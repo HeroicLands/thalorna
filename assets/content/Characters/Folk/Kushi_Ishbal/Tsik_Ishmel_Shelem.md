@@ -6,7 +6,7 @@ subType: npc
 description: "The Keeper of the Owls of Ts'uqil Ish'bal at K'ushi Ish'bal, head of the contemplative branch who tends the groves where decay proceeds without interference."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: Keeper of the Owls

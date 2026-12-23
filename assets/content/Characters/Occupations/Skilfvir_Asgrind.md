@@ -6,7 +6,7 @@ subType: npc
 description: "The head huntsman of Lord Gnildurmil of Ashenwood Manor, who keeps the lord's grounds stocked and leads the hunting parties at his feasts."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [skirmisher, woodsman]
   occupation: Hunter

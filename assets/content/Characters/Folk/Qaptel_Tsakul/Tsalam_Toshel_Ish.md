@@ -6,7 +6,7 @@ subType: npc
 description: "The death-walker of Shelem Ch'alish who sits with each departing traveler in a cell under the gate and recites the passage below to the living."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: Death-walker of the gate

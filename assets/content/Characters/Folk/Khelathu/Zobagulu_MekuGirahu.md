@@ -6,7 +6,7 @@ subType: npc
 description: "The Halzi'a of the eastern marsh, who judges between the crocodile temples and the river-beast hunters."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, woodsman]
   occupation: Halzi'a

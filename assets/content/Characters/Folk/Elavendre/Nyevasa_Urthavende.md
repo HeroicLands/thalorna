@@ -6,7 +6,7 @@ subType: npc
 description: "A sorcerer, the former master of the enchanter Selith Halren, who has been destroying enchanted objects throughout the realm and is reported at Liranel, where the Order's expeditions are outfitted."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mage]
   occupation: Sorcerer

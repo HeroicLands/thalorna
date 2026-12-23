@@ -6,7 +6,7 @@ subType: npc
 description: "The reciter of Wulfstein, who holds the village's fights word for word for the tellings and recites its dead at Weskskald."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [entertainer, scholar]
   occupation: Reciter

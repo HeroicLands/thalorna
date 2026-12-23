@@ -6,7 +6,7 @@ subType: npc
 description: "A guardsman of the Meglai who walks a quarter, a quay or a gate of Galezkara."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Watchman

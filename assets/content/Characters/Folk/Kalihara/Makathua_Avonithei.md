@@ -6,7 +6,7 @@ subType: npc
 description: "The Market-Warden of Silumanu, a measure-keeper of the Avonithei who keeps the market where the pass lineages hand their loads to the terrace villages and settles disputes on its ground."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: Market-Warden

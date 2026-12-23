@@ -6,7 +6,7 @@ subType: npc
 description: "A scholar of the Thordimalon at Aurelane who travels the kingdom writing down what is old and strange, and who came down from the Túravel Hills this spring without his guide."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, mage]
   occupation: Scholar

@@ -6,7 +6,7 @@ subType: npc
 description: An ambitious trader of Valthari who finds the contract law Hálrikos Bránthira enforces an obstacle to her ambitions.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: Merchant

@@ -6,7 +6,7 @@ subType: npc
 description: "A common seaman of Mirtelos, reliable and well liked by his crewmates, who means to captain a ship of his own."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner]
   occupation: Common Seaman

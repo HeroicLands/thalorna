@@ -6,7 +6,7 @@ subType: npc
 description: "Hersvald of the forest-edge district under Vuldstead, who leads its men to the muster and keeps the steadings nearest the Peshtar forest armed against a tribe's answer to the cattle pact."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [skirmisher, woodsman]
   occupation: Hersvald

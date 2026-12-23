@@ -6,7 +6,7 @@ subType: npc
 description: "War Captain of the Qibudur, who led the riding party that drove off nearly a third of the Koserur horses in the year their wells failed."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, skirmisher]
   occupation: War Captain

@@ -6,7 +6,7 @@ subType: npc
 description: "The Harbormaster of Valthari, who keeps the port, its pilots and its wharves and levies the dues on every hull that crosses the bar, and who has had no hulls to count since the seamen's strike began."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner, courtier]
   occupation: Harbormaster

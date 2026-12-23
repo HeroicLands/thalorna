@@ -6,7 +6,7 @@ subType: npc
 description: "A clerk of the bonded warehouses who answers precisely and resents being checked."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Clerk

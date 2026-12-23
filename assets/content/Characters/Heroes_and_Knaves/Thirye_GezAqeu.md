@@ -7,7 +7,7 @@ description: "A leading player of Lin'Shelun elu Galezkara, born into a family o
 tags: [heroes-and-knaves, tradesfolk]
 data:
   banner: khelathubnr
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [entertainer]
   occupation: Thespian

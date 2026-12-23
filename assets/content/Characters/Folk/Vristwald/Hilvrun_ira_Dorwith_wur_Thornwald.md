@@ -6,7 +6,7 @@ subType: npc
 description: "A boatwoman of the Thornwald landing who poles her own fur boat down to Radavesh each winter and sells her best pelts at the sheds on the bank."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner, trader]
   occupation: Boat-Mistress

@@ -6,7 +6,7 @@ subType: npc
 description: "The Market-Warden of Siravao, a man of the stair lineage who carried and rebuilt the Southern Stair before he kept its market, and who holds the market days for loads the storms keep from coming down."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan, trader]
   occupation: Market-Warden

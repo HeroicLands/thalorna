@@ -6,7 +6,7 @@ subType: npc
 description: "The crown's coroner of Lísere, who holds the inquest on every sudden death and every wreck on the bay shore, and has a sheriff's rider dead at the reed-gap with a knotted cord in his hand."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [healer, scholar]
   occupation: Coroner

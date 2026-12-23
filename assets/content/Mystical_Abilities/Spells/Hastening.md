@@ -7,7 +7,7 @@ description: "Quickens movement; caster moves with supernatural speed and grace.
 tags: []
 data:
   kind: spell
-  icon: icon-firebdg
+  icon: icon-badgesfire
   assocAffiliation: thalorna-note-affiliation-pirethos
   templatePriority: null
   packFolder: spells

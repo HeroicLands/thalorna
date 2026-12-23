@@ -6,7 +6,7 @@ subType: npc
 description: "The headman of the river village the Soqritur hold under a second law, who keeps the river law among the fishing households and answers to the tribe's river-warden."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Headman

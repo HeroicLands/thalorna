@@ -6,7 +6,7 @@ subType: npc
 description: "Dovaq of the Guredur, a lean man past fifty who owns fewer camels than three of his camp heads and feeds more guests than all of them."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, woodsman]
   occupation: Dovaq

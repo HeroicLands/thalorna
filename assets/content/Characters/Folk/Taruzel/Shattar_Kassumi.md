@@ -6,7 +6,7 @@ subType: npc
 description: "Captain of the Clean Shields outside Orzara: Taruzel-born, cashiered from the empire's auxiliaries in the first month of the war though none of his men had deserted, and paid now by someone he will not name."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Mercenary Captain

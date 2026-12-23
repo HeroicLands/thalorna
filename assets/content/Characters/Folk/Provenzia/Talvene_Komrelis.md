@@ -6,7 +6,7 @@ subType: npc
 description: "The Warden of the Talote, who holds Provénzia's eastern march for the crown from Durvalis, musters its levy every spring and keeps the peace of the Winter Assize."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, woodsman]
   occupation: Warden of the Talote

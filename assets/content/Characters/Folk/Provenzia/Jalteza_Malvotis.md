@@ -6,7 +6,7 @@ subType: npc
 description: "The Admiral of Provénzia, who commands the crown's ships and coasts from Válaren City and asks the Treasurer for ships every quarter."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner, warrior]
   occupation: Admiral

@@ -6,7 +6,7 @@ subType: npc
 description: "A merchant of Lizela who deals in bullion and cut stone, whose word is the weight, and whose answer to the crown's salt loan will place his house in the quarrel it has always avoided."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, courtier]
   occupation: Merchant

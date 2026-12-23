@@ -7,7 +7,7 @@ description: "An intelligent, venomous insectoid predator that hunts in coordina
 tags: [dreadspawn]
 data:
   packFolder: dreadspawn
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: dreadspawn
   templatePriority: null
   archetypes: []

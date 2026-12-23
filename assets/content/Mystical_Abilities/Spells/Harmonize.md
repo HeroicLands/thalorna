@@ -7,7 +7,7 @@ description: "Unites allied group; enhances coordination and shared magical reso
 tags: []
 data:
   kind: spell
-  icon: icon-circle
+  icon: icon-delapouitecircle
   assocAffiliation: thalorna-note-affiliation-kentra
   templatePriority: null
   packFolder: spells

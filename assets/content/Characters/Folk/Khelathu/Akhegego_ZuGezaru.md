@@ -6,7 +6,7 @@ subType: npc
 description: "The Halzi'a of the Great Land, the old burial-ground of the first dynasties."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, cleric]
   occupation: Halzi'a

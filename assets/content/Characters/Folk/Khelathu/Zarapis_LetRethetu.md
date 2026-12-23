@@ -6,7 +6,7 @@ subType: npc
 description: "The Halzi'a of the flax fields, whose linen-weaving towns clothe the empire."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: Halzi'a

@@ -6,7 +6,7 @@ subType: npc
 description: A smuggling magnate of Ornetho, master of the city's largest company of carters, who has run contraband through its gates for decades and wins his seized goods back in the courts.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: Smuggling Magnate

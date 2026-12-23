@@ -6,7 +6,7 @@ subType: npc
 description: "The prince of Zhitavesh's reeve at the pass market, who tolls the wagons at the south gate, keeps the order of the stables and answers to the captain of the retinue."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: Reeve of the Pass Market

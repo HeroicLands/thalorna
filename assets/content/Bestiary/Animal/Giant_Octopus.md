@@ -7,7 +7,7 @@ description: "A solitary, fiercely territorial deep-water cephalopod whose crush
 tags: [animal]
 data:
   packFolder: animals
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: animal
   templatePriority: null
   archetypes: []

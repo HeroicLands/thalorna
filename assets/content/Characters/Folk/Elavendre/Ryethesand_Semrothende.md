@@ -6,7 +6,7 @@ subType: npc
 description: "The Master of the Envoys' College at Port Aelion, who chooses which envoy goes where, takes the Order's patronage that the other Colleges refuse, and holds that an envoy must know the Order to speak to it."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: Master of the College

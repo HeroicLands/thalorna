@@ -6,7 +6,7 @@ subType: npc
 description: "A Soqritur rider who stayed at Semukarov through the fishing season and answers for a boy's death over a mooring post and a broken net-stake."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [skirmisher]
   occupation: Rider

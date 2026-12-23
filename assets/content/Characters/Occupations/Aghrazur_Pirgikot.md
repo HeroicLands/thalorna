@@ -6,7 +6,7 @@ subType: npc
 description: "A Bizarian caravan escort of enormous size and long field service, who sells his sword to merchants crossing the Bizarian lands and works free of any army."
 tags: [soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Man-at-Arms

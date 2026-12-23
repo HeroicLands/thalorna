@@ -6,7 +6,7 @@ subType: npc
 description: "Head of the revived House of Vahurdash by the settlers' acclamation, a careful man of forty-six who governs a town of four thousand on a single channel and sits at the Council of the Princes as a seventh among equals."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Head of a House

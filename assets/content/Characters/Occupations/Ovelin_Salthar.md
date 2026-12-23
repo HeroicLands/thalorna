@@ -6,7 +6,7 @@ subType: npc
 description: "A chandler of Liranel who makes the tall lights that waiting families burn at the temple of Lizelas."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Chandler

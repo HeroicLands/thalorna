@@ -6,7 +6,7 @@ subType: npc
 description: "A lord of Ethalosse who walked out through the raiders' fire behind Hauletta on the night of the Fires on Nelgan, and helped lay the wounded Dhargan in the court of worked stone."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, mage]
   occupation: Lord

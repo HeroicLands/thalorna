@@ -6,7 +6,7 @@ subType: npc
 description: "The ataman of the Tarvál Host, who holds the eastern caravan roads and their toll posts for the prince of Brelavesh and lets that prince hear what the steppe tribes offer."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, skirmisher]
   occupation: Ataman

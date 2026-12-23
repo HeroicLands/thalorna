@@ -7,7 +7,7 @@ subType: npc
 description: "A Patterned Cloak of Q'o Kul'qat who walks its treaty fields as Marshal of the Hunt."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Marshal of the Hunt

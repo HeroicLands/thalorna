@@ -6,7 +6,7 @@ subType: npc
 description: The current head of the shipwrights' guild of Krisamar, who acts as a political buffer between Trufios Veghekos and the harbor consortia.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [guildsperson, artisan]
   occupation: Guild Master

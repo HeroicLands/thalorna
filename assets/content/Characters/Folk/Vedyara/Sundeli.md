@@ -6,7 +6,7 @@ subType: npc
 description: "The mistress of the Samonta of Madukupa's household, who watches every guest as one watches a debt."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Mistress of the House

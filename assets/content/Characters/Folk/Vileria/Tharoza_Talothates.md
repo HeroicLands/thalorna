@@ -6,7 +6,7 @@ subType: npc
 description: "The zoralus of Moktur, the province's commander of order at Tirellan, who commands its urban cohorts, keeps the peace of the Keep and the forum, and defers to the jailer Zerofon Kalmakanes on the province's prison."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Commander

@@ -6,7 +6,7 @@ subType: npc
 description: "A senior pleader of Sharimun's Litigants' Guild who carries the name of the Qizikuni of Besikar, argues their trade disputes before the Arbitrators and is hard on the young litigants in his chambers."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, courtier]
   occupation: Litigant

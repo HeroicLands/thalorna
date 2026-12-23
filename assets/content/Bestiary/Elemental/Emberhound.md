@@ -7,7 +7,7 @@ description: "A cunning fire elemental in animal form, combining a predator's ta
 tags: [elemental]
 data:
   packFolder: elementals
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: elemental
   templatePriority: null
   archetypes: []

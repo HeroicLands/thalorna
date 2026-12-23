@@ -6,7 +6,7 @@ subType: npc
 description: "Guide of the Guredur, who holds the tribe's routes across the sands and goes with each caravan that has bought passage."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman, trader]
   occupation: Guide

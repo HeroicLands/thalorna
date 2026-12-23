@@ -6,7 +6,7 @@ subType: npc
 description: "The clerk of the gate of Tvurnholm, who writes down every arrival and marks the ones the watch is to follow."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Gate Clerk

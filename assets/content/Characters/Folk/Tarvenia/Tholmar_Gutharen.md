@@ -6,7 +6,7 @@ subType: npc
 description: A captain of the Kávrenath garrison who commands the sector beside Zolta Thelvaris and resents her more valuable posting.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Captain

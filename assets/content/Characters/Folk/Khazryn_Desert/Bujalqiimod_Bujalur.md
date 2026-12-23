@@ -6,7 +6,7 @@ subType: npc
 description: "Dovaq of the Bujalur, a patient man of about fifty-five who speaks the League's tongue, has sold horses to the Eastern March for thirty winters and holds his tribe's truce while the Lord Commander's officers count its winter camps."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: Dovaq

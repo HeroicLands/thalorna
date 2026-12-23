@@ -7,7 +7,7 @@ description: "A single steady light, carried at hand height by a figure that wal
 tags: [shadowspawn, image-needed]
 data:
   packFolder: shadowspawn
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: shadowspawn
   templatePriority: null
   archetypes: []

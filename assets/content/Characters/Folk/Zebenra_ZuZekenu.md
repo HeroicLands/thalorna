@@ -6,7 +6,7 @@ subType: npc
 description: "A Lem'Nelgir leading the temple priesthood's case against the sacred hunt, holding that the herds are simply expanding and the company's work is obsolete"
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: "Lem'Nelgir of the Temple Priesthood"

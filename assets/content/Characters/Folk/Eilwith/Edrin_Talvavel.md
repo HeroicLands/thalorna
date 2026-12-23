@@ -6,7 +6,7 @@ subType: npc
 description: "Chaplain of the Order of the Just Blade and a priest of Árdavon at Kelivren, who swears the Order's knights, blesses their swords and preaches the war on the Seilvri as the light of Árdavon carried to a people outside every law."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: Chaplain of the Order

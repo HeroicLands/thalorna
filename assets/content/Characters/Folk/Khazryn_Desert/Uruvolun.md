@@ -6,7 +6,7 @@ subType: npc
 description: "An Uruvol guide of the Ghoshiqor who sells the news of what the dunes uncover and takes nothing in a dead city."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman, trader]
   occupation: "Guide"

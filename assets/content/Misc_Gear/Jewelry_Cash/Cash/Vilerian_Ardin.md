@@ -6,7 +6,7 @@ description: "Imperial silver coin; the standard unit of account for ordinary co
 tags: [jewelry_cash]
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: cash
   weight: 0.0033
   value: 1

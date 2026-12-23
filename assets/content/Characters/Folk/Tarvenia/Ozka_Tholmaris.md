@@ -6,7 +6,7 @@ subType: npc
 description: "The Captain of the Watch of Valthari, who commands the zórala that keeps the streets and quays and the militia the chartered trades raise for the walls."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Captain of the Watch

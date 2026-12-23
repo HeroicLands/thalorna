@@ -6,7 +6,7 @@ subType: npc
 description: "A guard-woman of House Bera-Sehel who keeps the House's yards behind the quay."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Guard-Woman

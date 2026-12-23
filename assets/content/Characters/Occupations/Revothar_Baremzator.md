@@ -6,7 +6,7 @@ subType: npc
 description: A circuit priest of Lizelas who walks twelve tenant villages around Polthara, healing the sick and keeping the villages supplied with food and medicines.
 tags: [clergy]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: Priest

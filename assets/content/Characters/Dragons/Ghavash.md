@@ -6,7 +6,7 @@ subType: npc
 description: "A young fire dragon, about a century old, who has come down in the last few years into the open desert of the Dunhara, claimed a volcanic plug and two oases, and burns caravans on the roads to the Vilérian shore."
 tags: []
 data:
-  icon: icon-dragonheadft
+  icon: icon-faithtokendragonhead
   templatePriority: null
   archetypes: [warrior]
   occupation: null

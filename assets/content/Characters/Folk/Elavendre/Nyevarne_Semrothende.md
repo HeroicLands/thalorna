@@ -6,7 +6,7 @@ subType: npc
 description: "The Justiciar of Élavendre, a lady of a house of the first rank who heads the royal courts of the cities and shires and holds every magistrate to the first question: was the complainant warned."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: Justiciar

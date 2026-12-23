@@ -6,7 +6,7 @@ subType: npc
 description: "A K'anulmah of the embassy Ne'ok Ba'ate keeps at the court of Ish'ilankul, second to its Ch'umts'om, who carries the private messages of the Ts'enmah's house."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Envoy's second

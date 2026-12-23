@@ -6,7 +6,7 @@ subType: npc
 description: "Paramount of the Ruwozi and Convener of the Great Lubemo, who must summon the council that is to hear a war in which her own clan is a party."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, cleric]
   occupation: Paramount

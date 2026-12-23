@@ -6,7 +6,7 @@ subType: npc
 description: "The Keeper of the Count of the Eagle House, who holds its gifts and debts in memory and knows how far short of the Bear House's feasts the first seat stands."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, courtier]
   occupation: Keeper of the Count of the Eagle House

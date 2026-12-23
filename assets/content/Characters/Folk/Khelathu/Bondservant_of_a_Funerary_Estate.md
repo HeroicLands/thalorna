@@ -6,7 +6,7 @@ subType: npc
 description: "A bondservant of a great house's funerary estate, who works its fields and carries for its embalmers and offering-priests."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Bondservant

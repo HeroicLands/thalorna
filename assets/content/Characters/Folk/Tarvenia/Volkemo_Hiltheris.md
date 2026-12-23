@@ -6,7 +6,7 @@ subType: npc
 description: "The Hammer-Priest of Ithrakemtho, the upper house of the Sacred Forge on the pilgrims' path to Lezkora, who keeps the house's forge, lamp and book and has begun counting the pairs in pilgrims' gray who pass his door."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, artisan]
   occupation: Hammer-Priest

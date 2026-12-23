@@ -6,7 +6,7 @@ subType: npc
 description: "A Tarvenan miner of Ardalis, unfree and bound to the king's land at the iron hill, who has left it without leave more than once."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Miner

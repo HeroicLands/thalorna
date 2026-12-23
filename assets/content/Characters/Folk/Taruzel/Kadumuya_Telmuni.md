@@ -6,7 +6,7 @@ subType: npc
 description: "A counting house owner in Besikar who keeps merchants’ cargo accounts, arranges payments and offers a quiet desk for settling disputed balances."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   archetypes: [trader]
   occupation: Counting House Owner
   culture: taruzelianclt

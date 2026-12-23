@@ -6,7 +6,7 @@ subType: npc
 description: "A wealthy trader of Port Aelion whose fortune grew considerably because he consistently followed the advice of Tárella Pelthal."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: Merchant Prince

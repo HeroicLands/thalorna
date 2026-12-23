@@ -6,7 +6,7 @@ subType: npc
 description: "Master of the Vaskelen shipping house on Orzara's Wharves: its warehouses, its river fleet and its sea hulls bring the only grain that can reach the capital faster than Hilen's, and he wants trade free and the Khelathi contract."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, mariner]
   occupation: Shipping Merchant

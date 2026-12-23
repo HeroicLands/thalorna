@@ -6,7 +6,7 @@ description: "The cut-stone seal a factor of a Taruzelian merchant house carries
 tags: []
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: jewelry
   weight: 0.05
   value: 0

@@ -6,7 +6,7 @@ description: "Sharpened steel disc thrown or hand-held; cavalry skirmisher's pre
 tags: []
 data:
   kind: weapon
-  icon: icon-circle
+  icon: icon-delapouitecircle
   category: Knife
   weight: 0.5
   value: 3

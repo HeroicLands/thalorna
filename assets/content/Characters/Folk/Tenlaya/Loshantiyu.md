@@ -6,7 +6,7 @@ subType: npc
 description: "A Grass People delegate named by the council of the Red Stone Compact to live at the quarry until the next summer, who rows every party across for its night on the island and holds them to its peace."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Keeper of the Quarry

@@ -6,7 +6,7 @@ description: "A short-hafted hardwood mattock with a broad blade, the tool by wh
 tags: [kalihara]
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: expedition
   weight: 2.5
   value: 6

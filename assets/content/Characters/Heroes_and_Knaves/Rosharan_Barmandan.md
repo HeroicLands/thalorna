@@ -6,7 +6,7 @@ subType: character
 description: "A shipwright of Valmakhend whose experimental hulls draw the Shebarader's coast-charting commissions and the suspicion of the older yards."
 tags: [heroes-and-knaves, guilded, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Shipwright

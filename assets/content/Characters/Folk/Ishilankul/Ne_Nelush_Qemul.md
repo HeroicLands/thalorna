@@ -6,7 +6,7 @@ subType: npc
 description: "The Master of the Blessing of Shilan Ish'lan at Ish'ilankul, who anoints assembling caravans and issues the charms cut with the god's glyph."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: Master of the Blessing

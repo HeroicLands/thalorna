@@ -6,7 +6,7 @@ subType: npc
 description: "Storm-Reader of the Hvarn, reader of the eastern weather, who wants the weather read each dawn and a day's travel refused when it cannot be survived."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman, mage]
   occupation: Storm-Reader

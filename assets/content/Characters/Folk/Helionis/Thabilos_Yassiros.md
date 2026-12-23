@@ -6,7 +6,7 @@ subType: npc
 description: "The strátimor of Pelagora, elected by the assembly again and again to command its fleet and militia, who keeps the sea lanes of the eastern Vilérian Sea and keeps the assembly's vote one season at a time."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, mariner]
   occupation: Strátimor

@@ -6,7 +6,7 @@ subType: npc
 description: "First Smith of the Gar-Au and chair of the Gar'Melnu, presiding over the most contentious internal politics the guild has seen in a generation"
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan, courtier]
   occupation: "First Smith of the Gar-Au"

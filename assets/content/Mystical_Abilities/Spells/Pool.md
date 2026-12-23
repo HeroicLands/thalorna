@@ -7,7 +7,7 @@ description: "Creates body of water; water persists or evaporates gradually."
 tags: []
 data:
   kind: spell
-  icon: icon-circle
+  icon: icon-delapouitecircle
   assocAffiliation: thalorna-note-affiliation-kentra
   templatePriority: null
   packFolder: spells

@@ -6,7 +6,7 @@ subType: npc
 description: "A reciter of the northern circuit who spends the hunting season at Kherzulakhem, telling the odes and winter tellings at the evening fires to hunters of both deserts for hides, meat and salt."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [entertainer]
   occupation: Reciter

@@ -6,7 +6,7 @@ subType: npc
 description: "The head of Madupada, a bee-keeper whose wax goes into the janpoda's arrow bindings."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Bee-keeper and village head

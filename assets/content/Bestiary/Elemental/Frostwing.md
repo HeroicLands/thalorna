@@ -7,7 +7,7 @@ description: "An intelligent aerial hunter of deep winter, migrating toward the 
 tags: [elemental]
 data:
   packFolder: elementals
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: elemental
   templatePriority: null
   archetypes: []

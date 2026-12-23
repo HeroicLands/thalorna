@@ -6,7 +6,7 @@ subType: npc
 description: "A collector who questions publicly whether a craftsman's work is worth its extraordinary cost, and who is not entirely wrong"
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [guildsperson]
   occupation: "Collector"

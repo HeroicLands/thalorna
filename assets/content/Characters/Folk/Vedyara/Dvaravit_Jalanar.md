@@ -6,7 +6,7 @@ subType: npc
 description: "The keeper of the head-gate at Khandapur, who opens the channels after the year's water is divided."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Gate-keeper

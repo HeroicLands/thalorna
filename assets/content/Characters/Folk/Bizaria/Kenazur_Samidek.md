@@ -6,7 +6,7 @@ subType: npc
 description: "The Eldest of the Council of Veridon, a horse-trader who has sat longest on the village council and speaks for the village to the Iron Wolves Company's quartermaster."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: Eldest of the Council

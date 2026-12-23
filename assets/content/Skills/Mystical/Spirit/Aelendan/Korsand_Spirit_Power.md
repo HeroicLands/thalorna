@@ -6,7 +6,7 @@ subType: mystical
 description: "Standing with Korsand, the Gray Wolf of the Ridge—how the hunt-rite is made to this Kindred, and his terms kept."
 tags: [first-gods, spirit-power]
 data:
-  icon: icon-psychicwaves
+  icon: icon-lorcpsychicwaves
   templatePriority: null
   parent: sohl-note-skill-spirit
   packFolder: spiritskillsaelendan

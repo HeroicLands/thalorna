@@ -6,7 +6,7 @@ subType: npc
 description: "The widow of a Volkemara net-master, refusing his boat share until she learns who was with him on the night the town says the sea took him."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: ["trader"]
   occupation: "Net-master’s widow"

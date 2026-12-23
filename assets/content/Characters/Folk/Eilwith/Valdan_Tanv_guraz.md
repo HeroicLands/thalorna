@@ -6,7 +6,7 @@ subType: npc
 description: "Elder of the house of the guarding of the gate and Speaker at the Gate of Vorgald, the Khazár the Vardain and the lowlands call the lord of the hold, who has asked the valleys how many more mouths their granaries will carry."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, warrior]
   occupation: Speaker at the Gate

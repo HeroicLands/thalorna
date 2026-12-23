@@ -6,7 +6,7 @@ subType: npc
 description: "A stout Sentija who served in the Maharava's host and now keeps the gate of the Samonta's household at the Sweet Well, where he hands every guest a cup before a word is said."
 tags: [soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Gate-Ward

@@ -6,7 +6,7 @@ subType: npc
 description: "A licensed companion of the Academy of the Silver Veil, schooled for eight years in music, rhetoric, law and the art of reading people, who sits at a patron's table and keeps in touch with the Academy's other graduates."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, entertainer]
   occupation: Companion

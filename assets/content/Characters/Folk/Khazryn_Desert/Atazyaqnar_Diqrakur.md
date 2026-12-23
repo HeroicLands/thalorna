@@ -6,7 +6,7 @@ subType: npc
 description: "Dovaq of the Diqrakur, a man in his late forties whose row of standing stones runs to twenty-two, eleven of them for Atarzád herdsmen of the Burqalod."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Dovaq

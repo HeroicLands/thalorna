@@ -6,7 +6,7 @@ subType: npc
 description: A young hunter of Walrus Place who wants Whale Point made to answer for the shares it no longer sends, and would bring back the bone armor to do it.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, skirmisher]
   occupation: Youth of the winter house

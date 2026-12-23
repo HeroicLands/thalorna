@@ -6,7 +6,7 @@ subType: npc
 description: "Water-Warden of an Uruvolur band, who keeps the band's secret wells and the order in which they are drawn."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman, healer]
   occupation: Water-Warden

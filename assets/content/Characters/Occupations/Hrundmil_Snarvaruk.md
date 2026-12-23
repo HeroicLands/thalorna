@@ -6,7 +6,7 @@ subType: npc
 description: "The head jailer of the king's prison at Knalthstead, a Nordman freeman of thirty years' service who keeps the rules the same for every prisoner and has never been bought."
 tags: [soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Jailer

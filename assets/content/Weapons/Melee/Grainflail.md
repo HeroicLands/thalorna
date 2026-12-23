@@ -6,7 +6,7 @@ description: "Threshing-floor flail for rapid unpredictable arc; militia's acces
 tags: []
 data:
   kind: weapon
-  icon: flail
+  icon: delapouiteflail
   category: Flail
   weight: 3
   value: 16

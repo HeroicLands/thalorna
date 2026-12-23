@@ -6,7 +6,7 @@ subType: npc
 description: "Shaman of the Khaaqidur, who burns seed on hot stones in the smoke tent and shouts the sky's word to the moot."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, mage]
   occupation: Shaman

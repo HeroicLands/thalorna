@@ -6,7 +6,7 @@ subType: npc
 description: The Lawspeaker of Nordheim, who keeps the law in memory and recites it at the ting at Knalthstead, a lean woman who forgets nothing she has once heard declared.
 tags: [nordlands]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Lawspeaker

@@ -6,7 +6,7 @@ description: "Paper from the war debt Taruzel owes Au'Khelathu for the aid that 
 tags: []
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: scribe
   weight: 0.02
   value: 0

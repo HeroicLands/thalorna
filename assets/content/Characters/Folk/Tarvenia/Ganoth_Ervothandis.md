@@ -6,7 +6,7 @@ subType: npc
 description: The careful king of Galvaren, of the house of Ervothandis, who came to the throne in 632 and sits at the head of the Long Table at Durvolka.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: King of Galvaren

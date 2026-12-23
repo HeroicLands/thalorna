@@ -6,7 +6,7 @@ subType: npc
 description: "A silver prospector of the smithing clans of the Silver Gorges, who picked up a piece of silver dressed on three faces on a valley track beyond the Eastern Reach and means to climb above its terraces at the thaw."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan, woodsman]
   occupation: Silver Prospector

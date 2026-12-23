@@ -6,7 +6,7 @@ subType: npc
 description: "A clerk of the Court of Pleas at Torvaleth, who copied the terms of the crown fair, refused a third copy and has climbed to Lezkora to swear to what she copied."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Clerk

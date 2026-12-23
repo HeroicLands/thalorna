@@ -6,7 +6,7 @@ subType: npc
 description: "The best moose hunter of the Beaver band, who has said at the fire that he will take his family to winter with another band at break-up, because the Beaver band's beaver are gone."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Hunter

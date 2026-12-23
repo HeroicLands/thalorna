@@ -6,7 +6,7 @@ description: "The tablet on which the last prince of old Vahurdash is sung to ha
 tags: [artifact, khazryn]
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   weight: 1
   value: 0
   quality: 0

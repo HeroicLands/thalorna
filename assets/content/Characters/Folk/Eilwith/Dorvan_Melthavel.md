@@ -6,7 +6,7 @@ subType: npc
 description: "Master of Galethoi of the Dúnavarre Synod, who posts the Synod's young mages to the realm's offices and to the courts of Eilwìth, and so decides which court keeps its advisors."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mage, courtier]
   occupation: Master of Galethoi

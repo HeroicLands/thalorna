@@ -6,7 +6,7 @@ subType: npc
 description: A lieutenant who served under Ághrazur Pirgikot in the Black Serpent Company and survived its dissolution.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Lieutenant

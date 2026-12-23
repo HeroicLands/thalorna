@@ -6,7 +6,7 @@ subType: npc
 description: "A Karmija of the ghat families of Muktoshvara who keeps the Quiet Song's wood-gift while the wood-sellers hold up the price of a pyre."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: Wood-keeper

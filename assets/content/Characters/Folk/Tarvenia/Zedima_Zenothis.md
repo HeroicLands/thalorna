@@ -6,7 +6,7 @@ subType: npc
 description: The mother of Father Ostaran Dorvás, a daughter of a well-known scholar and the widow of a knight of the royal guard, who is the sister of the archbishop of Polthamis.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Noblewoman

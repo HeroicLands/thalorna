@@ -6,7 +6,7 @@ subType: npc
 description: "Senoni of the Middle Sarveda Janpoda, who wants the militia raised at the sabhra's call and the shrena's strongroom guarded in the meantime."
 tags: [soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Senoni

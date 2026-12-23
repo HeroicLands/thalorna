@@ -6,7 +6,7 @@ subType: character
 description: "A courtier and counselor whose charm and wit save her homeland from a cruel advisor."
 tags: [paragon, heroes-of-asguard, administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Courtier and Counselor

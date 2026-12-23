@@ -7,7 +7,7 @@ description: "An ice dragon of four centuries or more, thirty-two to forty-eight
 tags: [mythic, image-needed]
 data:
   packFolder: mythic
-  icon: icon-dragonheadft
+  icon: icon-faithtokendragonhead
   category: mythic
   templatePriority: null
   archetypes: []

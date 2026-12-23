@@ -7,7 +7,7 @@ description: "A pool of dark in the hollows of the burned ground round Dvilgvata
 tags: [shadowspawn, image-needed]
 data:
   packFolder: shadowspawn
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: shadowspawn
   templatePriority: null
   archetypes: []

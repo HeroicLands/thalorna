@@ -6,7 +6,7 @@ subType: npc
 description: "Senapavi of Bhumipal, who wants the five companies fed and the escort money paid on the day it falls due."
 tags: [soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Senapavi

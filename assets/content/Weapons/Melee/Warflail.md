@@ -6,7 +6,7 @@ description: "Spiked chain-joined heads bypassing guard; armor-defeating reach f
 tags: []
 data:
   kind: weapon
-  icon: flail
+  icon: delapouiteflail
   category: Flail
   weight: 5
   value: 60

@@ -6,7 +6,7 @@ subType: npc
 description: "The swordsman who carries Hárivren's colors at the Grand Games, twice the winner of the sword games and the favorite to win them a third time."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Swordsman

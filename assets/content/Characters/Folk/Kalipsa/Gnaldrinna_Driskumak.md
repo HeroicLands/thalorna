@@ -6,7 +6,7 @@ subType: npc
 description: "The whale-watcher of Hvelmnes on Kalipsa's South Shore, who keeps the headland lookout and its signal fire, and sings the old Nordmen songs at the weddings of the old city each winter."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [entertainer, mariner]
   occupation: Lookout and Singer

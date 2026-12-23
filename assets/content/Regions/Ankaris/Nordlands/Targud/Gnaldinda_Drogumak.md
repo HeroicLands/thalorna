@@ -6,7 +6,7 @@ subType: npc
 description: The reeve of the river landing at Tvalgard, who collects its tolls and settles disputes on its quay.
 tags: [nordlands]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, courtier]
   occupation: Harbor-reeve

@@ -6,7 +6,7 @@ subType: npc
 description: "The healer of the Oasis of Tevrazavad, a bonesetter and midwife of one of the households that keep the palms the year round, who nurses the sick of any tribe that waters at the spring."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [healer]
   occupation: Healer

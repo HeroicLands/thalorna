@@ -6,7 +6,7 @@ subType: npc
 description: "The Shok'almah of Shelem this season, a warrior-noble named to lead the city's levy guarding the feather canoes on the river until the campaign ends and he is set aside."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, mariner]
   occupation: "Shok'almah of Shelem"

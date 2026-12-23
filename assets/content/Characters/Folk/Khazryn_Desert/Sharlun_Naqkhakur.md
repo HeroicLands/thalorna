@@ -6,7 +6,7 @@ subType: npc
 description: "Guide of the Naqkhakur, who takes the grain strings east from Jonkhiq along the road to the market-camps."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman, trader]
   occupation: Guide

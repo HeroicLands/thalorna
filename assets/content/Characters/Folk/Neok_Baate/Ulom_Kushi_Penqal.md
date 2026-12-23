@@ -6,7 +6,7 @@ subType: npc
 description: "The warrior-noble the Ts'enmah of Ne'ok Ba'ate named war-leader for one campaign, who keeps apart from his household until it ends."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: "Shok'almah"

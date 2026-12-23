@@ -6,7 +6,7 @@ subType: npc
 description: "The Treasurer of Provénzia, a Kalveza money-house's son who keeps the crown's revenue and is asking the coastal houses for a loan against the salt revenue."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, guildsperson]
   occupation: Treasurer

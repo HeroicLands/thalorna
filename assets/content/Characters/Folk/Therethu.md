@@ -6,7 +6,7 @@ subType: npc
 description: "Master of Gar-Qelti, who buys timber exclusively from one supplier and has publicly defended her expertise against skeptics"
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: "Master of Gar-Qelti"

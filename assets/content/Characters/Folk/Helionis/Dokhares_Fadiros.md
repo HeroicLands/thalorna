@@ -6,7 +6,7 @@ subType: npc
 description: A wealthy merchant engaged in systematic fraud within the agorin marketplace, named in Gáberos Khaddaris.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: Merchant Lord

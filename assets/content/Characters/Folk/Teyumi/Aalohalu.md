@@ -6,7 +6,7 @@ subType: npc
 description: The Keeper of the South Road at the South House, who receives everyone who comes out of the desert and decides what goes north, and whose hold on the trade has a crack in it.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, courtier]
   occupation: Keeper of the South Road

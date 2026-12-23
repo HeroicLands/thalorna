@@ -6,7 +6,7 @@ subType: npc
 description: "A kaan-sili of Visvaan, seventeen, set to draw the warm patches of the Warm for the archive, whose fresh drawing does not lie over the archive's oldest one, and who will carry the elders' tools on the next Tenth-Year Walk."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, cleric]
   occupation: Kaan-sili

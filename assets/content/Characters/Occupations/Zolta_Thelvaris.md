@@ -6,7 +6,7 @@ subType: npc
 description: "A captain of the Kávrenath garrison on the Asturath frontier, from a family of garrison commanders, who leads fifty soldiers against smugglers, deserters and bandits."
 tags: [soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Man-at-Arms

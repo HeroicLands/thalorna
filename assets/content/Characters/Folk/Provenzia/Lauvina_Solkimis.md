@@ -6,7 +6,7 @@ subType: npc
 description: "A factor of a Válaren merchant house who has traced the finest early fruit in the western valleys to Kivarel's quickened field and means to sell it under its own mark."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: Factor

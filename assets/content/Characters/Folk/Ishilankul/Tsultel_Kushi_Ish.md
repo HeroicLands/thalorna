@@ -6,7 +6,7 @@ subType: npc
 description: "The Reckoner of the Feeding of the Faith of K'ayik Ch'alish at Kul'taq'an, who fixes the hour at which each flame is fed, an early feeding being a fault."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: "Reckoner of the Feeding"

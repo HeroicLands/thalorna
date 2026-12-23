@@ -7,7 +7,7 @@ description: "A ton-heavy reptile disguised as a rocky outcrop, its enormous dom
 tags: [animal]
 data:
   packFolder: animals
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: animal
   templatePriority: null
   archetypes: []

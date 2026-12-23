@@ -7,7 +7,7 @@ description: "Ritual binding substantial arcane energy into vessel; months-long 
 tags: []
 data:
   kind: spell
-  icon: icon-circle
+  icon: icon-delapouitecircle
   assocAffiliation: thalorna-note-affiliation-kentra
   templatePriority: null
   packFolder: spells

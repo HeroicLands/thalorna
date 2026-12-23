@@ -6,7 +6,7 @@ subType: npc
 description: "Well-Cutter of a Bodekur clan, a young rider who recuts the clan's mark over every well another tribe has marked."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [skirmisher, woodsman]
   occupation: Well-Cutter

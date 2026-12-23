@@ -6,7 +6,7 @@ subType: npc
 description: "The Devapavi of a mother-temple on the south bank of the lower Bharava, who confirms the eleven estate-keepers of its endowment and keeps every license away from the forest's interior."
 tags: [heroes-and-knaves, clergy]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: Devapavi (Senior Priest of a Mother-Temple)

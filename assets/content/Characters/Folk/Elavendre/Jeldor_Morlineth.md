@@ -6,7 +6,7 @@ subType: npc
 description: "A hill knight of Valdun who leads the hill levy's muster under the walls, a local man whose opinion of the court's cavalry is unprintable and whose record against Varokh and Grukar bands is better."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [skirmisher, warrior]
   occupation: Levy-Captain

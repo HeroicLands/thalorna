@@ -6,7 +6,7 @@ subType: npc
 description: "Guide and Water-Warden of the Qibudur, who holds the routes of the eastern grass and the order in which the horse herds are watered."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman, trader]
   occupation: "Guide, Water-Warden"

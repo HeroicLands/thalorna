@@ -6,7 +6,7 @@ subType: npc
 description: "The father of Emperor Weileng, who abdicated in 632 AF as the price of the peace and took the vow name Fuzo, and whose household in Lengwou is a cost the court cannot meet."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: Retired Emperor

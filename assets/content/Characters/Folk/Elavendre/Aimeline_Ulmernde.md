@@ -6,7 +6,7 @@ subType: npc
 description: "A minor noblewoman of Liranel with a keen interest in alchemical remedies, who suffers from a rare blood disorder and commissions tonics and elixirs from Sevren Mírkelis."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Noblewoman

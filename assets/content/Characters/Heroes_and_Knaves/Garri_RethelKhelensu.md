@@ -7,7 +7,7 @@ description: "A philosopher and teacher of Galezkara, born to a merchant and a d
 tags: [heroes-and-knaves, guilded, tradesfolk]
 data:
   banner: khelathubnr
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Scholar

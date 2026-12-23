@@ -7,7 +7,7 @@ description: "A small, clever fire elemental serving as scout or messenger, harm
 tags: [elemental]
 data:
   packFolder: elementals
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: elemental
   templatePriority: null
   archetypes: []

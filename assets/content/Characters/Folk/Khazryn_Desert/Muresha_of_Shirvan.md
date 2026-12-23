@@ -6,7 +6,7 @@ subType: npc
 description: "Heir-in-exile of the House of Shirvan and First of the Seven at the Council of the Princes, a scholar of forty who keeps the house's case for the recovery of Shirvan and buys every tablet that comes out of the city."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, courtier]
   occupation: Princess in Exile

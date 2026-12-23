@@ -7,7 +7,7 @@ description: "The female Grukar spawner, one per colony, immobile in her chamber
 tags: [folk]
 data:
   packFolder: folk
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: grukar
   templatePriority: null
   archetypes: []

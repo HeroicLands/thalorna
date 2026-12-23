@@ -6,7 +6,7 @@ subType: npc
 description: "A mage of the Order and sekeros of the Arcane Inquisition, sent from Velisara with a notary to take over the hunts of the Order's chapter at Kudumel."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mage, scholar]
   occupation: Sekeros

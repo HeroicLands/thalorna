@@ -6,7 +6,7 @@ subType: npc
 description: "The headwoman of Muktoshvara, who keeps the cremation ghats the whole janpoda uses."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: Ghat-keeper and headwoman

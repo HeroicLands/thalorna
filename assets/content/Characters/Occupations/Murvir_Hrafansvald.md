@@ -6,7 +6,7 @@ subType: npc
 description: "A Knalthstead jeweler who sets amber and silver for the town's court and values gemstones for nobles and traders."
 tags: [guilded, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Jeweler

@@ -6,7 +6,7 @@ subType: npc
 description: "An Outcaste steward of the Samonta's household at the Sweet Well, never asked to the high table, who keeps the household's ledger in his own hand."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Steward

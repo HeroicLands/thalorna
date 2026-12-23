@@ -7,7 +7,7 @@ description: "A massive pale desert scorpion up to nine feet long, an ambush pre
 tags: [animal]
 data:
   packFolder: animals
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: animal
   templatePriority: null
   archetypes: []

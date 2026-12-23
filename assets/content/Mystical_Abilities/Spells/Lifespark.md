@@ -7,7 +7,7 @@ description: "Creates self-replenishing pocket of breathable air in drowning vic
 tags: []
 data:
   kind: spell
-  icon: icon-water
+  icon: icon-badgeswater
   assocAffiliation: thalorna-note-affiliation-hidalis
   templatePriority: null
   packFolder: spells

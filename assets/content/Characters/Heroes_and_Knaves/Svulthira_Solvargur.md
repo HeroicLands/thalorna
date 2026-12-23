@@ -6,7 +6,7 @@ subType: character
 description: "A trapper of Thraldfjord in Nordheim, a trapper's daughter and master of the forest behind the fjord who kills only what she needs and has begun to doubt the trade."
 tags: [heroes-and-knaves, common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Trapper

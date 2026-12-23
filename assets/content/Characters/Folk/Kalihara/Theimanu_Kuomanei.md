@@ -6,7 +6,7 @@ subType: npc
 description: "The Keeper of the Failing Works at Kuomithei, a custodian whose wind-stone went white, who keeps the count of the island's white works and wants something left to tend."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: Keeper of the Failing Works

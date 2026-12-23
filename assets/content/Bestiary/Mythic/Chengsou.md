@@ -7,7 +7,7 @@ description: "A long, hornless made drake of a Tantsou river that rides a high s
 tags: [dreadspawn, mythic, image-needed]
 data:
   packFolder: mythic
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: mythic
   templatePriority: null
   archetypes: []

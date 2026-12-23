@@ -6,7 +6,7 @@ subType: npc
 description: "An Amradi caravan-master of Tahrodan with thirty wagons of grain and salt standing at the handover well and no escort he is allowed to hire."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: Caravan-Master

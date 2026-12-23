@@ -6,7 +6,7 @@ description: "Heavy spherical or flanged mace-head; champion's crushing blow."
 tags: []
 data:
   kind: weapon
-  icon: icon-club
+  icon: icon-badgesclub
   category: Club
   weight: 8
   value: 120

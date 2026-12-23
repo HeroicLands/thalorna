@@ -6,7 +6,7 @@ subType: npc
 description: "A Ha'nalmah of Shelem, who holds a cacao town on the slopes above the city under its Kulmah by inheritance, collects its tribute and hears its disputes."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: "Ha'nalmah of a cacao town"

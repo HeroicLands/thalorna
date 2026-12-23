@@ -6,7 +6,7 @@ subType: npc
 description: "The Ch'alish Ts'uqal of the Faith of Nal'ik Ts'uqal at Ne'ok Ba'ate, Keeper of Dreams and head of the dream-keepers, who carries a vision to the Ts'enmah when one bears on the city."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, healer]
   occupation: "Ch'alish Ts'uqal"

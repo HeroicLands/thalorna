@@ -6,7 +6,7 @@ subType: npc
 description: "The abbess of the great granary monastery at Zhitavesh, who holds the lowland reserve, mediates between the princes and the Hosts, and will not let the prince count her barn."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: Starbrat

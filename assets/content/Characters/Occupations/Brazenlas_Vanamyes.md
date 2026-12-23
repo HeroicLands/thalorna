@@ -6,7 +6,7 @@ subType: npc
 description: "An embalmer of Korvenara, third of his line, who prepares the town's and the garrison's dead by his grandfather's rite and will not hurry it for anyone."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Embalmer

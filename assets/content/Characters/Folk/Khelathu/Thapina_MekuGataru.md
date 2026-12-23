@@ -6,7 +6,7 @@ subType: npc
 description: High priestess known throughout the region for her spiritual wisdom and grace, who fell into a sleep from which she has not woken, named in Gasher Let'Rethetu and Meqet-Garu.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: High Priestess

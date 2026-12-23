@@ -6,7 +6,7 @@ subType: npc
 description: "A smuggler of the Lísere shore who runs untaxed cargo past the tally-house on dark nights, a stock figure for the coast's contraband runners."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [infiltrator, mariner]
   occupation: Smuggler

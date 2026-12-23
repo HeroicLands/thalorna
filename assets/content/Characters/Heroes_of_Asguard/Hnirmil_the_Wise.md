@@ -6,7 +6,7 @@ subType: character
 description: "A seer and runemaster of Odvar who stops a war between two jarls with a single rune."
 tags: [paragon, heroes-of-asguard, mages]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, mage]
   occupation: Seer and Runemaster

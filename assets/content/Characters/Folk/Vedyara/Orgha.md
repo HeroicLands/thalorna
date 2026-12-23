@@ -6,7 +6,7 @@ subType: npc
 description: "A former appraiser with a precise hand, who led a Chinnasutra cell into the forest after the gilded figures of a dead city and has not come back."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [infiltrator]
   occupation: Cell Leader

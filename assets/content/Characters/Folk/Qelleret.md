@@ -6,7 +6,7 @@ subType: npc
 description: "A servant dismissed for sloppiness and dangerous corner-cutting, who holds that the standards were the problem"
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: ""

@@ -6,7 +6,7 @@ subType: npc
 description: A canoe master of the Canoe Kin at Tikoq Hipai who sails north three times a year to buy back captives from the Cedar People.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner, trader]
   occupation: Canoe master

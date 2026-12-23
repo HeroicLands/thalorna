@@ -6,7 +6,7 @@ subType: npc
 description: "The singer of the crest of the ridge the upper Bharava calls the Standing Lights, who grows the old trees there into hearths and opposes the fire a lord of the enclave wants set below them."
 tags: [gm]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan, mage]
   occupation: Singer of the Crest

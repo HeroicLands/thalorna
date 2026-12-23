@@ -6,7 +6,7 @@ description: "Temple regalia worn by a Triyacharya, its three cords standing for
 tags: []
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: religious
   weight: 0.5
   value: 65

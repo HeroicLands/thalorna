@@ -6,7 +6,7 @@ subType: npc
 description: "Guide-mother of a hearth at Tsokhar, the poorest village on the western wall, whose lineages hold the Guides' Road and whose word on the weather ends the question."
 tags: [heroes-and-knaves, common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Guide-mother

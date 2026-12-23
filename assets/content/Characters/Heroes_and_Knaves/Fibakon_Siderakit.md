@@ -6,7 +6,7 @@ subType: character
 description: "A merchant-broker of Thálassos who finds rare and custom-made luxury goods for noble houses and wealthy collectors."
 tags: [heroes-and-knaves, guilded, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, courtier]
   occupation: Merchant

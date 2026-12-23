@@ -6,7 +6,7 @@ subType: npc
 description: The elderly physician who tutored Júthara Jamithon in herbal medicine and natural philosophy and is now her retired mentor.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [healer, scholar]
   occupation: Physician

@@ -6,7 +6,7 @@ subType: npc
 description: "The leader at whose fire the bands of the Ngotola camp at the honey gatherings, a man who has never been named leader."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Leader of the Ngotola

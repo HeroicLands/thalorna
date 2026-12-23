@@ -6,7 +6,7 @@ subType: npc
 description: "The Prime Marendos of the Dúnavarre Synod, head of state of the Kingdom of Dúnavarre, who presides in the closed session at Reivònmuur while it divides over the cost of the war on the Seilvri."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mage, courtier]
   occupation: Prime Marendos

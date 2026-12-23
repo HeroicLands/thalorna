@@ -6,7 +6,7 @@ subType: character
 description: "A courtesan and power broker who rises from a brothel to the city's elite."
 tags: [hero, heroes-of-asguard, administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Courtesan and Power Broker

@@ -6,7 +6,7 @@ subType: character
 description: "A master thatcher whose roofs last decades longer than most, honest and blunt with customers and devoted to Mótefnir the Maker."
 tags: [heroes-and-knaves, common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Thatcher

@@ -7,7 +7,7 @@ description: "A tactical spirit-realm assassin born of murder, moving unseen and
 tags: [spirit]
 data:
   packFolder: spirit
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: spirit
   templatePriority: null
   archetypes: []

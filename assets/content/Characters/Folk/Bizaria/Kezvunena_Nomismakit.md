@@ -6,7 +6,7 @@ subType: npc
 description: The most feared litigant in the Bizarian League's commercial courts, to whom Nomasáhr Paraklavos was apprenticed.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, courtier]
   occupation: Advocate

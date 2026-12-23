@@ -6,7 +6,7 @@ subType: npc
 description: An elder of Ibotsain in Eskarath, who settles what the young of the spring's clans dispute from his memory of custom and takes the water order to the Galtsurath when a quarrel will not end.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Elder

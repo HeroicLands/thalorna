@@ -6,7 +6,7 @@ subType: npc
 description: "Master of Gar-Zekhemulu, an antiquarian so absorbed in his collection that he does not notice what his steward's excellence costs her"
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: "Master of Gar-Zekhemulu"

@@ -7,7 +7,7 @@ description: "A colossal four-foot-tall hyena built for bone-crushing bite force
 tags: [animal]
 data:
   packFolder: animals
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: animal
   templatePriority: null
   archetypes: []

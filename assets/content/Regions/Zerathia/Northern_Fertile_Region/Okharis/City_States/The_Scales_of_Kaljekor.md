@@ -6,7 +6,7 @@ description: "The gilded balance in the temple-marketplace of Kaljekor, on which
 tags: [artifact, relic, okharis, market]
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   weight: 40
   value: 0
   quality: 0

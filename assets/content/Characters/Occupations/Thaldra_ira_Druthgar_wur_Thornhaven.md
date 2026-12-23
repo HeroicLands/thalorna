@@ -6,7 +6,7 @@ subType: npc
 description: "A seaman who crews the river-boats carrying Thornhaven's goods toward Velanthian markets and is known as Thorn."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner]
   occupation: Common Seaman

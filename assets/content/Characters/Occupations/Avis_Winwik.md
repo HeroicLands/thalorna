@@ -6,7 +6,7 @@ subType: npc
 description: "Eivis Winwik sails from Thornburi as a supercargo, responsible for the goods rather than the handling of the ship."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, mariner]
   occupation: Merchant (Supercargo)

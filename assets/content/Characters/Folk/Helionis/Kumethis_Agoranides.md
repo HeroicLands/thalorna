@@ -6,7 +6,7 @@ subType: npc
 description: "The arsir of Thirenae, a senior scholar of the philosophical council who gives the year his name and wants the line between arcane theory and practice kept where the colleges drew it."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, courtier]
   occupation: Arsir

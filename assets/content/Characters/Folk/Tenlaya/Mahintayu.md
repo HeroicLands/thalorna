@@ -6,7 +6,7 @@ subType: npc
 description: The bundle keeper of the Cairn band, who will not walk the lanes at Thunder Cliff with the bundle's stones until the bands give away a robe for every animal that rotted.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: Bundle keeper

@@ -6,7 +6,7 @@ subType: npc
 description: "The Rector of the Academy of Medicine and Manuscripts at Aurelane, a physician who keeps the kingdom's greatest scriptorium and wants to know who paid it to copy an account of Sirmenne."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [healer, scholar]
   occupation: Rector of the Academy of Medicine and Manuscripts

@@ -6,7 +6,7 @@ subType: npc
 description: "The Lord of the Enclave of Ethalosse, raised by every voice of the threshold enclave, who decides what the Senali say to the human world and what goes back down in the mouths of the Áelendan who carry."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, courtier]
   occupation: Lord of the Enclave

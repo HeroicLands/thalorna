@@ -6,7 +6,7 @@ subType: npc
 description: "A singer and wayfarer of Seirasto, one of the youngest of its hearths, who goes north alone to Haulonna and brings word back down to the wood."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [entertainer, woodsman]
   occupation: Singer and Wayfarer

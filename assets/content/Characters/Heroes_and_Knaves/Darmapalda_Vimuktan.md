@@ -6,7 +6,7 @@ subType: character
 description: "A bodyguard of Danurkot of the first rank, who works from the margins of Vedyaran society for wealthy and discreet clients."
 tags: [heroes-and-knaves, soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Bodyguard

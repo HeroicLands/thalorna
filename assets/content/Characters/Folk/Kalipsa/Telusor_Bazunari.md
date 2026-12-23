@@ -6,7 +6,7 @@ subType: npc
 description: "Kalipsa's Consul at Sarmelis, a Valtari broker of hull shares who holds the city's seal for its traders' disputes on the outer quay and brokered the Norodari's winter hulls."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, courtier]
   occupation: Broker and Consul

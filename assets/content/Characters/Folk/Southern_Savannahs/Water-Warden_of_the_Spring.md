@@ -6,7 +6,7 @@ subType: npc
 description: "The Ékunda watcher who sees at night who has watered at the spring."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, woodsman]
   occupation: Water-Warden

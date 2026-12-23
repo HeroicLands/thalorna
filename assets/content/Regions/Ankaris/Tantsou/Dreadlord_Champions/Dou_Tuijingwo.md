@@ -6,7 +6,7 @@ subType: npc
 description: "The Emperor's own champion, never beaten, who led the longest campaign beyond the Wall."
 tags: [draft]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Dreadlord

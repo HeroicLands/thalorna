@@ -6,7 +6,7 @@ subType: npc
 description: "A healer of Aelirosse who sits with the sick in the enclave and at the forest's edge, and who fostered the Áelendan child who carried the Oak-Warden's sayings out of the wood."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [healer]
   occupation: Healer

@@ -6,7 +6,7 @@ subType: npc
 description: "A forager of the Ngotola bands who climbs for wild honey and carries it to the Leopard King's Court when the Spotted Guard asks."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Honey-Gatherer

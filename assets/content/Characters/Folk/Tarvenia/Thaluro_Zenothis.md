@@ -6,7 +6,7 @@ subType: npc
 description: The Árdavonian archbishop at Polthamis, who confirms the arbitrations of Father Ostaran Dorvás under seal and is the brother of Ostaran's mother.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: Archbishop

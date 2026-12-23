@@ -6,7 +6,7 @@ subType: npc
 description: "A young scout of the Cliff band, who reports to the hunt chief alone and has found the herds thin across the whole western plain."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [skirmisher, woodsman]
   occupation: Scout

@@ -7,7 +7,7 @@ description: "A tyrannical, fiercely territorial drake of harsh high peaks that 
 tags: [dreadspawn, mythic]
 data:
   packFolder: mythic
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: mythic
   templatePriority: null
   archetypes: []

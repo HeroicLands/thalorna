@@ -7,7 +7,7 @@ description: "Makes a door or lid resist opening."
 tags: [tantsou]
 data:
   kind: spell
-  icon: icon-anvilbdg
+  icon: icon-badgesanvil
   assocSkill: skill-petition
   templatePriority: null
   packFolder: stdpetitions

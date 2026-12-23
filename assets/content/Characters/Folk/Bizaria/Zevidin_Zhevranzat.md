@@ -6,7 +6,7 @@ subType: npc
 description: A marendos (master) of the Hidalis Zulen and scholar of theoretical thaumaturgy to whom Fodios Rores was apprenticed at fourteen.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mage, scholar]
   occupation: Marendos of the Hidalis Zulen

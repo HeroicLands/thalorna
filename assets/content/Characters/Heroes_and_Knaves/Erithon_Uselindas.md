@@ -6,7 +6,7 @@ subType: character
 description: "Lord Doros’s archer-guard in Nartun, a disciplined marksman devoted to Lizelas and the Verdant Sanctum."
 tags: [heroes-and-knaves, soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [skirmisher, woodsman]
   occupation: Yeoman Archer

@@ -6,7 +6,7 @@ subType: npc
 description: "The senior sergeant of the Kept cohort under the hill in Áuldalon, a kindly old soldier who sits nearest the guests and tells them to eat."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Hundar Kerval

@@ -7,7 +7,7 @@ description: "A reclusive abomination of bear strength and porcupine quills that
 tags: [dreadspawn]
 data:
   packFolder: dreadspawn
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: dreadspawn
   templatePriority: null
   archetypes: []

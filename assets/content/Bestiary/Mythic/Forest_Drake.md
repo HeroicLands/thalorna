@@ -7,7 +7,7 @@ description: "A small, intelligent semi-arboreal drake ruling the forest canopy,
 tags: [mythic]
 data:
   packFolder: mythic
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: mythic
   templatePriority: null
   archetypes: []

@@ -6,7 +6,7 @@ subType: npc
 description: Head of the largest of the six steel kin groups of Ne' Ki'ahkul, who speaks for all six.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Speaker of the Six of the Steel Kin

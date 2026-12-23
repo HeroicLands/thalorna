@@ -7,7 +7,7 @@ description: "A tall, lean clay-pan ambusher whose polished scales shimmer like 
 tags: [animal, image-needed]
 data:
   packFolder: animals
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: animal
   templatePriority: null
   archetypes: []

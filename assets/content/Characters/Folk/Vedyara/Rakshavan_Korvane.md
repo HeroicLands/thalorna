@@ -6,7 +6,7 @@ subType: npc
 description: "Senapavi of Shikhalaya, who wants the near and far chieftains held in one host until the acclamation is done."
 tags: [soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Senapavi

@@ -6,7 +6,7 @@ subType: npc
 description: "A senior centurion discharged twenty-six years ago, whom the veterans' stairs of the River Circle and the Spire Circle call their tribune: he promises them the pension is untouchable, and every claimant courts him for the Circles."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Veteran and Tribune of the Stairs

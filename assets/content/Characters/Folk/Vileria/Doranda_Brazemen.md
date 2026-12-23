@@ -6,7 +6,7 @@ subType: npc
 description: "Mistress of Thremuzara’s largest salt pans, setting the spring price followed by the other four families and resisting a village’s attempt to buy elsewhere."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: ["trader"]
   occupation: "Salt-pan owner"

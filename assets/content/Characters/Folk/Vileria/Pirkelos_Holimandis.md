@@ -6,7 +6,7 @@ subType: npc
 description: "The elder and voice of Milanthos, a farming village on the Tirellan circuit of Moktur: a former militia commander in his seventies who keeps the village's muster list and shelters the healer-priest Azendas Damator."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Village Elder

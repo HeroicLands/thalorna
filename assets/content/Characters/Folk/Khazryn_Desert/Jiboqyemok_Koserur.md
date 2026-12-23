@@ -6,7 +6,7 @@ subType: npc
 description: "Scout of the Tigh'Savaran, the fastest rider of the band, who has watched the Kenodur camps alone for months and found two where the captives may be held."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman, skirmisher]
   occupation: "Scout of the Tigh'Savaran"

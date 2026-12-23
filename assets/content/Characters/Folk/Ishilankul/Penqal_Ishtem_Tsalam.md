@@ -6,7 +6,7 @@ subType: npc
 description: "The Keeper of the Burned of the Severers, who keeps the list of every codex the order has burned and why, and nothing of what the codex said."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, cleric]
   occupation: Keeper of the Burned

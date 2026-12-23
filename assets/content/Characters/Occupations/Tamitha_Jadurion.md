@@ -6,7 +6,7 @@ subType: npc
 description: "A mason of Pelagora who lays brick and stone on the harbor works and public buildings and is judged by her wall."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Mason

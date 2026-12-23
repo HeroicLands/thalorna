@@ -6,7 +6,7 @@ subType: npc
 description: "The old Grukar-Hushk of the Kingsdelf nest under the Three Sisters, who has led its raids on the Stoniford horse runs for years and carries a bounty of a horse's price at the Stoniford fair-court."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Raid-leader of the Kingsdelf nest

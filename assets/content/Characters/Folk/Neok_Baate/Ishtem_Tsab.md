@@ -6,7 +6,7 @@ subType: npc
 description: The boy attendant of the Warden Ish'mel Ts'uma Ch'upul at the Red Steps, who carries her case of plans and wants to be taken into the Wardens.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Boy attendant

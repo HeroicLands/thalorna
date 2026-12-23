@@ -6,7 +6,7 @@ subType: character
 description: "A Provenzian bodyguard raised by the warrior-monks of Brazemas, who works the Elanmere fair and has guarded Lord Dalren Mórlineth before."
 tags: [heroes-and-knaves, soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, cleric]
   occupation: Bodyguard

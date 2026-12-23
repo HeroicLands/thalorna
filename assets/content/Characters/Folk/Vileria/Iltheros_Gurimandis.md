@@ -6,7 +6,7 @@ subType: npc
 description: "Soraks’s senior magistrate and a cloth merchant, selling the empty city’s columns to meet its tax assessment while still seeking a repaired bridge."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: ["trader", "courtier"]
   occupation: "Senior town magistrate"

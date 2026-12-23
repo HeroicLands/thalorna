@@ -6,7 +6,7 @@ subType: npc
 description: "The Kolembozi Reach-Elder whose landing has no water in it."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, woodsman]
   occupation: Reach-Elder

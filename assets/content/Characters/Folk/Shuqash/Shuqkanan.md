@@ -6,7 +6,7 @@ subType: npc
 description: The chief of Kulaiwil, the richest beach on the Bead Coast, whose marriages tie her town to six others and to whose house every quarrel on the coast comes.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: Chief of Kulaiwil

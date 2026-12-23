@@ -6,7 +6,7 @@ subType: npc
 description: The Keeper of the Count of the Bear House at Lamekis, who has kept the house's count for thirty years and has never been wrong in public.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, courtier]
   occupation: Keeper of the Count of the Bear House

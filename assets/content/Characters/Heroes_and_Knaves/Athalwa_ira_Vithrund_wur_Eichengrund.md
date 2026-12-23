@@ -6,7 +6,7 @@ subType: character
 description: "The War Chief of Eichengrund, acclaimed by her warband and one of the few women in Vristwald memory to hold a village war seat, whose victories and foreign contacts divide the village."
 tags: [heroes-and-knaves, administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: War Chief

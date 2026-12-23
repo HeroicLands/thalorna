@@ -6,7 +6,7 @@ subType: npc
 description: "A mapmaker of Polthara who walks and draws the estates of the Hilen country, plain plans for their stewards and gilded ones for the collectors of the capital, and who knows the wooded margins better than its bandits do."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, artisan]
   occupation: Cartographer/Artist

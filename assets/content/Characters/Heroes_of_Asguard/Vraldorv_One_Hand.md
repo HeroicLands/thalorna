@@ -6,7 +6,7 @@ subType: character
 description: "A one-handed warrior and judge who challenges an unjust jarl to trial by combat in Eidgar's name."
 tags: [paragon, heroes-of-asguard, soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Warrior and Judge

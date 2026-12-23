@@ -6,7 +6,7 @@ subType: npc
 description: The king's marshal at Tvalgard, who masters the muster of the fort-rotation and commands the household men.
 tags: [nordlands]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Hirvstjori

@@ -6,7 +6,7 @@ subType: npc
 description: "Leofith Chilwell traps vermin on the tenants' land beside the royal wood at Kings-hollow."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Trapper

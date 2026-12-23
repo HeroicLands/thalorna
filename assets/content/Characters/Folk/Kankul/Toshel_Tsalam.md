@@ -6,7 +6,7 @@ subType: npc
 description: "Court reckoner of Lishep'ikum, who keeps the city's tables of the moon on the platform and sends a copyist to Ne' Ch'akalkul every year."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Court reckoner of Lishep'ikum

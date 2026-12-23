@@ -6,7 +6,7 @@ subType: npc
 description: The Eagle House noble who leads its midsummer canoes north past the glaciers to trade at the Ice-Edge People's Trading Shore.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner, trader]
   occupation: Leader of the northern canoes

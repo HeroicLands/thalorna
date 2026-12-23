@@ -6,7 +6,7 @@ subType: npc
 description: "The ostler who keeps the stable at Frithhaven's landing, where Velanthian traders and Varokh boat crews leave their horses."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Ostler

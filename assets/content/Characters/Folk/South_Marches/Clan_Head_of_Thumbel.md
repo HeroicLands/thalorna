@@ -6,7 +6,7 @@ subType: npc
 description: "The head of the Dorumbe clan whose tents stand around the rock-cistern at Thumbel Camp."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, warrior]
   occupation: Clan Head

@@ -6,7 +6,7 @@ subType: npc
 description: A worldly trader and collector of fine things who has become a regular guest and social ally of Agélara Stetes.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: Merchant-Lord

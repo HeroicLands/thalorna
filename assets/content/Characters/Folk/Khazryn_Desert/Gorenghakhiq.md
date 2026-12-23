@@ -6,7 +6,7 @@ subType: npc
 description: "A gray, careful guide of the grass who has crossed the Ghoshiqor fourteen times and has never lost a string."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman, trader]
   occupation: "Caravan Guide"

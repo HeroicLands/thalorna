@@ -6,7 +6,7 @@ subType: npc
 description: "A thief-taker of Bethura called the Hound of Bethura, a peasant's daughter of Sehela trained in the Kharessa, who is on the trail of the fugitive Grammatissa Rashira of House Safiron and does not say who hired her."
 tags: [heroes-and-knaves, hero, soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, skirmisher]
   occupation: Bounty Hunter

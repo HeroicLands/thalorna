@@ -6,7 +6,7 @@ subType: npc
 description: "The grove-elder of the oldest orchard at Lámanis, who tries the cases that concern trees and wants the lip-stone of the dry holy well found and brought home."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, woodsman]
   occupation: Grove-Elder

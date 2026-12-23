@@ -6,7 +6,7 @@ subType: npc
 description: "A copyist hired by the Library of Thirenae, who copies worn codices, keeps the desk where readers take and return them, and writes the slips for the volumes waiting for the binder."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan, scholar]
   occupation: Copyist

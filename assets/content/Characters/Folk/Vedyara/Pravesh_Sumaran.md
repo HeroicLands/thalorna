@@ -6,7 +6,7 @@ subType: npc
 description: "Koshadyoksha of Shikhalaya, who wants the customs-house's revenue counted twice and found equal both times."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: Koshadyoksha

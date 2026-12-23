@@ -6,7 +6,7 @@ subType: npc
 description: Arsir of the Council of Marthelea, the primary political support of Dumares Rafiros.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Arsir of the Council of Marthelea

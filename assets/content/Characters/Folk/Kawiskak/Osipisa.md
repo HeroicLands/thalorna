@@ -6,7 +6,7 @@ subType: npc
 description: The lake keeper of the Loon Lake, who keeps its weirs and its stories and fed a starving family of strangers the bands would have driven away.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman, scholar]
   occupation: Lake keeper

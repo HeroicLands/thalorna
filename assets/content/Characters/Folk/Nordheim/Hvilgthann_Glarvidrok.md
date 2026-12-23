@@ -6,7 +6,7 @@ subType: npc
 description: The hersvald of Glarvei, a careful steward of what he can afford, whose roofs are his pride, named in Hrandrinna Drekanótt and Glarvei.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Hersvald

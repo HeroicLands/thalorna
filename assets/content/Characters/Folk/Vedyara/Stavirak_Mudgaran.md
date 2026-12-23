@@ -6,7 +6,7 @@ subType: npc
 description: "Stovira, an elder of the Sabhra of the Adanshreni, who wants the Sabhra's judgments recorded so that no later elder can alter them."
 tags: [guilded]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [guildsperson, scholar]
   occupation: Stovira

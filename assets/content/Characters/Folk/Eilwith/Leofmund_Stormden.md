@@ -6,7 +6,7 @@ subType: npc
 description: "The tarkelos of the Republic of Ondareth, who answers for its treasury at Thornburi and says the republic cannot pay for the fleet and the frontier in one year."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, infiltrator]
   occupation: Tarkelos

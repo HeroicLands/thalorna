@@ -6,7 +6,7 @@ subType: npc
 description: "The commander of the crown's post at the wells of Marukupa, who decides which caravans go on."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Commander of the wells

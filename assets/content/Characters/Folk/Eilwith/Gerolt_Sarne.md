@@ -6,7 +6,7 @@ subType: npc
 description: The Flame-Warden named in Blackkiln Priory’s old accounts, whose voice answers from its largest kiln.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: Flame-Warden

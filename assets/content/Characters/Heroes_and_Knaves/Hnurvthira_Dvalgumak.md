@@ -6,7 +6,7 @@ subType: character
 description: "A clothier of Tvarnmark in Norgaad, a weaver's daughter and worshipper of Mótefnir who keeps a workshop in the market quarter and is trusted with her customers' secrets."
 tags: [heroes-and-knaves, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan, trader]
   occupation: Clothier

@@ -6,7 +6,7 @@ subType: npc
 description: "A bondservant of the Ithorinu who carries water to the record hall of Ithorinu, whom a wind-stone of the Ring answers, and who feels the stone above the Cloud Pass working badly while its lineage says it is well."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Water-carrier

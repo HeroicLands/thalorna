@@ -6,7 +6,7 @@ subType: npc
 description: "Knight-Captain of the West in the Order of the Just Blade, who commands the war on the Seilvri from Kelivren and cuts the Order's road a few miles deeper into Teilvari every summer, believing he carries the light of Árdavon."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Knight-Captain of the West

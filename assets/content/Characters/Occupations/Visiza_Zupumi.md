@@ -6,7 +6,7 @@ subType: npc
 description: "A bodyguard of Sazumun who guards whoever pays her, from Dunhari traders at a sale in Jiramun to factors walking home from the slope after dark."
 tags: [soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Bodyguard

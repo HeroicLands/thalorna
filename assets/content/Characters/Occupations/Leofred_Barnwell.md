@@ -6,7 +6,7 @@ subType: npc
 description: "Leofred Barnwell treats patients in Ashford, taking fees from prosperous households and making room for drovers who arrive with little besides an injured animal and their own bruises."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [healer]
   occupation: Physician

@@ -6,7 +6,7 @@ subType: npc
 description: "The Warden of the Abandoned Temple of the Owl Keepers, who holds a structure the order has deliberately ceased to maintain and prevents anyone from repairing it."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: Warden of the Abandoned Temple

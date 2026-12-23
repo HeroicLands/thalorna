@@ -7,7 +7,7 @@ description: "The Thaz'Lekhau of Qe'aret, born at Amqelu-Legez to a minor Legha'
 tags: [heroes-and-knaves, clergy]
 data:
   banner: khelathubnr
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: Priest

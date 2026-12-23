@@ -6,7 +6,7 @@ subType: npc
 description: "The head of Ikshukshetra, who boils its cane and sells what the janpoda has to spare."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Cane-boiler and village head

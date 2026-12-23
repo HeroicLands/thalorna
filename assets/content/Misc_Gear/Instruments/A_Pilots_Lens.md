@@ -6,7 +6,7 @@ description: "A palm-sized disc of ithasul, a living held stone of a current-sto
 tags: [kaan-sul, kalihara]
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: instruments
   weight: 0.2
   value: 0

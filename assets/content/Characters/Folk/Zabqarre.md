@@ -6,7 +6,7 @@ subType: npc
 description: "The Halzi'a of Gar-Reth'Sa'ar, an administrator of the old school who governs by precedent and dislikes being surprised."
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: Halzi'a

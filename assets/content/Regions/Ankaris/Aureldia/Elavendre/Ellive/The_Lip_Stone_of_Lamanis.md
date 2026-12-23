@@ -6,7 +6,7 @@ description: "The worn ring of gray stone through which the holy well in the old
 tags: [artifact, elavendre]
 data:
   kind: miscgear
-  icon: icon-water
+  icon: icon-badgeswater
   weight: 120
   value: 0
   quality: 0

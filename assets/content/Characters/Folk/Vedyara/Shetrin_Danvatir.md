@@ -6,7 +6,7 @@ subType: npc
 description: "A tenant farmer of Mashakshetra whom the village sends to walk the levee when the river rises, and who lost a granary and a brother to the last flood."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Tenant farmer

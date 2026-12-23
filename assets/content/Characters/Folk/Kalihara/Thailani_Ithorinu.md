@@ -6,7 +6,7 @@ subType: npc
 description: "The Speaker for the Island and Elder of the lineage that keeps the Council's record at Ithorinu, the one Kaliharan who may answer a foreign power, with a question to put abroad that she cannot ask without saying why."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: Speaker for the Island

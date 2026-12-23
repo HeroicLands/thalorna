@@ -6,7 +6,7 @@ description: "Chain-slung metal sphere slides past shields; heavy cavalry's armo
 tags: []
 data:
   kind: weapon
-  icon: flail
+  icon: delapouiteflail
   category: Flail
   weight: 4
   value: 75

@@ -6,7 +6,7 @@ subType: npc
 description: "Ganoka of the Forest Estates, who wants the felling and tapping seasons fixed and the lac harvest timed to the coast's price."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, mage]
   occupation: Ganoka

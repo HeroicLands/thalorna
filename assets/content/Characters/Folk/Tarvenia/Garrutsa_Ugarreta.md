@@ -6,7 +6,7 @@ subType: npc
 description: "A herald of the king of Asturath, a sworn man of the king's household who carries the king's word up the valleys and to other crowns under the protection heralds keep even among enemies."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, skirmisher]
   occupation: Herald

@@ -6,7 +6,7 @@ subType: npc
 description: A younger, more charismatic advocate who is slowly taking Nomasáhr Paraklavos's clients and position.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, courtier]
   occupation: Advocate

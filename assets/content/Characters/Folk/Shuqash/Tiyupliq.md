@@ -6,7 +6,7 @@ subType: npc
 description: The Sky Elder of the Shell-Bead People at Kulaiwil, eldest of the astronomer-priests and keeper of the Measure of Kulaiwil.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: Sky Elder

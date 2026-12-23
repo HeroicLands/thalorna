@@ -6,7 +6,7 @@ subType: npc
 description: "The Customs Officer of Kalipsa, who collects the dues on every hull and cargo under the Harbormaster and takes the spring tonnage census with tally-men whom both parties of the Captains' Council have bought."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: Customs Officer

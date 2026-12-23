@@ -6,7 +6,7 @@ subType: npc
 description: "Guide and Water-Warden of the Koserur, who keeps the tribe's three wells and takes caravans down the last day's march to Qiiso."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman, trader]
   occupation: "Guide, Water-Warden"

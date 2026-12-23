@@ -6,7 +6,7 @@ subType: npc
 description: The bundle keeper of Bison Ford, who has kept the village's bundle and the Corn Hoe for thirty winters and must answer the Forks' quarrel over the cache pits.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: Bundle keeper

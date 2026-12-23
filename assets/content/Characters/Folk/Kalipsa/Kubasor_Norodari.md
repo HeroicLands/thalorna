@@ -6,7 +6,7 @@ subType: npc
 description: "The head of the Norodari, the house of Kalipsa's lower quay risen in a decade on the fur trade through Sarmelis, who leads the newer houses on the Captains' Council and means to keep the old houses from the Harbormaster's chain."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, courtier]
   occupation: Head of a Seafaring House

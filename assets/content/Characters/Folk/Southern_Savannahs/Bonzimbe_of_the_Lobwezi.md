@@ -6,7 +6,7 @@ subType: npc
 description: "Blind senior griot of the Long Pact, who carries its terms, the genealogies of the five paramounts and the judgments of twenty-three Lubemos, rules nothing and is asked by every clan."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, cleric]
   occupation: Griot

@@ -6,7 +6,7 @@ subType: npc
 description: "The crown's harbor-clerk at Sirlathen, who counts every hull that comes over the bar of the Berav with its flag, tonnage and cargo, and knows that the pilots tell her less than they see."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Harbor-Clerk

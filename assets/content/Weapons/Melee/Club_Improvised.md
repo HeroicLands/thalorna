@@ -6,7 +6,7 @@ description: "Branch or timber wrenched to hand; widow-maker of necessity."
 tags: []
 data:
   kind: weapon
-  icon: club
+  icon: badgesclub
   category: Club
   weight: 3
   value: 0

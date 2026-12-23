@@ -6,7 +6,7 @@ subType: npc
 description: Captain and leader of a band that acts against violent criminals whom the official justice system refuses to prosecute, named in Fileze Stenikot.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Vigilante Captain

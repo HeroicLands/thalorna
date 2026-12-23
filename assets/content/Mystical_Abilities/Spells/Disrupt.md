@@ -7,7 +7,7 @@ description: "Interrupts spell-casting; shatters focus and ruins ongoing magic."
 tags: []
 data:
   kind: spell
-  icon: icon-circle
+  icon: icon-delapouitecircle
   assocAffiliation: thalorna-note-affiliation-kentra
   templatePriority: null
   packFolder: spells

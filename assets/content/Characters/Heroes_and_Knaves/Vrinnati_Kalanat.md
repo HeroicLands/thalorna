@@ -6,7 +6,7 @@ subType: npc
 description: "A Sentija horse-soldier of the four hundred of Bharyastan, twenty-six, who has ridden in the tribute escort every spring for ten years and wants the escort placed under one captain."
 tags: [heroes-and-knaves, soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Horse-Soldier

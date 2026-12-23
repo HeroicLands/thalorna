@@ -6,7 +6,7 @@ subType: npc
 description: "The Speaker of Luanoa, a tide-pool keeper of the Thavurithei who presides over the east-coast assembly in her town's year, carries its agreements to Stillwater, and cannot settle what a lineage will not bring."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: Speaker of Luanoa

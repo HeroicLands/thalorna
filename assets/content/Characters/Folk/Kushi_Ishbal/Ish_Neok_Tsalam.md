@@ -6,7 +6,7 @@ subType: npc
 description: "A Ts'obmah of K'ushi Ish'bal, head of twenty households chosen from among them, who counts them each year for the cord-keepers and leads them in the labor turn."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: "Ts'obmah"

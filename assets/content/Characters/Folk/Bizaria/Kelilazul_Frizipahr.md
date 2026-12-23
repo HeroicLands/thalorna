@@ -6,7 +6,7 @@ subType: npc
 description: The deceased master cartographer who mentored Damáklios and demanded precision to the point of obsession, named in Damáklios Bridutis and The Cartographers' Guild of the Bizarian League.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan, guildsperson]
   occupation: Master Cartographer

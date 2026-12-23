@@ -6,7 +6,7 @@ subType: npc
 description: "A litigant of Sazumun who bears the Qizikuni name and pleads the Besikar banking house's inheritance cases in the city, and the cases of the families who cannot pay a house's fee."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, courtier]
   occupation: Litigant

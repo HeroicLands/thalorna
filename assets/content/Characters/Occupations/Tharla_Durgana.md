@@ -6,7 +6,7 @@ subType: npc
 description: "A housemaid in a merchant family's house in Herthema, unfree and bound to a lord's holding in the hills, who cannot leave without her lord's leave."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Domestic Servant

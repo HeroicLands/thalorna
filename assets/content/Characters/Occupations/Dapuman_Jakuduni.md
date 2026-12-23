@@ -6,7 +6,7 @@ subType: npc
 description: "The hideworker of Hitusel, who tans and works leather the old way in the pits above the northern cove and is failing with no son and no apprentice to take them."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Hideworker

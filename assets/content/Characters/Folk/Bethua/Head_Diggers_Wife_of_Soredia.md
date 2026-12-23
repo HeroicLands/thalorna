@@ -6,7 +6,7 @@ subType: npc
 description: "The woman a head digger of the tunnel-wells is bound to, who holds his household at Soredia and makes its bargains."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Household Head

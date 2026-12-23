@@ -6,7 +6,7 @@ subType: npc
 description: "The elder son and heir of the prince of Brevavesh, who wants Theodburg held again by his men and a forest war-band together."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Heir

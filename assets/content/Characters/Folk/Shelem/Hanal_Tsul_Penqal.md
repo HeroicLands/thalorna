@@ -6,7 +6,7 @@ subType: npc
 description: "A kinswoman who holds a river house's landing and sheds at Ts'alukul when the head is away and counts every load that comes ashore."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner]
   occupation: Keeper of the Landing

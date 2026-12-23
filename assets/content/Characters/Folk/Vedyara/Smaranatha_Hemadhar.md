@@ -6,7 +6,7 @@ subType: npc
 description: "Smiritibhara of the Gold Mountain Janpoda, who wants the twenty-eight families' genealogies and the temple's boundary records kept clean."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Smiritibhara

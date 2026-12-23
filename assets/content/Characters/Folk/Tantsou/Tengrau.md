@@ -6,7 +6,7 @@ subType: npc
 description: "The young Emperor of Tantsou, twenty-one, newly on the throne in the walled enclave of Zhowen, whom the four Princes each mean to shape and whose chief counselor is the Caste-Registrar."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Emperor

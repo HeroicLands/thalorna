@@ -6,7 +6,7 @@ subType: npc
 description: "Rojni of Shikhalaya, who wants her son acclaimed before the closed season locks the Martial Council out."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Rojni

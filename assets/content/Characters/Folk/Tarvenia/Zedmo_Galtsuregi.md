@@ -6,7 +6,7 @@ subType: npc
 description: "Captain of Goitsa Thal, the Tarvenan crossbow company holding the imperial road-head below the Kervaron passes, who reads every demand against his contract and does nothing it does not say."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Mercenary Captain

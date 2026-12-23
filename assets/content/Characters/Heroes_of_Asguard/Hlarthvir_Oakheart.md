@@ -6,7 +6,7 @@ subType: character
 description: "A woodsman and guardian of the sacred forest who goes to the Tree of Life against the fire-worms."
 tags: [demigod, heroes-of-asguard, clergy]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman, warrior]
   occupation: Woodsman and Guardian

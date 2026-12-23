@@ -6,7 +6,7 @@ subType: npc
 description: The elder child of the Ice-Edge family at the Loon Lake, a boy who has picked up words of the lake's tongue from the children of the camp.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Child

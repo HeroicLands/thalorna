@@ -6,7 +6,7 @@ subType: npc
 description: "The Keeper of the Codices of Ts'uqil Ish'bal at K'ushi Ish'bal, who holds the funerary texts and recites the trials of Ch'al Ts'umaq over the newly dead."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: Keeper of the Codices

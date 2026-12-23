@@ -6,7 +6,7 @@ subType: npc
 description: "The Elder of Aldorath's council of barons, an old baron of the Aldorveil who keeps the barons' record of the crown as their gift and leads the council against the king's wish to have his son accepted early."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Baron

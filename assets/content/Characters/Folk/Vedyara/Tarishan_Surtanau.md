@@ -6,7 +6,7 @@ subType: npc
 description: "An Outcaste deck-hand on the deep-water hulls of the Moon-Mouth who works a foremast for a master who has never asked to see his wrist."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner]
   occupation: Deck-hand

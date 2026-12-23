@@ -6,7 +6,7 @@ subType: npc
 description: "A bard of Kélpasi trained at the College of the Wood-Song, who sings in the halls of the eastern march and was singing at the Valdun cloth fair the night the village's Speaker vanished."
 tags: [guilded, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Bard

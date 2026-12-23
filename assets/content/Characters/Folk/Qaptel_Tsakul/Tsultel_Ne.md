@@ -6,7 +6,7 @@ subType: npc
 description: High priest of the fortress-temple of Shelem Ch'alish, who rules the gate of the south and has never been through it himself.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: Ch'alish Tq'an of Shelem Ch'alish

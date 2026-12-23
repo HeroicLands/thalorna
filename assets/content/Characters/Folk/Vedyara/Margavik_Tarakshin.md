@@ -6,7 +6,7 @@ subType: npc
 description: "Margapala of the Adanshreni, road-keeper of a stretch of the gold road, who wants the road licensed, the takings collected and the shrena's share counted."
 tags: [guilded]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [guildsperson, woodsman]
   occupation: Margapala

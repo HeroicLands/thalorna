@@ -6,7 +6,7 @@ subType: npc
 description: "The grave-keeper of Ezkoba's passage graves inside the stone ring at the north end of the cliffs, who keeps their door and their spider and carries in the drowned the sea gives back along Kaurema."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Grave-Keeper

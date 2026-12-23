@@ -6,7 +6,7 @@ subType: npc
 description: "A celebrated builder and engineer whose works stand, which in his trade is the whole of the argument"
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: "Builder and Engineer"

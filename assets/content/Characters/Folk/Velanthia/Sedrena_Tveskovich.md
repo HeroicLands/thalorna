@@ -6,7 +6,7 @@ subType: npc
 description: "The woman who keeps the village's tally-sticks and speaks for its growers at Dobravesh, and who asks how long the great granary house can feed the town."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Headwoman

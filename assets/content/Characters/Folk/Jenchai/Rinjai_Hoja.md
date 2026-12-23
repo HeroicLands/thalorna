@@ -6,7 +6,7 @@ subType: npc
 description: "The Dauzhwo of Rinjai, twenty-nine, a raider lord sworn to Shuiwojai Henzo who holds a Tantsou prefect that the court wants returned and Henzo wants ransomed."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, mariner]
   occupation: Dauzhwo

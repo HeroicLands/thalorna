@@ -6,7 +6,7 @@ subType: character
 description: "A woodcrafter of Venzelakhend whose carved vessels and staffs are made for temples and collectors, and who refuses a place among the town's carpentry masters."
 tags: [heroes-and-knaves, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Woodcrafter

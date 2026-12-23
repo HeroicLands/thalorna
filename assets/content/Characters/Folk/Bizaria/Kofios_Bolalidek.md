@@ -6,7 +6,7 @@ subType: npc
 description: A swordmaster called the Undefeated, in the service of the Empire's rival power, who envies Koremdanis Barkratis's reputation.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Swordmaster

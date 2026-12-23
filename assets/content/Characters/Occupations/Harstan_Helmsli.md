@@ -6,7 +6,7 @@ subType: npc
 description: "Harstan Helmsli heads a landed household outside Ashford."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Chieftain

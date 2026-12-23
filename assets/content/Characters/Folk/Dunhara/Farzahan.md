@@ -6,7 +6,7 @@ subType: npc
 description: "A proud rider of the Kamruz and a kinsman of Shadezan's, who stands as the Kamruz champion when the escort of the March Road is put to a contest."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Rider-champion

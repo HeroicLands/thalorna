@@ -6,7 +6,7 @@ subType: npc
 description: "A canoe-man of the Island of Swallows who ferries travelers and gossip between the island and the mainland shore, and knows every pilgrim and every serpent-keeper who crosses."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [infiltrator, mariner]
   occupation: Canoe-man

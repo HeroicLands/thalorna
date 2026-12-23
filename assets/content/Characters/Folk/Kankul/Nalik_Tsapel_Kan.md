@@ -6,7 +6,7 @@ subType: npc
 description: "The Reader of the Birds of the Owl Keepers, who attends an exposure and reports what came, in what order and how long it took."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, woodsman]
   occupation: Reader of the Birds

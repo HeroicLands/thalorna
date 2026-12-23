@@ -6,7 +6,7 @@ subType: npc
 description: A major trader whose commercial interests Nomasáhr Paraklavos has protected through countless suits at law.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: Merchant

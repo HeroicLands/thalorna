@@ -6,7 +6,7 @@ subType: npc
 description: "A famed advocate, once Thotkar Let'Gerau's mentor, whose return to the city unsettles the pupil more than the pupil admits"
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, courtier]
   occupation: "Advocate"

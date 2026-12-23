@@ -6,7 +6,7 @@ subType: npc
 description: The court skald of Vithgard, whose verse keeps the king's line and the burning at Askholm and who recites in the long dark.
 tags: [nordlands]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [entertainer, scholar]
   occupation: Court skald

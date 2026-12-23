@@ -6,7 +6,7 @@ subType: npc
 description: "A chandler of Sharimun's harbor square who has made the town's candles for twenty years and lights the Arbitrators' evening hearings in the Khurutun."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Chandler

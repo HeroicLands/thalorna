@@ -6,7 +6,7 @@ subType: npc
 description: "The Retired Emperor of Tantsou, sixty-one, who withdrew from the throne and lives in the background of the court inside the walled enclave of Zhowen, while the young Emperor reigns in his own era."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Retired Emperor

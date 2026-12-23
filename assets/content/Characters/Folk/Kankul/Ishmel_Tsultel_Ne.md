@@ -6,7 +6,7 @@ subType: npc
 description: "The Ts'enilbal of K'ankul, the heir to the sun whom the Ts'enmah named in a public rite and who stands beside him at every rite after it."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: "Ts'enilbal"

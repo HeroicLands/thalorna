@@ -6,7 +6,7 @@ subType: npc
 description: "Sun Lord of Ish'ilankul and Q'emulmah, a heavy, soft-spoken man who leads the tribute-armies himself and has never lost a battle in the field."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Ts'enmah of Ish'ilankul

@@ -6,7 +6,7 @@ subType: npc
 description: "A preacher of the Sacred Forge at Bataren City who names the Black Flame from his pulpit every morning as the cause of the withering at Yarvalen, and is not believed."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: Priest

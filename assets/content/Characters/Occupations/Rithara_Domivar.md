@@ -6,7 +6,7 @@ subType: npc
 description: "A common seaman of Valthari from the hill town of Thórgila, a gifted navigator who signed aboard at seventeen and means to captain a ship."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner]
   occupation: Common Seaman

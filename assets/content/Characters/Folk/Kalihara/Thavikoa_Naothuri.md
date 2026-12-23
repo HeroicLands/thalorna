@@ -6,7 +6,7 @@ subType: npc
 description: "A kaan-vaar of the lake's western shore and the Voice of the Works for Luorei, who is heard first on any matter touching a work in the west-shore assembly and takes no part in its agreement."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: Voice of the Works of Luorei

@@ -6,7 +6,7 @@ subType: npc
 description: "The Master of the Platforms of Ts'uqil Ish'bal at K'ushi Ish'bal, who oversees sky burial: the exposure of bodies, the reading of the birds and the gathering of the bared bone."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, woodsman]
   occupation: Master of the Platforms

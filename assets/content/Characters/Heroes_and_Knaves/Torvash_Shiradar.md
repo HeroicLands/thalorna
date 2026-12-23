@@ -6,7 +6,7 @@ subType: character
 description: "Chieftain of the Tribe of Tevrazavad, a scarred and wary warrior who ended his brothers' war by giving the tribe a council."
 tags: [heroes-and-knaves, administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Chieftain

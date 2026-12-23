@@ -6,7 +6,7 @@ subType: npc
 description: "The Market-Warden of Sorinei, a stone-cutter who keeps the gravel market of the gem rivers, turns back the port's buyers at the first village, and cannot turn back a lineage that chooses to sell."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, artisan]
   occupation: Market-Warden

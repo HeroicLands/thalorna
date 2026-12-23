@@ -6,7 +6,7 @@ description: "A small oil lamp lit and kept burning through the night a family m
 tags: []
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: lighting
   weight: 0.5
   value: 6

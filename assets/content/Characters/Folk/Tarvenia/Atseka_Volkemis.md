@@ -6,7 +6,7 @@ subType: npc
 description: The lady of Enthara, who runs the wine town in the name of her husband, its lord, while he serves abroad under contract, and who answers to the crown's bailiff for the dues.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: Lady of Enthara

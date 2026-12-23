@@ -6,7 +6,7 @@ subType: npc
 description: "The Samonta and Clan-Warden of Suryadvar, who holds the warden-right on the road through the Sun-Door and keeps the caravans' fee in her clan's hand."
 tags: [heroes-and-knaves, soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, woodsman]
   occupation: Samonta (Clan-Warden of Suryadvar)

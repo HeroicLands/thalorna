@@ -6,7 +6,7 @@ subType: npc
 description: "The steward of harvests of Hvulgdal, who sets the sowing, the winter stores and the market share on Jarl Hlaskinda's authority."
 tags: [nordlands]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Steward of Harvests

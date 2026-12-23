@@ -6,7 +6,7 @@ description: "Two-handed wooden bludgeon for shattering shields; giant's breach 
 tags: []
 data:
   kind: weapon
-  icon: club
+  icon: badgesclub
   category: Club
   weight: 5
   value: 18

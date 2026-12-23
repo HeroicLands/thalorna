@@ -7,7 +7,7 @@ description: "A wolf-sized insect and hive worker directed by pheromone signals,
 tags: [animal]
 data:
   packFolder: animals
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: animal
   templatePriority: null
   archetypes: []

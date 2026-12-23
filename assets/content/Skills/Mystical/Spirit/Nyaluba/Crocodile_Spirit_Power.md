@@ -6,7 +6,7 @@ subType: mystical
 description: "Standing with the crocodile-spirit of the Kolembozi—what an allied guide of the Nyáluba Way is met and asked with."
 tags: [nyaluba, spirit-power, draft]
 data:
-  icon: icon-psychicwaves
+  icon: icon-lorcpsychicwaves
   templatePriority: null
   parent: sohl-note-skill-spirit
   packFolder: spiritskillsnyaluba

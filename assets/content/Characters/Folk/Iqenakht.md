@@ -6,7 +6,7 @@ subType: npc
 description: "A senior priest at Khelunu and the high priest's enforcer—intelligent, ruthless, and heavily invested in keeping certain matters buried"
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, courtier]
   occupation: "Senior Priest at Khelunu"

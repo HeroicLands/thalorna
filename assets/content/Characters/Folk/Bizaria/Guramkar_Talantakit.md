@@ -6,7 +6,7 @@ subType: npc
 description: "The Presiding Councilor of Selímara, a wool factor whom the lot set over the town's council for the year, who keeps the toll ledger and answers for it to the League's assessors."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: Presiding Councilor

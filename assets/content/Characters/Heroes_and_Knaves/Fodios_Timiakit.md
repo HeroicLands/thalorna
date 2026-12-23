@@ -6,7 +6,7 @@ subType: character
 description: "A tall master perfumer of Nesthiros whose waiting list runs for years, a perfectionist still mourning the bride he lost on his wedding night."
 tags: [heroes-and-knaves, guilded, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Perfumer

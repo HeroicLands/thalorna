@@ -7,7 +7,7 @@ description: "A metal-fused pack predator that hunts mountains and industrial wa
 tags: [dreadspawn]
 data:
   packFolder: dreadspawn
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: dreadspawn
   templatePriority: null
   archetypes: []

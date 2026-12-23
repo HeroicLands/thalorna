@@ -6,7 +6,7 @@ subType: npc
 description: "The steward of a Dómissa's village who keeps the tenants' roll."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Steward

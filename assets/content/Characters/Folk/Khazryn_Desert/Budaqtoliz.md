@@ -6,7 +6,7 @@ subType: npc
 description: "Numaqlun's sixteen-year-old nephew, who keeps a bow strung and watches the palms."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: "Rider"

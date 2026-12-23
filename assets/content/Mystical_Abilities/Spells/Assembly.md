@@ -7,7 +7,7 @@ description: "Calls forth greater fire elemental; commands inferno to consume."
 tags: []
 data:
   kind: spell
-  icon: icon-firebdg
+  icon: icon-badgesfire
   assocAffiliation: thalorna-note-affiliation-pirethos
   templatePriority: null
   packFolder: spells

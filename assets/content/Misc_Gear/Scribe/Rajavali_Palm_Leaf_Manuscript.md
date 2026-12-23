@@ -6,7 +6,7 @@ description: "A bound sheaf of palm-leaf pages from the Rajavali Library, carryi
 tags: []
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: scribe
   weight: 1.5
   value: 25

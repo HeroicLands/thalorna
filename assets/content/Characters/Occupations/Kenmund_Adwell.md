@@ -6,7 +6,7 @@ subType: npc
 description: "Kenmund Adwell guards the wool and stone carts running from Brinhallow to Ashford."
 tags: [soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Caravan Guard

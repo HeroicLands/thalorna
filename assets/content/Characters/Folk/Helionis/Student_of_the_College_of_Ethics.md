@@ -6,7 +6,7 @@ subType: npc
 description: "A student from abroad at the College of Ethics in Thirenae, a sojourner with a letter of admission to the library, who reads the college's dialogues and argues with the Order's figure as the college teaches."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Student

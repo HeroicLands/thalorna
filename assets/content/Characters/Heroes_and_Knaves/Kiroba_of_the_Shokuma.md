@@ -6,7 +6,7 @@ subType: npc
 description: "A Shókuma apothecary and shaman whose visions of a spirit imbalance send him toward the Yanda Zohiring."
 tags: [heroes-and-knaves, hero, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [healer, cleric]
   occupation: Apothecary

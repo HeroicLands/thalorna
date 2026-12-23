@@ -6,7 +6,7 @@ subType: npc
 description: "The magister of the Thordimalon at Bataren City, who holds the Order's license for its work in the north under the crown's oversight and sends its people into the mountains with writs nobody there can check."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mage, scholar]
   occupation: Magister

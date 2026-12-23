@@ -6,7 +6,7 @@ subType: npc
 description: "Eldest of the Kesukur, a tent-mother who holds the names of the killed of Vomek by heart."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, cleric]
   occupation: "Eldest, Elder"

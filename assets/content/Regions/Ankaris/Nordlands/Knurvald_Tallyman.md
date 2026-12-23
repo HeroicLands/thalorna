@@ -6,7 +6,7 @@ subType: npc
 description: "A factor at Kruldheim who names the terms of each sale to the buyer in a single sentence and keeps his tally of the households that buy."
 tags: [nordlands]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: Factor

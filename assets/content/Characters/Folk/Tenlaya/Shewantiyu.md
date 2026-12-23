@@ -6,7 +6,7 @@ subType: npc
 description: The eldest lodge owner of the Forks, whose lodge burned and whose youngest daughter was carried off, who has shut the village's cache pits against the Coyote band.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Lodge owner

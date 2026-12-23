@@ -6,7 +6,7 @@ subType: npc
 description: "A woodcutter of Liranel who lost his grandfather's axe at the edge of the coppice and will pay silver to have it back."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Woodcutter

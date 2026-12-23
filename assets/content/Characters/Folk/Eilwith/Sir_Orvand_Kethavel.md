@@ -6,7 +6,7 @@ subType: npc
 description: "Knight-Marshal of the Order of the Just Blade and Captain-General of Dúnavarre, who keeps the commandery and the tournament at Kelivren and presses the Synod for a final campaign into Teilvari."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Knight-Marshal

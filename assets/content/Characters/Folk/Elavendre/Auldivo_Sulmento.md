@@ -6,7 +6,7 @@ subType: npc
 description: "An elder of Ethalosse who watches the long open way below the court, sees every visitor a long time before the visitor arrives, and decides which of them the paths lead in."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Watcher of the Long Way

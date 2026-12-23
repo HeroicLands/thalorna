@@ -6,7 +6,7 @@ subType: npc
 description: "A Senalo of Eikkasto, among the oldest of its hearths, who reads the stars from the open ridge above the yew wood and answers the court's astrologers when their reckonings disagree with the sky."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, mage]
   occupation: Reader of the Stars

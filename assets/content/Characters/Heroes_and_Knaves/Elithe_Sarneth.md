@@ -6,7 +6,7 @@ subType: character
 description: "A healer and alchemist of Péravel who rides as the Silent Talon's field medic."
 tags: [heroes-and-knaves, hero, silent-talon, guilded]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [healer]
   occupation: Alchemist

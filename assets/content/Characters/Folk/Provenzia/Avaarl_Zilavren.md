@@ -6,7 +6,7 @@ subType: npc
 description: "The Earl of Hárivren, who holds Provénzia's western march for the crown from Hárivren City and is the most senior noble of the Black Flame in the kingdom, openly and with the crown's knowledge."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, cleric]
   occupation: Earl

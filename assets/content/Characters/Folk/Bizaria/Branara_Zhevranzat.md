@@ -6,7 +6,7 @@ subType: npc
 description: "The First of the Council of Órashion, a guild master of the forges who holds the city-state's seal for her term and will not let the other city-states set how much Órashion makes."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [guildsperson, artisan]
   occupation: First of the Council

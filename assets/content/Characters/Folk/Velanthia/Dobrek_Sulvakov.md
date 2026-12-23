@@ -6,7 +6,7 @@ subType: npc
 description: "The boy who stands the village's watch at the landing below Torvogor Fort and runs to the hill when the canoes come."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [skirmisher]
   occupation: Watcher

@@ -6,7 +6,7 @@ subType: npc
 description: Patriarch of a house that has commissioned multiple high-speed merchant vessels and naval support ships, named in Trufios Veghekos.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, courtier]
   occupation: Patriarch of House Margarakit

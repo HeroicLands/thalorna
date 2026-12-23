@@ -6,7 +6,7 @@ subType: npc
 description: "The senior sergeant of the watch-house below the Governor's House in Alessar, an old soldier near retirement who commands the central district's patrols and has taken the young guard Zénokos Bardas under his wing."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Senior Sergeant

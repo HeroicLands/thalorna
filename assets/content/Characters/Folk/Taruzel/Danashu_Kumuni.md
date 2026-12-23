@@ -6,7 +6,7 @@ subType: npc
 description: "Coffee merchant of Kudumel and this year's Arch-Consul of the Grand Council, who holds the Confederation's seal and sets the order of business, on the votes of the Balinuni."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: Arch-Consul

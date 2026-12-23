@@ -6,7 +6,7 @@ subType: npc
 description: "Maharava of Bhumipal, who wants the companies paid in full before the lean season closes the march road."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, warrior]
   occupation: Maharava

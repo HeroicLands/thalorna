@@ -6,7 +6,7 @@ subType: npc
 description: "The leader at whose fire the bands of the Wenela camp, a woman in a season when the song band has sung every night for a moon."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Leader of the Wenela

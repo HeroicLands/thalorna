@@ -6,7 +6,7 @@ subType: npc
 description: "Chief of the grave-robbing band that has dug into the princes' household at Zargandur, a heavy, silent rider of the Sovidur with a brand on his cheek."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, skirmisher]
   occupation: "Band Chief"

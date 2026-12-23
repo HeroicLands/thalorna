@@ -7,7 +7,7 @@ description: "A sapient woodland goblin dwelling as a solitary hunter, driven by
 tags: [folk]
 data:
   packFolder: folk
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: goblin
   templatePriority: null
   archetypes: []

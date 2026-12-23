@@ -7,7 +7,7 @@ description: "A massive venomous desert arthropod that rules its dune-fields wit
 tags: [dreadspawn]
 data:
   packFolder: dreadspawn
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: dreadspawn
   templatePriority: null
   archetypes: []

@@ -6,7 +6,7 @@ subType: npc
 description: "A priestess of Lizelas who keeps the Verdant Sanctum, called its High Priestess by the pilgrims who come to it, and who marked the archer Erithon Uselindas with the serpent of renewal."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, healer]
   occupation: High Priestess

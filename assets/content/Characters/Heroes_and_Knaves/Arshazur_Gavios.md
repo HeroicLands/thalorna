@@ -6,7 +6,7 @@ subType: character
 description: "A veteran squad captain of the League's joint army posted to the Eastern March, a farmer's son from the coastal hills behind Nesthiros."
 tags: [heroes-and-knaves, soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Yeoman Infantry

@@ -6,7 +6,7 @@ subType: npc
 description: The eldest healer at the Kettle, who is said to read a dream from its first three words.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [healer, cleric]
   occupation: Healer

@@ -6,7 +6,7 @@ subType: npc
 description: "Salt-Guide of the Khilodur, who takes the salt-strings from the rim of the dead lake Evod to the Qiiso market-camp."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman, trader]
   occupation: Salt-Guide

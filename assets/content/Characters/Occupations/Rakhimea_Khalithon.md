@@ -6,7 +6,7 @@ subType: npc
 description: "A huscarl of Ghenthos who serves Lady Lomaris, trained alongside her brothers and known for her combat and tactical skill."
 tags: [soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Huscarl

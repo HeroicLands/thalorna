@@ -6,7 +6,7 @@ subType: npc
 description: "The leader of a band of lowland poachers out of Elanmere who hunt the deer of the Hunter's Ring from the old keepers' lodge below it."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [infiltrator, woodsman]
   occupation: Poacher

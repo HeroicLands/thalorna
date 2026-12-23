@@ -6,7 +6,7 @@ subType: character
 description: "A herder of Norgaad whose high-valley flocks feed the garrison and raider crews of Vrathavan, a traditionalist adviser to dozens of herding families and a keeper of old herding wisdom."
 tags: [heroes-and-knaves, common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Herder

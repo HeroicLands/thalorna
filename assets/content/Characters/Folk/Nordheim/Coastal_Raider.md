@@ -6,7 +6,7 @@ subType: npc
 description: "A reusable raider for adventures on the Nordlands coast."
 tags: [gm]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner, warrior]
   occupation: Raider

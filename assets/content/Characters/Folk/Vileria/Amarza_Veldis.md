@@ -6,7 +6,7 @@ subType: npc
 description: "Senior partner of the House of Veldis, the great house of the Bankers' Guild that holds more of the throne's borrowed paper than any other, and asks a price at every rollover."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, courtier, guildsperson]
   occupation: Banker

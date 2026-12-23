@@ -6,7 +6,7 @@ subType: npc
 description: "Dandanayeka of Bhumipal, who wants a judgment of the king's court that both parties leave without wanting to appeal."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: Dandanayeka

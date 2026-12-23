@@ -6,7 +6,7 @@ subType: npc
 description: "A semi-skilled laborer of Nebralis who leads a hired gang on construction and heavy-lifting jobs and lives in the town as a Resident."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Laborer (semi-skilled)

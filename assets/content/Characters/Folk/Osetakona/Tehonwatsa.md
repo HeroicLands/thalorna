@@ -6,7 +6,7 @@ subType: npc
 description: "A Maple People man sworn for one council of the Red Stone Compact to keep the peace of the ground, who may disarm and expel anyone and may not draw blood himself."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Peace Warden

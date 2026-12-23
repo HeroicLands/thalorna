@@ -6,7 +6,7 @@ subType: npc
 description: "The smith whose forge stands under the fort's wall at Brevavesh, who mends the wardens' mail and shoes the garrison's horses on credit."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Armorer

@@ -6,7 +6,7 @@ subType: npc
 description: A lord of the hills above Thórgila, accused of seizing land unlawfully and oppressing his peasantry, who sees Father Ostaran Dorvás's inquiry as a threat to his power and would use bribery or violence to stop it.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Lord

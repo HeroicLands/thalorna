@@ -6,7 +6,7 @@ subType: npc
 description: The eldest woman of the Eastern Mothers of the Other Fire, descended from the sister of the hill towns' rival Holder, to whom the hill clans bring their quarrels first.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Eldest of the Eastern Mothers

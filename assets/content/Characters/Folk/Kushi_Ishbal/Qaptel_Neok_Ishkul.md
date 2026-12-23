@@ -6,7 +6,7 @@ subType: npc
 description: "The Wall-Sworn captain who commands the order's brothers on the walls of Q'aptel'ul Ne'ok and in the field, and names the Guides for each escort."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, skirmisher]
   occupation: Captain of the Wall

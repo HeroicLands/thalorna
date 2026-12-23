@@ -6,7 +6,7 @@ subType: npc
 description: "A Senalo of Eikkasto who keeps the enclave's tellings and teaches them to the young, and who is asked, at every solstice, what the hearths remember of the wall's raising, and answers that they remember it as they remember everything."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, entertainer]
   occupation: Keeper of the Tellings

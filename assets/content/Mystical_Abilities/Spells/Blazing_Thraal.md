@@ -7,7 +7,7 @@ description: "Enslaves target in burning fury; caster commands their actions vio
 tags: []
 data:
   kind: spell
-  icon: icon-firebdg
+  icon: icon-badgesfire
   assocAffiliation: thalorna-note-affiliation-pirethos
   templatePriority: null
   packFolder: spells

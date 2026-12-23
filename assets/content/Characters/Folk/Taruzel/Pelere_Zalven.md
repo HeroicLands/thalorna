@@ -6,7 +6,7 @@ subType: npc
 description: "A Vilérian letter-writer in the caravansaries of Kudumel's southern wall, who came across the sea from Velisara two years ago and writes contracts for caravan masters in four tongues."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Letter-writer

@@ -6,7 +6,7 @@ subType: npc
 description: "An aging fisher of Thraldfjord who fishes the fjord and the coastal water beyond it and teaches the younger fishers what he knows of the sea."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner]
   occupation: Fisher

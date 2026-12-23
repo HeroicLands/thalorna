@@ -6,7 +6,7 @@ description: "The undying flame in the deepest chamber of the Zarhanis temple, s
 tags: [artifact, relic, okharis, flame]
 data:
   kind: miscgear
-  icon: icon-firebdg
+  icon: icon-badgesfire
   weight: 0
   value: 0
   quality: 0

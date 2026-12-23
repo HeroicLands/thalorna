@@ -6,7 +6,7 @@ subType: npc
 description: "Ts'enmah of Shelem, a stout, cautious man of forty who has never left his city except by canoe and can do nothing that touches the trade without the heads of its merchant families."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Ts'enmah of Shelem

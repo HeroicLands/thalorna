@@ -6,7 +6,7 @@ subType: npc
 description: "An apprentice and an arbitrator's grandson, carrying his tools between the quay and his training."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Apprentice

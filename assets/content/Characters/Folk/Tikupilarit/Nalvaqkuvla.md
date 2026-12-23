@@ -6,7 +6,7 @@ subType: npc
 description: A boat-holder of Whale Point who has wintered twice in the east and means to take a point of his own there, whoever hunts from it now.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner, warrior]
   occupation: Boat-holder

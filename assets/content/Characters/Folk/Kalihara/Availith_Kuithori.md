@@ -6,7 +6,7 @@ subType: npc
 description: "The Elder of the Kuithori, who holds the Kuithori Gap and the work across its river, and has said she will treat with anyone who can say what the lake will do."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, woodsman]
   occupation: Elder of Kuithori

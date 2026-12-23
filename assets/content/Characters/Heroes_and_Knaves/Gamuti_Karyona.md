@@ -6,7 +6,7 @@ subType: npc
 description: "The Kupapala of a circuit well on the north-eastern droveways of the Barren Country, named by the Karyona herd-lineage, who means to reopen the Empty Well on the old guarantee."
 tags: [heroes-and-knaves, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: Kupapala (Well-Keeper)

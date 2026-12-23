@@ -7,7 +7,7 @@ description: "A subterranean apex predator up to a hundred feet long, using trem
 tags: [mythic]
 data:
   packFolder: mythic
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: mythic
   templatePriority: null
   archetypes: []

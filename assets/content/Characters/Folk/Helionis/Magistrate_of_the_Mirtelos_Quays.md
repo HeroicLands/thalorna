@@ -6,7 +6,7 @@ subType: npc
 description: "The citizen of Kostaros allotted for a year to the quays of Mirtelos, who keeps their dues ledger and the harbor watch's roster and answers to the auditor for both at the year's end."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, courtier]
   occupation: Magistrate

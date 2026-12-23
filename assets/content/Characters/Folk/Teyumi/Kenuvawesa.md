@@ -6,7 +6,7 @@ subType: npc
 description: The canal chief of the Canal House on the lowland plain, who names every household's turn of water and fed a southern trader the South House never saw.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, artisan]
   occupation: Canal chief

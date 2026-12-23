@@ -6,7 +6,7 @@ subType: npc
 description: "Keeper of the Feud of the Qibudur, a horse-trader who holds debts across the central steppe and wants some of them repaid in news."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, infiltrator]
   occupation: Keeper of the Feud

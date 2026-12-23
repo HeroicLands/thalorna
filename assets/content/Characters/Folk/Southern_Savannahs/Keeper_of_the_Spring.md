@@ -6,7 +6,7 @@ subType: npc
 description: "The Ékunda keeper of the spring that has never dried, who closes it to anyone who sheds blood at it."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, woodsman]
   occupation: Keeper of the Spring

@@ -6,7 +6,7 @@ subType: npc
 description: "The polished governor of Tahrodan, who plays the toll-house against the temples and the great powers against each other, and whose table is where a delayed caravan is forgiven."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: Tagemader

@@ -6,7 +6,7 @@ subType: npc
 description: "The Soqritur river-warden who sits beside the headman of Semukarov, takes the tribe's share of the fish and grain, keeps the river law and commands the village's boats, nets and weirs."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, mariner]
   occupation: River-Warden

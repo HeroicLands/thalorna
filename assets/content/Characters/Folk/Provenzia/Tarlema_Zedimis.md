@@ -6,7 +6,7 @@ subType: npc
 description: "A tenant of the quickened field at Kivarel who speaks for its families, and who keeps the tenants' lodging at Eltrembis where they stay while their crop is in the baron's drying yards."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Tenant Farmer

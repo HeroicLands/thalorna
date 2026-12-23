@@ -6,7 +6,7 @@ subType: npc
 description: "The head of Nilaban, a dyer whose hands are blue to the wrist."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan, trader]
   occupation: Dyer and village head

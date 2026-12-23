@@ -6,7 +6,7 @@ subType: npc
 description: A wealthy merchant prince who collects unique fragrances as investments, named in Fodios Timiakit.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: Merchant Prince

@@ -6,7 +6,7 @@ subType: npc
 description: "A Senalo of Nelpesto who weaves the herb-packs the forest sends and heals the hearths' sick, and who watches the forest's edge for the Wandwo's men and reports what they ask the villages."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan, healer]
   occupation: Weaver and Healer

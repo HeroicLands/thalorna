@@ -6,7 +6,7 @@ subType: npc
 description: "The scribe who keeps Ne' Ts'umul's register of the dead, a precise man who has copied every name of the city's mortality for twenty years."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, infiltrator]
   occupation: Scribe of the death register

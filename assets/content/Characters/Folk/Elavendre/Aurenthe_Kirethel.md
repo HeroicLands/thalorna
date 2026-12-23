@@ -6,7 +6,7 @@ subType: npc
 description: "Queen of Élavendre in her own right and head of the royal House of Kírethel, who keeps the Order warm inside the walls and guided beyond them, and has never been asked up to Ésalosa."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Queen

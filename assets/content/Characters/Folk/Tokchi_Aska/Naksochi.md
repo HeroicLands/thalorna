@@ -6,7 +6,7 @@ subType: npc
 description: The Falcon Chief of the One Fire, the House Mother's son, who has led three wars west and is one of the two men she may name the Fire Holder's heir.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Falcon Chief

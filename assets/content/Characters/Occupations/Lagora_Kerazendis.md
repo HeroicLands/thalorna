@@ -6,7 +6,7 @@ subType: npc
 description: "A fool who juggles and mocks on Korvenara's pay days, and whose jokes about the camp's empty barracks come closer to the truth than the camp likes."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [entertainer]
   occupation: Fool

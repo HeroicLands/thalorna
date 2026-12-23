@@ -6,7 +6,7 @@ subType: npc
 description: The harbor-reeve of Hvalgvík, keeper of its haven, who collects its tolls and judges disputes on its wharves.
 tags: [nordlands]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, courtier]
   occupation: Harbor-reeve

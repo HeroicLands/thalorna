@@ -6,7 +6,7 @@ subType: npc
 description: "The Delegate of the Hamlets around Kalorakaan, a charcoal-burner's daughter who speaks in the west-coast assembly for the forest farms and carries the timber hamlets' goods to market."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Delegate of the Hamlets of Kalorakaan

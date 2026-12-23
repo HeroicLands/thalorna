@@ -6,7 +6,7 @@ subType: character
 description: "A Tellumi chandler of Zargandur whose oil burns in the lamps the quarter keeps lit at every door until dawn, who sells to the Zhoqarod garrison as well and is losing her customers to a cheaper rival."
 tags: [heroes-and-knaves, guilded, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Chandler

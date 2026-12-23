@@ -6,7 +6,7 @@ subType: npc
 description: "Koshadyoksha of Chendrapur, who wants the gem-assay and the mint beyond reproach in every port on the coast."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: Koshadyoksha

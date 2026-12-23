@@ -6,7 +6,7 @@ subType: npc
 description: "A permanent clerk at the Korras toll-house, keeping the gate’s accounts through commanders who change more often than its painted tariff."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: ["scholar"]
   occupation: "Toll clerk"

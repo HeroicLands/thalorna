@@ -6,7 +6,7 @@ subType: npc
 description: "A yeoman archer of Raltholm, one of the bundi who owe the fort-watch, who scouts and shoots for the local lord."
 tags: [soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [skirmisher]
   occupation: Yeoman Archer

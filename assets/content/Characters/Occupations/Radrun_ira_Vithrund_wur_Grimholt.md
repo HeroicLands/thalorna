@@ -6,7 +6,7 @@ subType: npc
 description: "A woman who works in a Grimholt brothel for wealthy clients who pay for her company and discretion."
 tags: [underworld]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [infiltrator]
   occupation: Prostitute

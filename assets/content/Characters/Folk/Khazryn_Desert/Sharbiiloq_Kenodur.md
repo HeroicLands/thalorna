@@ -6,7 +6,7 @@ subType: npc
 description: "Shaman of the Kenodur, who keeps the storm rites and the laying-out ground and reads the weather before a raid."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, mage]
   occupation: Shaman

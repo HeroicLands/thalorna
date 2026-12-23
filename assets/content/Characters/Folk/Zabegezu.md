@@ -6,7 +6,7 @@ subType: npc
 description: "The Halzi'a of Gar-Anlaghet, the wealthiest noble in the empire outside the royal house, who has kept the same household in service for over a decade and holds it to exacting standards."
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Halzi'a

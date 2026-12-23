@@ -6,7 +6,7 @@ subType: npc
 description: "A shipmaster's daughter of Vrathavan who was lost to the sea in the autumn and whose grave-ale was never drunk."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Shipmaster's Daughter

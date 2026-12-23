@@ -6,7 +6,7 @@ subType: npc
 description: "Yuvarava of Bhumipal, who wants a province of his own to govern without his father's counselors at his shoulder."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, warrior]
   occupation: Yuvarava

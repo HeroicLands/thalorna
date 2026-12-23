@@ -6,7 +6,7 @@ description: "Silver coin struck by the Moon House at Chendrapur; the mid-value 
 tags: [jewelry_cash]
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: cash
   weight: 0.02
   value: 8

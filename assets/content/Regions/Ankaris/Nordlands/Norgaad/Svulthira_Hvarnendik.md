@@ -6,7 +6,7 @@ subType: npc
 description: The Hringvordur of Norgaad, keeper of the rings the king gives and the silver of his hall, trained as a silversmith in the fair-ground.
 tags: [nordlands]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, artisan]
   occupation: Keeper of the king's rings

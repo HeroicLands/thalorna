@@ -7,7 +7,7 @@ description: "A five-foot burrower that digs a funnel trap in the lee of a dune 
 tags: [animal, image-needed]
 data:
   packFolder: animals
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: animal
   templatePriority: null
   archetypes: []

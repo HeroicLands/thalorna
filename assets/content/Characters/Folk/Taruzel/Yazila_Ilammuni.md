@@ -6,7 +6,7 @@ subType: npc
 description: "A factor of Pashinar who keeps a counting-room above the ferry quays, lends the outlawed Free Captains money against their next takings, and sells their cargoes to the caravan factors."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, courtier]
   occupation: Factor and lender

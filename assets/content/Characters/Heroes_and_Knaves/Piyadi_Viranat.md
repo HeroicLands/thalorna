@@ -6,7 +6,7 @@ subType: npc
 description: "An Outcaste ore-carrier and courier of the Silver Gorges, who carried the smithing clans' gate tally to Suryagarha for eight years and is walking south to find a berth on a ship."
 tags: [heroes-and-knaves, common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [infiltrator]
   occupation: Ore-Carrier and Courier

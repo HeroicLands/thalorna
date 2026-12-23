@@ -6,7 +6,7 @@ subType: mystical
 description: "Standing with Gildand, the West Wind—how this Kindred is addressed in the moment, with no pact to keep and no bargain to make."
 tags: [first-gods, spirit-power]
 data:
-  icon: icon-psychicwaves
+  icon: icon-lorcpsychicwaves
   templatePriority: null
   parent: sohl-note-skill-spirit
   packFolder: spiritskillsaelendan

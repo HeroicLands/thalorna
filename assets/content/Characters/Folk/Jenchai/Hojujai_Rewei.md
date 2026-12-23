@@ -6,7 +6,7 @@ subType: npc
 description: "The widow of the last Teng Ja, thirty-nine, who has governed Hojujai as regent for her son since 629 AF and holds the house on a reading of the mountain that the next tremor can reverse."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Regent

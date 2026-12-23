@@ -6,7 +6,7 @@ subType: npc
 description: "The Master of Mortar, who oversees the mixing of lime and the placing of jade into it, and trains the hands that do both."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan, cleric]
   occupation: Master of Mortar

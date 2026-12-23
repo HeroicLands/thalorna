@@ -6,7 +6,7 @@ subType: npc
 description: The retired chief herald of the crown, who views his successor Kárenna Graveth as an upstart and lives out his retirement in the shadow of the High King's old court.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Herald Emeritus

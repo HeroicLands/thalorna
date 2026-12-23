@@ -6,7 +6,7 @@ description: "Wooden club; town watch tool enforcing order without obvious inten
 tags: []
 data:
   kind: weapon
-  icon: club
+  icon: badgesclub
   category: Club
   weight: 3
   value: 12

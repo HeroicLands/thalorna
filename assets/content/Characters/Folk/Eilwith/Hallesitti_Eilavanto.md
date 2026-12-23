@@ -6,7 +6,7 @@ subType: npc
 description: "A lord of Seirasto, praise-sung by the hearths for deeds the wood sings without his name, who was a warrior of the joint crown and has not stood on an open field since the Three Sisters."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, woodsman]
   occupation: Lord of Seirasto

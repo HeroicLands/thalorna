@@ -6,7 +6,7 @@ subType: character
 description: "A senior bosun born in Nilatir who served fifteen years in Chendrapur's war-fleet, and whom captains pay above the rate to turn a green crew into a working one."
 tags: [heroes-and-knaves, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner]
   occupation: Bosun

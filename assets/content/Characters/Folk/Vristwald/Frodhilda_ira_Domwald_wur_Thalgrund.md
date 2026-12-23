@@ -6,7 +6,7 @@ subType: npc
 description: "The Other Chief of Thalgrund, who allocates the dale's raised fields and claims a share of each harvest for the winter stores."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Other Chief

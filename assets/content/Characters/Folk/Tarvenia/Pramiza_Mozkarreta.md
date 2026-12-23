@@ -6,7 +6,7 @@ subType: npc
 description: A mercenary captain who recruits at Herthema, where the sellswords' roll says who may take hire, and who swears her contracts with the clauses the Named Men would refuse.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Mercenary Captain

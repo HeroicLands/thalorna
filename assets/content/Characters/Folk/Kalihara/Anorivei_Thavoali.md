@@ -6,7 +6,7 @@ subType: npc
 description: The merchant-prince of House Thavoali in Ilovanu, trading rare spice and cut stones and entrusting his richest trains to Thavonei Reithuri.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: Merchant-Prince

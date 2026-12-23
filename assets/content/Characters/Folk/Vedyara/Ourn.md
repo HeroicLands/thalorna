@@ -6,7 +6,7 @@ subType: npc
 description: "The eldest of the Lunvharn hearth-heads, who speaks for the valley below Hvolvern and wants its hearths kept together and no outsider's rope sold to a man who climbs the cliff."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Hearth-head

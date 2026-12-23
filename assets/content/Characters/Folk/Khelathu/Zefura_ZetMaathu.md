@@ -6,7 +6,7 @@ subType: npc
 description: A master perfumer of considerable reputation, father of Gatnefur Zet'Maathu and a demanding teacher.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Master Perfumer

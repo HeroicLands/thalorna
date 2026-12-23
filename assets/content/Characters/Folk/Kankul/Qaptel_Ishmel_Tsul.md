@@ -6,7 +6,7 @@ subType: npc
 description: "The Warden of the Sighting Stones at the Star House, who keeps its monoliths and platforms true and checks each against the record at every solstice."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, artisan]
   occupation: Warden of the Sighting Stones

@@ -6,7 +6,7 @@ subType: npc
 description: "Bride-Speaker of the Vurakur, who arranges the marriages of the tribe's sons and daughters into the headmen's houses across the frontier."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: Bride-Speaker

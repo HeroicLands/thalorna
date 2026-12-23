@@ -6,7 +6,7 @@ subType: character
 description: "A knight of the Western March, known through its valleys as the Knight of the Western Marches, who comes up to Kemthoza each spring and rides as Father Ostaran Dorvás's protector."
 tags: [heroes-and-knaves, hero, soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Nobility (Knight Bachelor)

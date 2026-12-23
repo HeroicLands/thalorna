@@ -6,7 +6,7 @@ subType: npc
 description: "The Speaker of the Eagle House at Tsilkasis, who speaks for the first seat at the coast's councils and walks to the Red Stone Compact each summer beside its Seat Holder."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: Speaker of the Eagle House

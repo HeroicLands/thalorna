@@ -6,7 +6,7 @@ subType: npc
 description: "Koshadyoksha of the Middle Sarveda Janpoda, who wants the temple's endowments safe and the copyists paid on the day they are owed."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: Koshadyoksha

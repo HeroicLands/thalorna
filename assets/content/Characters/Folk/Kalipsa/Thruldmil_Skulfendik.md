@@ -6,7 +6,7 @@ subType: npc
 description: "The elder of Glervhavan on Kalipsa's South Shore, whose village renders fish and seal for lamp oil and who has offered it to the city for the Lantern at a third of the price of the olive oil."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan, trader]
   occupation: Village Elder and Oil-Renderer

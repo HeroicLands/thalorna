@@ -6,7 +6,7 @@ subType: npc
 description: "First among Tholkezora’s captains, a veteran sea-beast hunter seeking an answer to a customs cutter that has already taken two local boats."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: ["mariner"]
   occupation: "Sea-beast hunter"

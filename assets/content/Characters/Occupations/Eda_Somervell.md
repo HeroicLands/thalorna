@@ -6,7 +6,7 @@ subType: npc
 description: "Eda Sòmòrvell keeps the Sòmòrvell Inn near the harbor of Thornburi."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [guildsperson]
   occupation: Innkeeper

@@ -6,7 +6,7 @@ subType: npc
 description: "Marker of the Tijodur, who marks each child with the beasts of its line in blue."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan, healer]
   occupation: Marker

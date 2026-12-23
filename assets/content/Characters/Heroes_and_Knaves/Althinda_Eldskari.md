@@ -6,7 +6,7 @@ subType: character
 description: "A chandler of Hnarvdal in Vithgard, a follower of Frodvin who makes candles that are both useful and beautiful and supplies the valley with light through the polar night."
 tags: [heroes-and-knaves, guilded, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Chandler

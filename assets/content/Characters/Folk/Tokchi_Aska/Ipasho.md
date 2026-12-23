@@ -6,7 +6,7 @@ subType: npc
 description: The Eldest Keeper of the Fire on the great mound, who has recited the line of the Holders at forty New Fires and wants the dying Fire Holder buried with a full following.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: Eldest Keeper of the Fire

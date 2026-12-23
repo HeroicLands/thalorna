@@ -6,7 +6,7 @@ subType: npc
 description: "The Halzi'a of the delta apex, who keeps the old shrines and reads the river's division as the first sign of the flood."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: Halzi'a

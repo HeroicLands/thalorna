@@ -7,7 +7,7 @@ description: "Radiates steady light from caster; illuminates surroundings withou
 tags: []
 data:
   kind: spell
-  icon: icon-anvilbdg
+  icon: icon-badgesanvil
   assocAffiliation: thalorna-note-affiliation-sideris
   templatePriority: null
   packFolder: spells

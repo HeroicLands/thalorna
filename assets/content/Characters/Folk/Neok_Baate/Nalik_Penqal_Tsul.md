@@ -6,7 +6,7 @@ subType: npc
 description: "The Ha'nalmah of Ne' Ts'umul, who holds the town for her house under a Kulmah, collects its tribute and hears its disputes beside the binding temples."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: "Ha'nalmah of Ne' Ts'umul"

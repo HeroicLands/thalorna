@@ -6,7 +6,7 @@ subType: npc
 description: "Nulthann Mirvaruk is a sworn man of the High Jarl's hall at Stormveil."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, warrior]
   occupation: Sworn Man

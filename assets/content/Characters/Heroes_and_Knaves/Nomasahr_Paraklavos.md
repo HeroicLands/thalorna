@@ -6,7 +6,7 @@ subType: character
 description: "A gray, courteous advocate of Kostaros who once argued the League's great commercial cases and now advises and mentors younger litigants from behind the scenes."
 tags: [heroes-and-knaves, guilded, administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, courtier]
   occupation: Litigant

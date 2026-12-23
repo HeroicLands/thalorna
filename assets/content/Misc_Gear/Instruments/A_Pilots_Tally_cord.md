@@ -6,7 +6,7 @@ description: "A knotted cord recording the currents of the approaches, one knott
 tags: [kalihara]
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: instruments
   weight: 0.1
   value: 0

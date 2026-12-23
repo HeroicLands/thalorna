@@ -6,7 +6,7 @@ subType: npc
 description: "A timberwright of the Alz woods who chooses the standing trees that become Sazumun's ships, and has been asked to mark a whole winter's keel timber for a single buyer."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Timberwright

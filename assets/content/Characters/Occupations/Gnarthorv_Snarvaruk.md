@@ -6,7 +6,7 @@ subType: npc
 description: "The chief huntsman of Wildwood Manor above Thraldfjord in Nordheim, a fisherman's son who keeps the manor's forest, its game and the hunting quarrels of the fjord."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [skirmisher, woodsman]
   occupation: Hunter

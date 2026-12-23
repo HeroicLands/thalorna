@@ -6,7 +6,7 @@ subType: character
 description: "An independent trapper of the Bizaris foothills who sells furs to merchants and clears predators from farmers' herds."
 tags: [heroes-and-knaves, common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Trapper

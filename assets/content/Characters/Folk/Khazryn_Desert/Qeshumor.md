@@ -6,7 +6,7 @@ subType: npc
 description: "A tall Ozhmarod fire-warden at Shirvan who hunts the hidden priest and carries an unlit lamp in memory of an oath."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, cleric]
   occupation: "Fire-Warden"

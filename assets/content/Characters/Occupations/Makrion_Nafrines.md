@@ -6,7 +6,7 @@ subType: npc
 description: "A self-taught astrologer of Thirenae who advises farmers on planting and harvest times and has a local following among common folk."
 tags: [mages]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mage, scholar]
   occupation: Astrologer

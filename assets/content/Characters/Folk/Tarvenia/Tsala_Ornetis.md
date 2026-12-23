@@ -6,7 +6,7 @@ subType: npc
 description: "A shipmaster of Durvolka who lost two boats on the Far Grounds and stands against the king's candidate for a seat at the Long Table, with silver she cannot account for."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner]
   occupation: Shipmaster

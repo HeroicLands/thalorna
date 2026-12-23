@@ -6,7 +6,7 @@ subType: npc
 description: "Headman of the Dorumbe, who carries the tribe's tribute to Bethua's frontier posts and has to tell the posts this year that it will come late."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, warrior]
   occupation: Headman

@@ -6,7 +6,7 @@ subType: npc
 description: "The steward of the Baron of Zuravlen at Eltrembis, who runs the drying yards and the barony's income and wants every basket of fresh fruit graded before it reaches the harbor."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Steward

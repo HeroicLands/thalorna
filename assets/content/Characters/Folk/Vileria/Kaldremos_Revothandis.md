@@ -6,7 +6,7 @@ subType: npc
 description: "A salt merchant at Edrenburg’s Hedge Gap, familiar with the forest traders and eager to learn why a regular partner has missed two markets."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: ["trader"]
   occupation: "Salt merchant"

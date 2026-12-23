@@ -6,7 +6,7 @@ subType: npc
 description: "Leader of the Gbelela, a Kubindo man whom the spirit of the great tree answered, with hardwood buyers at his door."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Leader of the Gbelela

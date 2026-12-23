@@ -7,7 +7,7 @@ description: "Victims suffer overwhelming thirst; dehydration sets in rapidly."
 tags: []
 data:
   kind: spell
-  icon: icon-firebdg
+  icon: icon-badgesfire
   assocAffiliation: thalorna-note-affiliation-pirethos
   templatePriority: null
   packFolder: spells

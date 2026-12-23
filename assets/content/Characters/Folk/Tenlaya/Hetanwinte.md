@@ -6,7 +6,7 @@ subType: npc
 description: The village speaker of the Forks, who has bargained with the bands for fifteen years and holds that shutting the cache pits against a band under the Corn Hoe is the old crime again.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: Village speaker

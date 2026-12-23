@@ -6,7 +6,7 @@ subType: npc
 description: "Ilkanmah of Ts'okilkul, a broad, cheerful former canoe-master who takes the lord's share of every cargo landed on the beach."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner, courtier]
   occupation: Ilkanmah of Ts'okilkul

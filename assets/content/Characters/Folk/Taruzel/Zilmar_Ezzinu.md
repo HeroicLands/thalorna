@@ -6,7 +6,7 @@ subType: npc
 description: "Elder and Keeper of a waterfront veterans' hall in Besikar's dock district, who led the dock militia in the war and carries the veterans' petition to the Arch-Consul's table before every session of the Grand Council."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Hall Keeper

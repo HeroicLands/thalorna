@@ -6,7 +6,7 @@ subType: npc
 description: "Smiritibhara of the Bow-Fort Janpoda, who wants the academies' charters and the janpoda's precedents consulted before every vote."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Smiritibhara

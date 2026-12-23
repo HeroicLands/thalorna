@@ -6,7 +6,7 @@ subType: npc
 description: "A Khelathi envoy who waits at Zarhanis for an audience the King cannot grant and rides on to name his house's price for horsemen."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Envoy

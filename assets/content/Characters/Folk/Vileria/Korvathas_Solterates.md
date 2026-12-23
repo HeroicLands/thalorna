@@ -6,7 +6,7 @@ subType: npc
 description: "Orzara’s Veramus of Order, trying to meet the city’s demands with a Watch that cannot fill every post."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: Veramus of Order

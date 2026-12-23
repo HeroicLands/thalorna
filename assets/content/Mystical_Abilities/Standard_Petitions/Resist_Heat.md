@@ -7,7 +7,7 @@ description: "Protects the caster and those around them from the effects of heat
 tags: [tantsou]
 data:
   kind: spell
-  icon: icon-firebdg
+  icon: icon-badgesfire
   assocSkill: skill-petition
   templatePriority: null
   packFolder: stdpetitions

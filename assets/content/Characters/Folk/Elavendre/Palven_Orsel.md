@@ -6,7 +6,7 @@ subType: npc
 description: "An Order scholar of the University of Péravel who waits on the ridge above the Singing Tarn for a still night to set the song on paper."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, mage]
   occupation: Order Scholar

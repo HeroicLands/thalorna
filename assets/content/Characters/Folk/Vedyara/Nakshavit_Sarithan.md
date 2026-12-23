@@ -6,7 +6,7 @@ subType: npc
 description: "Ganoka of the Sarveda Mouth Janpoda, who wants the bar's closing computed well enough that no ship is trapped by the rains."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, mage]
   occupation: Ganoka

@@ -6,7 +6,7 @@ subType: npc
 description: "Tuldin of Shikhalaya, who wants the date on the pass-token left in the crown's gift for another season."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: Tuldin

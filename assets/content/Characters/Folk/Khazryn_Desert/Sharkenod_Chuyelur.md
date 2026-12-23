@@ -6,7 +6,7 @@ subType: npc
 description: "Elder of a Chuyelur lineage, seated at the moot, whose memory of the tribe's raids settles what the young dispute."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, woodsman]
   occupation: Elder

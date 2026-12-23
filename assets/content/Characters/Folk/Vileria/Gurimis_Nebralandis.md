@@ -6,7 +6,7 @@ subType: npc
 description: "Provincial Master Surveyor of Zargonara’s lodes, whose decisions govern where each mining gang may cut and which lessee owns what it finds."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: ["scholar"]
   occupation: "Master Surveyor"

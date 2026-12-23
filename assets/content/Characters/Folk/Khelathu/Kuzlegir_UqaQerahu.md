@@ -6,7 +6,7 @@ subType: npc
 description: "The Thaz'Lekhau of Lut-Gewa'atis, High Priest of the temple of the patron of voyages, who presides over its council and keeps its vaults on the temple's schedule."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, courtier]
   occupation: Thaz'Lekhau

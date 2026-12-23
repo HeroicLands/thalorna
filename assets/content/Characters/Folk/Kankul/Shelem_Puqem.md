@@ -6,7 +6,7 @@ subType: npc
 description: "A mason of Lishep'ikum who repairs cistern mouths, lays drain covers and insists on a clear way out before work begins."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Mason

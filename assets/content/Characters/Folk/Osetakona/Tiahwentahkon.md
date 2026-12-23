@@ -6,7 +6,7 @@ subType: npc
 description: The war leader of New Clearing, who brought back two of the three captives the One Fire took and wants a sweetening raid for the fourteen dead.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, skirmisher]
   occupation: War leader

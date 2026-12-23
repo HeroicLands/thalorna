@@ -6,7 +6,7 @@ subType: npc
 description: The chief of Tikoq Hipai who sends the Northern Strand to the Cedar People every spring, a great-grandson of the chief who made it, who praises the town's redeemer and never pays toward his voyages.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Chief of Tikoq Hipai

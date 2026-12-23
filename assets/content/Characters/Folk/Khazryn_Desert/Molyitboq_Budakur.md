@@ -6,7 +6,7 @@ subType: npc
 description: "A boy of fourteen held at the Tantsou garrison as his clan's pledge, fed and taught there until another son takes his place."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Surety

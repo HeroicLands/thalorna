@@ -7,7 +7,7 @@ description: "A titanic elemental of glacial destruction that lingers in frozen 
 tags: [elemental]
 data:
   packFolder: elementals
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: elemental
   templatePriority: null
   archetypes: []

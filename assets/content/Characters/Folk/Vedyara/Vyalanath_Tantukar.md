@@ -6,7 +6,7 @@ subType: npc
 description: "Speaker of the Loom-Council of Vyalendra, who wants the Council's questions put plainly and every agreement written down."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, artisan]
   occupation: Speaker of the Loom-Council

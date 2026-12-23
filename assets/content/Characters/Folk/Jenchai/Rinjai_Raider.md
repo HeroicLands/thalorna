@@ -6,7 +6,7 @@ subType: npc
 description: A sailor and fighting man of the raiding ships of Rinjai, who crews the hulls in the coves at the strait's mouth and raids the mainland's southern coast.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, mariner]
   occupation: Raider

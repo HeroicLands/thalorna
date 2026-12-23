@@ -6,7 +6,7 @@ subType: npc
 description: "The play-maker of a company of players of Valdun, who has written a satire on a lord of the march."
 tags: [guilded, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [entertainer, guildsperson]
   occupation: Thespian

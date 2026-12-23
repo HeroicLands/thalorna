@@ -6,7 +6,7 @@ subType: npc
 description: "The valley-mother of a Ghotakur winter camp, a small, quick woman past sixty who holds the valley and its herds while the men are north at the wall."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Valley-Mother

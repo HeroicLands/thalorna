@@ -6,7 +6,7 @@ subType: npc
 description: "A guide of Liranel who led the Order's scouts to the lip of the Wrought Hollow, took a second party into the wood after them, and has not come home."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman, skirmisher]
   occupation: Forest Guide

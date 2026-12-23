@@ -6,7 +6,7 @@ subType: character
 description: "A borderland farm foreman ruined by two dry seasons, now a vagrant poet of the Tellumi quarter of Kethramír whose verses are recited in its wineshops and whom the watch drives from its streets."
 tags: [heroes-and-knaves, common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Beggar

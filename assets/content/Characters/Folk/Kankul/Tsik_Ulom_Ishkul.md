@@ -6,7 +6,7 @@ subType: npc
 description: "The warden of an old grave-field outside Lishep'ikum, who keeps its gate, mows its paths and turns away anyone who comes after dark."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Warden of a grave-field

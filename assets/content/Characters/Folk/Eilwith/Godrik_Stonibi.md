@@ -6,7 +6,7 @@ subType: npc
 description: A traveler entered in Threnhallow’s guest book, whose boots and pack remain in its guest cell.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Traveler

@@ -7,7 +7,7 @@ description: "A courtesan of Theradon trained at the Academy of the Silver Veil,
 tags: [heroes-and-knaves, tamzir-crew, administration]
 data:
   banner: tamzirbnr
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Courtesan

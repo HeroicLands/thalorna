@@ -6,7 +6,7 @@ subType: npc
 description: "Shaman of the Savaghur, who keeps the tribe's rites in the cold northern grass and reads the ice."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, healer]
   occupation: Shaman

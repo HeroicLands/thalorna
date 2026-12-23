@@ -6,7 +6,7 @@ subType: npc
 description: "A keeper of the court of worked stone at Ethalosse, the stone work older than the forest that the Senali keep though they grow what they live in and build nothing."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Keeper of the Court

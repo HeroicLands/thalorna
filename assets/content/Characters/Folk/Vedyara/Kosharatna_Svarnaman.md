@@ -6,7 +6,7 @@ subType: npc
 description: "Koshadyoksha of the Gold Mountain Janpoda, who wants the temple share, the tax and the allocation counted to the grain."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: Koshadyoksha

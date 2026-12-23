@@ -6,7 +6,7 @@ subType: npc
 description: The queen of Norgaad, mistress of the hall at Asgarthul, who sees the fair-ground's embroiderers and the kingdom's craftspeople at her own table.
 tags: [nordlands]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Queen

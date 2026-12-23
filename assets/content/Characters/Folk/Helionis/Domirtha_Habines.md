@@ -6,7 +6,7 @@ subType: npc
 description: The senior naval commander overseeing Habidon Ghanides's current detachment, an officer of long service.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner, warrior]
   occupation: Admiral

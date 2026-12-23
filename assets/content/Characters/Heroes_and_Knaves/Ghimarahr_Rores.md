@@ -6,7 +6,7 @@ subType: character
 description: "A gray, silent swordmaster of Kostaros who keeps a small smithy at the edge of the harbor town and teaches its young people the sword, saying little of his years as a hired soldier."
 tags: [heroes-and-knaves, soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Swordmaster

@@ -6,7 +6,7 @@ subType: npc
 description: "The seer of Ilkaivesto, the southern Senali conclave of Kì'ìch'chik, who sits motionless every evening until the last flight of herons has gone up and reads the order they rise in."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, mage]
   occupation: Seer of the Herons

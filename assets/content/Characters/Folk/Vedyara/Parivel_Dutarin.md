@@ -6,7 +6,7 @@ subType: npc
 description: "Dutsa of Bhumipal, who wants the treaty with the kingdom of Amradad renewed and the Dunhara sheikhs kept at the table."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: Dutsa

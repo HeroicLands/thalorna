@@ -6,7 +6,7 @@ subType: npc
 description: A slave boy of the Orca House at Orca Beach who carried a lost daughter of the Eagle House out of the forest, and to whom the debt nights record a debt the Eagle House says a slave cannot be owed.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Slave of the Orca House

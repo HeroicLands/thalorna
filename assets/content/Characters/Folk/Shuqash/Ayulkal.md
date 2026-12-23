@@ -6,7 +6,7 @@ subType: npc
 description: A grandmother of a valley village above Tulishwil, who has taken thirty children over the pass to dive for the first shell, lost one to the sea this summer, and has promised the walk to the next.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [healer]
   occupation: Grandmother and herbalist

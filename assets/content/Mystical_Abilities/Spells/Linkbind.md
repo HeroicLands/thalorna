@@ -7,7 +7,7 @@ description: "Two willing targets linked; damage inflicted on one transfers."
 tags: []
 data:
   kind: spell
-  icon: icon-circle
+  icon: icon-delapouitecircle
   assocAffiliation: thalorna-note-affiliation-kentra
   templatePriority: null
   packFolder: spells

@@ -6,7 +6,7 @@ subType: npc
 description: "Dovaq of the Uruvolur band whose guides work the Long Dry, a man whose name means night-spear and whom few masters have seen."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman, trader]
   occupation: Dovaq

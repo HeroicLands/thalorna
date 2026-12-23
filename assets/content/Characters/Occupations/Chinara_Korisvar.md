@@ -6,7 +6,7 @@ subType: npc
 description: "A salter of Durvalis whose barrels feed the garrison through the winter, and whose mark has been forged on spoiled barrels in the winter store."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Salter

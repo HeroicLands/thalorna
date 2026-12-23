@@ -6,7 +6,7 @@ subType: npc
 description: "A young grader on the fur quays of Brelavesh, who sets the port's grade on each bale that comes ashore and signs the tally."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, guildsperson]
   occupation: Fur Grader

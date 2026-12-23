@@ -7,7 +7,7 @@ description: "Creates wave of force; manifests swelling energy outward."
 tags: []
 data:
   kind: spell
-  icon: icon-water
+  icon: icon-badgeswater
   assocAffiliation: thalorna-note-affiliation-hidalis
   templatePriority: null
   packFolder: spells

@@ -6,7 +6,7 @@ subType: npc
 description: "Chair of the Roads Committee of the Assembly of the Compact, who wants the caravan roads and the wells the Compact holds in common maintained and the tax disputes settled."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, courtier]
   occupation: Roads Committee

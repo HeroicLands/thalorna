@@ -6,7 +6,7 @@ subType: npc
 description: "Edrun Wolford makes jewelry in Ashford, drawing her patterns from horn, leaf and curling fleece."
 tags: [guilded, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Jeweler

@@ -6,7 +6,7 @@ subType: character
 description: "A strong thrall farmer born on a jarl's estate near Knalthstead in Nordheim, who wants to escape and to break the system that binds him."
 tags: [heroes-and-knaves, common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Farmer

@@ -6,7 +6,7 @@ subType: npc
 description: "The prince of the grain lowlands, who holds the river, its mills and its tithe by descent, pays two Hosts in grain and silver, and cannot count what the monasteries hold."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Prince

@@ -6,7 +6,7 @@ subType: npc
 description: "The Ts'ultsik of the Faith of K'anish Ha'kan at Tsa'mash, the cacao priest who keeps the groves, the fermentation and the trade in beans, which is both an offering and a currency."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, trader]
   occupation: "Ts'ultsik"

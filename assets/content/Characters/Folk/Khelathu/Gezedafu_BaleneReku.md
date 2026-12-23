@@ -6,7 +6,7 @@ subType: npc
 description: "The Halzi'a of the western delta port, whose factors run the trade road to Bethua."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: Halzi'a

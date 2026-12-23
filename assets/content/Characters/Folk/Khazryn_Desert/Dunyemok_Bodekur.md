@@ -6,7 +6,7 @@ subType: npc
 description: "Head of a Bodekur clan, who holds its deep wells at the foot of a black mesa and answers to the Word for every rider of it."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, woodsman]
   occupation: Clan Head

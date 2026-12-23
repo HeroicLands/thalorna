@@ -6,7 +6,7 @@ subType: npc
 description: "Dutsa of the Bow-Fort Janpoda, who wants the four academies' letters carried to patron courts and the answers brought back sealed."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: Dutsa

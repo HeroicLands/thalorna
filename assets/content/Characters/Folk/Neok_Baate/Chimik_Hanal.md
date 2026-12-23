@@ -6,7 +6,7 @@ subType: npc
 description: "A guard of the serpent-keepers' household at Ne' Ts'umul who went with the Warden Ish'mel to the Red Steps and has not come home."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Household guard of the serpent-keepers

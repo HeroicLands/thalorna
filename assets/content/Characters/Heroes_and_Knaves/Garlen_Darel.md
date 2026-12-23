@@ -6,7 +6,7 @@ subType: character
 description: "The finest leather-worker of Elanmere, a limping master of the tanners' lanes who will not cut a corner."
 tags: [heroes-and-knaves, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Hideworker

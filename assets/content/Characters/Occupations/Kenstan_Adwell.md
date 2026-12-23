@@ -6,7 +6,7 @@ subType: npc
 description: "Kenstan Adwell herds sheep and goats on the hills above Kaerwiind."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Herder

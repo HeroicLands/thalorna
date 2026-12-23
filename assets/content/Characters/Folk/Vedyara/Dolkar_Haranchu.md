@@ -6,7 +6,7 @@ subType: npc
 description: "Road-holder of the Osket, holder of a crossing by descent, who wants every party over the crossing brought through and none left on the ice."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman, warrior]
   occupation: Road-holder

@@ -6,7 +6,7 @@ subType: npc
 description: "The Dorumbe headman's deputy, who drives the tribute stock to the frontier posts and treats with the Hégissa for the grazing it buys."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, warrior]
   occupation: Tribute-Bearer

@@ -6,7 +6,7 @@ subType: npc
 description: "The Speaker of the Sentence of the Severers at Kul'taq'an, who pronounces the Blood-Denied sentence before the temple and keeps the roll of those under it."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, courtier]
   occupation: Speaker of the Sentence

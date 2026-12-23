@@ -6,7 +6,7 @@ subType: npc
 description: "Retired master of the merchant hull The Merchant's Fortune, known on every coast of the Chendrapuri trade for exacting standards."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner]
   occupation: Ship's Master (Retired)

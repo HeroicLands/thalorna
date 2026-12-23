@@ -6,7 +6,7 @@ subType: npc
 description: "A lord of Aelirosse, raised for the songs he gave the Áelendan, who attends their observances in the Silver Forests and is attended at the enclave's own."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [entertainer, courtier]
   occupation: Lord

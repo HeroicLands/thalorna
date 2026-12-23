@@ -6,7 +6,7 @@ subType: npc
 description: "A hired expedition worker carrying ropes, provisions and tools to the ruins of Ménavar Abbey."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Expedition worker

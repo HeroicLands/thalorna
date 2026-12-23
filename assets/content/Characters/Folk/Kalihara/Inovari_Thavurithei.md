@@ -6,7 +6,7 @@ subType: npc
 description: "The Market-Warden of Manoroa, who holds the island's largest market of its own goods together while the loads from the Cloud Pass dwindle and the House of Factors presses for spice that never comes down."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, courtier]
   occupation: Market-Warden

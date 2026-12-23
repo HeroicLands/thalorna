@@ -7,7 +7,7 @@ description: "A silent nocturnal apex raptor with a twenty-five-foot wingspan an
 tags: [animal]
 data:
   packFolder: animals
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: animal
   templatePriority: null
   archetypes: []

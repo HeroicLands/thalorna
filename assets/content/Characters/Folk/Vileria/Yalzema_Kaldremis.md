@@ -6,7 +6,7 @@ subType: npc
 description: "The Priest of Storms at Kurzalora, keeping the cliff-top vigil and refusing the admiralty’s demand to turn its tower into a signal station."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: ["cleric"]
   occupation: "Priest of Storms"

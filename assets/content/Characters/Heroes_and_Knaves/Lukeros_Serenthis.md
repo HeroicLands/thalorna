@@ -7,7 +7,7 @@ description: "A physician of a wealthy Belekos family who stole his sister Kivel
 tags: [heroes-and-knaves, tamzir-crew, tradesfolk]
 data:
   banner: tamzirbnr
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [healer, scholar]
   occupation: Physician

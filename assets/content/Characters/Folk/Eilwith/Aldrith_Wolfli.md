@@ -6,7 +6,7 @@ subType: npc
 description: "The Steward of Aldorath's royal household, who keeps the king's house at Dùnmir and Kings-hollow and its purse, and who answers at the hall door at Kings-hollow when the king keeps midwinter elsewhere."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, guildsperson]
   occupation: Steward

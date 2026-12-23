@@ -6,7 +6,7 @@ subType: npc
 description: "A leopard-cloaked hunter of the Leopard King's Court who keeps watch from the trees over the Court's valley and the trails into it."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [skirmisher, woodsman]
   occupation: Hunter of the Spotted Guard

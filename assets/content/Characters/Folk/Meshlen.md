@@ -6,7 +6,7 @@ subType: npc
 description: "An ambitious young craftsperson claiming a master's craft as her inheritance, having learned it from a source she will not name"
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: "Craftsperson"

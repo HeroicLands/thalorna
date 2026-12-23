@@ -6,7 +6,7 @@ subType: npc
 description: "Dovaq of the Voghalur, a man of about forty whose name means wolf-bow, who has held the office six years and has never been inside a wall."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Dovaq

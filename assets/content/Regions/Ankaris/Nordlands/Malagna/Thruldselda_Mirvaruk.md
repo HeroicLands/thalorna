@@ -6,7 +6,7 @@ subType: npc
 description: A ship's master of Gnarthborg who commands her hull and crew at sea and answers for her in the king's levy, a captain who sails the western trade.
 tags: [nordlands]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner, warrior]
   occupation: Ship's master

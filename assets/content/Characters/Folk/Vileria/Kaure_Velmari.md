@@ -6,7 +6,7 @@ subType: npc
 description: "A stair-runner of Orzara's Warrens, born outside the line, who carries messages and parcels up and down the stairs of the Spire Circle for a copper a climb and leads a band of children who do the same."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [infiltrator, skirmisher]
   occupation: Stair-runner

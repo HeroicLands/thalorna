@@ -6,7 +6,7 @@ subType: npc
 description: "A lord of the capital, dead some years, whose line produced centuries of administrators, generals and patrons of the arts"
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: "Nobleman"

@@ -6,7 +6,7 @@ subType: npc
 description: Garrison lord of Q'aptel'ul Ne'ok, a heavy, unhurried man who can say from memory how many cloaks are in each of its storehouses.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, warrior]
   occupation: Sh'ukelmah of Q'aptel'ul Ne'ok

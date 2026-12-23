@@ -6,7 +6,7 @@ subType: npc
 description: "A Danhija lodging-house keeper of Nilatir, whose house at the landward end of the street makes up the crews of the coasting trade."
 tags: [heroes-and-knaves, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: Lodging-House Keeper

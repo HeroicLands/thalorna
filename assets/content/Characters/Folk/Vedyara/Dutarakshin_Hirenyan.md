@@ -6,7 +6,7 @@ subType: npc
 description: "Dutsa of the Gold Mountain Janpoda, who wants the tribute received and the receipt returned to Bharyastan unbroken."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: Dutsa

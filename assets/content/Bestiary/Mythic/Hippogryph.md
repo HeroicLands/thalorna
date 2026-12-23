@@ -7,7 +7,7 @@ description: "A five-hundred-pound eagle-and-horse hybrid prized for balance ove
 tags: [mythic, image-needed]
 data:
   packFolder: mythic
-  icon: icon-griffinsymbol
+  icon: icon-delapouitegriffinsymbol
   category: mythic
   templatePriority: null
   archetypes: []

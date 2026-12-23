@@ -6,7 +6,7 @@ subType: npc
 description: "Senoni of the Bow-Fort Janpoda, who wants the militia raised at the sabhra's call and the wall manned through the closed months."
 tags: [soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, skirmisher]
   occupation: Senoni

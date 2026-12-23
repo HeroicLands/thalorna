@@ -6,7 +6,7 @@ subType: npc
 description: "The Norodari factor who arranges berths and handling for the house's lower-quay coasters."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: Factor

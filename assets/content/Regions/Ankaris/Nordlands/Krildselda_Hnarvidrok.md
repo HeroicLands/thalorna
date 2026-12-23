@@ -6,7 +6,7 @@ subType: npc
 description: A retired captain of the Compact who holds one of the three seats the Council of the Hall reserves for the grákappar.
 tags: [nordlands]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, scholar]
   occupation: Retired captain

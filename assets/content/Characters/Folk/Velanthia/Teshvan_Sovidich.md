@@ -6,7 +6,7 @@ subType: npc
 description: "The broker of Brevavesh who carries a family's coin to the ford at Yaravesh and brings back the captive, for a fee that both sides know and neither likes."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, courtier]
   occupation: Ransom Broker

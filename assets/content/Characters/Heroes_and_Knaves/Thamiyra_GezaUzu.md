@@ -7,7 +7,7 @@ description: "The most sought-after courtesan of Gar-Anlaghet, a scribe's daught
 tags: [heroes-and-knaves, administration]
 data:
   banner: khelathubnr
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Courtesan

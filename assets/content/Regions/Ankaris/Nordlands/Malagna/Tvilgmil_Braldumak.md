@@ -6,7 +6,7 @@ subType: npc
 description: The Buvordur of the royal estate near Braldheim, a quiet steward who answers for its yield and keeps the king's rights beside a howe the Grimvar guard.
 tags: [nordlands]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, courtier]
   occupation: Steward of a royal estate

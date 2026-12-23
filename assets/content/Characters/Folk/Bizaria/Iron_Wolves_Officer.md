@@ -6,7 +6,7 @@ subType: npc
 description: "An officer of the Iron Wolves Company, holding a charge at its compound outside Veridon and a voice in the officers' council that decides which contracts the company signs."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Officer

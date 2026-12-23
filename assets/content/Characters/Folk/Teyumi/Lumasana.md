@@ -6,7 +6,7 @@ subType: npc
 description: "The moon watcher of the Moon Door, who names the Door Moon from which the stores of the north are counted, and who has not said which full moon she will name this autumn."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, cleric]
   occupation: Moon watcher

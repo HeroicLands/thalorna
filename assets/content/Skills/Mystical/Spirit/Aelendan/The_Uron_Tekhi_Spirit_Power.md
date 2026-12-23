@@ -6,7 +6,7 @@ subType: mystical
 description: "Standing with the Uron Tekhi—how this Kindred is approached, asked one question, and its answer read."
 tags: [first-gods, spirit-power]
 data:
-  icon: icon-psychicwaves
+  icon: icon-lorcpsychicwaves
   templatePriority: null
   parent: sohl-note-skill-spirit
   packFolder: spiritskillsaelendan

@@ -6,7 +6,7 @@ subType: npc
 description: "The Chair of the Consortia of Krisamar, head of the wine consortium that holds the most warehouse frontage on the harbor, who speaks for the port and keeps it ahead of Nesthiros."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, courtier]
   occupation: Chair of the Consortia

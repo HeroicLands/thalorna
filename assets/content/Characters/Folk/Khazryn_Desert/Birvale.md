@@ -6,7 +6,7 @@ subType: npc
 description: "An old Tellumi woman laid out in an indigo shroud on the platform of the Tower of Silence above Ashkarad, who wakes and asks that her name be read."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: "One of the Unreceived Dead"

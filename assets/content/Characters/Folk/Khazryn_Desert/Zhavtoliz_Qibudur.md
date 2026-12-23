@@ -6,7 +6,7 @@ subType: npc
 description: "Elder of a Qibudur lineage, seated at the moot, whose memory of the stallion lines settles disputes over a brand."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: Elder

@@ -6,7 +6,7 @@ subType: npc
 description: "The Royal Loremaster of Élavendre, a Mistress of the Order and a wealthy commoner of Péravel, who holds a scroll that places the Heart of Dirikri in Úkua-Araelwen and wants a party to bring it out."
 tags: [embassy-to-tantsou]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, mage]
   occupation: Royal Loremaster

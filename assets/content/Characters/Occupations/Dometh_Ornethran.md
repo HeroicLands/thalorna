@@ -6,7 +6,7 @@ subType: npc
 description: "A tragic actor of Dúrgalis who plays at the feasts of the coast's merchant houses and comes home each autumn to play at the valley's fair."
 tags: [guilded, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [entertainer]
   occupation: Thespian

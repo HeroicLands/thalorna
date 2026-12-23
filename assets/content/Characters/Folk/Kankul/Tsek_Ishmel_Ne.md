@@ -6,7 +6,7 @@ subType: npc
 description: "The Ch'alish Pik'ob, head of the contemplative branch at Ne' Ch'akalkul, who answers to the death-temple's Ch'alish Tq'an for what the order's philosophers say in public."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: "Ch'alish Pik'ob"

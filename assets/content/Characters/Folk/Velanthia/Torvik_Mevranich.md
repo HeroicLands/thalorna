@@ -6,7 +6,7 @@ subType: npc
 description: "The prince of Brelavesh's port-warden, who keeps the landings and the order of the quays through his tally-clerks and audits the tolls the merchant houses pay."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Port-Warden

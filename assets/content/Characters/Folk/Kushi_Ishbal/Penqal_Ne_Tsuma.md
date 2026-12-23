@@ -6,7 +6,7 @@ subType: npc
 description: "A K'otselbal of Q'aptel'ul Ne'ok, a cord-keeper who knots the garrison's households, harvests and stores into the k'otsel and reads them aloud to the inspector."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, trader]
   occupation: "K'otselbal"

@@ -6,7 +6,7 @@ subType: npc
 description: "Chieftain of the Tálumeng, the largest of the village tribes, who keeps its fold free of Khelathi hospitality that would be booked as tribute."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Chieftain

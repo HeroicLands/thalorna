@@ -6,7 +6,7 @@ subType: npc
 description: "A young scribe trained in a temple school, who keeps a Khelathi envoy's sealed case and writes the terms of his gifts."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Scribe

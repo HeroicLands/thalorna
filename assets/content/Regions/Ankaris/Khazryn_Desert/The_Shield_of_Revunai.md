@@ -6,7 +6,7 @@ description: "The shield of the boy Revunai, his name cut in its rim, who kept t
 tags: [artifact, khazryn]
 data:
   kind: miscgear
-  icon: icon-roundshield
+  icon: icon-willdabeastroundshield
   weight: 8
   value: 0
   quality: 0

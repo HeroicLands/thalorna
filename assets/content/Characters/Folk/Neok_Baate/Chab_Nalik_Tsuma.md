@@ -6,7 +6,7 @@ subType: npc
 description: "The Keeper of the Quarries, who holds the stone, obsidian and lime of Q'o Kul'qat and allocates them among the city's competing works."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, trader]
   occupation: Keeper of the Quarries

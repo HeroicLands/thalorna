@@ -7,7 +7,7 @@ description: "Protects the caster and those around them from the effects of cold
 tags: [tantsou]
 data:
   kind: spell
-  icon: icon-water
+  icon: icon-badgeswater
   assocSkill: skill-petition
   templatePriority: null
   packFolder: stdpetitions

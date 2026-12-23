@@ -7,7 +7,7 @@ description: "A made cervid of predatory intelligence that infiltrates ordinary 
 tags: [dreadspawn]
 data:
   packFolder: dreadspawn
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: dreadspawn
   templatePriority: null
   archetypes: []

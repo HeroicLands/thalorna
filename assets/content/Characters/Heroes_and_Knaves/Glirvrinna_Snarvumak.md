@@ -6,7 +6,7 @@ subType: character
 description: "A tentmaker and dyer of Braldheim in Malagna, who took over her father's shop and has made it known for embroidered and dyed work that nobles, captains and the royal house commission."
 tags: [heroes-and-knaves, guilded, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Tentmaker

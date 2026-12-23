@@ -6,7 +6,7 @@ subType: npc
 description: "A high priestess and patron, whose relationship with the artisan she funds is the subject of rumors neither of them troubles to deny"
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, courtier]
   occupation: "High Priestess"

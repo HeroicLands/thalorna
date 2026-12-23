@@ -6,7 +6,7 @@ subType: npc
 description: "A collector of the rural tribes' dues, who travels with an escort and a scribe and rides for the folds when a draw is late."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Tribute-Warden

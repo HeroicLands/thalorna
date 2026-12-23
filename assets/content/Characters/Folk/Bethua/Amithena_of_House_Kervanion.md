@@ -6,7 +6,7 @@ subType: npc
 description: "The Metrissa of Bethua, raised from the priestesshood of Lusinia, who has not chosen between the Houses' sale of the grain and the College's cisterns."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, courtier]
   occupation: Metrissa

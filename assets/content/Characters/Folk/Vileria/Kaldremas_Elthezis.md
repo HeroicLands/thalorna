@@ -6,7 +6,7 @@ subType: npc
 description: "The therkos of Alessa, an old senator who has held the heartland province for eleven years and has kept to his villa at Vennara since the spring, while his acts come down to Alessar under his seal."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Therkos

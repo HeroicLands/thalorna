@@ -6,7 +6,7 @@ subType: npc
 description: "A gang-master of porters in the Hilen Gate's gate-yard outside Orzara, who breaks the grain-road wagons' loads onto men's backs for the walk through the gate, and knows what each load weighs and what it should."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, infiltrator]
   occupation: Gang-master of porters

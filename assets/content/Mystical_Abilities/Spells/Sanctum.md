@@ -7,7 +7,7 @@ description: "Creates sacred space; grants sanctuary and refuge from intrusion."
 tags: []
 data:
   kind: spell
-  icon: icon-circle
+  icon: icon-delapouitecircle
   assocAffiliation: thalorna-note-affiliation-kentra
   templatePriority: null
   packFolder: spells

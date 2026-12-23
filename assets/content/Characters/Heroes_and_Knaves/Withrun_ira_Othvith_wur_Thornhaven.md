@@ -6,7 +6,7 @@ subType: character
 description: "A boatwoman and spear fighter of Thornhaven who escorts households along the river and carries an ox token beside the village's fox totem."
 tags: [heroes-and-knaves, hero, soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, woodsman]
   occupation: Warrior

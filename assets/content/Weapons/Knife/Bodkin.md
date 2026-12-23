@@ -6,7 +6,7 @@ description: "Needle-pointed dart punches mail and plate; duelist's finishing st
 tags: []
 data:
   kind: weapon
-  icon: icon-broaddagger
+  icon: icon-lorcbroaddagger
   category: Knife
   weight: 2
   value: 36

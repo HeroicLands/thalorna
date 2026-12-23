@@ -6,7 +6,7 @@ description: "The banked fire of Bralvik, kept in the Salken smokehouse and held
 tags: [artifact, vylaria]
 data:
   kind: miscgear
-  icon: icon-firebdg
+  icon: icon-badgesfire
   weight: 0.5
   value: 0
   quality: 0

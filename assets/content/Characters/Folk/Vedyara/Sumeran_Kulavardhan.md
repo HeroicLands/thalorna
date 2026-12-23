@@ -6,7 +6,7 @@ subType: npc
 description: "Kulena, head of a House of the Nine, who wants the house's charter confirmed for another generation and its seat at court secure."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: Kulena

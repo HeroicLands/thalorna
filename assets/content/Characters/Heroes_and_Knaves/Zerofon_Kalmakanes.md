@@ -6,7 +6,7 @@ subType: character
 description: "The jailer of Kezrora, the great prison on the crag above Ulthora, an old soldier of the Tirellan watch who keeps the key to every door but the Sekran's and whose word nobody questions."
 tags: [heroes-and-knaves, soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Jailer

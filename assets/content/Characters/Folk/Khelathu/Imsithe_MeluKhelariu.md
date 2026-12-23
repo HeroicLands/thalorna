@@ -6,7 +6,7 @@ subType: npc
 description: "The Halzi'a of the date-palm plantations and sweet wine-presses, who taxes every grower alike."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Halzi'a

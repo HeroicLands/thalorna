@@ -6,7 +6,7 @@ subType: npc
 description: "The widowed innkeeper of the Ornethran Inn in Herthema, known for her stews and for her rule that no man draws steel in the yard."
 tags: [guilded, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [guildsperson]
   occupation: Innkeeper

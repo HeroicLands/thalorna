@@ -6,7 +6,7 @@ subType: npc
 description: A young knotter at the upper gate of Ts'alam Ts'ultel, bound to the fortress's service, who knotted loads through the night the disputed train came in and cannot say whether the false count is his.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Knotter of the pass

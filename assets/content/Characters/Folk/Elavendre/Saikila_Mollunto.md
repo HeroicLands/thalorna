@@ -6,7 +6,7 @@ subType: npc
 description: "A lord of Aelirosse who sings Guest-Right over each guest on the first night the guest sleeps in the enclave, and who decides who is a guest."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [entertainer, healer]
   occupation: Lord

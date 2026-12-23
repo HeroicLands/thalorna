@@ -7,7 +7,7 @@ description: "An elder aquatic predator of lightless subterranean seas whose ind
 tags: [dreadspawn]
 data:
   packFolder: dreadspawn
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: dreadspawn
   templatePriority: null
   archetypes: []

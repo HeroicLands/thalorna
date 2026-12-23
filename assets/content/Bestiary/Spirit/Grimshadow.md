@@ -7,7 +7,7 @@ description: "An ancient malevolent spirit born of concentrated terror, anchored
 tags: [spirit]
 data:
   packFolder: spirit
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: spirit
   templatePriority: null
   archetypes: []

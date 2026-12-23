@@ -6,7 +6,7 @@ subType: npc
 description: "Paramount of the Ngonzi, whose clan keeps the enclosure where the Great Lubemo sits and who must see the Convener and the Kolembozi paramount housed and seated without an incident."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, artisan]
   occupation: Paramount

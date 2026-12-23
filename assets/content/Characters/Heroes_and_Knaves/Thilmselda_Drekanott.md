@@ -6,7 +6,7 @@ subType: character
 description: "An innkeeper of Tvalgard in Targud, a landowner's third daughter who rose from scullery to run the Drekanótt Inn, whose hall feeds the bundi on their weeks at the wall."
 tags: [heroes-and-knaves, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [guildsperson]
   occupation: Innkeeper

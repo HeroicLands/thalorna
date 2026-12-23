@@ -6,7 +6,7 @@ subType: npc
 description: "A Khazrin trader with a dozen wagons of salt and silver and a reputation on the western road, who waits at the gate of Volkavesh with a letter."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: Caravan-Master

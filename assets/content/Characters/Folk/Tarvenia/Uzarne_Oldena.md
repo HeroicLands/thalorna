@@ -6,7 +6,7 @@ subType: npc
 description: "The Truce-Warden of Eskarath, an elder of Ibotsain who answers for the peace of the meadow at Gaztorai from the first day of the Galtsurath's sitting to the last and enforces it on anyone who breaks it."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Truce-Warden

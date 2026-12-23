@@ -6,7 +6,7 @@ subType: npc
 description: "A Tradition Keeper of the Móghorendi at Ésalosa Lodge, who holds the Pact, the genealogies and the tribal songs in her mouth and teaches them to a chosen child in the Keepers' House."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, cleric]
   occupation: Tradition Keeper

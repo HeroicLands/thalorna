@@ -6,7 +6,7 @@ subType: npc
 description: "Dutsa of the Sarveda circuit's janpodas at Middle Sarveda and Sarveda Mouth, who wants the two janpodas' words carried to the Melka and to patron courts with the same voice."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: Dutsa

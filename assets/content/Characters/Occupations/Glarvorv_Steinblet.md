@@ -6,7 +6,7 @@ subType: npc
 description: "A perfumer of Dvalgheim who turns resins into bold scents that couriers carry along the inland road."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Perfumer

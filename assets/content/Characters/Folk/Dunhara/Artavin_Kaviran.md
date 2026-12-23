@@ -6,7 +6,7 @@ subType: npc
 description: "The elderly priest of the Míthara temple at Venzelakhend, a teacher-priest who reads a prayer into the carving of Darzash Shavan and orders her work for his altar."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: Delkoshekh

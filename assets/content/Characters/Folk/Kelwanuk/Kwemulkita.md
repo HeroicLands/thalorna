@@ -6,7 +6,7 @@ subType: npc
 description: The fifth chief of the Orca House at Malkisis, who frees a slave at every feast he gives and counts each one a gift given.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Chief of the Orca House

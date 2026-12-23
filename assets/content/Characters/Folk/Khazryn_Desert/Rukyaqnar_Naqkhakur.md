@@ -6,7 +6,7 @@ subType: npc
 description: "War Captain of the Naqkhakur, who leads the few riders a half-settled tribe keeps and is mocked for it by the hard tribes."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, skirmisher]
   occupation: War Captain

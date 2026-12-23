@@ -6,7 +6,7 @@ subType: npc
 description: "Dandanayeka of Shikhalaya, who wants the king's justice done at the pass without a suit reaching the Maharava."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Dandanayeka

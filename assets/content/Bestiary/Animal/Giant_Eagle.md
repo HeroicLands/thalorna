@@ -7,7 +7,7 @@ description: "A mount-sized mountain raptor with a twenty-foot wingspan and armo
 tags: [animal]
 data:
   packFolder: animals
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: animal
   templatePriority: null
   archetypes: []

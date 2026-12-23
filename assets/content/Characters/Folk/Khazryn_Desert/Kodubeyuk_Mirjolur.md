@@ -6,7 +6,7 @@ subType: npc
 description: "Speaker of the Mirjolur, chosen for the force and justice of his words, who hears a quarrel between the hordes at Voyer and gives a judgment the three moots take."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: Speaker

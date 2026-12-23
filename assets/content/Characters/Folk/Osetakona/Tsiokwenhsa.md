@@ -6,7 +6,7 @@ subType: npc
 description: "A Quarter Elder of Ha'nal Shi'lan, chosen by the households of the burned villages' quarter to settle their small quarrels and speak for them in the Market Council."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Quarter Elder

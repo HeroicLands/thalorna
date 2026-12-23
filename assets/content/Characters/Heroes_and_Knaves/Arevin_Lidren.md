@@ -6,7 +6,7 @@ subType: character
 description: "An old miner of Elanmere and the best reader of stone in Sórvanda, whom everyone with a map of the King's Cut comes to consult."
 tags: [heroes-and-knaves, common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Miner

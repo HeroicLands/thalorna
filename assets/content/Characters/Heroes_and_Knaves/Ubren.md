@@ -6,7 +6,7 @@ subType: npc
 description: "Carrier and pass-guide of Suryadvar from the Osket hearth of Randug, who takes caravans over the greatest pass and carries a sling."
 tags: [heroes-and-knaves, common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman, warrior]
   occupation: Carrier (Pass-Guide of Suryadvar)

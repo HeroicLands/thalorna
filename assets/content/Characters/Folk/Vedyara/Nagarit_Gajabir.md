@@ -6,7 +6,7 @@ subType: npc
 description: "Commander of the Watch of the City of Ten Thousand Looms, a Sentija graduate of the Bow-Fort who answers to the Loom-Council and to no household."
 tags: [soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Commander of the Watch

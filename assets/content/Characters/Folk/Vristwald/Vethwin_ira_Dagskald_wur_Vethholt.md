@@ -6,7 +6,7 @@ subType: npc
 description: "The Shaman of Vethholt, who reads the owls' night calls before anyone crosses the eastern ford and forbids the crossing when they are silent."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mage, healer]
   occupation: Shaman

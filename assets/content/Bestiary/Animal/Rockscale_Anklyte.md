@@ -7,7 +7,7 @@ description: "A quadrupedal herbivore over 800 pounds and twelve feet long, graz
 tags: [animal]
 data:
   packFolder: animals
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: animal
   templatePriority: null
   archetypes: []

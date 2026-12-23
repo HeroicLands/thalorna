@@ -6,7 +6,7 @@ subType: npc
 description: "A lord of Hersellonku, the northern Senali conclave of Kì'ìch'chik, silver-braided and long of speech, who walks the far ridges shore by shore."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, woodsman]
   occupation: Lord of Hersellonku

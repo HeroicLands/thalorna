@@ -6,7 +6,7 @@ subType: npc
 description: "The healer of the Senali enclave at the head of the valley the upper Bharava calls the Hermits' Hollow, who leaves herbs on the renunciants' stone and holds that a hunter who spoke to a dying man kept guest-right."
 tags: [gm]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [healer, woodsman]
   occupation: Healer of the Hollow

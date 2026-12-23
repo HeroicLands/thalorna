@@ -6,7 +6,7 @@ subType: npc
 description: "The Keeper of the Collections at the University of Péravel, a Master of the Fisera house, who knows every object in the four collections by its weight in her hand."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, mage]
   occupation: Keeper of the Collections

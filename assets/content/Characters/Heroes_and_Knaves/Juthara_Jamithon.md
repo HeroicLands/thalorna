@@ -6,7 +6,7 @@ subType: character
 description: "A physician and natural philosopher of Oshira, pupil of the physician Tabira Thamidon, who fought a fever in the villages of the interior, carries a scar from it across her stomach, and is known for her learning and for five years she does not account for."
 tags: [heroes-and-knaves, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, healer, mage]
   occupation: Scholar

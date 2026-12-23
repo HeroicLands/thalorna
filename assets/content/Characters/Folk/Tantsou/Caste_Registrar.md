@@ -8,7 +8,7 @@ subType: npc
 description: "The Caste-Registrar of Tantsou, forty-nine, keeper of the rolls on which every subject's caste is entered and chief counselor of the young Emperor, whom every Prince courts for that reason."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, courtier]
   occupation: Caste-Registrar

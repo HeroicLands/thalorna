@@ -6,7 +6,7 @@ subType: npc
 description: "The Ts'enmah of K'ushi Ish'bal, a priest-king who holds every field and herd of the plateau in the sun's name, and whose word the priesthood's prevails over wherever the two differ."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, cleric]
   occupation: "Ts'enmah of K'ushi Ish'bal"

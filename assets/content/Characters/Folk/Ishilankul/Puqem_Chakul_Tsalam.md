@@ -6,7 +6,7 @@ subType: npc
 description: "The Blood-Workers' officer who holds the training ground at Ishtal'hun, admits the Takers and judges when a Blood-Sworn may first march."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, warrior]
   occupation: "Master of Ishtal'hun"

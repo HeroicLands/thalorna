@@ -6,7 +6,7 @@ subType: npc
 description: "Yamuzel’s First of the Council, asking for a clear account of the disputed terraces before the Fleet Review brings the quarrel into the streets."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: First of the Council

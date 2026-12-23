@@ -6,7 +6,7 @@ subType: npc
 description: "A merchant prince of Belekos, master of a great house, who buys rare poisons and antidotes from Harkis Baremides and moves between the counting hall and the city's shadow trade without seeming to cross any line."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, courtier]
   occupation: Merchant Prince

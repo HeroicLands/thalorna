@@ -6,7 +6,7 @@ subType: character
 description: "A charming, forgettable scout of the Silent Talon who watches the eastern frontier at Kávrenath for the band."
 tags: [heroes-and-knaves, hero, silent-talon, unguilded, soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [infiltrator]
   occupation: Scout / Spy

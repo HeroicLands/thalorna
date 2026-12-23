@@ -6,7 +6,7 @@ subType: npc
 description: The ruthless owner of several of the largest mining operations in the Bizarian League, named in Agápeia Varzanes.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, courtier]
   occupation: Mining Baron

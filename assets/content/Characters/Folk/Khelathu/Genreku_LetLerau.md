@@ -6,7 +6,7 @@ subType: npc
 description: "The Halzi'a of the eastern mining march, a soldier first, who sits at Balku with his Steward over the mines and smelter-towns."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Halzi'a

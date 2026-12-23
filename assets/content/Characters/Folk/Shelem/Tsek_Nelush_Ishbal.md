@@ -6,7 +6,7 @@ subType: npc
 description: "A kinsman of a river house of Ts'alukul who lives in a northern market town, sells the family's goods there and sends home word of prices and buyers."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: Factor of the North

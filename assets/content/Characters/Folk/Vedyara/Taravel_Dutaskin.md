@@ -6,7 +6,7 @@ subType: npc
 description: "Dutsa of Shikhalaya, who wants a reliable word from the pass carried to every court that depends on it."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: Dutsa

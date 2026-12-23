@@ -7,7 +7,7 @@ description: "A lean, granite-scaled reptilian predator up to eight feet long, s
 tags: [mythic]
 data:
   packFolder: mythic
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: mythic
   templatePriority: null
   archetypes: []

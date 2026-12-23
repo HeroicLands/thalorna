@@ -6,7 +6,7 @@ subType: npc
 description: "The Ruwozi griot who keeps the clan's genealogies, boundaries and debts in memory and attends the paramount."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, courtier]
   occupation: Griot of the Ruwozi

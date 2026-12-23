@@ -6,7 +6,7 @@ subType: character
 description: "A master charcoaler of Kalderenna whose exacting craft and defense of the forest bring him into conflict with cheaper producers and timber merchants."
 tags: [heroes-and-knaves, guilded, common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan, woodsman]
   occupation: Charcoaler

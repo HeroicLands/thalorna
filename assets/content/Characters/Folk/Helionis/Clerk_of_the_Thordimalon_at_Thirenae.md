@@ -6,7 +6,7 @@ subType: npc
 description: "A therman of the Order lent to Thirenae as a scribe and a reader for the chapter, who reads in the Library of Thirenae by letter and carries the chapter's business to the colleges."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, courtier, mage]
   occupation: Clerk of the Thordimalon

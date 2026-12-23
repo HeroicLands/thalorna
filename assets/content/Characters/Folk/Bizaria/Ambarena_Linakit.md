@@ -6,7 +6,7 @@ subType: npc
 description: An aging widow of minor noble standing who became enchanted with Fritia Manedes's playing.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Noblewoman

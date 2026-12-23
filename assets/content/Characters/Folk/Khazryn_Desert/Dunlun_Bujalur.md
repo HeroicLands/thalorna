@@ -6,7 +6,7 @@ subType: npc
 description: "Horse-Seller of a Bujalur camp, who sells the March's garrison remounts at the horse fairs of the outer caravanserais."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: Horse-Seller

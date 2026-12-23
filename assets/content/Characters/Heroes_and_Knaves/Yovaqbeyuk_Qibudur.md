@@ -6,7 +6,7 @@ subType: character
 description: "A Qibudur animal trainer settled in a farming town of steppe families in the oasis country of Shirvan, a big, taciturn man of the old horse-lore whom the town respects more than its headman, Bulachsovid Yovakur."
 tags: [heroes-and-knaves, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Animal Trainer

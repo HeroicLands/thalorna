@@ -6,7 +6,7 @@ subType: npc
 description: "A timber factor of Port Aelion who holds a crown license for a block of the licensed belt and hires guards to keep the Wardens from his cutters."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: Timber Factor

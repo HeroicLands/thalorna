@@ -6,7 +6,7 @@ subType: npc
 description: "The therkos of Hilen, a senator of an old house of the capital and the first governor in a generation with no estate in the province, who suspects that every petition at his morning audience at Aravantara has been agreed before it reaches him."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Therkos

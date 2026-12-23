@@ -6,7 +6,7 @@ subType: npc
 description: "The retired head of the House of Véldarin at Elanmere, thirty years an officer on the border, deeply traditional, whose son commands the crown's garrison in the town and whose patience with him has limits."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Lord

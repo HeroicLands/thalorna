@@ -6,7 +6,7 @@ subType: npc
 description: "A young Karmija drover of the Cattle-Road, bonded to a Karyona household since boyhood, who has been sent east to learn what takes stock on the dead droveway."
 tags: [heroes-and-knaves, common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Drover

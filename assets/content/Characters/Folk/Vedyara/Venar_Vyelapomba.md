@@ -6,7 +6,7 @@ subType: npc
 description: "A serpent-handler who works the temple fairs of Rajepur with a basket of cobras, selling cures for bites and a wrapped jar that she has never opened for a customer."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [entertainer, healer]
   occupation: Serpent-handler

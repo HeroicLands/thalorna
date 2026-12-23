@@ -6,7 +6,7 @@ subType: npc
 description: "A music clerk of Péravel with the best ear in the city, hired to write down the song of the Singing Tarn and afraid that she will answer it."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Music Clerk

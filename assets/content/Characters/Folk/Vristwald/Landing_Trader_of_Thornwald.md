@@ -6,7 +6,7 @@ subType: npc
 description: "A trader of a river landing on the Thornwald frontier, who carries goods by boat between the forest villages and the Velanthian river markets and has kin on both sides of the line."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, mariner]
   occupation: River Trader

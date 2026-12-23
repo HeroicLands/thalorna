@@ -6,7 +6,7 @@ description: "The lamp of the great fire-temple of Ataros at Shirvan, the first 
 tags: [artifact, khazryn]
 data:
   kind: miscgear
-  icon: icon-firebdg
+  icon: icon-badgesfire
   weight: 2
   value: 0
   quality: 0

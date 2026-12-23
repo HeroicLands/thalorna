@@ -6,7 +6,7 @@ subType: npc
 description: "Guide of the Kesukur, who holds the tribe's routes through the central sands and takes strings across them."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman, trader]
   occupation: Guide

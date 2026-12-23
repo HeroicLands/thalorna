@@ -6,7 +6,7 @@ subType: npc
 description: "Warrant-holder of the Threshold-keepers, who holds Vyalendra's standing warrant, who wants every consultation done under the warrant answered for to the court that issued it."
 tags: [clergy]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, scholar, mage]
   occupation: Warrant-holder

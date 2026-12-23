@@ -6,7 +6,7 @@ subType: npc
 description: "Broker for a line of the Chaya-vreta, who wants a contract passed between a line and a brotherhood so that neither learns the other's name."
 tags: [underworld]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [infiltrator, trader]
   occupation: Broker

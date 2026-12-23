@@ -6,7 +6,7 @@ subType: npc
 description: A provincial ruler who views Knilthann Skraldumak as the keeper of his family's honor.
 tags: [generated, draft]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Jarl

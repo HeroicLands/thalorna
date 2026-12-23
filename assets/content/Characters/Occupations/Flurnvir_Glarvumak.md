@@ -6,7 +6,7 @@ subType: npc
 description: "A jeweler of Kraldstead who sets amber and northern silver into small pieces for couriers to carry to either end of the road."
 tags: [guilded, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Jeweler

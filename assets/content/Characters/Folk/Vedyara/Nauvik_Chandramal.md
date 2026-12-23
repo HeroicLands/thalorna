@@ -6,7 +6,7 @@ subType: npc
 description: "Master Pilot of the Pilots' Shrena of Chendramukhva, who wants this season's chart of the bar kept out of the factors' hands."
 tags: [guilded]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner, guildsperson]
   occupation: Pilot

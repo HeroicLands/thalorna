@@ -8,7 +8,7 @@ tags: [dreadspawn]
 data:
   category: dreadspawn
   packFolder: dreadspawn
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: []
   occupation: null

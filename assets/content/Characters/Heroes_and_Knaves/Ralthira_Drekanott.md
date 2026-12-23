@@ -6,7 +6,7 @@ subType: character
 description: "A street singer called the Moon Singer, raised in a hov of Thrunvald, who begs at the relief-post of Dvalgheim in Nordheim and keeps the stories of the street folk."
 tags: [heroes-and-knaves, common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Beggar

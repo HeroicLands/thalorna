@@ -6,7 +6,7 @@ subType: npc
 description: "A young hunter and snowshoe runner of the Loon band, who wanted the starving strangers at the Loon Lake driven back onto the barrens and now wants them taken there without harm."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman, skirmisher]
   occupation: Hunter and runner

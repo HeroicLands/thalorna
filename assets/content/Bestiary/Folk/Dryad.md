@@ -6,7 +6,7 @@ subType: creature
 description: A tree-bound spirit encountered among the ancient trees of Úkua-Araelwen, defending the grove against intruders.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: []
   occupation: null

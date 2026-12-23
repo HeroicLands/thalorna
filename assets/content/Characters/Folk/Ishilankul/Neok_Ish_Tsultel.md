@@ -6,7 +6,7 @@ subType: npc
 description: "The Kindler of the Faith of K'ayik Ch'alish at Kul'taq'an, chosen in advance to run the new fire from the pyramid to the hearths when it catches."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, warrior]
   occupation: "Kindler"

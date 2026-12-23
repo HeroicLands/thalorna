@@ -6,7 +6,7 @@ subType: npc
 description: "Chieftain of the Ngorasha, who nets and smokes the river's fish and owes dues that rise faster than the catch."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman, courtier]
   occupation: Chieftain

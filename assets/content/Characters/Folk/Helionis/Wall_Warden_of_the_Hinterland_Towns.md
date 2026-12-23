@@ -6,7 +6,7 @@ subType: npc
 description: "The officer a Helionite city-state appoints to command the garrison and keep the gate of one of the twelve hinterland towns of Khaddaria, and to answer for what leaves it."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Wall-Warden

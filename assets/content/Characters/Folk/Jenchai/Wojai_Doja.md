@@ -6,7 +6,7 @@ subType: npc
 description: "Great Lord of Yujai, who holds the best harbor in the realm from the trading town of Yuwu, stands with neither bloc and has named his price to nobody."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: Dauzhwo

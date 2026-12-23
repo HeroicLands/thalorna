@@ -6,7 +6,7 @@ subType: character
 description: "The senior clerk of Valthari's Charter Hall, who keeps its rolls and precedents and whose memory the Arbitrators' bench cannot do without."
 tags: [heroes-and-knaves, guilded, administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, courtier]
   occupation: Bureaucrat

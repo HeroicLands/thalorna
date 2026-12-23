@@ -6,7 +6,7 @@ description: "Confederation gold coin of the Merazuni; slightly underweight agai
 tags: [jewelry_cash]
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: cash
   weight: 0.0307
   value: 149

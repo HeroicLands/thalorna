@@ -6,7 +6,7 @@ subType: npc
 description: "A swordmaster of Yamuzel, a former sell-sword blind in one eye, who teaches the blade in a tenement yard at the edge of the Veterans' Quarter to sons of veterans, yard men and marines."
 tags: [soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Swordmaster

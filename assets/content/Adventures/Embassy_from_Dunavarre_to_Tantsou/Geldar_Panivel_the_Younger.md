@@ -6,7 +6,7 @@ subType: npc
 description: "Chief cook of Dúnavarre’s embassy to Tantsou, whose kitchen feeds the household on the road and keeps its spirits up."
 tags: [embassy-to-tantsou]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [infiltrator]
   occupation: Chief Cook

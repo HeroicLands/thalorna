@@ -7,7 +7,7 @@ description: "A reptilian predator of some fifteen hundred pounds and up to eigh
 tags: [animal]
 data:
   packFolder: animals
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: animal
   templatePriority: null
   archetypes: []

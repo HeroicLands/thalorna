@@ -6,7 +6,7 @@ subType: npc
 description: The Lawspeaker of Malagna, who keeps the law in memory, recites it at the ting at Gnarthborg and sends circuit speakers to the marked stone at Málstead.
 tags: [nordlands]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Lawspeaker

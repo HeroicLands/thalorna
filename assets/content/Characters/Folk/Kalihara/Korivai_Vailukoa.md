@@ -6,7 +6,7 @@ subType: npc
 description: "The Delegate of Vailukoa, a pilot of the reef village who speaks for its households in the east-coast assembly and holds that the ship lost in the channel was lost to the stone and not to the pilot."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner]
   occupation: Delegate of Vailukoa

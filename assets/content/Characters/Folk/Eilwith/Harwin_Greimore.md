@@ -6,7 +6,7 @@ subType: npc
 description: "First Senator of the Republic of Ondareth, a Thornburi shipping-house senator in the last year of his term, who wants a second term and whose freedman has bought the houses below the Tyrant's Rock."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: First Senator

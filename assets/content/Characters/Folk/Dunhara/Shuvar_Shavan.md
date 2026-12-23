@@ -6,7 +6,7 @@ subType: npc
 description: "The late woodcrafter of the craft quarter of Shebarakhend, father of Darzash Shavan, who taught her that every timber holds a form to be found and who died when she was eighteen."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Woodcrafter

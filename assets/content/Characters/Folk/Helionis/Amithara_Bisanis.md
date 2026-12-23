@@ -6,7 +6,7 @@ subType: npc
 description: A marendos, or master, of the Arcane Order.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mage, courtier]
   occupation: Marendos of the Thordimalon

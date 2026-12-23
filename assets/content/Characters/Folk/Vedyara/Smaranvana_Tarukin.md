@@ -6,7 +6,7 @@ subType: npc
 description: "Smiritibhara of the Forest Estates, who wants every disputed boundary recited from the roll and accepted by the keepers."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Smiritibhara

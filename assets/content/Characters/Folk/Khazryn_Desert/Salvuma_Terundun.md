@@ -6,7 +6,7 @@ subType: npc
 description: "Warden of the Pans of the House of Mernagord, who keeps the salt pans on the dry lake-bed west of the walls and says when the crust will bear a camel."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan, scholar]
   occupation: Warden of the Pans

@@ -6,7 +6,7 @@ subType: npc
 description: "The Keeper of the Weight of the Steel Kin, who keeps each kin group's tally of the steel it owes the Ts'enmah against the cords and weighs it with the inspectors."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [guildsperson, artisan]
   occupation: Keeper of the Weight

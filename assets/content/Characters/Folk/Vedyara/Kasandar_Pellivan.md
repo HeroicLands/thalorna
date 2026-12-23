@@ -6,7 +6,7 @@ subType: npc
 description: "Tuldin of Bhumipal, who wants the monastery at Svapnastambha kept from reading the sleepers' record without the crown's leave."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: Tuldin

@@ -6,7 +6,7 @@ subType: npc
 description: "The wife of the Kuuyoyur's water-warden at the twelve palms of Kelodvotri, who offers guest-right at once and keeps what she knows."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: "Warden's Wife"

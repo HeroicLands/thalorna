@@ -6,7 +6,7 @@ subType: npc
 description: "A Varokh fur hunter of Skathwald who works the margins of the Drowned Country in the cold months and crosses the cause-walk at Grimhreth before the thaw closes it."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman, skirmisher]
   occupation: Fur Hunter

@@ -6,7 +6,7 @@ subType: npc
 description: "Dutsa of the Adanshreni, who wants the shrena's business carried to courts, temples and the Twilight House without a word leaking."
 tags: [guilded]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [guildsperson, courtier]
   occupation: Dutsa

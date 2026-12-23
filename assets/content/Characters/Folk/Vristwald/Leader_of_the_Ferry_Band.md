@@ -6,7 +6,7 @@ subType: npc
 description: "The leader of the second forest band, who waits at the ferry on the road to Yaravesh and greets the ransom broker by name."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, skirmisher]
   occupation: Band Leader

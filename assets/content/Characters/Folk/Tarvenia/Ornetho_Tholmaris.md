@@ -6,7 +6,7 @@ subType: npc
 description: "The Guild Master of the shipwrights of Valthari, who speaks for his trade before the Konsezarath and presses the houses and the seamen to settle while half the slips stand empty."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [guildsperson, artisan]
   occupation: Guild Master

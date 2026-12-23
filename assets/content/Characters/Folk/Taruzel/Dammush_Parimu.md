@@ -6,7 +6,7 @@ subType: npc
 description: "Speaker of Sazumun’s House of Factors, with a carrying voice, an exact ear for agreements and a pilot’s appeal competing for the House’s time."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, courtier]
   occupation: Speaker of the House of Factors

@@ -6,7 +6,7 @@ description: "The plaited palm-fiber cord a custodian receives on becoming kaan-
 tags: [kalihara]
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: religious
   weight: 0.1
   value: 0

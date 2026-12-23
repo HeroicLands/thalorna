@@ -6,7 +6,7 @@ subType: npc
 description: "A dead marendos of the Order whose theories of mineral essence Azato Damzanis publicly demolished, and whose unexplained death left a file in the Sekran that has never been closed."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mage, scholar]
   occupation: Marendos

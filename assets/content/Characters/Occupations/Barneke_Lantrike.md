@@ -6,7 +6,7 @@ subType: npc
 description: "A sílador of Lizela who sings at the tables of the town's houses, embellishes every tale and has repeated in one house what he heard in another."
 tags: [guilded, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Bard

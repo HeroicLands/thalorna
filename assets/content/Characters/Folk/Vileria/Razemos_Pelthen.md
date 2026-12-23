@@ -6,7 +6,7 @@ subType: npc
 description: "Master of the Irons, the larger of Orzara's racing factions: a veteran of the legions who owns its stables, its teams and its betting book, and sells the Warrens' crowd to whichever claimant promises the accession games."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, trader, entertainer]
   occupation: Master of the Irons

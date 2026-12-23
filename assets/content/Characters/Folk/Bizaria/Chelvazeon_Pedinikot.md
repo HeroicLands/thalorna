@@ -6,7 +6,7 @@ subType: npc
 description: The respected elder of Samarina Oreinikot's herding commune and unofficial keeper of pastoral traditions.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Commune Elder

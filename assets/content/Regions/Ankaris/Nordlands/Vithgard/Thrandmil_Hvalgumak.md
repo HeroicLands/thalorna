@@ -6,7 +6,7 @@ subType: npc
 description: The Hringvordur of Vithgard, keeper of the rings the king gives and the silver of his hall at Thrunborg.
 tags: [nordlands]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, courtier]
   occupation: Keeper of the king's rings

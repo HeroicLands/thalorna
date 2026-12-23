@@ -6,7 +6,7 @@ subType: npc
 description: "A guard sworn to the Gar-Au's person and the holy ground, who watches the island's gates day and night."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Guard

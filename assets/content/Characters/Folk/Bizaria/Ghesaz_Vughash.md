@@ -8,7 +8,7 @@ subType: npc
 description: A sekeros (inquirer) and aggressive marendos (master) who has filed an official inquiry into whether Fodios Rores is an unlicensed magical practitioner.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mage, scholar]
   occupation: Sekeros Marendos

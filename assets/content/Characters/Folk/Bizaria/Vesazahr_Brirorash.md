@@ -6,7 +6,7 @@ subType: npc
 description: An ambitious rival twenty years Sedikon Manedes's junior.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Swordmaster

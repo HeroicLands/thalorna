@@ -6,7 +6,7 @@ subType: npc
 description: "Paramount of the Sengala, the leopard-clan's trader, who arrives at Heto Lubemo having told no one which way the clan will go in the war between the Ruwozi and the Kolembozi."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, courtier]
   occupation: Paramount

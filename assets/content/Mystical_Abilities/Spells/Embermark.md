@@ -7,7 +7,7 @@ description: "Scorches persistent glowing rune; marks target or ignites later."
 tags: []
 data:
   kind: spell
-  icon: icon-firebdg
+  icon: icon-badgesfire
   assocAffiliation: thalorna-note-affiliation-pirethos
   templatePriority: null
   packFolder: spells

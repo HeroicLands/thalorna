@@ -6,7 +6,7 @@ subType: npc
 description: "A handsome woman in white who has buried three husbands, the face at funerals of a Chinnasutra cell that robs houses in mourning."
 tags: [gm]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [infiltrator]
   occupation: Cell Leader

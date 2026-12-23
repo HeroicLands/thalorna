@@ -6,7 +6,7 @@ subType: npc
 description: "The Warden of the Wiindmarch, a knight who holds Kaerwiind and the march's garrisons for the crown against the Stormveld passes and the forest, with fewer men each season than he asks for."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, skirmisher]
   occupation: Knight

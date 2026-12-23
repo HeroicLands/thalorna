@@ -6,7 +6,7 @@ subType: npc
 description: "A legate of the legions and a former watch-captain of the Imperial Guard, who brought his legion home whole from the Taruzelian war: the Guard's favorite to be adopted, and the claimant offering its officers coin now."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Legate

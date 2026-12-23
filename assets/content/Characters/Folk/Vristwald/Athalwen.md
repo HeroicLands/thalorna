@@ -6,7 +6,7 @@ subType: npc
 description: "The keeper's wife at Dunkelholt, mauled by a bear and kept alive in the cellar by the mage below, who wants to die and wants her husband to stop."
 tags: [gm]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: null

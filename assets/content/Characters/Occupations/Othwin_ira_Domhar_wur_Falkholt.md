@@ -6,7 +6,7 @@ subType: npc
 description: "A gruff trapper of the marsh behind Falkholt's pines who is sent for when a dangerous predator has to be removed."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Trapper

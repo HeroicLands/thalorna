@@ -6,7 +6,7 @@ subType: npc
 description: "The Keeper of Waters of Shaq'ik Ha'nal at K'ankul, chief healer of the city who blesses every water source at the first full moon of the rains."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [healer, cleric]
   occupation: Keeper of Waters

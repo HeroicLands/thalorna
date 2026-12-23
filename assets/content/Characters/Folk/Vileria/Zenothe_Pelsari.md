@@ -6,7 +6,7 @@ subType: npc
 description: "A hired mourner of Orzara who pipes behind the funeral processions out to the Necropolis, and who keeps her husband's ashes in a jar in her room because his burial club let his dues lapse."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [entertainer]
   occupation: Hired mourner

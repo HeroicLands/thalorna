@@ -6,7 +6,7 @@ subType: character
 description: "A jeweler of Chendrapur known for new cutting techniques and for pieces that seem to hold trapped light."
 tags: [heroes-and-knaves, guilded, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Jeweler

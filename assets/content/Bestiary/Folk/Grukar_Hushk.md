@@ -7,7 +7,7 @@ description: "A towering six-limbed Grukar insect, the fighting caste: bladed fo
 tags: [folk]
 data:
   packFolder: folk
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: grukar
   templatePriority: null
   archetypes: []

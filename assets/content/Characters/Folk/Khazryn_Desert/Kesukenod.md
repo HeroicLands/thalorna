@@ -6,7 +6,7 @@ subType: npc
 description: "A Sovidur hired hand who works for the crews that dig the drowned cities of the Ghoshiqor."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [skirmisher]
   occupation: "Hired Hand"

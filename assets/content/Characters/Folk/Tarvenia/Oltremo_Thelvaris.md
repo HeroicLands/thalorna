@@ -6,7 +6,7 @@ subType: npc
 description: "The king's Harbor Reeve at Ezkoba, a Durvolka shipmaster's younger son who holds the cleft harbor, collects its dues, keeps the crown's oil and salt store and sends the lamp-due to the Long Lamp."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner, courtier]
   occupation: Harbor Reeve

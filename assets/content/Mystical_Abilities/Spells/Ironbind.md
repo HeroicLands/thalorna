@@ -7,7 +7,7 @@ description: "Transmutes base material into high-quality, workable steel instant
 tags: []
 data:
   kind: spell
-  icon: icon-anvilbdg
+  icon: icon-badgesanvil
   assocAffiliation: thalorna-note-affiliation-sideris
   templatePriority: null
   packFolder: spells

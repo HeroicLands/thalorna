@@ -6,7 +6,7 @@ subType: npc
 description: "The headwoman of Gokshetra, a drover who knows the upland grazing better than anyone in the janpoda."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Headwoman of Gokshetra

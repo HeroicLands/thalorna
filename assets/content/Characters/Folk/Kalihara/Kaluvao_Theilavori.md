@@ -6,7 +6,7 @@ subType: npc
 description: "The Keeper of the Agreements of Kulanoa, a man of the Theilavori who holds the lake-shore assembly's record word for word, including each landing-step count it has heard since the water began to rise."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Keeper of the Agreements

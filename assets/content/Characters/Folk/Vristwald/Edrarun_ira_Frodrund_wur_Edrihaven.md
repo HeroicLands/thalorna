@@ -6,7 +6,7 @@ subType: npc
 description: "The Other Chief's daughter at Edrihaven, a boat-woman who lets strangers cross the village grove to reach the shore."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner, trader]
   occupation: Boat-Woman

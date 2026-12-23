@@ -6,7 +6,7 @@ subType: character
 description: "The principal player of a company of players of Valdun, at the height of his craft and hollow at its center."
 tags: [heroes-and-knaves, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [entertainer]
   occupation: Thespian

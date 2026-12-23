@@ -6,7 +6,7 @@ subType: npc
 description: An astronomer-priest of the house at Hipal Halaq, the best voice on the Crossing Shore, who calls the names of the dead at the Feast of Strands.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: Astronomer-priest

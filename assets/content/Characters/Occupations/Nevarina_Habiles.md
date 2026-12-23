@@ -6,7 +6,7 @@ subType: npc
 description: "A young widow of Theradon who keeps herself and her two children by selling her company."
 tags: [underworld]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Prostitute

@@ -6,7 +6,7 @@ subType: npc
 description: "The Delegate of the Avoluthei, a gate-keeper of the Cloud Pass who holds in the terrace assembly that the stone at the crest is well, and agrees with the rest while saying so."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Delegate of Avoluthei

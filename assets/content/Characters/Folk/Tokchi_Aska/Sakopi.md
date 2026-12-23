@@ -6,7 +6,7 @@ subType: npc
 description: "The Keeper of the Yard at Hayo Pokta, who holds the wagers and judges the bowls when the towns' champions play the rolling-stone game before the Fire Holder."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, courtier]
   occupation: Keeper of the Yard

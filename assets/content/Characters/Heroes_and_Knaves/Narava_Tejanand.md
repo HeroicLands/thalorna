@@ -6,7 +6,7 @@ subType: character
 description: "A glassworker of Vyalendra, a merchant's son who became the successor of Davalakar, whose colored glass fills the temples and the great houses and whose workshop is deep in debt."
 tags: [heroes-and-knaves, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Glassworker

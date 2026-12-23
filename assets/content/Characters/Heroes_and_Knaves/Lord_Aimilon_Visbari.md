@@ -6,7 +6,7 @@ subType: character
 description: "An old herald of the Imperial College of Heralds who keeps a school for pursuivants at his family's house outside Polthara, and whose pupils can name every steward's mark in the market."
 tags: [heroes-and-knaves, herald, noble, vylaria, administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: Herald

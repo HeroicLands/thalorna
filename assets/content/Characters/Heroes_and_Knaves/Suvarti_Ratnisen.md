@@ -6,7 +6,7 @@ subType: character
 description: "A toymaker of Chendrapur whose toys of imagination and learning are valued by families of means, and who has refused every offer to expand her workshop."
 tags: [heroes-and-knaves, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Toymaker

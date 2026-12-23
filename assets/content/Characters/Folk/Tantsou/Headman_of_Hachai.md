@@ -6,7 +6,7 @@ subType: npc
 description: "The headman of Hachai, a millet and goat village in the Mwonou high country where no road reaches, who sets its rule himself."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Headman

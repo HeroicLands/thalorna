@@ -7,7 +7,7 @@ description: "A paradoxical liminal spirit born where light and shadow meet, dwe
 tags: [spirit]
 data:
   packFolder: spirit
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: spirit
   templatePriority: null
   archetypes: []

@@ -6,7 +6,7 @@ subType: character
 description: "A blacksmith and warrior who forges a fire-imbued warhammer against the stone giants."
 tags: [paragon, heroes-of-asguard, soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan, warrior]
   occupation: Blacksmith and Warrior

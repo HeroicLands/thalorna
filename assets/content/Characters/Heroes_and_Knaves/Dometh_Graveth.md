@@ -6,7 +6,7 @@ subType: character
 description: "The master shipwright of Herthema, whose hulls outlast a generation and whose hands have begun to tremble while the town's reform merchants try to discredit him."
 tags: [heroes-and-knaves, guilded, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Shipwright

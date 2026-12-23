@@ -6,7 +6,7 @@ subType: npc
 description: "The Ts'enmah of Ish'bal Tsa'ku, a priest-king who holds every field and herd of the realm in the sun's name and lends them to its kin groups."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, cleric]
   occupation: "Ts'enmah of Ish'bal Tsa'ku"

@@ -6,7 +6,7 @@ subType: npc
 description: "The head of Shiraban, a reed-cutter whose bundles go to the four academies."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman, artisan]
   occupation: Reed-cutter and village head

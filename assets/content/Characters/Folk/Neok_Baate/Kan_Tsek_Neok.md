@@ -6,7 +6,7 @@ subType: npc
 description: "The Master of the Cord, who sets out the lines and levels of the branch's works from the astronomers' alignments and answers for any structure out of true."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan, scholar]
   occupation: Master of the Cord

@@ -6,7 +6,7 @@ subType: npc
 description: "The monk who keeps the sick-beds of the great granary house at Zhitavesh, who treats the poor, the hall's riders and the Hosts' wounded without asking whose they are."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [healer, cleric]
   occupation: Infirmarian

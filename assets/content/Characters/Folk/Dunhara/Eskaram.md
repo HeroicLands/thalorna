@@ -6,7 +6,7 @@ subType: npc
 description: "The leader of a band of kinless riders who raid the last stage of the March Road and cut out wagons at night."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Band leader

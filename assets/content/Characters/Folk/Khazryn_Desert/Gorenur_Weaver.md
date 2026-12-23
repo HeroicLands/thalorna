@@ -6,7 +6,7 @@ subType: npc
 description: "A weaver of the Gorenur, the woman who keeps a line's mark and weaves it into every felt and carpet of the line, so that a Gorenur tent is known by its door-felt."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan, trader]
   occupation: Weaver

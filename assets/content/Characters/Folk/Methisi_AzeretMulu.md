@@ -6,7 +6,7 @@ subType: npc
 description: "The Khelathi factor on Orzara's Strangers' Row, a Zabu of Au'Khelathu who offers the throne grain on credit and silver for its paper, and buys the debts of old houses for their votes."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, courtier]
   occupation: Factor of the Temple-Estates

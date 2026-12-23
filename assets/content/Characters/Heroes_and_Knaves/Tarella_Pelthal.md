@@ -6,7 +6,7 @@ subType: character
 description: "The chief sky-reader of Port Aelion, cleared by the council's inquiry and still blamed by a captain for his lost ship."
 tags: [heroes-and-knaves, guilded, mages]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mage, scholar]
   occupation: Astrologer

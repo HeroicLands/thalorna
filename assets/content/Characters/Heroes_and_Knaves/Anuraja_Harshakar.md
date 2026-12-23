@@ -6,7 +6,7 @@ subType: character
 description: "A merchant's son of Chendrapur trained in the craft of the shadow-brotherhoods, who takes paid contracts through a broker and keeps his work to himself."
 tags: [heroes-and-knaves, underworld]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [infiltrator]
   occupation: Assassin

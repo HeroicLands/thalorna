@@ -7,7 +7,7 @@ description: "A salt-dust spirit of the dry lake bed that rises as a white colum
 tags: [spirit, image-needed]
 data:
   packFolder: spirit
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: spirit
   templatePriority: null
   archetypes: []

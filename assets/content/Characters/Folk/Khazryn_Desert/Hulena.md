@@ -6,7 +6,7 @@ subType: npc
 description: "The physician of the Household of Relvanninesh, who takes every guest's pulse at the long table with cold fingers."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: "Physician"

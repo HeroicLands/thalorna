@@ -6,7 +6,7 @@ subType: npc
 description: "A shaman of the Tírindi and the Speaker of the Moot of the Silver Forests, who keeps the order in which the shamen speak, speaks for none of them, and must keep the Moot together while it divides over what to carry to the Senali."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, woodsman]
   occupation: Speaker of the Moot

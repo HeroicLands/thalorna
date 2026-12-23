@@ -6,7 +6,7 @@ subType: character
 description: "A former corsair captain, now a priest of The Sacred Forge in Krisamar who keeps the Vigil of the Forge with the League's warriors and crews before they sail."
 tags: [heroes-and-knaves, guilded, clergy]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, warrior]
   occupation: Priest

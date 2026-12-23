@@ -6,7 +6,7 @@ subType: npc
 description: "A chandler of Elissara's Long Quay who sells ships' stores to the masters in the Sea Basin and scented wax to the stewards of the capital, and cuts his wax with tallow when wax is dear."
 tags: [guilded, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Chandler

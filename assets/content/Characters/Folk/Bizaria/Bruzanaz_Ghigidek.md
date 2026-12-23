@@ -6,7 +6,7 @@ subType: npc
 description: A younger merchant whose family was personally helped by Órashkar Naulakit in her youth.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: Merchant

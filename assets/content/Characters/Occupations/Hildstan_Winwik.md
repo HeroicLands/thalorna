@@ -6,7 +6,7 @@ subType: npc
 description: "Hildstan Winwik manages mixed cargoes for the shipping houses of Thornburi."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, mariner]
   occupation: Merchant (Supercargo)

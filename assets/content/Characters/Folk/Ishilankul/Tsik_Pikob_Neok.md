@@ -6,7 +6,7 @@ subType: npc
 description: "The Examiner of Foreigners of the Severers, who questions every foreigner known to work and decides whether what he does is a working at all."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [infiltrator, scholar]
   occupation: Examiner of Foreigners

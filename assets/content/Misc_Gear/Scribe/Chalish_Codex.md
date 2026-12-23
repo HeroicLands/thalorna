@@ -6,7 +6,7 @@ description: "A folded book of bark-paper written in glyphs; the priesthood's te
 tags: []
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: scribe
   weight: 1
   value: 120

@@ -6,7 +6,7 @@ subType: npc
 description: "Master Archer of the Tigh'Savaran, who shoots true from a galloping horse and owes a Qibudur horse-trader more than he can pay."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [skirmisher, warrior]
   occupation: "Master Archer of the Tigh'Savaran"

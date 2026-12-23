@@ -6,7 +6,7 @@ subType: npc
 description: "The Master of the Chuqtik of the Faith of K'anish Ha'kan at Ish'ilankul, who conducts the planting ceremony at which farmers bring maize, cacao and beans to the temple for blessing."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, courtier]
   occupation: "Master of the Chuqtik"

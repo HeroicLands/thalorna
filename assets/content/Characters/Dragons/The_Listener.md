@@ -6,7 +6,7 @@ subType: npc
 description: "A mature ice dragon of the high glaciers of the Eastern Reach, two to three centuries old, who holds the cirques between Jnanadvar and Shankhadvar and whom the Hvarn guides steer their parties round."
 tags: []
 data:
-  icon: icon-dragonheadft
+  icon: icon-faithtokendragonhead
   templatePriority: null
   archetypes: [warrior]
   occupation: null

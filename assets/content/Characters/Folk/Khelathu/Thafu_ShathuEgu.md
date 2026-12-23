@@ -6,7 +6,7 @@ subType: npc
 description: "The Halzi'a of the sea-margin salt-pans, who sets his pan-gangs' work by the tide."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: Halzi'a

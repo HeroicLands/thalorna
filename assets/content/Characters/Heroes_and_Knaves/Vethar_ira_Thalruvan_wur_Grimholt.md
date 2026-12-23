@@ -6,7 +6,7 @@ subType: character
 description: "The Shaman of Grimholt, keeper of the village's sturgeon totem, who journeys in trance to tend the sacred grove on the riverbank."
 tags: [heroes-and-knaves, hero, clergy]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, woodsman]
   occupation: Shaman

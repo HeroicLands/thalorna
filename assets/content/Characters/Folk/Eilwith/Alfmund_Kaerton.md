@@ -6,7 +6,7 @@ subType: npc
 description: "One of the two tavoi of the Republic of Ondareth for the year, a horse-breeding senator of Stoniford who has taken the field command on the northern frontier and the highland levy with it."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, woodsman]
   occupation: Tavos

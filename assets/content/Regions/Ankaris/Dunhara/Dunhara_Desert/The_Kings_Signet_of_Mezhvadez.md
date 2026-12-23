@@ -6,7 +6,7 @@ description: "The seal of a king whose name is struck from every wall of the vau
 tags: [artifact, regalia, dunhara, tomb]
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   weight: 1
   value: 0
   quality: 0

@@ -7,7 +7,7 @@ subType: npc
 description: "A Shwonong of Zhowen, thirty-eight, who keeps a funeral and offering-goods shop among the markets along the canals and sells spirit paper and funeral incense to every household that keeps its ancestors."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: Shopkeeper

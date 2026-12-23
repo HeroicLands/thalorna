@@ -6,7 +6,7 @@ description: "The woven band that binds the eyes of an outsider admitted inland,
 tags: [kalihara]
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: expedition
   weight: 0.1
   value: 0

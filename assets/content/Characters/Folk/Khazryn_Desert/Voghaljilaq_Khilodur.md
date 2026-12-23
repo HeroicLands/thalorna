@@ -6,7 +6,7 @@ subType: npc
 description: "Lot-Keeper of the Khilodur, who draws the salt-lot each spring and sends each household to the stretch of rim it will cut that year."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, trader]
   occupation: Lot-Keeper

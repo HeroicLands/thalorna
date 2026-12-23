@@ -6,7 +6,7 @@ subType: npc
 description: "The head of Jalaghat, the landing where the janpoda's imports come ashore."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, mariner]
   occupation: Landing-master and village head

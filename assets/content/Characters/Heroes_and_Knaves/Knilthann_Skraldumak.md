@@ -6,7 +6,7 @@ subType: character
 description: "A traditional skald of Tvalgard in Targud, Stóraldstjori of the Skalds' Circle, whose sagas the king and the frontier levy rely on and who is wary of new ways."
 tags: [heroes-and-knaves, guilded, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Skald

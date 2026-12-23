@@ -6,7 +6,7 @@ subType: npc
 description: "Dùnred Harden trades fine cloth and worked metal from Kings-hollow, supplying the royal household of the Kingdom of Aldorath."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: Merchant

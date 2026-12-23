@@ -6,7 +6,7 @@ subType: npc
 description: "Elder of a Koserur lineage and Keeper of the Feud, who keeps the count of the Koserur's debts to the Kenodur and the Qibudur."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: "Elder, Keeper of the Feud"

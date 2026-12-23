@@ -6,7 +6,7 @@ subType: character
 description: "The apothecary of Rajepur, a Danhija trained under Shimri Dormendra, whose remedies are among the finest on the Mahanodi and whose name is spoken lower than his skill deserves."
 tags: [heroes-and-knaves, guilded, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [healer]
   occupation: Apothecary

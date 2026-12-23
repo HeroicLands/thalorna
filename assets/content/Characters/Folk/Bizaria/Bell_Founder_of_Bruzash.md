@@ -6,7 +6,7 @@ subType: npc
 description: "A master of the founders' guild of Bruzash who casts caravan bells, temple bells and harness fittings in bronze and sells them by contract to the outfitters of Krusteikhos and the workshops of Bizaris."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan, guildsperson]
   occupation: Bell-Founder

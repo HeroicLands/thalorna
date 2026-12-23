@@ -6,7 +6,7 @@ subType: npc
 description: "A Helionite teamster of Marthelea with thirty years on the trade roads, trusted by regular merchants and asked for advice by younger drivers."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: Teamster

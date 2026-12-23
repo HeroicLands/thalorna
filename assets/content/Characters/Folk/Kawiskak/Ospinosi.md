@@ -6,7 +6,7 @@ subType: npc
 description: "The healer of the Copper band, who sets bones, treats frostbite and snow-blindness, and goes to the treeline every late summer to learn what the Barren-Ground People know of healing."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [healer]
   occupation: Healer

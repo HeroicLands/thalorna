@@ -6,7 +6,7 @@ subType: npc
 description: "Pilot of the Pilots' Shrena of Chendramukhva, who wants a place near the head of the queue on the first sailing of the season."
 tags: [guilded]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner]
   occupation: Pilot

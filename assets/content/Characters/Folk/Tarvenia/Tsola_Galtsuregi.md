@@ -6,7 +6,7 @@ subType: npc
 description: "The castle's notary at Dúrgalis, who writes down the terms the valley's assembly agrees, reads them aloud when they fall due and seals them with the castle's seal."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Notary

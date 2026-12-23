@@ -6,7 +6,7 @@ subType: npc
 description: "The Halzi'a of the quarries and temple-workshops that cut the empire's monuments."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, artisan]
   occupation: Halzi'a

@@ -6,7 +6,7 @@ subType: npc
 description: "A mason of Lezkora, known for his stone carving, who mends the city's walls and cisterns for the officers who keep them."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Mason

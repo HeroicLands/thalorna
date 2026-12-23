@@ -6,7 +6,7 @@ subType: npc
 description: "Head of the Karvemun caravan house of Mernagord and Caravan-Master to its prince, a merchant of fifty-one who proposes that the perfumer Kharanah Khafur fund an expedition across the desert to a fabled land where plants grow that grow nowhere else."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, woodsman]
   occupation: Merchant Princess

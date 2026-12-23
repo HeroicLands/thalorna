@@ -6,7 +6,7 @@ subType: npc
 description: "An old priest of Zunelas at Palvote who keeps the hill observances the summer families never see, and whose people have asked him for a guide lost in the Túravel."
 tags: [clergy]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, healer]
   occupation: Priest

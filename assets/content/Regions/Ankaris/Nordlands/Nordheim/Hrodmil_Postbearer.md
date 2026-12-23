@@ -6,7 +6,7 @@ subType: npc
 description: "A Hrindstead settler who carried a hall-post down the Nalthmark road and stood it in the oak grove the Eichthúl claim."
 tags: [nordlands]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Settler

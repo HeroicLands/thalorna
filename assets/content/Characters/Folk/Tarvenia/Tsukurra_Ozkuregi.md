@@ -6,7 +6,7 @@ subType: npc
 description: "The wise-woman of Tsaberis, who lives below the Mother's cave above the drove town's north gates and sees to the sick of the town and of its flocks."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [healer, woodsman]
   occupation: Village Wise-Woman

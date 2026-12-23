@@ -6,7 +6,7 @@ subType: npc
 description: "A warden and hunter of Lirnasto, the central Senali conclave of Kì'ìch'chik, quick and quiet, with the paths of the old jungle tattooed on his shoulders."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, woodsman]
   occupation: Warden of the Paths

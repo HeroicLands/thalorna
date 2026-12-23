@@ -6,7 +6,7 @@ subType: npc
 description: "The first navigator of Owarel and master of the Yeluwe school, who keeps more sea-roads than anyone living in the Selowe Islands and will steer a mourning canoe into the season's storms."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner, scholar]
   occupation: Navigator and master of a school

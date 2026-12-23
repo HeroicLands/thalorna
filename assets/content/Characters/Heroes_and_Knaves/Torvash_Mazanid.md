@@ -6,7 +6,7 @@ subType: character
 description: "A taciturn herder of the Amradad steppes whose large flocks, fine wool and unbroken word are known to every farmer who buys from him."
 tags: [heroes-and-knaves, common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Herder

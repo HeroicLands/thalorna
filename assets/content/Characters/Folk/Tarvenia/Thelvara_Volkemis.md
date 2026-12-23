@@ -6,7 +6,7 @@ subType: npc
 description: The priestess-keeper of Herthema's temple of Ólvenia, who holds the shipwright Dometh Graveth's work to be a form of worship.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: Priestess-Keeper

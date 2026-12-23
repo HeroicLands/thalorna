@@ -6,7 +6,7 @@ subType: npc
 description: "Keeper of the First Tablet of the House of Shirvan, an Elder who keeps the tablet the first lineage pressed at the spring and shows it to nobody outside the house."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: Elder of the House

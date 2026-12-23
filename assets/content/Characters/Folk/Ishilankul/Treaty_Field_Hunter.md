@@ -7,7 +7,7 @@ subType: npc
 description: "An armed levy hunter trained to disarm and bind opponents on the plateau's treaty fields."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Treaty-field levy hunter

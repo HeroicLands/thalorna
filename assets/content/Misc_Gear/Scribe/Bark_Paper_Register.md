@@ -6,7 +6,7 @@ description: "A folded book of bark-paper in which a Warden of the Debt enters e
 tags: []
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: scribe
   weight: 0.8
   value: 70

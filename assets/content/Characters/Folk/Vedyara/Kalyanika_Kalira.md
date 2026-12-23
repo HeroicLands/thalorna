@@ -6,7 +6,7 @@ subType: npc
 description: "Herald of the Moon City, who reads the heralds' archive of lineages, arms and marriages for households that must prove their descent."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: Herald

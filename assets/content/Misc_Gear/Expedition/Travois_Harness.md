@@ -6,7 +6,7 @@ description: "Shoulder-and-chest straps and a pair of trailing poles by which a 
 tags: []
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: expedition
   weight: 2
   value: 8

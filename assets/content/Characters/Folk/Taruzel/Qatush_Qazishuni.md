@@ -6,7 +6,7 @@ subType: npc
 description: "Elder and Lawspeaker of the Council of the Hills, carrying its unwritten law while the coastal houses evade the obligations the hills remember."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: ["courtier", "warrior"]
   occupation: "Lawspeaker"

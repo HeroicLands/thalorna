@@ -6,7 +6,7 @@ subType: npc
 description: "Senoni of the Lower Mahanodi Janpoda, who wants the militia raised from the villages at the sabhra's call and sent home when the need ends."
 tags: [soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Senoni

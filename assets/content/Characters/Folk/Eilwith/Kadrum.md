@@ -6,7 +6,7 @@ subType: npc
 description: "War-Leader of the Durrask of the Thornwold, sworn for a third year at the autumn fire of 639, whose raiders strike Aldorath's lake-shore manors, Dúnavarre's western estates and Ondareth's eastern horse-grazing at once."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, skirmisher]
   occupation: War-Leader of the Durrask

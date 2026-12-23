@@ -6,7 +6,7 @@ subType: npc
 description: The jarl of the Asgarthul hall, who holds the heartland by the king's grant, a patron of craft whose hospitality draws the north's alliances.
 tags: [nordlands]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, warrior]
   occupation: Jarl

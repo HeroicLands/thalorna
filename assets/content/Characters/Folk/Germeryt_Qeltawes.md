@@ -6,7 +6,7 @@ subType: npc
 description: "First Hunter of the Gar-Au and chair of the Council of the Long Spear, holding the licenses by which the empire's game is taken"
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman, skirmisher, courtier]
   occupation: "First Hunter of the Gar-Au"

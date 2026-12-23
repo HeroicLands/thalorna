@@ -6,7 +6,7 @@ subType: npc
 description: A captain of one of the realms south of Vristwald, who leads destructive expeditions into Vristwald territory.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Captain

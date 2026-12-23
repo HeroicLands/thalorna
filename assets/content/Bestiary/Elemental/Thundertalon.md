@@ -7,7 +7,7 @@ description: "A conscious storm elemental of tremendous power haunting high peak
 tags: [elemental]
 data:
   packFolder: elementals
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: elemental
   templatePriority: null
   archetypes: []

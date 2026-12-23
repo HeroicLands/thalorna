@@ -6,7 +6,7 @@ subType: npc
 description: "A Warden of the Tírindi who sits the shore of the Singing Tarn alone this week and sings the counter-song himself until a Tradition Keeper can teach a relief."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, skirmisher]
   occupation: Warden

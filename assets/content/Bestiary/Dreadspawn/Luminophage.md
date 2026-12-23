@@ -7,7 +7,7 @@ description: "A parasitic ceiling-dwelling predator of lightless depths that wea
 tags: [dreadspawn]
 data:
   packFolder: dreadspawn
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: dreadspawn
   templatePriority: null
   archetypes: []

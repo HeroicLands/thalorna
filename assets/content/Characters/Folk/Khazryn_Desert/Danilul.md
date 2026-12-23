@@ -6,7 +6,7 @@ subType: npc
 description: "A stooped Tellumi digger who reads the old hand on the seals and works for the grave-robbers at Zargandur."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: "Digger"

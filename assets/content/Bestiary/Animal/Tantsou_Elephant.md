@@ -7,7 +7,7 @@ description: "A massive, highly intelligent tusked megafauna often domesticated 
 tags: [animal]
 data:
   packFolder: animals
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: animal
   templatePriority: null
   archetypes: []

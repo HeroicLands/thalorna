@@ -6,7 +6,7 @@ subType: npc
 description: "A Tellumi landholder of the Kingdom of Amradad whom the western merchants call the Duke, an unscrupulous collector of fifty-seven assembling an expedition to a crumbling monastery in the Kuran Mountains for the lost formula of a perfumer of the ancient age."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: Collector

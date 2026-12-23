@@ -6,7 +6,7 @@ subType: character
 description: "A warrior and clan leader who keeps his village's faith in Thrunvald through a winter of storms."
 tags: [paragon, heroes-of-asguard, administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Warrior and Clan Leader

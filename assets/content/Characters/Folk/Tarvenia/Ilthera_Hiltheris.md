@@ -6,7 +6,7 @@ subType: npc
 description: An Arbitrator of Valthari's Charter Hall, the city magistrate who relies on the counsel of Hálrikos Bránthira and protects him.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: Magistrate

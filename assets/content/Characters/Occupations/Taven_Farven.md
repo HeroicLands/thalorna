@@ -6,7 +6,7 @@ subType: npc
 description: "The bosun of a Volsater fast boat, a march-born sailor who keeps every rule, caught between the baron's graders and a master who sails on the evening wind."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner]
   occupation: Bosun

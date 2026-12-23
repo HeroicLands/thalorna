@@ -6,7 +6,7 @@ subType: npc
 description: "An embalmer of Theradon who prepares the dead with herbs and funerary rites, taking comfort in her work after the loss of her brother."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Embalmer

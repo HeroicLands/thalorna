@@ -6,7 +6,7 @@ subType: npc
 description: "The eldest of Kalipsa's Past Harbormasters, Harbormaster from 634 to 637 and head of the old house of Hvarnumak, who speaks first after the Harbormaster at every sitting of the Captains' Council."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: Past Harbormaster

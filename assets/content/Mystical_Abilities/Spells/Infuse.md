@@ -7,7 +7,7 @@ description: "Channels arcane energy into object; releases via predetermined tri
 tags: []
 data:
   kind: spell
-  icon: icon-circle
+  icon: icon-delapouitecircle
   assocAffiliation: thalorna-note-affiliation-kentra
   templatePriority: null
   packFolder: spells

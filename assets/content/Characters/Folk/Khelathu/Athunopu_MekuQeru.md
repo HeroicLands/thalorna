@@ -6,7 +6,7 @@ subType: npc
 description: "The Halzi'a of the sun-temple wheatlands of Iqeru, who pays the throne from his own rolls and leaves the temple's stores alone."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Halzi'a

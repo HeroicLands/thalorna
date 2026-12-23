@@ -6,7 +6,7 @@ subType: npc
 description: "A thatcher of Palnebris and the reeve its tenants elected, who says openly that the lord's quarrels are being paid for out of their strips."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Thatcher

@@ -6,7 +6,7 @@ subType: npc
 description: "An old woman of the Leopard King's Court who keeps the knotted cords of the Court and waits on the King at the Throne Cave."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Cord-Keeper

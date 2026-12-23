@@ -6,7 +6,7 @@ subType: npc
 description: "A charcoal-burner's son of Elanmere who went poaching at the Hunter's Ring with Vendrik Othral's band, in a charcoal-burner's cloak with a red patch on the shoulder."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Poacher

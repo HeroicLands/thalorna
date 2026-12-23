@@ -6,7 +6,7 @@ subType: npc
 description: "The poet who holds the Weighing-Place, a thin and gentle sorcerer who receives every guest with bread and salt, takes the names and recitations of other people's lines, and says plainly what he does."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mage, scholar]
   occupation: Poet

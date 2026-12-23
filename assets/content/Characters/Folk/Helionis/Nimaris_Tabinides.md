@@ -6,7 +6,7 @@ subType: npc
 description: A lady whose retinue Tabisa Marinades serves.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Noblewoman

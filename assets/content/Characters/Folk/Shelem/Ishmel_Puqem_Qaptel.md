@@ -6,7 +6,7 @@ subType: npc
 description: "The Ish'kanmah of Shelem, a royal lady of its line and wife of the Ts'enmah, who would be regent for her young son and who sits at the table where the city's feathers are bargained over."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: "Ish'kanmah of Shelem"

@@ -6,7 +6,7 @@ subType: npc
 description: "The old keeper who stays at the head of the Measure's stair through every crest night and teaches each apprentice to read the water as it stands."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Keeper

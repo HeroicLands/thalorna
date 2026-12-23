@@ -6,7 +6,7 @@ subType: npc
 description: "A bondservant of the Kuithori at the head of the Gap, a net-mender whom the Still-Water Sill answers, who feels it working badly at night and has been made to walk it at an hour the procedure does not name."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Net-mender

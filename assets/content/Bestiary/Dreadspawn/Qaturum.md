@@ -7,7 +7,7 @@ description: "A made thing of the Taruzelian channels that wraps a ship's rudder
 tags: [dreadspawn, image-needed]
 data:
   packFolder: dreadspawn
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: dreadspawn
   templatePriority: null
   archetypes: []

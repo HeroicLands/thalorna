@@ -6,7 +6,7 @@ subType: npc
 description: "The boss of a gang of dockers on the inner quay of Kalipsa's Old Mole, who works the deep-sea cargoes of the old houses and fights in the navy's boarding crews when the levy is called."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [skirmisher]
   occupation: Docker

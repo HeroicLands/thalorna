@@ -6,7 +6,7 @@ subType: npc
 description: "Justiciar of Dúnavarre and a temple judge of Árdavon, who keeps the realm's courts at Reivònmuur under a law the Synod writes, and hears the cases of tenants hanged for trading with the Seilvri."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, courtier]
   occupation: Justiciar

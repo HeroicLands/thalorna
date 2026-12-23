@@ -6,7 +6,7 @@ subType: npc
 description: "Keeper of a Line of the Chaya-vreta, who wants the line's account of itself held and one or two students taught the vow."
 tags: [underworld]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [infiltrator, scholar]
   occupation: Keeper of a Line

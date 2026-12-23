@@ -7,7 +7,7 @@ description: "A small, pack-coordinated cave predator with an eight-foot wingspa
 tags: [animal]
 data:
   packFolder: animals
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: animal
   templatePriority: null
   archetypes: []

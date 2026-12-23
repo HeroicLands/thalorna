@@ -6,7 +6,7 @@ subType: npc
 description: High priest of the lake temples of Ishkul Ch'alish, an old priest of the sun famous for his memory and for never raising his voice.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: Ch'alish Tq'an of the lake temples of Ishkul Ch'alish

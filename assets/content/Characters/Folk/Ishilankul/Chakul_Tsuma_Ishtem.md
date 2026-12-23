@@ -6,7 +6,7 @@ subType: npc
 description: "The Q'emul Tq'an, supreme high priest of the Itsani Hierarchy at Kul'taq'an, a very old man chosen at the Living Flame of 590 whose round ends with the next fire."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, courtier]
   occupation: "Q'emul Tq'an"

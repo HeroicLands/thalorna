@@ -6,7 +6,7 @@ subType: npc
 description: "The Shebarader of Amradad, a patient, courteous ruler who grants a little and refuses most, and who needs both the great houses that run his realm and the Tellumi merchant-houses that fill his treasury."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Shebarader

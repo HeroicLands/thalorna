@@ -6,7 +6,7 @@ subType: npc
 description: "A Helionite miner of Ghenthos who leads teams of miners, advocates for better conditions and takes quality stones from the rock."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Miner

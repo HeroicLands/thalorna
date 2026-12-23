@@ -6,7 +6,7 @@ subType: npc
 description: "The boy the Ts'enmah of Ne'ok Ba'ate named heir in a public rite, who stands beside the throne at every rite and is learning the turns of the count."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Heir to the sun

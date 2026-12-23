@@ -6,7 +6,7 @@ subType: npc
 description: "Head of the Mirjolur's younger horde, a blunt man of forty-five who holds the western salt cuttings of Evod and wants the rest of the rim."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Horde Head

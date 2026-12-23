@@ -6,7 +6,7 @@ subType: npc
 description: "The Star House's Envoy to Kul'taq'an, who lives at Ts'omal Ch'alish, carries the house's tables to the Q'emul Tq'an and brings back the hierarchy's questions about them."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: "Envoy to Kul'taq'an"

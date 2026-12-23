@@ -6,7 +6,7 @@ subType: npc
 description: "The Nelpenno, the Keeper of the Herbs of Nelpesto, raised by every voice of the hearths and classed Zhazho by the empire, who deals with the throne for the enclave and measures every answer against how little the rank would weigh if the court turned."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: Keeper of the Herbs

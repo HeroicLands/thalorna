@@ -6,7 +6,7 @@ subType: npc
 description: "The Guild Master of Kalipsa's pilots, who licenses the pilots, keeps the pilots' boat on its station and holds that none of the three Norodari masters lost in the autumn fog took a pilot."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [guildsperson, mariner]
   occupation: Guild Master of the Pilots

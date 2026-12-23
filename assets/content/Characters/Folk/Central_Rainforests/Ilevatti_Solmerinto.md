@@ -6,7 +6,7 @@ subType: npc
 description: "A lord of the Senali enclave of Solmeristo, quick to act and slow to forgive delay, who argues at every hearth that the game should drift out and feed the hungry tribe at the eastern edge."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, woodsman]
   occupation: Lord of Solmeristo

@@ -6,7 +6,7 @@ subType: npc
 description: The king of Asturath, who keeps his court in the castle at the north end of Lezkora while the High King lives in his city as his guest.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, warrior]
   occupation: King of Asturath

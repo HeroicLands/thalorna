@@ -6,7 +6,7 @@ subType: npc
 description: "A pilot of Vailukoa who lost a ship in a channel she had taken a hundred times, and who wants to know whether the fault was the current-stone's or hers before she takes another hull in."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner]
   occupation: Pilot

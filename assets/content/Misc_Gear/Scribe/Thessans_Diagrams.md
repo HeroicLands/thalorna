@@ -6,7 +6,7 @@ description: "Sheets of measured drawings of a failing work, made by Velaro Thes
 tags: [kalihara]
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: scribe
   weight: 0.4
   value: 0

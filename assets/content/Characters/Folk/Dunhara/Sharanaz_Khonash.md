@@ -6,7 +6,7 @@ subType: npc
 description: "The Speaker of the common council at Ghavulavad, an elder of the palm-garden families who keeps the order of speaking and the peace of the meeting, and who has no power to end an argument."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Speaker of the Council

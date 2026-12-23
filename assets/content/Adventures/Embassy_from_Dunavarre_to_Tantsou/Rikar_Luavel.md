@@ -6,7 +6,7 @@ subType: npc
 description: "Stable master of Dúnavarre’s embassy to Tantsou, who keeps its horses, mules and dogs and the lines where they stand."
 tags: [embassy-to-tantsou]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Stable Master

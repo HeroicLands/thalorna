@@ -6,7 +6,7 @@ subType: npc
 description: "The vandraks at Dolvar, a senator of an old house of the capital in his eighth year on the northern march, who rules the fortress-town by camp law and keeps the truce, the towers and the House of Guests."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Vandraks

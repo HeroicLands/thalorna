@@ -6,7 +6,7 @@ subType: npc
 description: "The senior evening and night watch commander of the Knalthstead harbor, fair with the merchant captains who trade there and the trainer of its younger guards."
 tags: [soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Town Guard

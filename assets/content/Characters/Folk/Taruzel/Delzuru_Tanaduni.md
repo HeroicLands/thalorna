@@ -6,7 +6,7 @@ subType: npc
 description: "Admiral of the Tanaduni of Yamuzel, who led the house's squadron at the Tamzir Shoals and helped found the Corsair League, and who presses the Grand Council for a League toll on every hull through the narrows."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner, warrior, courtier]
   occupation: Admiral

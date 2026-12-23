@@ -6,7 +6,7 @@ subType: npc
 description: The first master of Ulhera's roll, a Galváreni shipmaster of thirty seasons who has been beyond the Far Grounds three times and is the loudest voice at the Long Table against the crown's price for salt.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner, trader]
   occupation: Shipmaster

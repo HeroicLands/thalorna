@@ -6,7 +6,7 @@ subType: character
 description: "An elderly beggar of Karvashion, the daughter of a ruined fabric trader, who is an elder among the town's street-dwellers and a keeper of its stories."
 tags: [heroes-and-knaves, common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Beggar

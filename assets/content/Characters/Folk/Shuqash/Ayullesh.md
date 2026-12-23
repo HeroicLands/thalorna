@@ -6,7 +6,7 @@ subType: npc
 description: The headman of Tulishwil in the Oak Valleys, who speaks for the valley villages at the Acorn Gathering and will not forbid the grandmothers' cove while the priests charge for naming the day.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, woodsman]
   occupation: Headman of Tulishwil

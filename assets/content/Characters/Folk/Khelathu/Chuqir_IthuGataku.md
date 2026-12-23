@@ -6,7 +6,7 @@ subType: npc
 description: "The Overseer of the March, the crown's commander of the forts and wells on the northern desert road, whose posting is short and whose ambitions lie in the valley."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Overseer of the March

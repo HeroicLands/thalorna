@@ -6,7 +6,7 @@ subType: npc
 description: "A young Ruwozi herder who drives his household's herd to the Ékunda spring on the Ruwozi days."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Herder

@@ -6,7 +6,7 @@ subType: npc
 description: "Chieftain of the Wámbuchi, whose barley and sorghum feed the cities and whose fixed grain entry has not been allowed to stand."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Chieftain

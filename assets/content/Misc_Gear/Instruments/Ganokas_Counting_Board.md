@@ -6,7 +6,7 @@ description: "A slate and stylus carried by a working Ganoka; the tables and not
 tags: []
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: instruments
   weight: 2
   value: 35

@@ -6,7 +6,7 @@ subType: npc
 description: "A young Wazu attached to the great hunt, learning the rites that attend the taking of sacred beasts"
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: "Wazu of the Great Hunt"

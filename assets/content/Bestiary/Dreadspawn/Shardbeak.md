@@ -7,7 +7,7 @@ description: "A crystalline arcane bird drawn to nodes of raw magical power, fee
 tags: [dreadspawn]
 data:
   packFolder: dreadspawn
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: dreadspawn
   templatePriority: null
   archetypes: []

@@ -7,7 +7,7 @@ description: "Clouds of toxic gas causing illness and disorientation."
 tags: []
 data:
   kind: spell
-  icon: icon-anvilbdg
+  icon: icon-badgesanvil
   assocAffiliation: thalorna-note-affiliation-sideris
   templatePriority: null
   packFolder: spells

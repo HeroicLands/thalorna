@@ -6,7 +6,7 @@ subType: npc
 description: "The lusos of the Republic of Ondareth, a citizen orator elected to speak for the citizen body, who has made the frontier levy the cause of the assembly."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [entertainer]
   occupation: Lusos

@@ -6,7 +6,7 @@ subType: npc
 description: "A senator of the Republic of Ondareth who was taken from his town house at Thornburi in 637 and found dead, a killing the Senate never solved."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Senator

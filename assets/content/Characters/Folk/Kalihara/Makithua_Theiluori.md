@@ -6,7 +6,7 @@ subType: npc
 description: "The head of the Kubasari and Eldest Factor of the House of Factors at Ilovanu, who reckons every foreign hull that reaches the coast without a pilot good news for the quay."
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, courtier]
   occupation: Eldest Factor

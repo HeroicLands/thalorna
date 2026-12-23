@@ -6,7 +6,7 @@ subType: npc
 description: A rival merchant-broker operating in the Bizarian League's central territories, named in Fibakon Siderakit.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: Merchant-Broker

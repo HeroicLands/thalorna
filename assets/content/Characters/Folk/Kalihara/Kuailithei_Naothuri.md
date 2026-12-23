@@ -6,7 +6,7 @@ subType: npc
 description: "The Delegate of the Hamlets around Siravao, a herb-grower who speaks in the south-coast assembly for the farms of the stair's foot and has never been heard without a hamlet's name in her first sentence."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [healer]
   occupation: Delegate of the Hamlets of Siravao

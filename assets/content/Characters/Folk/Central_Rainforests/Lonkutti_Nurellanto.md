@@ -6,7 +6,7 @@ subType: npc
 description: "A young gatherer of the Senali enclave of Talvesto, who works the valley floor below the ridge and wants to be trusted with more than gathering."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Gatherer of the Valley Floor

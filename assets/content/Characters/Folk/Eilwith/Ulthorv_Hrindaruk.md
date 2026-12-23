@@ -6,7 +6,7 @@ subType: npc
 description: "The High Jarl of Stormveld and jarl of Stormveil, elected by the jarls in 629, who answered a rival's pact with one of his own and now faces a call to put his seat to the jarls at Midsomar."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: High Jarl

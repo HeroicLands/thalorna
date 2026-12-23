@@ -6,7 +6,7 @@ subType: npc
 description: "A copyist in one of the newest academies of Shebarakhend, on ground the exile courts bought, who writes the best hand in the precinct and carries books and letters between the academies and the Tellumi quarter."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [infiltrator]
   occupation: Copyist

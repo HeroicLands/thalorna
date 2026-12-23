@@ -6,7 +6,7 @@ subType: npc
 description: "The Keeper of the Codices of the Itsani priesthood at Kul'taq'an, who holds the temple archive of funerary texts, astronomical records and dream registers and rules who may consult it."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, cleric]
   occupation: "Keeper of the Codices"

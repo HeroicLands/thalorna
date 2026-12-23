@@ -6,7 +6,7 @@ description: "A plain plate of cold-beaten copper, given by weight at the feasts
 tags: []
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: jewelry
   weight: 6
   value: 240

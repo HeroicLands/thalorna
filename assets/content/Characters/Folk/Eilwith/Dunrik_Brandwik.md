@@ -6,7 +6,7 @@ subType: npc
 description: "The Forester of Aldorath, who keeps the royal forest above Kings-hollow and its forest court, and marks the one tree each midwinter that the king gives the tenants."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Forester

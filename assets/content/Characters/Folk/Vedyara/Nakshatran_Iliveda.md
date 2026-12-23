@@ -6,7 +6,7 @@ subType: npc
 description: "Ganoka of Chendrapur, who wants the computed year accepted as the court's calendar."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, courtier]
   occupation: Ganoka

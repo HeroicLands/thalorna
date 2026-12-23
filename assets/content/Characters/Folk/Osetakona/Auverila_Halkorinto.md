@@ -6,7 +6,7 @@ subType: npc
 description: "The seer of Hersellonku, the northern Senali conclave of Kì'ìch'chik, who sits for hours at the edge of a far lake with her feet in the water and reads its still surface."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, mage]
   occupation: Seer of the Lakes

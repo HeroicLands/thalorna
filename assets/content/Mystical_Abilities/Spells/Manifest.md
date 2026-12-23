@@ -7,7 +7,7 @@ description: "Solidifies invisible spirits into temporary physical forms; reveal
 tags: []
 data:
   kind: spell
-  icon: icon-water
+  icon: icon-badgeswater
   assocAffiliation: thalorna-note-affiliation-hidalis
   templatePriority: null
   packFolder: spells

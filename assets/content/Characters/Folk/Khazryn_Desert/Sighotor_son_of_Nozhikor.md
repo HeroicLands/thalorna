@@ -6,7 +6,7 @@ subType: npc
 description: "The Toqel, Keeper of the Unconsuming Flame on Mount Burqal and senior religious authority of the Atarzád, a Burqalod elder of about eighty winters who is widely held to dream of Yotekhor and whose reading of the Flame the Council of the Twelve must hear before it acclaims a Zhudek."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: Keeper of the Unconsuming Flame

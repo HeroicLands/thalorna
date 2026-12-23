@@ -7,7 +7,7 @@ description: "A perfumer of the Guild Quarter of Galezkara, son of a master perf
 tags: [heroes-and-knaves, guilded, tradesfolk]
 data:
   banner: khelathubnr
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Perfumer

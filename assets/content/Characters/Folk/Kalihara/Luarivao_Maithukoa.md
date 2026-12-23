@@ -6,7 +6,7 @@ subType: npc
 description: "A bondservant boatman of the Marivoal who rows the silkan across the Bowl Lake to Visvaan, whom the Warm answers, and who stands at the foot of the summit path at dawn asking to climb it."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner]
   occupation: Boatman

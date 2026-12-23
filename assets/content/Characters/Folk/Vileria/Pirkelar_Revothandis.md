@@ -6,7 +6,7 @@ subType: npc
 description: "The village elder of Dremenna, the woodcrafters' village of the Nartun Kingdom, who settles its quarrels from a bench in the street and is the loudest advocate of the carver Zadros Damates."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Village Elder

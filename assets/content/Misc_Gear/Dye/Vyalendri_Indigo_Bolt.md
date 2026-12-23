@@ -6,7 +6,7 @@ description: "A loom-sealed bolt of indigo-dyed cloth out of Vyalendra Land, its
 tags: []
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: dye
   weight: 6
   value: 90

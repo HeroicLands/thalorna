@@ -6,7 +6,7 @@ subType: npc
 description: The aged king of Nordheim, acclaimed from the Knalthidrok clan, who holds the realm on the assembly's consent and has named no heir between his two grown grandsons.
 tags: [nordlands]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: King

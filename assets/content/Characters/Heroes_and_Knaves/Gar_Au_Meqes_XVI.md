@@ -6,7 +6,7 @@ subType: npc
 description: "The reigning Gar-Au in her twelfth year, who keeps up the claim of her divinity while the river comes in low and her nephew stands near the succession."
 tags: [heroes-and-knaves]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Gar-Au

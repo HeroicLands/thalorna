@@ -6,7 +6,7 @@ subType: npc
 description: Blazewarden of the Sons of Eldheim, campaigning from Stormveld to seize Varokhi land on Vristwald’s western shore.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Blazewarden

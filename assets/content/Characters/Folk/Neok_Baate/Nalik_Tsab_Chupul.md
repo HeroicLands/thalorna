@@ -6,7 +6,7 @@ subType: npc
 description: "A priest of the water branch who was struck by the god and lived, whose scars are insignia and whose pronouncements are heard whether or not she is coherent."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: Lightning-Marked

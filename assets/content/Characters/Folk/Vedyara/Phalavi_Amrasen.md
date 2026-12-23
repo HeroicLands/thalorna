@@ -6,7 +6,7 @@ subType: npc
 description: "The headwoman of Madabana, whose slope grows the fruit the lowlands cannot."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [healer]
   occupation: Orchard-keeper and headwoman

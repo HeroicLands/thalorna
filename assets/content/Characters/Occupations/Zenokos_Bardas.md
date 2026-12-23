@@ -6,7 +6,7 @@ subType: npc
 description: "A young guard of Alessar's city guard, conscientious and still green, who keeps asking about a spice importer's black market and is told to stop."
 tags: [soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: City Guard

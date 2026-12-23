@@ -6,7 +6,7 @@ subType: npc
 description: "Guide and Water-Warden of the Kenodur, who holds the tribe's routes and wells and the order of the watering at the deep shaft where the captives are held."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman, trader]
   occupation: "Guide, Water-Warden"

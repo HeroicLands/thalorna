@@ -6,7 +6,7 @@ subType: character
 description: "A Scribe licensed by the Scribes' Shrena of Dirmapur, with a workroom in Vyalendra, whose illuminated commissions for temples and cloth-factors fuse classical script with colored ink."
 tags: [heroes-and-knaves, guilded, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, artisan]
   occupation: Scribe

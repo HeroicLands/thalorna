@@ -6,7 +6,7 @@ subType: npc
 description: The old Mound Chief of the Falcon Mound, who knows the plains band leaders by name and wants the autumn trade more than another war.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, trader]
   occupation: Mound Chief

@@ -6,7 +6,7 @@ subType: character
 description: "A woodcutter of Nordheim who fells timber by the rule of tending the forest rather than stripping it, and carries a long scar down his back."
 tags: [heroes-and-knaves, common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Woodcutter

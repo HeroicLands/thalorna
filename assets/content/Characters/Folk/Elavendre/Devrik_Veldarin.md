@@ -6,7 +6,7 @@ subType: npc
 description: "An envoy of the crown carrying a sealed casket to the great council at Ésalosa Lodge, missing with his Warden escort on the road beside the Hunter's Ring."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: Envoy

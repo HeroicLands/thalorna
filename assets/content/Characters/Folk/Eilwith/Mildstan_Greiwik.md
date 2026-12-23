@@ -6,7 +6,7 @@ subType: npc
 description: "The wealthiest wool merchant of Ashford, who holds the town's bridge tolls and pays for Dùnith Chilton's suppers."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, courtier]
   occupation: Wool Merchant

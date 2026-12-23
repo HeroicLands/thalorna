@@ -6,7 +6,7 @@ subType: npc
 description: "A delegate of Kovaloa in the west-coast assembly, a stone-dresser who speaks for the headland town and the watch on the open western sea."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan, mariner]
   occupation: Delegate of Kovaloa

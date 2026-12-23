@@ -6,7 +6,7 @@ subType: npc
 description: "A Free Captain, outlawed master of her own hull in the island channels, who owes her life to Yutalush Pushutum of Bazunel and calls him a friend at a risk to them both."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner, warrior]
   occupation: Corsair Captain

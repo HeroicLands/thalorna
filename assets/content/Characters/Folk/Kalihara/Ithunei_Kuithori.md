@@ -6,7 +6,7 @@ subType: npc
 description: "The Keeper of the Agreements of Thuari, a man of the Kuithori who holds the south-coast assembly's record word for word and recites its oldest agreement on the lake before each Dry-Turn."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Keeper of the Agreements

@@ -6,7 +6,7 @@ subType: npc
 description: "The layer-out of the dead at Lishep'ikum, who washes bodies, closes their eyes and sits the night with the family."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [healer]
   occupation: Layer-out of the dead

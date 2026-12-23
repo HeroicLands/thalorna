@@ -7,7 +7,7 @@ description: "A master thatcher from a family of thatchers in the Empire of Au'K
 tags: [heroes-and-knaves, common-folk]
 data:
   banner: khelathubnr
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Thatcher

@@ -6,7 +6,7 @@ subType: npc
 description: "Leader of the Kirola, an edge-person whose gift at the northern edge most members have taken."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, woodsman]
   occupation: Leader of the Kirola

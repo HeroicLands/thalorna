@@ -6,7 +6,7 @@ subType: npc
 description: The oldest man of the falls band at Falling Water, who owns the oldest platform on the falls and must decide what the camp does about the captive the Cedar People brought to sell.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, woodsman]
   occupation: Head of the falls band

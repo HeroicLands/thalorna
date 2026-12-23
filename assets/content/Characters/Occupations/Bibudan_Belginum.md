@@ -6,7 +6,7 @@ subType: npc
 description: "A sapper in the pay of a guild watch on Sazumun's quays, who knows how the bonded warehouses are built and so how they are broken into."
 tags: [soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, artisan]
   occupation: Man-at-Arms (Sapper)

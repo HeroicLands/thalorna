@@ -7,7 +7,7 @@ description: "A plated reptilian pack-hunter of Tantsou's broken northwest, tall
 tags: [dreadspawn, image-needed]
 data:
   packFolder: dreadspawn
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: dreadspawn
   templatePriority: null
   archetypes: []

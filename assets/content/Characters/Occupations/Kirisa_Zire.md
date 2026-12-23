@@ -6,7 +6,7 @@ subType: npc
 description: "The cook of a harbor inn at Kalveza, who feeds the masters off the ships and hears a great deal at her tables."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Cook

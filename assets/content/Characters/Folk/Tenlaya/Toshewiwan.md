@@ -6,7 +6,7 @@ subType: npc
 description: The Cliff band hunter chosen hunt chief for this autumn's drive at Thunder Cliff, who says the herds are thin across the whole west and the bands should not pay for a dry summer.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman, warrior]
   occupation: Hunt chief

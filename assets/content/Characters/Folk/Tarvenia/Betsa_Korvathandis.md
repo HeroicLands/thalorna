@@ -6,7 +6,7 @@ subType: npc
 description: "The Keeper of the Lamp at Ezkoba, senior of the six keepers of the Long Lamp, answerable to the crown for the lamp-due and the oil and to the town for the fire."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Keeper of the Lamp

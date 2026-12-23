@@ -6,7 +6,7 @@ subType: npc
 description: "Sabhapavi of the Sarveda Mouth Janpoda, who wants the agreement that divides the landing between temple and sabhra found and read aloud."
 tags: [clergy]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: Sabhapavi

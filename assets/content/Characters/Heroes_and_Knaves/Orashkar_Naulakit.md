@@ -6,7 +6,7 @@ subType: character
 description: "The most dependable teamster of the Bizarian League, a master of draft teams, field repairs and navigation, now mentoring younger teamsters of the Teamsters' Guild."
 tags: [heroes-and-knaves, guilded, common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: Teamster

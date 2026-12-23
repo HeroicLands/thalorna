@@ -6,7 +6,7 @@ subType: npc
 description: "Ch'almah of Ne' P'ashel, a broad-shouldered former canoe-steerer who still takes a paddle on the river at the great festivals."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner, courtier]
   occupation: Ch'almah of Ne' P'ashel

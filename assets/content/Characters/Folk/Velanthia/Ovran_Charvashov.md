@@ -6,7 +6,7 @@ subType: npc
 description: "The master of a grain barge that runs from the lowland landing to the port, who knows every bar and shallow of the river and every toll-house along it."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner]
   occupation: Barge-Master

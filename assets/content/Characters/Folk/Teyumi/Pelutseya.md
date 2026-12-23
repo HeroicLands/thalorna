@@ -6,7 +6,7 @@ subType: npc
 description: "A company elder of the Grandmother House who keeps the songs of its storeroom company and settles the quarrels of its members."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: Company elder

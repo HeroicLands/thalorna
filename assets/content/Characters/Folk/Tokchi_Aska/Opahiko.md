@@ -6,7 +6,7 @@ subType: npc
 description: The old Fire Holder of the One Fire at Hayo Pokta, whose coming funeral divides the Keepers of the Fire from the Shell Chiefs.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Fire Holder

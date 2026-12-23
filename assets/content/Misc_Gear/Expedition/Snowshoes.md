@@ -6,7 +6,7 @@ description: "Birch frames laced with rawhide; they spread a walker's weight on 
 tags: []
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: expedition
   weight: 1.5
   value: 10

@@ -6,7 +6,7 @@ subType: npc
 description: "Line-Teller of a Gorenur line, a white-beard who holds the line's descent by heart and can say whether a man belongs to it."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, cleric]
   occupation: Line-Teller

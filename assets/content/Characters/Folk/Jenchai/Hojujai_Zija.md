@@ -6,7 +6,7 @@ subType: npc
 description: "The fourteen-year-old Dauzhwo of Hojujai, son of the last Teng Ja, whose mother governs for him and on whose coming of age the loyalist bloc rests its claim to the office."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Dauzhwo

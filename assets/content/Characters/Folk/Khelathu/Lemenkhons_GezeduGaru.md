@@ -6,7 +6,7 @@ subType: npc
 description: "The Zeglar, chief minister and supreme judge, who runs the civil administration of the empire and the capital from the bureaus of Gar-Medjatozo."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: Zeglar

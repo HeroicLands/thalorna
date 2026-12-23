@@ -6,7 +6,7 @@ subType: npc
 description: "The jarl of Snarvfjord, who rules from the court at the head of the fjord and takes no step on war or diplomacy before his counselor has been heard."
 tags: [nordlands]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Jarl

@@ -6,7 +6,7 @@ subType: npc
 description: "A silkan of Mirthaan and the Convener of the Councils, who calls the custodians' council that decides whether an inherited procedure may be adjusted, and refuses to call it for the work the Kuithori hold keeps the lake."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, courtier]
   occupation: Convener of the Councils

@@ -6,7 +6,7 @@ subType: npc
 description: "The First of the Blood-Workers, a warrior-priest who commands the bands that carry the workings into the field and presents their ledger at each solstice."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, cleric]
   occupation: First of the Blood-Workers

@@ -6,7 +6,7 @@ subType: npc
 description: "Kuthmund Sherwin cuts oak and ash behind Thornburi for hulls, wharf piles and warehouse frames."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Woodcutter

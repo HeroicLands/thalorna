@@ -6,7 +6,7 @@ subType: npc
 description: "A charcoal burner of Valdun on the hill levy's roll, stubborn about his clamps and his coppices."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan, woodsman]
   occupation: Charcoaler

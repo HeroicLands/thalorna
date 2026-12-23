@@ -6,7 +6,7 @@ subType: npc
 description: A soldier raised by a Jenchai house from its castle town and villages, who holds its gates, garrisons its passes, crews its toll-boats and marches in its levy.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Soldier

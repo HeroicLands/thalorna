@@ -6,7 +6,7 @@ subType: npc
 description: "The ruler of the dead of the far north, spoken of by his title alone."
 tags: [draft, undead]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mage]
   occupation: null

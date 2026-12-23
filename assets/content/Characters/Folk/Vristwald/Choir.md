@@ -6,7 +6,7 @@ subType: creature
 description: "The largest of the mage's constructs at Dunkelholt, joined from several travelers, with mouths along its shoulders and throat that say again the last words they said."
 tags: [gm]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: []
   occupation: null

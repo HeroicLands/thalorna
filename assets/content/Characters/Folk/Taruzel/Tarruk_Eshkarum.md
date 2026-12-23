@@ -6,7 +6,7 @@ subType: npc
 description: "A young magistrate of Bazunel's council, rising among its oligarchs, who calls Yutalush Pushutum's even hand a refusal to take a side and presses the temple to bring his clinic to heel."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Magistrate

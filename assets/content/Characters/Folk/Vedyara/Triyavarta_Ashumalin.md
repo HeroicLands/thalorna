@@ -6,7 +6,7 @@ subType: npc
 description: "Keeper of the Three Rites at a Triyanga temple, who wants the temple's observance of all three forms kept in their proper proportion."
 tags: [clergy]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: Keeper of the Three Rites

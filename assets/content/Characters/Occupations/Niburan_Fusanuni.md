@@ -6,7 +6,7 @@ subType: npc
 description: "The champion of Sharimun's arena, a former quarry laborer who came into it as a convict for a theft he did not commit, fought five years for his freedom and now fights as a free man."
 tags: [soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Gladiator

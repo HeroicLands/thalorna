@@ -6,7 +6,7 @@ subType: npc
 description: "Shaman of the Qibudur, who keeps the storm rites and blesses each year's foals at the laying-out ground."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, mage]
   occupation: Shaman

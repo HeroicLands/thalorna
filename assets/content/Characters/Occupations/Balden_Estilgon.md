@@ -6,7 +6,7 @@ subType: npc
 description: "A Provénzian sworn skald of the Skalds' Circle at Aurelane, who recites the old families' lineages exactly as received and has been asked to recite one in evidence."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, courtier]
   occupation: Skald

@@ -6,7 +6,7 @@ subType: npc
 description: "The Count of Ravenshold, a wealthy magnate of the Council of Peers and a patron of the theater, who holds aloof from the parties of Degavel and Atavel and is courted by both for it."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Count

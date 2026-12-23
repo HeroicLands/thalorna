@@ -6,7 +6,7 @@ subType: npc
 description: "A toymaker of Liranel who carves from the yards' offcuts and has bought old oak from the felled ring."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Toymaker

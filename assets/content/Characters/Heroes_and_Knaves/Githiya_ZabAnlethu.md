@@ -7,7 +7,7 @@ description: "A steward of the household of the antiquarian Lenti at Amqelu-Lege
 tags: [heroes-and-knaves, common-folk]
 data:
   banner: khelathubnr
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Domestic Servant

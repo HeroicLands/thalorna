@@ -6,7 +6,7 @@ subType: npc
 description: "A K'anulmah the Ts'enmah of Ne'ok Ba'ate keeps at the court of Ish'ilankul, who speaks for the Ts'enmah there and is answered as if he were the Ts'enmah."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: "Envoy at Ish'ilankul"

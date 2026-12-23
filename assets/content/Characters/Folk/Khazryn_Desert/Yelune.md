@@ -6,7 +6,7 @@ subType: npc
 description: "A water-master of the Tellumi quarter of Shirvan in her fifties, who keeps the key to the old stair."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [guildsperson]
   occupation: "Water-Master"

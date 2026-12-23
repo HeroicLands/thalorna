@@ -6,7 +6,7 @@ description: "A runnered sled pulled by a team of dogs; the winter road of the f
 tags: []
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: expedition
   weight: 10
   value: 30

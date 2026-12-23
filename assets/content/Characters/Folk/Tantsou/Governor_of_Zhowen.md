@@ -8,7 +8,7 @@ subType: npc
 description: "The Governor of Zhowen, forty-six, who holds the capital's two shores, its administrative centers, caste quarters, quays and canal locks for the throne, and whose officers hold the Wongsen rice barges until their seals are checked."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, warrior]
   occupation: Governor

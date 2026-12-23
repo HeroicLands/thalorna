@@ -7,7 +7,7 @@ description: "A Talimari warrior, one of the few of any brood that grow to ten f
 tags: [folk]
 data:
   packFolder: folk
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: talimari
   templatePriority: null
   archetypes: []

@@ -6,7 +6,7 @@ subType: npc
 description: A watchwoman of Nalthmark and a rival warrior within the watch who views Vruldorv Drottgar's success as a personal affront.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Warrior

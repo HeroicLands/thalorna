@@ -6,7 +6,7 @@ subType: npc
 description: "The crown's Forester at Liranel, who holds the forest court that licenses every stem cut in the licensed belt of the inner coast, and whose tally-house roll is in dispute over a felled ring of oak."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman, courtier]
   occupation: Forester

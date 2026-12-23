@@ -6,7 +6,7 @@ subType: npc
 description: A young runner of Walrus Place's winter house, who carries the village's sent shares along the coast to call its guests to the Sent-Share Feast.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [skirmisher, woodsman]
   occupation: Runner

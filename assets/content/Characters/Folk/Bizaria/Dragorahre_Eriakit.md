@@ -6,7 +6,7 @@ subType: npc
 description: A priestess of the same order as Sakozes Bulides's mother.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: High Priestess of Lizelas

@@ -6,7 +6,7 @@ subType: character
 description: "A jester at the hall of King Braldmil II at Tvalgard in Targud, a performer's son who speaks hard truths in jest and cheers the levy that stands its weeks on the frontier wall."
 tags: [heroes-and-knaves, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Jester

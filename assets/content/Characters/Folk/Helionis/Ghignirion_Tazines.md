@@ -6,7 +6,7 @@ subType: npc
 description: "The arsir of Kostaros, who presides over a city-state that feeds its people by sea and wants Kostaros seated on the bench of arbiters before his year ends."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: Arsir

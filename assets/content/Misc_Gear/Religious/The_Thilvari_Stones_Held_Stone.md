@@ -6,7 +6,7 @@ description: "A living held stone of the Thilvari Stone, lifted out of the keepi
 tags: [kaan-sul, kalihara]
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: religious
   weight: 0.3
   value: 0

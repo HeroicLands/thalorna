@@ -7,7 +7,7 @@ description: "The steppe's name for the half-material hunters that appear on thi
 tags: [spirit, image-needed]
 data:
   packFolder: spirit
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: spirit
   templatePriority: null
   archetypes: []

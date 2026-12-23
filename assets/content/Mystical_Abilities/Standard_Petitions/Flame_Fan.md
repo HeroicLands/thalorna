@@ -7,7 +7,7 @@ description: "Sends a minor fan of flames out in front of the caster."
 tags: [tantsou]
 data:
   kind: spell
-  icon: icon-firebdg
+  icon: icon-badgesfire
   assocSkill: skill-petition
   templatePriority: null
   packFolder: stdpetitions

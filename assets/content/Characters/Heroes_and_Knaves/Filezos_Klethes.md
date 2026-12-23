@@ -6,7 +6,7 @@ subType: character
 description: "A strategist cast out of the army for burning a fortress, who lives at Alessar selling his advice and buying suppers for strangers who might carry a letter to Velisara."
 tags: [heroes-and-knaves, hero, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, warrior]
   occupation: Scholar

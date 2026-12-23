@@ -6,7 +6,7 @@ subType: npc
 description: The king's marshal at Asgarthul, who masters the muster and commands the household men, a steady officer from the mining camps.
 tags: [nordlands]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Hirvstjori

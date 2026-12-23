@@ -7,7 +7,7 @@ description: "A giant bat made into a cunning nocturnal killer, hunting the nigh
 tags: [dreadspawn]
 data:
   packFolder: dreadspawn
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: dreadspawn
   templatePriority: null
   archetypes: []

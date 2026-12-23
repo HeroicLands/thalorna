@@ -6,7 +6,7 @@ subType: npc
 description: "An old thatcher of Korvenara who has roofed the farms around the garrison town for forty years and will not lay reed any way his father did not teach him."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Thatcher

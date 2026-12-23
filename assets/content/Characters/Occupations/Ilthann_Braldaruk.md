@@ -6,7 +6,7 @@ subType: npc
 description: "Ilthann Braldaruk is a sworn guard of the High Jarl's household at Stormveil."
 tags: [soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Man-at-Arms

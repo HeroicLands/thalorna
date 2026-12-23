@@ -6,7 +6,7 @@ subType: npc
 description: "A Pel'ushmah of Ish'bal Tsa'ku, a Puq'em who holds the lordship of four hundred households by inheritance and answers to the Sun Lord for his valley's count and labor."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, warrior]
   occupation: "Pel'ushmah"

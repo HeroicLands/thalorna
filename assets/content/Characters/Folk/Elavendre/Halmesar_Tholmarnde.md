@@ -6,7 +6,7 @@ subType: npc
 description: "A fellow of the University of Péravel and Prince Yélaras's old tutor in history, who has gone inward from Liranel without the crown's guides to read the old workings above the tree line."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: University Fellow

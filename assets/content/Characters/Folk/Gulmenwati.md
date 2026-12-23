@@ -6,7 +6,7 @@ subType: npc
 description: "A junior priest at the temple of Qe'aret, young enough to still believe the order works as it is described"
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: "Junior Priest"

@@ -6,7 +6,7 @@ subType: npc
 description: "A boy of Thumbel Camp who minds the clan's stock beside the cistern."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Herder

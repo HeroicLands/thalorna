@@ -6,7 +6,7 @@ subType: npc
 description: "A warrior of the forest clans of the nine fords who follows the war-chief Gorlen, rides in his company to the trackstones and passes Nethermuut Hollow on its north side."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, woodsman]
   occupation: Warrior

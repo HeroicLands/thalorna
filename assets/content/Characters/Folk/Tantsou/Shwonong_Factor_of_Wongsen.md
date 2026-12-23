@@ -8,7 +8,7 @@ subType: npc
 description: "A Shwonong factor of forty-four who buys the foreign merchants' goods in the warehouses of the Foreign Quarter of Wongsen for a great house, and whose price falls as a merchant's classification nears its end."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: Factor

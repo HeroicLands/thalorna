@@ -6,7 +6,7 @@ description: "A sheet of hammered copper embossed with a stooping falcon; worn b
 tags: []
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: jewelry
   weight: 1.5
   value: 140

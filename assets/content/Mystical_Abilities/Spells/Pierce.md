@@ -7,7 +7,7 @@ description: "Projectile of force; penetrates armor and causes bleeding wounds."
 tags: []
 data:
   kind: spell
-  icon: icon-anvilbdg
+  icon: icon-badgesanvil
   assocAffiliation: thalorna-note-affiliation-sideris
   templatePriority: null
   packFolder: spells

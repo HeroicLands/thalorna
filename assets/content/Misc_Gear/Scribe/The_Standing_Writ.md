@@ -6,7 +6,7 @@ description: "The copy of the Sekran's two clauses of commission that every seke
 tags: []
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: scribe
   weight: 0.05
   value: 0

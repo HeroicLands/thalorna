@@ -6,7 +6,7 @@ subType: npc
 description: "Master provisioner of K'ushi Ish'bal, who outfits expeditions into the southern wastes with dried meats, cold-weather cloaks, strong cords and the leaf that eases breathing at altitude."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, artisan]
   occupation: Master provisioner

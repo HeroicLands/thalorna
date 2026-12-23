@@ -6,7 +6,7 @@ subType: npc
 description: "Senior spirit-speaker of the Kolembozi, who walked into an Old Heto at her initiation and came out speaking the Stone Tongue, and who says nothing of what it is for."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: Spirit-Speaker

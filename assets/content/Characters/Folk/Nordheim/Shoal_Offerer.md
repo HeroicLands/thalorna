@@ -6,7 +6,7 @@ subType: npc
 description: "A refugee of the burned east who lives in the turf camp on the stone shoal of Dvilgvatan and carries out the hidden hov's labor without knowing what the labor is for."
 tags: [gm]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Laborer

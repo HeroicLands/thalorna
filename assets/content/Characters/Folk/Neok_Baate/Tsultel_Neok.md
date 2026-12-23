@@ -6,7 +6,7 @@ subType: npc
 description: "Master of the carvers' ward of Q'o Kul'qat, who teaches visiting carvers everything except how the ward sharpens its chisels."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Master of the carvers' ward

@@ -6,7 +6,7 @@ subType: npc
 description: "The Keeper of the Binding of Ts'en'ul Tq'an at Kul'taq'an, who leads the winter chant and reads the omen of the summer blood in the channels of the pyramid."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: Keeper of the Binding

@@ -6,7 +6,7 @@ subType: npc
 description: "The chieftain of the Soltrev, a clan driven from its pastures by Shadezan Kamruz, who grazes his flocks on the plain round Parzavad and seeks other displaced chieftains to ride against him."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Chieftain

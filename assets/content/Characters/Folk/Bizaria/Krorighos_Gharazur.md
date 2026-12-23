@@ -6,7 +6,7 @@ subType: npc
 description: A wealthy collector and patron of the arts who has commissioned several major pieces, named in Kalida Kourkásios.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Arsir

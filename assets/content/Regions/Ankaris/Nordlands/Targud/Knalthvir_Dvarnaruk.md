@@ -6,7 +6,7 @@ subType: npc
 description: A sworn man of the king's household troop at Tvalgard, fed at his table and bound to his person.
 tags: [nordlands]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Household guard

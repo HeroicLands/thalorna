@@ -6,7 +6,7 @@ subType: npc
 description: "The Halzi'a of the western grazing margin and head of house Tha'Ulgau, who breeds the horses that draw the empire's chariots."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, woodsman]
   occupation: Halzi'a

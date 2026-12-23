@@ -6,7 +6,7 @@ subType: npc
 description: "The Keeper of the Binding, who conducts the Ts'umaq'tsuqalil, the mass bloodletting and word-chain by which the serpent is symbolically bound."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: Keeper of the Binding

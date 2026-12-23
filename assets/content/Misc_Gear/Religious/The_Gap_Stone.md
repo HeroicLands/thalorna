@@ -6,7 +6,7 @@ description: "A living held stone of the Still-Water Sill, the size of a child's
 tags: [kaan-sul, kalihara]
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: religious
   weight: 0.3
   value: 0

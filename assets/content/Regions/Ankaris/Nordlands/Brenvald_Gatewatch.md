@@ -6,7 +6,7 @@ subType: npc
 description: "A Tvurnholm gate-guard who looks at every bard twice and reads the law of the city to travelers at the gate."
 tags: [nordlands]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Gate-guard

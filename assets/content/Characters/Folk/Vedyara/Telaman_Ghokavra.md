@@ -6,7 +6,7 @@ subType: npc
 description: "A cattle-village hunter of Gokshetra who is paid grain for every tiger he takes from the upland grazing, and who follows a straying herd no further than the first stone of the elephant ground."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Tiger-hunter

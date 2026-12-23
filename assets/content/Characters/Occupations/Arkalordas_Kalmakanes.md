@@ -6,7 +6,7 @@ subType: npc
 description: "A seaman on the roll of the Seamen's Guild of Elissara, the senior hand on every deck he sails and the one the captains ask for by name when the cargo matters."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner]
   occupation: Common Seaman

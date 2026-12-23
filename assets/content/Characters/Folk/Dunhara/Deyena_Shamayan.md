@@ -6,7 +6,7 @@ subType: npc
 description: "The commander of the mounted garrison of Tahrodan and of the Host's cavalry, styled Captain, who contracts with Rudavah Farrud for the mounts of her riders."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Cavalry Commander

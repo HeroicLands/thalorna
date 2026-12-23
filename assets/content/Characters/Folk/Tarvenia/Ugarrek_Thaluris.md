@@ -6,7 +6,7 @@ subType: npc
 description: "A lord of Galvaren's inland valleys who sits at the Long Table by right of his lordship and is the kingdom's Marshal of the Ban, mustering the valleys when the High King calls it."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Marshal of the Ban

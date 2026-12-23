@@ -6,7 +6,7 @@ subType: npc
 description: "Copyist of the Court of the House of Kethramír, who copies the house's works for the schools of Amradad and the ports."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, artisan]
   occupation: Court Copyist

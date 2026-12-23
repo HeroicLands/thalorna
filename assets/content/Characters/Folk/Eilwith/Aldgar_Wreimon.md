@@ -6,7 +6,7 @@ subType: npc
 description: A pilot and fowler of the Greilevels, with a steading on the lower grazing and a son missing from his boat.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner]
   occupation: Pilot and Fowler

@@ -6,7 +6,7 @@ subType: npc
 description: "The theronos of the Republic of Ondareth, an old tavalen who keeps the citizen roll and the Senate's roll at Thornburi, and can strike a senator from his seat."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, courtier]
   occupation: Theronos

@@ -6,7 +6,7 @@ subType: npc
 description: "A Reader of the Cords in the central dispatch at Kul'taq'an, who unties and recopies the fast net's cords and takes letters off the road priests' slow post to read them first."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [infiltrator, scholar]
   occupation: Reader of the Cords

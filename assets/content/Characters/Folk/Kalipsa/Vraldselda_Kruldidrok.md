@@ -6,7 +6,7 @@ subType: npc
 description: "The syndic of the Syndicate of the Gull, the Bond Syndicate that writes most of the bonds on the Kalipsa Run, which has refused the Norodari bonds on three hulls lost in the autumn fog."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, courtier]
   occupation: Syndic

@@ -6,7 +6,7 @@ subType: npc
 description: "A letter-writer of Velisara's forum, a smith's son from Orzara's Smoke who writes petitions, love letters and debt notes at a table under the south portico and knows the business of half the old quarter."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, courtier]
   occupation: Letter-writer

@@ -6,7 +6,7 @@ subType: npc
 description: "An ambitious lord of the Valdun march with rumored ties to dark magic and a plain military ambition, who treats Ranthor Párdalen's peace-brokering as an obstacle to his plans for territorial expansion."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, warrior]
   occupation: Lord

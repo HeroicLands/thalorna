@@ -6,7 +6,7 @@ subType: npc
 description: "Circuit-Speaker of the Sarveda circuit, who wants the circuit's voice heard at the Melka ground on the first of the thirty days."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: Circuit-Speaker

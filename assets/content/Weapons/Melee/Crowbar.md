@@ -6,7 +6,7 @@ description: "Carpenter's iron tool; claw hooks and shaft bludgeons alike."
 tags: []
 data:
   kind: weapon
-  icon: club
+  icon: badgesclub
   category: Club
   weight: 6
   value: 9

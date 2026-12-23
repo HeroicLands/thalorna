@@ -6,7 +6,7 @@ subType: character
 description: "A master timberwright of the Bizarian League and its Timberwrights' Guild, a craftsman of the first skill who increasingly teaches apprentices."
 tags: [heroes-and-knaves, guilded, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Timberwright

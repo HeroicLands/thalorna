@@ -6,7 +6,7 @@ subType: npc
 description: A young woman of equal standing to whom Fodios Timiakit was betrothed.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Merchant-princess

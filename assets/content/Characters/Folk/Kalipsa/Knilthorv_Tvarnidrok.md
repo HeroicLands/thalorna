@@ -6,7 +6,7 @@ subType: npc
 description: "The head of Tvarnidrok, the oldest house on Kalipsa's Captains' Council, who leads the old houses' party and means to be elected Harbormaster at the spring sitting of 640."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader, mariner]
   occupation: Head of a Seafaring House

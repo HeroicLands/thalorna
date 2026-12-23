@@ -6,7 +6,7 @@ subType: npc
 description: "The Harbormaster of Kalipsa and head of the shipwrights' house of Thraskumak, in the last year of her single term, who must certify the census that decides who follows her."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, artisan, mariner]
   occupation: Harbormaster

@@ -7,7 +7,7 @@ description: "A stone figure worked into motion by a mage and set on a shrine st
 tags: [construct, image-needed]
 data:
   packFolder: constructs
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: construct
   templatePriority: null
   archetypes: []

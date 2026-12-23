@@ -6,7 +6,7 @@ subType: npc
 description: "The Delegate of the Koathivai, a terrace-wall mender of the lake shore who speaks in the assembly for the lineage whose oldest granary stands damp at the base."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Delegate of Koathivai

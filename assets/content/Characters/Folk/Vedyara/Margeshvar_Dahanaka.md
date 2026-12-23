@@ -6,7 +6,7 @@ subType: npc
 description: "Margapala of the Cattle-Road, who wants every droveway kept to its width and every toll written down."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman, courtier]
   occupation: Margapala

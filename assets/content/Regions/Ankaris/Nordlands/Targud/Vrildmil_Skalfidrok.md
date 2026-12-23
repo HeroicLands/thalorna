@@ -6,7 +6,7 @@ subType: npc
 description: The Merkberi of Targud, bearer of the king's standard on the wall and in battle.
 tags: [nordlands]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Standard-bearer

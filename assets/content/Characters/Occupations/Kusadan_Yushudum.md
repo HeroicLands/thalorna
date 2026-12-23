@@ -6,7 +6,7 @@ subType: npc
 description: "A glassworker of Sharimun's furnace street who makes the glass birds, ships and figured lamps that stand in guild halls from Sharimun to Besikar, and keeps his father's furnace-house lit on luck and his creditors' patience."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Glassworker

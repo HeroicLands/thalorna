@@ -6,7 +6,7 @@ subType: npc
 description: A horse-breeder of the hill-baronies around Ólvestra, who grazes his herd on a baron's high pastures and sells remounts to the hill lords and to the companies that hire in the city.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, woodsman]
   occupation: Horse Breeder

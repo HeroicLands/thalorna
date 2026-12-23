@@ -6,7 +6,7 @@ subType: character
 description: "A glassworker of Herthema whose bold, nearly abstract windows make enemies of both sides of the town's quarrel over figured glass."
 tags: [heroes-and-knaves, guilded, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Glassworker

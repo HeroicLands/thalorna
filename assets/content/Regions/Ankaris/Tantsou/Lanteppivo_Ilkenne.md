@@ -6,7 +6,7 @@ subType: npc
 description: "The Sensitive One of the tale every Senali and Khazari knows, who led the last of a fallen city of the north to the south and died there."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mage]
   occupation: Sensitive One

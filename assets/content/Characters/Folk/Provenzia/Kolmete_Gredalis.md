@@ -6,7 +6,7 @@ subType: npc
 description: "The Rector of the Academy of Law at Aurelane, an old advocate who licenses the pleaders of the high courts and must carry the academy's opinion on the salt loan to the Justiciar."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, courtier]
   occupation: Rector of the Academy of Law

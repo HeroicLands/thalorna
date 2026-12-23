@@ -6,7 +6,7 @@ subType: npc
 description: "The current Dukran of Viléria, a Gilded court appointee who presides over the imperial war council and carries the throne’s military business through the succession."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   archetypes: [courtier]
   occupation: Dukran
   culture: vylarianclt

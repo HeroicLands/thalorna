@@ -6,7 +6,7 @@ subType: character
 description: "A master thatcher of Hvalgvík in Malagna who recovered from a fall at nineteen to become one of the kingdom's finest, known for new methods, a team of apprentices and a roof for the hersvald of Glarvei."
 tags: [heroes-and-knaves, common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Thatcher

@@ -6,7 +6,7 @@ subType: npc
 description: "A Ts'ulbal of Ish'ilankul, chosen by a ward's elders, who keeps the ward's roll, allots its fields, leads its levy and speaks for it to the quarter lord."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: "Ts'ulbal"

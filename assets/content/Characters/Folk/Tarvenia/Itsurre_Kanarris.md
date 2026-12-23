@@ -6,7 +6,7 @@ subType: npc
 description: "The Keeper of the Seal of Galvaren, the knight through whom King Ganoth issues his writs, charters and grants, and through whom he asks for what he cannot ask for himself."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Keeper of the Seal

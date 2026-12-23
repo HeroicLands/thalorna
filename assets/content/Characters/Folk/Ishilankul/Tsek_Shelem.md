@@ -6,7 +6,7 @@ subType: npc
 description: The best young taker of the season at Ishtal'hun, a Red Cord with three knots who wants his fourth captive and the Patterned Cloak, while the Blood-Workers mean to test him for their priesthood.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Red Cord of the taking field

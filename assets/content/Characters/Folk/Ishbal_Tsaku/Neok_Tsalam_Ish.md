@@ -6,7 +6,7 @@ subType: npc
 description: "A Ts'obmah of Ne' Ki'ahkul, head of twenty households of the smith kin who counts them each year for the cord-keepers and leads them in the labor turn."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: "Ts'obmah"

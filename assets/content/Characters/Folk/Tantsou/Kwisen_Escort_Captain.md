@@ -8,7 +8,7 @@ subType: npc
 description: "The Wohou captain of the escort at the frontier way-station of Kwisen, forty-one, who meets a party at the col and not a step sooner, walks it down the road of fitted stone in silence and delivers it to the station's gate."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Escort captain

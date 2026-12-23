@@ -6,7 +6,7 @@ description: "Fine cloth wound over the wrist-line, taught by the Twilight House
 tags: []
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: expedition
   weight: 0.05
   value: 8

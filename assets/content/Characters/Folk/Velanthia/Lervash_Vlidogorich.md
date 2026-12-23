@@ -6,7 +6,7 @@ subType: npc
 description: "The monk who holds the keys to the monastic barn at Dobravesh, answers for every sack in it and tells the prince's keeper across the square only what he can see."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: Granary-Keeper

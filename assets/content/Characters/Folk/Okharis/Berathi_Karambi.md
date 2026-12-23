@@ -6,7 +6,7 @@ subType: npc
 description: "Chieftain of the Zhíkande, whose fine linen is her tribe's trade with the temple-cities and whose looms she judges herself."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan, courtier]
   occupation: Chieftain

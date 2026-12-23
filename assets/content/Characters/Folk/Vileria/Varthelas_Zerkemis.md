@@ -6,7 +6,7 @@ subType: npc
 description: "High Priest of Sélmoros in the holy city of Nartun, who teaches that the Withering falls where the rites are neglected, lays it at the king's door, and is gathering the high priests' votes for a judgment."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, courtier]
   occupation: High Priest

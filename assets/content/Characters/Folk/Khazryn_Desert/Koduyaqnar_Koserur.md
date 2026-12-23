@@ -6,7 +6,7 @@ subType: npc
 description: "Horse-Master of the Tigh'Savaran and a shaman's apprentice, whose readings of the wind-spirits have twice foretold Kenodur movements."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, woodsman]
   occupation: "Horse-Master of the Tigh'Savaran"

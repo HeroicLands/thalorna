@@ -6,7 +6,7 @@ subType: npc
 description: "The Ha'nalmah of Q'o Kul'qat, a town governor of Ne'ok Ba'ate who collects its tribute and hears its disputes, and the patron of the carvers' ward."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, artisan]
   occupation: "Ha'nalmah"

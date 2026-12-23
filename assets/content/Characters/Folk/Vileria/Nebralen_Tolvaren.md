@@ -6,7 +6,7 @@ subType: npc
 description: "A bargeman of Orzara's Wharves who brings wine and oil down the river among the grain barges at night, and sells it to the cookshops of the Warrens below the licensed sellers' price."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner, trader]
   occupation: Bargeman

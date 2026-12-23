@@ -6,7 +6,7 @@ subType: character
 description: "A necromancer in Nahild's service who leads an army of Helspawn against a temple of Eidgar."
 tags: [demigod, heroes-of-asguard, unguilded, mages]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mage]
   occupation: Necromancer

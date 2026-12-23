@@ -6,7 +6,7 @@ subType: npc
 description: "The freedman customs officer at Ashenmir, exact about the bridge’s lawful dues and reluctant to let a border incident travel beyond his own desk."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: ["courtier"]
   occupation: "Customs officer"

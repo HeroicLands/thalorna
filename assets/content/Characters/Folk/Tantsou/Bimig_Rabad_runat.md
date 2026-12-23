@@ -6,7 +6,7 @@ subType: npc
 description: "Elder of the house of the reckoning of the vein and Speaker at the Gate of Tanv-durákh Hold, who gives the stronghold's answer to the terrace villages and the caravan masters of the western pass and keeps its tally of what the gate costs."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, courtier]
   occupation: Speaker at the Gate

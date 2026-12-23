@@ -7,7 +7,7 @@ description: "Conjures intense flames; caster's touch ignites and burns."
 tags: []
 data:
   kind: spell
-  icon: icon-firebdg
+  icon: icon-badgesfire
   assocAffiliation: thalorna-note-affiliation-pirethos
   templatePriority: null
   packFolder: spells

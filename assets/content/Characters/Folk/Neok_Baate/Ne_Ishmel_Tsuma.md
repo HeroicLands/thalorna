@@ -6,7 +6,7 @@ subType: npc
 description: "A boat-builder of Q'o Kul'qat, a soft-spoken man with a yard on the river whom his neighbors consult on the price of grief."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Boat-builder

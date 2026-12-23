@@ -6,7 +6,7 @@ subType: npc
 description: "A half-Varokh tracker from Pinnhald whom the legion at Dolvar hires to ride the tower line on the northern march, carry word to the silent towers and read the forest the patrols cannot."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman, skirmisher]
   occupation: Hired tracker

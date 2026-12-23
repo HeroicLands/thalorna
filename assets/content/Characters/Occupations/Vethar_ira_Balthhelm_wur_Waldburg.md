@@ -6,7 +6,7 @@ subType: npc
 description: "The innkeeper of the Old Stone Inn at Waldburg's crossing, a cook and storyteller who hosts travelers and traders."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Innkeeper

@@ -6,7 +6,7 @@ subType: npc
 description: "A tentmaker of Thirenae who stitches decorative tents for farmers, merchants and travelers in her late father's shop."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Tentmaker

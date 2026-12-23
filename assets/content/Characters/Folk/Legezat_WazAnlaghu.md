@@ -7,7 +7,7 @@ description: "The net-loft master of Megit-Gar, whose lofts mend the seines of t
 tags: []
 data:
   banner: khelathubnr
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan, mariner]
   occupation: Net-Loft Master

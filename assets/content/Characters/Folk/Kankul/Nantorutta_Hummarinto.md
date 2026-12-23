@@ -6,7 +6,7 @@ subType: npc
 description: "A lord of Lirnasto, the central Senali conclave of Kì'ìch'chik, raised by every voice for a dry season of singing, who keeps the edge of the conclave's country and is seldom seen."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, woodsman]
   occupation: Lord of Lirnasto

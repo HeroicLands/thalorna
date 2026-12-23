@@ -6,7 +6,7 @@ subType: character
 description: "A young, perceptive animal trainer of Argirteikhos, the finest handler of birds in the League, gentle with falcons and anxious around horses and hounds."
 tags: [heroes-and-knaves, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Animal Trainer

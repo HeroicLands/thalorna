@@ -6,7 +6,7 @@ subType: npc
 description: "A Nalashmah of K'ushi Ish'bal, head of a kin group who allots its fields each year by the size of each household, calls its members to the labor turn and answers for them."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: "Nalashmah"

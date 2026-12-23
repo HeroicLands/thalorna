@@ -6,7 +6,7 @@ subType: npc
 description: "The Warden of the Ruins, who keeps the branch's register of what has fallen and why, which it reads as the goddess's own working notes."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, cleric]
   occupation: Warden of the Ruins

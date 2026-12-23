@@ -6,7 +6,7 @@ subType: npc
 description: "Mound-Keeper of the Tijodur, who holds the count of the field of burial mounds, each of which is an unpaid debt of blood."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: Mound-Keeper

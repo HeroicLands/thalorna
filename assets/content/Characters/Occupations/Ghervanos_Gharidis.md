@@ -6,7 +6,7 @@ subType: npc
 description: "A hideworker of Pelagora who tans the tough hides of large animals into armor and heavy bags for local warriors and merchants."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Hideworker

@@ -6,7 +6,7 @@ subType: npc
 description: "A dealer who buys steppe horses at the outer caravanserai-forts of the Eastern March and sells remounts to the garrison and the caravans."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: Horse-Dealer

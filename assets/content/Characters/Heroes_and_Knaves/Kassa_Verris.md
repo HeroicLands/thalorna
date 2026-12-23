@@ -6,7 +6,7 @@ subType: npc
 description: "A trading factor of the southern sea ports, warm, competent and easy to forget, who deals in ships, ledgers and favors."
 tags: [heroes-and-knaves, hero, administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [infiltrator, courtier]
   occupation: Trading Factor

@@ -6,7 +6,7 @@ subType: npc
 description: "Edrith Greiling works leather in Reivònmuur, making close-fitted garments, belt pouches and straps with a curling leaf pattern along the edge."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Hideworker

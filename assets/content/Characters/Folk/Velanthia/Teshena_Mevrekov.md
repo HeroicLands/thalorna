@@ -6,7 +6,7 @@ subType: npc
 description: "The woman the foothill farms and the Sevret Host's riders send for when the weather turns, who reads rain and frost in the sky and ties a knotted cord against a hard season."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mage]
   occupation: Rain-Wife

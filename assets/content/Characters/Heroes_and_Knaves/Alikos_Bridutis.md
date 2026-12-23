@@ -6,7 +6,7 @@ subType: character
 description: "A Selímara physician of the plateau roads who treats merchants and pilgrims and presses for tested remedies over inherited ones."
 tags: [heroes-and-knaves, guilded, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [healer]
   occupation: Physician

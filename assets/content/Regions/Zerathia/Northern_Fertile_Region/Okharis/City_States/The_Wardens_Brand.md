@@ -6,7 +6,7 @@ description: "The ceremonial iron blade kept at Vuthraka, heated in sacred fire 
 tags: [artifact, relic, okharis, flame]
 data:
   kind: miscgear
-  icon: icon-firebdg
+  icon: icon-badgesfire
   weight: 2
   value: 0
   quality: 0

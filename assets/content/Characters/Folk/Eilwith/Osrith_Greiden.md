@@ -6,7 +6,7 @@ subType: npc
 description: "Clerk of the Senate of Ondareth, who keeps the chamber's roll, its decrees and its correspondence at Thornburi and reads each decree aloud on the Senate house steps."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Clerk of the Senate

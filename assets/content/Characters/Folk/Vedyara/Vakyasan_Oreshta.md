@@ -6,7 +6,7 @@ subType: npc
 description: "Framer of the Question for the Threshold-keepers, who wants the court's dispute put into the one sentence a dying breath can answer."
 tags: [clergy]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, mage]
   occupation: Framer of the Question

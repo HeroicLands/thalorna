@@ -6,7 +6,7 @@ subType: npc
 description: "The Magistrate of Thálassos, who keeps minimal customs authority at the harbor, leaves the dues to the bonded merchants and knows when not to look."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Magistrate

@@ -6,7 +6,7 @@ subType: npc
 description: "The kaan-vaar of Reithovani, whose fishing-stone has gone bone-white, who did something over it that the procedures do not cover, and whose village will not say what."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: kaan-vaar of Reithovani

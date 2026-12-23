@@ -6,7 +6,7 @@ subType: npc
 description: "A young perfumer of Válaren City from a minor house of the eastern march, whose season's oils were bought on paper the merchant house has now called."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Perfumer

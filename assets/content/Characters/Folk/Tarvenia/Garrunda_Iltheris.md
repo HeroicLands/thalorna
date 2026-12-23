@@ -6,7 +6,7 @@ subType: npc
 description: "The Master of the Mint of Valthari, who keeps the coin struck in the city's name and the standard it is struck to."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan, courtier]
   occupation: Master of the Mint

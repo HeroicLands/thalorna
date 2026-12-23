@@ -6,7 +6,7 @@ subType: npc
 description: "A raider from the mining country beyond the range, who comes down to the passes of Karvogora and knows the signal post on the northern side is dark."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [skirmisher, infiltrator]
   occupation: Marauder

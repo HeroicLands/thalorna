@@ -6,7 +6,7 @@ subType: npc
 description: "The head cook of a factor's house on Sazumun's slope, who keeps the best table in the city and the house's whole name for hospitality in her kitchen."
 tags: [guilded, common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [guildsperson]
   occupation: Cook

@@ -6,7 +6,7 @@ subType: npc
 description: "Elder of a Jobizur lineage and Keeper of the Feud, who records the blood owed and blood paid between the kindreds of the tribe."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: "Elder, Keeper of the Feud"

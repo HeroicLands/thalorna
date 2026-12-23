@@ -6,7 +6,7 @@ subType: npc
 description: "The head of Sarasapada and keeper of the great tank's sluices."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Sluice-keeper and village head

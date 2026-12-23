@@ -6,7 +6,7 @@ subType: npc
 description: "The marshal of the watch of Tvurnholm, who holds the council's office of watch-captain and answers to it for the order of the streets."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Marshal of the Watch

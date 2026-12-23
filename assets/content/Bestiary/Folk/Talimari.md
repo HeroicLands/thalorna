@@ -7,7 +7,7 @@ description: "The body of a common Talimari, the voiceless people of the water: 
 tags: [folk]
 data:
   packFolder: folk
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: talimari
   templatePriority: null
   archetypes: []

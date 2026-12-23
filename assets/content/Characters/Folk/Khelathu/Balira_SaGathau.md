@@ -6,7 +6,7 @@ subType: npc
 description: "The Halzi'a of the calendar-keepers, who defers to the astronomers on when the river should rise."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: Halzi'a

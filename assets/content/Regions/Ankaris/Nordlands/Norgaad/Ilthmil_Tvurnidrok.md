@@ -6,7 +6,7 @@ subType: npc
 description: The king of Norgaad, of the Tvurnidrok at Asgarthul, who holds the crown over a quarrel of right his elder brother's line has not let rest.
 tags: [nordlands]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: King

@@ -6,7 +6,7 @@ subType: npc
 description: "The cord-keeper of Shelem Ch'alish, who knots every party that passes south into the gate's cord and ties a second knot for each member who comes back."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Cord-keeper of Shelem Ch'alish

@@ -6,7 +6,7 @@ subType: npc
 description: "A courtesan of Valdun, a noble daughter her family put out, at whose table the march's lords and the Order's fellows talk."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Courtesan

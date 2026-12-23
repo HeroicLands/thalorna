@@ -6,7 +6,7 @@ subType: npc
 description: "War Captain of the Tijodur, who leads the riders on the frozen high steppe in the north of Idvaqor."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, skirmisher]
   occupation: War Captain

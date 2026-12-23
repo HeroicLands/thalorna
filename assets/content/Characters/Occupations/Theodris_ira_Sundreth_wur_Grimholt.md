@@ -6,7 +6,7 @@ subType: npc
 description: "An orphaned singer who lives on song, favors and small gifts at Grimholt's landing."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Beggar

@@ -6,7 +6,7 @@ subType: npc
 description: "The harper who plays in the bargemen's inns along the quays of Brelavesh, who carries news from landing to landing in her songs and is heard by every house and every boat."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [entertainer]
   occupation: Harper

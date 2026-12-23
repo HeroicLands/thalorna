@@ -6,7 +6,7 @@ subType: npc
 description: "A kaan-vaar of Thal-ari who tends the current-stone off Vailukoa and sits as the Voice of the Works for Luanoa, heard first on any matter touching a work in the east-coast assembly and taking no part in its agreement."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: Voice of the Works of Luanoa

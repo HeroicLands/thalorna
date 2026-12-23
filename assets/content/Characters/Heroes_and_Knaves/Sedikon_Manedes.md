@@ -6,7 +6,7 @@ subType: character
 description: "The swordmaster of Krisamar whose school has trained the sons of merchant houses and the town's guard for two decades."
 tags: [heroes-and-knaves, soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Swordmaster

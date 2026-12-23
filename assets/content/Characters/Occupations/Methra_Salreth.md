@@ -6,7 +6,7 @@ subType: npc
 description: "A day-laborer of Liranel who held the measuring chain at the tally-house on the day a licensed block's bounds were measured."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Laborer (unskilled)

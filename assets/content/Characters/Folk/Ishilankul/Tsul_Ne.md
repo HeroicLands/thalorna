@@ -6,7 +6,7 @@ subType: npc
 description: "A Trial Runner learning the shrine stages outside Tsa'mash, who practices spoken messages while carrying water for the road priests."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [skirmisher]
   occupation: Trial Runner

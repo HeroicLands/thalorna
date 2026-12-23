@@ -6,7 +6,7 @@ subType: npc
 description: "The Delegate of the Hamlets around Mavuranu, a terrace farmer of the Reiluvao who speaks in the assembly for the farms of Mirthaan's valley and who has begun counting how many of them have no grain left."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: Delegate of the Hamlets of Mavuranu

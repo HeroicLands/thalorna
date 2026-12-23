@@ -6,7 +6,7 @@ subType: npc
 description: "A Helionite master of caravans who runs trains between the mountains and the inland seas and sits on the caravan-masters' council of Ussarea, Mubaria or Zarakia."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: Caravan-Master

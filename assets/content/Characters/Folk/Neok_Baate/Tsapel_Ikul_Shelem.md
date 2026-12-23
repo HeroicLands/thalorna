@@ -6,7 +6,7 @@ subType: npc
 description: "The Master of the Dedication, the only priest empowered to declare a work finished, whose rite at Kul'qat Ts'apel has held a Ts'enmah's building unfinished for years."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, courtier]
   occupation: Master of the Dedication

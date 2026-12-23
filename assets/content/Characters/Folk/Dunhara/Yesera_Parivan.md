@@ -6,7 +6,7 @@ subType: npc
 description: An officer of the court who charts the Kingdom's coast for the Shebarader from Valmakhend, styled Lady, and funds the experimental hulls of Rosharan Barmandan.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner, courtier]
   occupation: Survey Commander

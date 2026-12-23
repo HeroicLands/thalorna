@@ -6,7 +6,7 @@ description: "A feathered headdress faced with copper plates, worn by the One Fi
 tags: []
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: jewelry
   weight: 1
   value: 90

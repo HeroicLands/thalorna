@@ -6,7 +6,7 @@ subType: npc
 description: "The woman of a forest landing who names a captive's price at the ford of Yaravesh and keeps the custom of the ford."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: Go-Between

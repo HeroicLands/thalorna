@@ -7,7 +7,7 @@ description: "A heavily built, ferociously territorial wild boar whose solitary 
 tags: [animal]
 data:
   packFolder: animals
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: animal
   templatePriority: null
   archetypes: []

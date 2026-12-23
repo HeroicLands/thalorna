@@ -6,7 +6,7 @@ subType: npc
 description: "The warden of the Barred Gate of Vahurdash, a broad, stubborn, kindly woman who bars it every night against a knocking."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: "Gate Warden"

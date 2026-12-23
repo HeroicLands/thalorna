@@ -6,7 +6,7 @@ subType: npc
 description: "The Gar-Au's nephew and an Iru'palu, whose blood places him near the succession and whose temperament places him some way from it"
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: ""

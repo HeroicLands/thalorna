@@ -6,7 +6,7 @@ subType: npc
 description: "The captain of the prince of Brevavesh's forts, who commands the paid wardens, keeps the rolls of the garrisons and the pay they are owed, and keeps the barracks standing."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Captain of the Forts

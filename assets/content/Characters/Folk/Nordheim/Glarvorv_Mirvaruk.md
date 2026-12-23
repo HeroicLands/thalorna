@@ -6,7 +6,7 @@ subType: npc
 description: The famous sword-master who trains boys into warriors-for-hire at Snilthborg, named in Thraldorv Vornheim and Snilthborg.
 tags: [generated, draft]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Sword-Master

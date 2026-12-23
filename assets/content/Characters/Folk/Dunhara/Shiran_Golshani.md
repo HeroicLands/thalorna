@@ -6,7 +6,7 @@ subType: npc
 description: "A widow and landholder of Golmakhend, styled Lady, who collects sacred objects and has commissioned three pieces from Darzash Shavan."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Landholder

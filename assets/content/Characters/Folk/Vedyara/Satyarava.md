@@ -6,7 +6,7 @@ subType: npc
 description: "A careful Arghakara of the Adanshreni who lays a bronze lamp that burns without oil on the table and wants the cell that carried it out of the forest found."
 tags: [guilded, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [guildsperson, trader]
   occupation: Arghakara

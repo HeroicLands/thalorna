@@ -6,7 +6,7 @@ subType: npc
 description: The old lord of Asturath's high valleys whom the electors made High King because each of the greater candidates could block the others, and who holds his court in the High Hall as the guest of the king of Asturath.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, warrior]
   occupation: High King

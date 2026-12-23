@@ -6,7 +6,7 @@ subType: npc
 description: "The Chair of the League Council, a Krustéikhian house head who opens each session in the Merchant Hall by reading the Compact of the Five aloud and keeps the council to its narrow business."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: Chair of the League Council

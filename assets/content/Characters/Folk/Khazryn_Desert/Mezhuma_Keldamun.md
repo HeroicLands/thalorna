@@ -6,7 +6,7 @@ subType: npc
 description: "Agent in the Lost Cities, a Tellumi who lives in a held city as a water-master and tells the exile houses how matters stand there."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [infiltrator, trader]
   occupation: Water-Master

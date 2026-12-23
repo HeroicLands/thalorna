@@ -6,7 +6,7 @@ subType: npc
 description: "The healer of the Senali enclave of Talvesto, who keeps the springs of the valley floor and their herbs, and who wants nobody hurt at the edge of the fog."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [healer, woodsman]
   occupation: Healer of the Valley

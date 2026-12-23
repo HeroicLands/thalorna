@@ -6,7 +6,7 @@ subType: npc
 description: "The Keeper of the Paddle of the Canoe Kin, an old canoe master who keeps the Paddle of Shiyawkal above the Kin's hearth and hears every new holder's oath on it."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [guildsperson, mariner]
   occupation: Keeper of the Paddle

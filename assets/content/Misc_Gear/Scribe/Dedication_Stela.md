@@ -6,7 +6,7 @@ description: "A carved stone raised at the turn of the count; it records what th
 tags: []
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: scribe
   weight: 2000
   value: 300

@@ -6,7 +6,7 @@ subType: npc
 description: An aging but still-powerful aristocrat who employs Lofáhr Vuzaghios for sensitive security work.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Merchant-Prince

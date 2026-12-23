@@ -6,7 +6,7 @@ subType: npc
 description: "The Master of the Foundation, who conducts the foundation-laying at Q'o Kul'qat and rules whether ground is fit to carry what is proposed for it."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: Master of the Foundation

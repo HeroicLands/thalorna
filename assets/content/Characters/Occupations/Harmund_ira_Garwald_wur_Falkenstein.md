@@ -6,7 +6,7 @@ subType: npc
 description: "A smith who works his own forge in Falkenstein, makes and repairs blades and armor for warriors and households, and teaches apprentices at his hearth."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Weaponcrafter (Armorer)

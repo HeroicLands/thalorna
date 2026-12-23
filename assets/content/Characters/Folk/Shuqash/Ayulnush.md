@@ -6,7 +6,7 @@ subType: npc
 description: A young paddler of the Canoe Kin in Shiyawlesh's crew at Bead Place, whose family went hungry the winter the canoes sat ashore and who would crew the young chief's other way across.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner]
   occupation: Paddler

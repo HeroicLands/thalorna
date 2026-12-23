@@ -6,7 +6,7 @@ subType: npc
 description: "Keeper of the Ledger of the Twilight House, who wants the product and its three tiers sold to the right buyers and nobody receiving more than they paid for."
 tags: [underworld]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, courtier]
   occupation: Keeper of the Ledger

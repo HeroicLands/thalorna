@@ -6,7 +6,7 @@ subType: npc
 description: "The warden of the graded burial-fields of Khelaut-Ithnet, who keeps the plots and the roll of those who lie in them."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Warden of the Burial-Fields

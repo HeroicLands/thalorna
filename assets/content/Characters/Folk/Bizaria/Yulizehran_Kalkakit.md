@@ -6,7 +6,7 @@ subType: npc
 description: Admiral of the League's joint fleet and supreme naval commander of the Bizarian League, named in Trufios Veghekos.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner, warrior]
   occupation: Admiral

@@ -6,7 +6,7 @@ subType: npc
 description: "A man of the marshal's watch of Tvurnholm, who walks the lanes after dark and stands the gate and the council hall at the turn of the year."
 tags: [gm]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Watchman

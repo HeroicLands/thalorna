@@ -6,7 +6,7 @@ subType: character
 description: "A domestic servant of Chendrapur who has served one great-house household for a decade, known for his attentiveness and discretion."
 tags: [heroes-and-knaves, common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Domestic Servant

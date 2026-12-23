@@ -6,7 +6,7 @@ subType: npc
 description: "The Warden of the Eternal Flame at Kul'taq'an, answerable for one named fire and for nothing else, who has kept the watch without a break since he took the office."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: "Warden of the Eternal Flame"

@@ -6,7 +6,7 @@ subType: npc
 description: "The fire keeper of the signal station on the ridge above the Moon Door, who keeps its wood dry and lights it when the next fire burns or a war party is seen."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Fire keeper

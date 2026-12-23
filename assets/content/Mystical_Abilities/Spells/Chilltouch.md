@@ -7,7 +7,7 @@ description: "Caster's hand withers flesh with unnatural cold on contact."
 tags: []
 data:
   kind: spell
-  icon: icon-water
+  icon: icon-badgeswater
   assocAffiliation: thalorna-note-affiliation-hidalis
   templatePriority: null
   packFolder: spells

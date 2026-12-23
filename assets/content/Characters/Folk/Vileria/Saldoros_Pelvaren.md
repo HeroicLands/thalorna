@@ -6,7 +6,7 @@ subType: npc
 description: "Master of the Order of the Sacred Flame, a baron's younger son who kept the lamp at the Ashenmir chapel before the elder knights chose him; he holds the gates of the holy city and answers to the Holy Mother."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, cleric]
   occupation: Master of the Order

@@ -6,7 +6,7 @@ subType: npc
 description: "The late Dauzhwo of Hojujai and last Teng Ja, who held Heaven's Blade from 613 AF until his death in 629 AF, and whose widow and child keep the mountain and the claim to his office."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Teng Ja

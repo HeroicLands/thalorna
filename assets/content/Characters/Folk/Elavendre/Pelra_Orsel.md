@@ -6,7 +6,7 @@ subType: npc
 description: "The Fitter of Expeditions of the University of Péravel, who buys the stores, guards and wagons for every licensed survey."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, courtier]
   occupation: Fitter of Expeditions

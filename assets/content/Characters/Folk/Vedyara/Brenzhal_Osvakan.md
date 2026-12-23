@@ -6,7 +6,7 @@ subType: npc
 description: "Bone-bringer of the Hvarn, recoverer of the dead from the gorges, who wants every one lost in the gorges brought home and the place they were found remembered."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman, healer]
   occupation: Bone-bringer

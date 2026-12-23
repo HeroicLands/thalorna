@@ -6,7 +6,7 @@ subType: npc
 description: "A Teghumod lineage elder of Ashkarad and the Keeper of the Treasury of the Council of the Twelve, who counts every tribe's contribution at Toqelez."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, courtier]
   occupation: "Keeper of the Treasury"

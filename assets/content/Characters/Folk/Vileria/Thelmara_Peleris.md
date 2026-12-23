@@ -6,7 +6,7 @@ subType: npc
 description: "The Danvor Maldor and senior partner of House Peleris, protecting the bankers’ credit while the throne’s borrowing divides their council."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: ["trader", "guildsperson", "courtier"]
   occupation: "Danvor Maldor"

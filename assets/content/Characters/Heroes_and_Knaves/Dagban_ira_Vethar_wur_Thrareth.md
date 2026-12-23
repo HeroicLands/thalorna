@@ -6,7 +6,7 @@ subType: character
 description: "A pockmarked, ice-eyed Varokh runaway serf who leads the Blackpine Wolves along the old Vilérian trade road through Vristwald."
 tags: [heroes-and-knaves, blackpine-wolves, brigand, serf, vrystwald, underworld]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [skirmisher, warrior]
   occupation: Brigand

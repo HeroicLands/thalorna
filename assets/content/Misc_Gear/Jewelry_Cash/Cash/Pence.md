@@ -6,7 +6,7 @@ description: "Alloyed silver coin, everyday currency of trade; worth its face, n
 tags: [jewelry_cash]
 data:
   kind: miscgear
-  icon: coinsbdg
+  icon: badgescoins
   category: cash
   weight: 0.0033
   value: 1

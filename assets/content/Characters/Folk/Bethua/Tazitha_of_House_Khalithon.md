@@ -6,7 +6,7 @@ subType: npc
 description: "Dómissa of House Khalithon, who holds Sehela and its cantons and sits in the grain quarrel as a landholder whose tenants need the surplus in a dry year."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Dómissa

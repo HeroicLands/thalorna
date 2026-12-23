@@ -6,7 +6,7 @@ subType: npc
 description: "The young war-leader of the Court, called Red-Spear for his painted spear, who says the Court should be led in the open."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Leader of the Spotted Guard

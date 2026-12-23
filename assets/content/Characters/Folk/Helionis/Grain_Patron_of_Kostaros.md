@@ -6,7 +6,7 @@ subType: npc
 description: "A member of one of the patron families that govern Kostaros, whose house charters the grain ships that carry the city's bread and so sets its price."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: Patron

@@ -6,7 +6,7 @@ subType: npc
 description: The king's marshal at Knalthstead, who masters the muster and commands the household men, a scarred veteran who trusts a roll more than a promise.
 tags: [nordlands]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Hirvstjori

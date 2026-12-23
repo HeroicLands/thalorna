@@ -7,7 +7,7 @@ description: "A fey trickster of the shadow-touched borderlands who delights in 
 tags: [spirit]
 data:
   packFolder: spirit
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: spirit
   templatePriority: null
   archetypes: []

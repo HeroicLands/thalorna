@@ -6,7 +6,7 @@ subType: npc
 description: The Buvordur of the royal estate above Flarnbrekka, steward who answers for its yield, silver included, and for the king's rights within it.
 tags: [nordlands]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, courtier]
   occupation: Steward of a royal estate

@@ -6,7 +6,7 @@ subType: npc
 description: "Leader of the Sewila, a Kubindo woman the spirit of the serpent's pool answered at the night-sitting."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Leader of the Sewila

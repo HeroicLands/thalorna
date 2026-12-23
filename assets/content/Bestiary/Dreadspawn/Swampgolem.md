@@ -7,7 +7,7 @@ description: "A malevolent made mass of mud, rot, and drowned bones that holds a
 tags: [dreadspawn]
 data:
   packFolder: dreadspawn
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: dreadspawn
   templatePriority: null
   archetypes: []

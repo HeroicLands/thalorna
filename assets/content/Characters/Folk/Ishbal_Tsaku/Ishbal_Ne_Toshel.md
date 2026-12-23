@@ -6,7 +6,7 @@ subType: npc
 description: "A K'ayalbal of Ish'bal Tsa'ku, an inspector sent by the Sun Lord to walk a province without warning, count its storehouses against the cords and put out of office a Pel'ushmah whose count is false."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: "K'ayalbal"

@@ -6,7 +6,7 @@ subType: npc
 description: "The Dauzhwo of Shuiwojai, forty-eight, whose silver has carried the court's budget for three years, who leads the Strait bloc and who wants the vacant office of Teng Ja."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, mariner, courtier]
   occupation: Dauzhwo

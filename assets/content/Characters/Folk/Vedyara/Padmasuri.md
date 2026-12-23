@@ -6,7 +6,7 @@ subType: npc
 description: "Rojni of Bharyastan, who wants the household's stores intact through every spring's escort."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Rojni

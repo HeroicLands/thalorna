@@ -6,7 +6,7 @@ subType: npc
 description: "A young fellow of the University of Péravel and a friend of the prince, who believes his presence will carry her past the Wardens."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, mage]
   occupation: University Fellow

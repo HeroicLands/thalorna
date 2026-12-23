@@ -6,7 +6,7 @@ subType: npc
 description: "The brother of the king of Lyenrik and Castellan of Ornetho for twelve years, who holds the gray city's walls, gates, tolls and garrison and leans on his gate watch for what comes through."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, warrior]
   occupation: Castellan of Ornetho

@@ -6,7 +6,7 @@ subType: npc
 description: "The Provénzian reeve of Belsaren, who speaks for the families loyal to the new lord and wants the outlaws and their Tanevar friends brought to account."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Reeve

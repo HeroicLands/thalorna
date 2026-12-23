@@ -6,7 +6,7 @@ subType: npc
 description: The hersvald of the district mustered through Tvalgard, who keeps the fort-rotation's roll and speaks for the district's men at the ting.
 tags: [nordlands]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Hersvald

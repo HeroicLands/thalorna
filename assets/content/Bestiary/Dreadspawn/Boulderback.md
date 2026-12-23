@@ -7,7 +7,7 @@ description: "A made creature of animate stone and will that stands as an impass
 tags: [dreadspawn]
 data:
   packFolder: dreadspawn
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: dreadspawn
   templatePriority: null
   archetypes: []

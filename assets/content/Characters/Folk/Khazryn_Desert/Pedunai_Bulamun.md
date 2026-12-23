@@ -6,7 +6,7 @@ subType: npc
 description: "The favored elder statesman of alchemical research at the University of Kaldar, a Tellumi master of fifty-four whose paper exposing mathematical errors in Kaivonad Zarid's foundational work began the scandal that divided the faculty."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, guildsperson]
   occupation: Alchemist

@@ -6,7 +6,7 @@ subType: npc
 description: "The Military Governor of Argirteikhos, who commands the walls and the city-state's own garrison, keeps the principal eastern pass and sits on the League council for the garrison."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Military Governor

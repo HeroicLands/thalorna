@@ -6,7 +6,7 @@ subType: npc
 description: "A Nauklera of the Purple who holds a Warrant of private war from the Metrissa and wants a berth in the grain convoy."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner, warrior]
   occupation: Warrant-Captain

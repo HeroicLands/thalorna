@@ -6,7 +6,7 @@ subType: npc
 description: "The elder of Vrellnes on Kalipsa's South Shore, a dye-maker who locked the village spring-house against the city's water-carts in the dry summer and has told the other villages to do the same."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Village Elder and Dye-Maker

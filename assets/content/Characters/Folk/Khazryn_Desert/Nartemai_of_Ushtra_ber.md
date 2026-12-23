@@ -6,7 +6,7 @@ subType: npc
 description: "Ruling prince of Ushtra-ber, the remote eastern oasis under the Eastern Reach, a hard and exact man of fifty whose court keeps ceremonial forms forgotten everywhere else in the belt and who holds that an acclamation cannot make a prince."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: Prince

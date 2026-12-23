@@ -6,7 +6,7 @@ subType: npc
 description: "The Keeper of the Tablets at the Sanctuary of the Games, an old priest elected for life by the priests, who each season names the herald to speak the truce words, and who speaks for the sanctuary and never for a city-state."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: Keeper of the Tablets

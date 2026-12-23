@@ -6,7 +6,7 @@ subType: npc
 description: "Senoni of the Rajepur Janpoda, who wants the militia raised from the villages at the sabhra's call and dismissed on the day the need ends."
 tags: [soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Senoni

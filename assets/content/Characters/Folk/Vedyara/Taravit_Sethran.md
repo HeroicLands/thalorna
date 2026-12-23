@@ -6,7 +6,7 @@ subType: npc
 description: "The eldest of the boat-shreni of The Dust Landing, who keeps its hall, its register and its one boat although the river has gone."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [guildsperson, mariner]
   occupation: Elder of the boat-shreni

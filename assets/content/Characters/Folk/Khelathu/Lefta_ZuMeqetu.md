@@ -6,7 +6,7 @@ subType: npc
 description: A weathered caravan master who hired Linta Zu'Zereketu as a porter at thirteen and remains a friend and occasional employer; also named in Meshaqa the Wise.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: Caravan Master

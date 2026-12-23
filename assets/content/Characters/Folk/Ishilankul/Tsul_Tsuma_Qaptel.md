@@ -6,7 +6,7 @@ subType: npc
 description: "The Master of the Liminal Days of the Itsani priesthood at Kul'taq'an, who governs the five days at the year's end when, according to the Itsani faith, the boundary between worlds is thin and ordinary observance is suspended."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: "Master of the Liminal Days"

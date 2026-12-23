@@ -6,7 +6,7 @@ subType: npc
 description: "A ferryman's son of Jaunou, twenty-four, whose father's ferry has nothing to carry while the town's river is dry in its bed, and who spends his days among the households the famine has ruined."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Ferryman

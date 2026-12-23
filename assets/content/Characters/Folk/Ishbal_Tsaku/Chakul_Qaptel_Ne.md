@@ -6,7 +6,7 @@ subType: npc
 description: "A Ts'opilbal of Ish'bal Tsa'ku, the keeper of the storehouses above the town who opens them in a bad year or to feed an army on the march."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, courtier]
   occupation: "Ts'opilbal"

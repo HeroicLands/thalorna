@@ -6,7 +6,7 @@ subType: npc
 description: A grandson of Hammerstone's kettle holder, married into a New Clearing longhouse, who stands scout on the village ridges and would have the copper stopped.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, woodsman]
   occupation: Scout of New Clearing

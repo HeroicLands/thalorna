@@ -6,7 +6,7 @@ subType: npc
 description: The shaman of Napamiq, held the strongest alive on the Ice Coast, who will tell what the whales said only before Whale Point and Kavrumiq together.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: Shaman

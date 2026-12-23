@@ -6,7 +6,7 @@ subType: character
 description: "A shaman and healer of the Oroqidur, the hidden-water tribe of the deep Khazrin, who came down to the Oasis of Shirvan and followed a vision across the sea, and who travels with the Bethuan thief-taker Lámbira Pédhinion since her craft saved Lámbira's life."
 tags: [heroes-and-knaves, hero, clergy]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, healer, mage]
   occupation: Shaman

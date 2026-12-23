@@ -7,7 +7,7 @@ description: "Draws upon power source; taps magical reservoir for energy."
 tags: []
 data:
   kind: spell
-  icon: icon-circle
+  icon: icon-delapouitecircle
   assocAffiliation: thalorna-note-affiliation-kentra
   templatePriority: null
   packFolder: spells

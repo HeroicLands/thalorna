@@ -6,7 +6,7 @@ description: "Iron-bound wooden bludgeon; garrison guard and desperate levy weap
 tags: []
 data:
   kind: weapon
-  icon: club
+  icon: badgesclub
   category: Club
   weight: 3
   value: 12

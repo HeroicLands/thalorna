@@ -7,7 +7,7 @@ description: "A yeoman archer of the militia of Anlagh-Zetun, born among the Mei
 tags: [heroes-and-knaves, soldiery]
 data:
   banner: khelathubnr
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [skirmisher, woodsman]
   occupation: Yeoman Archer

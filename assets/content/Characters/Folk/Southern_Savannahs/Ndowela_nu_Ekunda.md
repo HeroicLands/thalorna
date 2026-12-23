@@ -6,7 +6,7 @@ subType: npc
 description: "Chieftain of the Ékunda, whose spring every clan waters at in a bad year and who must keep it neutral in the war between the Ruwozi and the Kolembozi."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: Chieftain

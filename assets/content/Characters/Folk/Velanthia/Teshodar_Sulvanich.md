@@ -6,7 +6,7 @@ subType: npc
 description: "The master of the merchant houses of the rivers, who presides over their assembly at Brelavesh, lends to every prince and wants the harvest price settled before the rains."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, courtier]
   occupation: Master of the Houses

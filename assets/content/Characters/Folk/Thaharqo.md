@@ -6,7 +6,7 @@ subType: npc
 description: "Keeper of the Imperial forge, whose library of technique is as valuable as the forge itself and considerably harder to reach"
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan, scholar]
   occupation: "Keeper of the Imperial Forge"

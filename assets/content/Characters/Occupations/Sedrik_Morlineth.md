@@ -6,7 +6,7 @@ subType: npc
 description: "The jailer of Liranel, who keeps the cells under the court hall for the royal court and the forest court."
 tags: [soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Jailer

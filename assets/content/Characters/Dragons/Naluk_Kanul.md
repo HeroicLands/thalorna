@@ -6,7 +6,7 @@ subType: npc
 description: "A mature fire dragon of the badlands of Ch'akul Tsa'kul, three and a half centuries old, who keeps his hoard in the temple on the Black Pyramid and treats nearly everything that crosses his ground as prey."
 tags: []
 data:
-  icon: icon-dragonheadft
+  icon: icon-faithtokendragonhead
   templatePriority: null
   archetypes: [warrior]
   occupation: null

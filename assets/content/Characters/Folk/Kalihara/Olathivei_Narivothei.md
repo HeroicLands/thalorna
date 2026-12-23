@@ -6,7 +6,7 @@ subType: npc
 description: "The Delegate of Narivothei, a spring-keeper who speaks in the assembly for the village whose spring-stone has gone white and who is heard there with courtesy and answered with grain."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [healer]
   occupation: Delegate of Narivothei

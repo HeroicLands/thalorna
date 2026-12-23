@@ -6,7 +6,7 @@ subType: npc
 description: A retainer who keeps a Jenchai house's granary, roll and accounts, and who carries its prices to other halls.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: Steward

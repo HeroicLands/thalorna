@@ -6,7 +6,7 @@ subType: npc
 description: A sworn guardsman of the Emperor's household on Zojai, the only armed force the throne commands, who stands at the court's doors and carries its sealed answers down the roads.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Household Guard

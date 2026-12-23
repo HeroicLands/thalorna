@@ -6,7 +6,7 @@ subType: npc
 description: "An armorer of Pashinar's armorers' street whose fine daggers and throwing knives are made to be beautiful, and who wants the caravan guards who buy them to prove them useful."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Weaponcrafter (Armorer)

@@ -6,7 +6,7 @@ subType: npc
 description: "The cruel captain of the brigands of Thornwood, a horse-thief first and a captain second, whose band strikes the roads near the crossroads above Lizela."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [skirmisher]
   occupation: Captain

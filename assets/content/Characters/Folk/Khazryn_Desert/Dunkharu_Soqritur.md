@@ -6,7 +6,7 @@ subType: npc
 description: "War Captain of the Soqritur, who leads the riders that hold the river community on the Velanthian frontier."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, skirmisher]
   occupation: War Captain

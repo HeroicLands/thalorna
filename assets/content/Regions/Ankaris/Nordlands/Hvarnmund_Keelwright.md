@@ -6,7 +6,7 @@ subType: npc
 description: "The Ralthvik shipwright who keeps the widow's keel fitted with a crew and gear for anyone with a just quarrel against sea raiders."
 tags: [nordlands]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner]
   occupation: Shipwright

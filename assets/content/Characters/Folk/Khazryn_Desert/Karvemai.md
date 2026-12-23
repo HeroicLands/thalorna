@@ -6,7 +6,7 @@ subType: npc
 description: "The prince's brother at the long table of Relvanninesh, whose pointed questions and laughter make guests hesitate."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: "Prince's Brother"

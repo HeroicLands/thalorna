@@ -6,7 +6,7 @@ subType: npc
 description: The speaker of the winter house at Walrus Place, the oldest man of the village, who said at the Recital of Shares that the Taking was a gift taken and not answered.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, courtier]
   occupation: Speaker of the winter house

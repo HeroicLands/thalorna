@@ -8,7 +8,7 @@ subType: npc
 description: "The keeper of a funeral and offering-goods shop in Wongsen, fifty, courteous to every household that keeps its ancestors."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: Shopkeeper

@@ -6,7 +6,7 @@ subType: npc
 description: "A trader of the Sengala who carries rainforest goods to the dry country."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: Trader

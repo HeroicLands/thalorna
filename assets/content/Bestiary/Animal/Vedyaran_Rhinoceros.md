@@ -7,7 +7,7 @@ description: "A massive semi-aquatic armored megaherbivore of the Vedyaran flood
 tags: [animal, image-needed]
 data:
   packFolder: animals
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: animal
   templatePriority: null
   archetypes: []

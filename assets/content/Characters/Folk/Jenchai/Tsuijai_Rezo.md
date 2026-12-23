@@ -6,7 +6,7 @@ subType: npc
 description: "Great Lord of Tsuijai, who holds the iron mountain and the forge-village of the swordsmiths from Tsuiwu and has not been told who asked his smiths to begin the Teng Ja's blade early."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan, courtier]
   occupation: Dauzhwo

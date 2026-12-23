@@ -6,7 +6,7 @@ subType: npc
 description: "A lecturer of the College of Ethics at Thirenae, a citizen who opens the college's courses, reads its dialogues with the students and speaks for them before the Epistémion's common assembly."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, courtier]
   occupation: Lecturer

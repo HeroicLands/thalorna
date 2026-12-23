@@ -6,7 +6,7 @@ subType: npc
 description: The First of the Council of Nebralis, a merchant-captain whose family has been gathering the harbor trade into its own hands and who works to undermine the priestess Alethra Ornetis.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader, mariner]
   occupation: Merchant-Captain

@@ -6,7 +6,7 @@ subType: npc
 description: "A tree-shaper and bowyer of Seirasto, who grows the wood's dwellings and bows from living timber and knows the trained oaks of the Crown Roads better than anyone alive."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Tree-Shaper and Bowyer

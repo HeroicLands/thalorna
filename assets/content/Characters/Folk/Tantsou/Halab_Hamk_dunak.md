@@ -6,7 +6,7 @@ subType: npc
 description: "Elder of the house of the note of the hammer-fall and Warden of the Watch of Nalp-nugár Hold, who keeps the watch on the approaches and the sigil-carved stretch and wants the hold's turns sent to the wall before the garrisons break."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, woodsman]
   occupation: Warden of the Watch

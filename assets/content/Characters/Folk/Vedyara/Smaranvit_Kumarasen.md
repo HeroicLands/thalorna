@@ -6,7 +6,7 @@ subType: npc
 description: "Smiritibhara of the Lower Mahanodi Janpoda, who wants the janpoda's genealogies and boundary stones kept true to the roll."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Smiritibhara

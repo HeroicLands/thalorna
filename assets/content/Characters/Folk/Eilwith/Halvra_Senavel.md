@@ -6,7 +6,7 @@ subType: npc
 description: "The Bursar of the Kingdom of Dúnavarre, a marendos of the Synod who keeps the realm's revenue and the Synod's endowment at Reivònmuur, and asks how many more summers the war on the Seilvri needs."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mage, courtier]
   occupation: Bursar

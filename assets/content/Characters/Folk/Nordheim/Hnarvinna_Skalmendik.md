@@ -6,7 +6,7 @@ subType: npc
 description: "The captain of the gate of Tvurnholm, who questions every arrival and decides who the watch follows."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Captain of the Gate

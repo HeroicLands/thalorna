@@ -6,7 +6,7 @@ subType: npc
 description: "A Warden of the Tírindi in Siralonke who turned the cutters' carts back once and left the stems where they lay."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, skirmisher]
   occupation: Warden

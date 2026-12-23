@@ -6,7 +6,7 @@ subType: npc
 description: The Keeper of the Store of the Canoe Kin at Kulaiwil, an old master sewer who pays the Kin's drowned, crippled and widowed from the only common store on the coast.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner, artisan]
   occupation: Keeper of the Store

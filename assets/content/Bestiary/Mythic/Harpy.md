@@ -7,7 +7,7 @@ description: "A quasi-reptilian flying humanoid of high peaks and coastal cliffs
 tags: [mythic, image-needed]
 data:
   packFolder: mythic
-  icon: icon-harpy
+  icon: icon-lorcharpy
   category: mythic
   templatePriority: null
   archetypes: []

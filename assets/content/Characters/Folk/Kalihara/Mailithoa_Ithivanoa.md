@@ -6,7 +6,7 @@ subType: npc
 description: "The Speaker of Morakaan, a terrace-keeper of the Ithivanoa who presides over the assembly of the terraces and the Massif in her town's year, and asks the other districts for grain."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Speaker of Morakaan

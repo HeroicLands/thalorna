@@ -7,7 +7,7 @@ description: "Decreases the temperature of an object, air included."
 tags: [tantsou]
 data:
   kind: spell
-  icon: icon-water
+  icon: icon-badgeswater
   assocSkill: skill-petition
   templatePriority: null
   packFolder: stdpetitions

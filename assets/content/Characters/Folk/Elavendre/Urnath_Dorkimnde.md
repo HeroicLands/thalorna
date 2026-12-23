@@ -6,7 +6,7 @@ subType: npc
 description: "A nobleman of Lámanis called the Cruel for his treatment of servants and dependents, whose presses are the largest in the town and whose cruelty Ídrise Kórisvar will not stand beside."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: Lord

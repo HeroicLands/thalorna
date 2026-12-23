@@ -6,7 +6,7 @@ subType: npc
 description: "A rival actress who has begun offering generous patronage and connections to elite audiences, and expects them returned"
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: "Actress"

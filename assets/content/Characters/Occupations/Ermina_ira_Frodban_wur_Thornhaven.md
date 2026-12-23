@@ -6,7 +6,7 @@ subType: npc
 description: "A fisher and netmaker who works the waters near Thornhaven with her own crew and kin."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner]
   occupation: Fisher

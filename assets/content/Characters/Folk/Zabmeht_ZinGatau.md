@@ -6,7 +6,7 @@ subType: npc
 description: "A metalworker of the flooding-season clans, father to a smith, whose trade passed to his third son"
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: "Metalworker"

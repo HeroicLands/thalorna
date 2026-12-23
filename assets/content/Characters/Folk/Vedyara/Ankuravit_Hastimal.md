@@ -6,7 +6,7 @@ subType: npc
 description: "Ganoka of the Lower Mahanodi Janpoda, who wants each village's share of the water computed so closely that nobody can fault it."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, mage]
   occupation: Ganoka

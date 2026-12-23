@@ -6,7 +6,7 @@ subType: npc
 description: "The peltros of the Republic of Ondareth for the year, a young man of the propertied order who keeps Thornburi's markets, streets and water as the first step of a public career."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [guildsperson, courtier]
   occupation: Peltros

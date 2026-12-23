@@ -6,7 +6,7 @@ description: "The gold diadem of the Vilérian Orzas, made new for each reign as
 tags: []
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: jewelry
   weight: 0.5
   value: 0

@@ -6,7 +6,7 @@ subType: npc
 description: "Captain of Hrendskari, the unsigned Nordman company holding seven watchtowers of the Vristwald march above Dolvar, who keeps the legion's rules better than the legion does."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, woodsman]
   occupation: Mercenary Captain

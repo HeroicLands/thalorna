@@ -6,7 +6,7 @@ subType: npc
 description: A boat-holder of Whale Point's second winter house, a descendant of the children brought back from the east after the Taking, whose house is silent while the other recites the whale of the Taking.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner, courtier]
   occupation: Boat-holder

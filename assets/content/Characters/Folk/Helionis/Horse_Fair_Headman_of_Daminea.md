@@ -6,7 +6,7 @@ subType: npc
 description: "A drover's headman of the steppe margin who sits on the horse-fair council of Daminea, sets the market days with the town's dealers and keeps the truce in the square."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: Horse-Fair Headman

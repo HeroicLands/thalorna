@@ -6,7 +6,7 @@ subType: npc
 description: "The Chain-Keeper of the Beacon Families, an old Head of a Line from the stretch of the Lísere shore toward Durmelen, who holds the roster of stations and the order of the signals and wants the lamp-hands kept off the Order's pay."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner]
   occupation: Chain-Keeper

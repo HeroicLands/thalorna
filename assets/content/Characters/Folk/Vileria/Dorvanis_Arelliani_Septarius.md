@@ -6,7 +6,7 @@ subType: npc
 description: "The Imperial Tarkelos, chief officer of the Tarmeks Orzan for fourteen years, who holds the strongroom at Orzara and negotiates every rollover of the throne's loans."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, courtier, guildsperson]
   occupation: Imperial Tarkelos

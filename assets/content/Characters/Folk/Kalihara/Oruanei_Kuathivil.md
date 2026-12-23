@@ -6,7 +6,7 @@ subType: npc
 description: "The Market-Warden of Narukaan, a hunter of the eldest forest lineage who keeps the landing market of the Bowl and trades with the households of Narivothei as with anyone, though two forest lineages will not."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman, trader]
   occupation: Market-Warden

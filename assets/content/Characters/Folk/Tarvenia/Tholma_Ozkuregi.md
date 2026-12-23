@@ -6,7 +6,7 @@ subType: npc
 description: A hermit of the Zurgando pass, who restacks the cairns, stocks the shepherds' huts with firewood and knows which stones on the topmost cairn are never taken.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman, healer]
   occupation: Hermit

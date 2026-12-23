@@ -6,7 +6,7 @@ subType: npc
 description: "The head of a warrior society of the Cliff band, whose members police the drive at Thunder Cliff and set any man who starts the herd early to carrying stones for the lanes."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Society head

@@ -6,7 +6,7 @@ subType: npc
 description: A lay brother keeping an eleven-year vigil beside the cold brazier at Blackkiln Priory.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: Lay Brother

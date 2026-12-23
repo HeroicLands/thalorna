@@ -6,7 +6,7 @@ subType: npc
 description: "The Keeper of the Bone of the Owl Keepers, who gathers and returns the bared bone and holds the ossuary where no family claims it."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: Keeper of the Bone

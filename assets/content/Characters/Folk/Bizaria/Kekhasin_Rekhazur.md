@@ -6,7 +6,7 @@ subType: npc
 description: A rival corsair from Bokhenon Hodikot's pirate days, now commanding his own fleet.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner, warrior]
   occupation: Corsair Captain

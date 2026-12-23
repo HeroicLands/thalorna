@@ -6,7 +6,7 @@ subType: npc
 description: "A K'ayalbal of K'ushi Ish'bal, an inspector sent by the Ts'enmah to walk the plateau without warning, count its storehouses against the cords and put out of office a Pel'ushmah whose count is false."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, warrior]
   occupation: "K'ayalbal"

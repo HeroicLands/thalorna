@@ -6,7 +6,7 @@ subType: npc
 description: "Tuldin of Bharyastan, who wants the treaty's wording kept exact through every renewal."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: Tuldin

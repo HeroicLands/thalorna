@@ -6,7 +6,7 @@ subType: npc
 description: A war canoe captain of the Bear House at Lamekis, who takes captives in the oak valleys behind the Shell-Bead coast for his chief to sell on the beach.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, mariner]
   occupation: War canoe captain

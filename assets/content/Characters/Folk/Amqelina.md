@@ -6,7 +6,7 @@ subType: npc
 description: "High priestess of Reth'Sa'ar's temple, who holds the archives and decides what may be read from them"
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: "High Priestess of Reth'Sa'ar"

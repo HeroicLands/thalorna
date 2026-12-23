@@ -6,7 +6,7 @@ subType: npc
 description: "Master of House Zelmaris, the Gilded house that owns most of the tenements on Nerval: he has never climbed one of his own stairs, his rent falls due the day after pension day, and he wants the height limit lifted."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: Senator and Landlord

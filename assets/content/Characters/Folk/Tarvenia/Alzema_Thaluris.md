@@ -6,7 +6,7 @@ subType: npc
 description: The Voice of the Twin Gate, chair of the Twinblade Order, whose career as the Marendos of the Ólvestran Twin Gate preceded her elevation and who keeps the gate's threshold.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Voice of the Twin Gate

@@ -6,7 +6,7 @@ subType: character
 description: "A champion remade from a dying warrior into something part monster, whose saga names the god Mótefnir as his maker, and who struggles to keep his humanity against the power in him."
 tags: [demigod, heroes-of-asguard, soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Champion

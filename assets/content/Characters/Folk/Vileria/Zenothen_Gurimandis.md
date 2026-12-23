@@ -6,7 +6,7 @@ subType: npc
 description: "An aging priest of Marendas at the Temple of Wisdom in Tirellan, confessor to several scholars of the Epistémion and the one man Azato Damzanis talks to with something like candor."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: Priest

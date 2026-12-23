@@ -6,7 +6,7 @@ description: "A stone assayed, sawn, cut, polished and set within Chendrapur's o
 tags: []
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: jewelry
   weight: 0.02
   value: 450

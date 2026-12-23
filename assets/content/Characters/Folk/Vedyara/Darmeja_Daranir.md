@@ -6,7 +6,7 @@ subType: npc
 description: "Master of the Crimson Sail, the deep-water merchant hull from the Moon-Mouth whose red mainsail is the only one on the coast."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner, trader]
   occupation: Master of the Crimson Sail

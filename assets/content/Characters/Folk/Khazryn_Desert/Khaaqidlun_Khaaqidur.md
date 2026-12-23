@@ -6,7 +6,7 @@ subType: npc
 description: "Dovaq of the Khaaqidur, a woman of twenty-four, the youngest of five, who keeps the sky-gold over two elder brothers who lead the riders."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, warrior]
   occupation: Dovaq

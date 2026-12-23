@@ -6,7 +6,7 @@ subType: npc
 description: "A courtesan of Polthara who sings and talks for the stewards and the capital's buyers at the inns on market nights and hears what every steward is carrying home."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Courtesan

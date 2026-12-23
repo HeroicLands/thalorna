@@ -6,7 +6,7 @@ subType: npc
 description: "A southern dealer offering to buy the reputed healing relic of Ménavar Abbey for an unnamed collector."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: Relic dealer

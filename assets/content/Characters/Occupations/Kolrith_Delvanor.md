@@ -6,7 +6,7 @@ subType: npc
 description: "A master pilot of the Pilots' Guild of Valthari, known for fast, bold crossings of the harbor bar."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner]
   occupation: Pilot

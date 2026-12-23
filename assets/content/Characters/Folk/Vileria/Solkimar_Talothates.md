@@ -6,7 +6,7 @@ subType: npc
 description: "The Tevraks in the eighth year of his term, balancing the Great College’s authority against a court that wants a stricter successor."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: ["courtier", "guildsperson"]
   occupation: "Tevraks"

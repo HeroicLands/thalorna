@@ -6,7 +6,7 @@ subType: npc
 description: "A goldsmith of Péravel who sets stones in almost no metal, whose workshop on the river takes commissions from the University, the court and the families who cannot ask where a silver bar came from."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan, trader]
   occupation: Goldsmith

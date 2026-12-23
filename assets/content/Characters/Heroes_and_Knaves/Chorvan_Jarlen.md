@@ -6,7 +6,7 @@ subType: character
 description: "The chief ostler of the Dumvaral, the inn at the crossroads above Lizela, whose horses the Thornwood brigands keep stealing and he keeps bringing back."
 tags: [heroes-and-knaves, guilded, common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Ostler

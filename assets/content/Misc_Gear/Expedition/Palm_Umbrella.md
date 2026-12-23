@@ -6,7 +6,7 @@ description: "A wide, stiff palm-leaf parasol carried against sun and monsoon ra
 tags: []
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: expedition
   weight: 1.5
   value: 6

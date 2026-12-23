@@ -6,7 +6,7 @@ description: "The relic of Ústaron that the Black Flame holds to contain the es
 tags: [artifact, khazryn]
 data:
   kind: miscgear
-  icon: icon-firebdg
+  icon: icon-badgesfire
   weight: 12
   value: 0
   quality: 0

@@ -6,7 +6,7 @@ subType: npc
 description: "War Captain of the Kesukur, who rides out with his wife's herds and comes home to his mother's line."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, skirmisher]
   occupation: War Captain

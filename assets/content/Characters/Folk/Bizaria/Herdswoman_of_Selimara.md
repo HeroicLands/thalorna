@@ -6,7 +6,7 @@ subType: npc
 description: "A herdswoman of the plateau valleys around Selímara who moves her sheep and goats between the seasonal pastures and sells their wool in the town's market."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Herder

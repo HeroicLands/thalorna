@@ -6,7 +6,7 @@ subType: npc
 description: The master carver of the Raven House at Tsilkasis, a commoner whose house posts and count beams stand in half the noble houses of the northern fjords.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan, woodsman]
   occupation: Master carver

@@ -6,7 +6,7 @@ subType: npc
 description: "Scout of the Tigh'Savaran, its youngest rider, who wants to ride into the Kenodur camp at night with fire arrows."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman, skirmisher]
   occupation: "Scout of the Tigh'Savaran"

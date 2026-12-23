@@ -6,7 +6,7 @@ subType: npc
 description: "A miner who works the stony ground near Falkenstein with relatives and neighbors and sells ore to the village smiths."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Miner

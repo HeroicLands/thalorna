@@ -6,7 +6,7 @@ subType: npc
 description: The counter of Shuqwil on Bead Island, whose full-length strands are the measure the Bead Coast trusts.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan, trader]
   occupation: Counter of Shuqwil

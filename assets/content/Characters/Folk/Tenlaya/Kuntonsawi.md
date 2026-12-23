@@ -6,7 +6,7 @@ subType: npc
 description: A young man of the Cairn band who went over Thunder Cliff with last autumn's herd and lived, and who said loudly that this autumn's drive there would certainly succeed.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, woodsman]
   occupation: Hunter

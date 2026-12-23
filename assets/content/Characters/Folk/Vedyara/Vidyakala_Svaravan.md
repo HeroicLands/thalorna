@@ -6,7 +6,7 @@ subType: npc
 description: "Mistress of Instruction of the Twilight House, who wants the curriculum's poetry, instruments, reckoning and room-reading taught to every Companion."
 tags: [underworld]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [entertainer, scholar]
   occupation: Mistress of Instruction

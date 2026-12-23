@@ -6,7 +6,7 @@ description: "Rope-weighted iron ball whirled; master's devastating entangling r
 tags: []
 data:
   kind: weapon
-  icon: icon-bolas
+  icon: icon-lorcbolas
   category: Thrown
   weight: 4
   value: 96

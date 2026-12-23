@@ -6,7 +6,7 @@ subType: npc
 description: "A Grukar-Sha of the Riidgill nest above Lake Eilìssa's northern shore, seen standing still in the shallows at dusk by the reed-cutters of Koldmir and Brinwold, who named it for the heron it stands like."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [infiltrator]
   occupation: Sha of the Riidgill nest

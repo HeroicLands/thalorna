@@ -6,7 +6,7 @@ subType: npc
 description: "The starbrat of the Ferry Granary, who gives neither the prince's keeper nor the ataman what each asks on his word."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: Starbrat

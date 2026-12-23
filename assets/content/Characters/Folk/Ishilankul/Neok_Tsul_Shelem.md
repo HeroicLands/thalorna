@@ -6,7 +6,7 @@ subType: npc
 description: "The Ul'omal of the Faith of K'anish Ha'kan at Ishtal'hun, the maize priest who holds the seed-lines and planting depths and blesses what is sown."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, woodsman]
   occupation: "Ul'omal"

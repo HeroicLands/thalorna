@@ -7,7 +7,7 @@ description: "An eight-foot golem sculpted from magically infused clay, engineer
 tags: [construct]
 data:
   packFolder: constructs
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: construct
   templatePriority: null
   archetypes: []

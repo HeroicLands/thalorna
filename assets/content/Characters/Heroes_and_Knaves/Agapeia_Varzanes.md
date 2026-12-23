@@ -6,7 +6,7 @@ subType: character
 description: "A tall, quiet independent prospector of Kostaros who works the mining country of the Bizarian League and keeps her faith in Lizelas."
 tags: [heroes-and-knaves, common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Miner

@@ -6,7 +6,7 @@ subType: npc
 description: "The Justice of the Winter Assize, an advocate of the high courts at Aurelane whom the Justiciar sends to Durvalis each winter to hear the march's law."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Justice of the Winter Assize

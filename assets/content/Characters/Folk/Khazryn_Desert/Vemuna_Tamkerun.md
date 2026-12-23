@@ -6,7 +6,7 @@ subType: npc
 description: "A gruff and brilliant master armorer of the Tellumi quarter of Kethramír, retired at sixty-nine, who forged for the Atarzád warrior society for forty years and took the twelve-year-old Afzandah Parnazar as her apprentice."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan, guildsperson]
   occupation: Master Armorer

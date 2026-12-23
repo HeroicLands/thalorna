@@ -7,7 +7,7 @@ description: "A clanless skald of Norgaad, exiled for a crime nobody names, who 
 tags: [heroes-and-knaves, hero, guilded, tradesfolk]
 data:
   id: bed0a8231515e64f
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Skald

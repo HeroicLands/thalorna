@@ -6,7 +6,7 @@ subType: npc
 description: "Chieftain of the Magara, whose horsemen are the most sought by Khelathi offers and the most reluctant to be spent in another's war."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Chieftain

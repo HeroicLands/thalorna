@@ -6,7 +6,7 @@ subType: npc
 description: "A nobleman who came to Elanmere for the autumn fair and who is convinced a hired assassin is hunting him, having been guarded by Ídrise Kórisvar before."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Lord

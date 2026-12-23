@@ -6,7 +6,7 @@ subType: npc
 description: "Doorkeeper of the Twilight House, who wants the threshold guarded and no servant admitted behind a client."
 tags: [underworld]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [guildsperson, warrior]
   occupation: Doorkeeper

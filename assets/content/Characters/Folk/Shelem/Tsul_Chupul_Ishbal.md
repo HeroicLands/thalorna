@@ -6,7 +6,7 @@ subType: npc
 description: "The assistant to the death-walker of Ch'al Pu'uts, a grave and tireless man who carries the sash, the cords and the bowl to every household that has lost someone."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, healer]
   occupation: "Death-walker's assistant"

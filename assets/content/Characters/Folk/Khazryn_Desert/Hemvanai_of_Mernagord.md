@@ -6,7 +6,7 @@ subType: npc
 description: "Ruling prince of Mernagord, the largest free Tellumi oasis, a cautious man in his sixties who keeps his city free by being useful to everyone and has answered an Atarzád offer of a trade compact neither yes nor no."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: Prince

@@ -6,7 +6,7 @@ subType: npc
 description: "A grovekeeper attached to a grove near several sites of Black Flame activity, who has been investigating and mapping the burned shrines and scorched clearings in the forests around Elanmere."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, woodsman]
   occupation: Grovekeeper

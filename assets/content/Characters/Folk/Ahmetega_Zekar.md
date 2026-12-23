@@ -6,7 +6,7 @@ subType: npc
 description: "A decorated officer of the river fleet, whose service is a matter of record and whose opinions on the fleet's present command are not"
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, mariner]
   occupation: "River Fleet Officer"

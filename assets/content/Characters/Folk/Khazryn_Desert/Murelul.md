@@ -6,7 +6,7 @@ subType: npc
 description: "The Shekhul of Vahurdash, a small, exact, weary man who keeps copied tablets and the whole of the Song of the Lost Town."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: "Shekhul"

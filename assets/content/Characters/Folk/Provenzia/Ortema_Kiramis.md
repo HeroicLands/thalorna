@@ -6,7 +6,7 @@ subType: npc
 description: "The prioress of the house of Lizelas at Bataren City, who holds that the healing relic of Ménavar Abbey belongs to the faith and wants it carried to the dying farms around Yarvalen."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, healer]
   occupation: Prioress

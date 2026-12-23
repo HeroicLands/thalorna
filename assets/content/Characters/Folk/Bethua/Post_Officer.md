@@ -6,7 +6,7 @@ subType: npc
 description: "The officer of a Bethuan frontier post, who keeps the list of patrols and the list of stages the free companies hold."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Post Officer

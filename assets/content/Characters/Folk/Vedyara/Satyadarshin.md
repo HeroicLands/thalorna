@@ -6,7 +6,7 @@ subType: npc
 description: "A lean man in gray with a witness-cord round his wrist, who comes to the Burning Landing under warrant for an inheritance question and refuses to put it."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Witness of the Warrant

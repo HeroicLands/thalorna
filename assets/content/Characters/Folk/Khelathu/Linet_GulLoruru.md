@@ -6,7 +6,7 @@ subType: npc
 description: A wealthy spice trader from the eastern provinces and member of the Zebeku'Zut, named in Thalura Iqe'Leru.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: Merchant Prince

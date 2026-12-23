@@ -6,7 +6,7 @@ subType: npc
 description: "Captain of the Retinue of the House of Zargandur, who commands the small protective retinue the Kingdom allows the court and answers for its discretion."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, skirmisher]
   occupation: Captain of the Retinue

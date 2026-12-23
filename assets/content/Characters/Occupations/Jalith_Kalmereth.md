@@ -6,7 +6,7 @@ subType: npc
 description: "A traveling bard born at Liranel whose newest ballad names which of the town's guides work for the crown."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Bard

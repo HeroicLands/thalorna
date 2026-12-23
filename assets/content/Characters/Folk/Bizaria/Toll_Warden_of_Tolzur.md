@@ -6,7 +6,7 @@ subType: npc
 description: "The warden who sits in the gatehouse of Tolzur, answers to the military governor of Argirteikhos and takes the town's toll on every caravan bound to or from Amradad."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [guildsperson, warrior]
   occupation: Toll Warden

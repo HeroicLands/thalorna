@@ -6,7 +6,7 @@ subType: npc
 description: "A salter of Sóurimel whose salting house stands on the cart road, past which every stranger to the village walks."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Salter

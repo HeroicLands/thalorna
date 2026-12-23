@@ -6,7 +6,7 @@ subType: npc
 description: "An elder of one of Vorgald's houses who sits for it at the council of the hold, reads the hold's archive before every judgment, and weighs each winter's count of mouths against the stores."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: Elder of a House

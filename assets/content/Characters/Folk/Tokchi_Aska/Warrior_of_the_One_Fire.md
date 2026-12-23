@@ -6,7 +6,7 @@ subType: npc
 description: "A Basket-household warrior of the One Fire's western towns, who musters at Falcon Mound when the Falcon Chief raises a war against the plains and fights with the war club and the bow."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Warrior

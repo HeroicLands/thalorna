@@ -7,7 +7,7 @@ description: "A made amphibian of swamps and toxic pools that ambushes prey with
 tags: [dreadspawn]
 data:
   packFolder: dreadspawn
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: dreadspawn
   templatePriority: null
   archetypes: []

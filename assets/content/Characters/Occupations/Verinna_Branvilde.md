@@ -6,7 +6,7 @@ subType: npc
 description: "A priestess of Zunelas at Aurelane, trained at Argenna, who reads the dreams of the city's families and lawyers and doubts her own gift."
 tags: [clergy]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, healer]
   occupation: Priestess

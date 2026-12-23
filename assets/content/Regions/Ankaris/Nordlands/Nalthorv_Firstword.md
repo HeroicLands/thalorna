@@ -6,7 +6,7 @@ subType: npc
 description: "The counselor of Snarvfjord, who sits in the seat beside the jarl's and hears every envoy before the jarl does."
 tags: [nordlands]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: Counselor

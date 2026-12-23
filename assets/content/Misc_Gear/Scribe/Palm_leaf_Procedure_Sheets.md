@@ -6,7 +6,7 @@ description: "Fresh palm-leaf sheets bearing the archive's marks for a work's pr
 tags: [kalihara]
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: scribe
   weight: 0.3
   value: 1

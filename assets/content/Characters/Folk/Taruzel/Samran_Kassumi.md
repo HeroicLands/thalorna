@@ -6,7 +6,7 @@ subType: npc
 description: "Kudumel’s First of the Council, trying to keep the merchants and hill representatives in the same hearing while trade bypasses the Gate."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, courtier]
   occupation: First of the Council

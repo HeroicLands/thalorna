@@ -6,7 +6,7 @@ subType: npc
 description: "The Maharava of Shikhalaya, acclaimed by the Martial Council over his elder brother thirteen years ago, who wants his son acclaimed while he lives."
 tags: [heroes-and-knaves, administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, warrior]
   occupation: Maharava

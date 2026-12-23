@@ -6,7 +6,7 @@ subType: npc
 description: "Yuvarava of the Cattle-Road, who wants his droveway kept quiet through the season and the herd lineages saying so."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, woodsman]
   occupation: Yuvarava

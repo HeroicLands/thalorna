@@ -6,7 +6,7 @@ subType: npc
 description: "One of the two tavoi of the Republic of Ondareth for the year, who keeps the city and presides in the Senate when the First Senator is absent, and wants the First Senator's chair."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, warrior]
   occupation: Tavos

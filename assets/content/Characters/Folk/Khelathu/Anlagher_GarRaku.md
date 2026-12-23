@@ -6,7 +6,7 @@ subType: npc
 description: "The Commander of the Marches, a soldier of the border who calls the ten garrisons together and carries their pay."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Commander of the Marches and Halzi'a

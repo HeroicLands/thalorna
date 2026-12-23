@@ -6,7 +6,7 @@ subType: npc
 description: "The Other Chief of Vandgrund, who counts every sack that travels uphill and sets aside grain for the road's winter closure."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: Other Chief

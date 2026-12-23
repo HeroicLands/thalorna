@@ -6,7 +6,7 @@ subType: npc
 description: "The copper trader of the Copper band, who has met a Barren-Ground band at the treeline every late summer of his life and means to go north beyond the trees to find it, because this year it did not come."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, woodsman]
   occupation: Trader

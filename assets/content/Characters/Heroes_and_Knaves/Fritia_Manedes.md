@@ -6,7 +6,7 @@ subType: character
 description: "A journeyman lutenist of Thálassos who plays the taverns and squares of the Bizarian League while she searches for the old songs."
 tags: [heroes-and-knaves, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [entertainer]
   occupation: Musician (Lute)

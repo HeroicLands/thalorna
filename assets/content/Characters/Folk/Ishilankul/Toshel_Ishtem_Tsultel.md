@@ -6,7 +6,7 @@ subType: npc
 description: Sun Lord of Kul'taq'an, a lean warrior who has taken eleven captives in the hunts against Q'o Kul'qat.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Ts'enmah of Kul'taq'an

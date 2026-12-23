@@ -6,7 +6,7 @@ subType: npc
 description: "The Ha'nalmah of Lishep'ikum, the hereditary town governor on the forest's edge who turns back hunters, rubber-tappers and gatherers where the old trees begin."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman, courtier]
   occupation: "Ha'nalmah"

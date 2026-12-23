@@ -6,7 +6,7 @@ subType: npc
 description: The ranking priest at Svartbrandur's primary temple, who decides whom the faith arms as the god's blessed; also named in Braldfjall.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: Hofgudi

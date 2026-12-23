@@ -6,7 +6,7 @@ subType: npc
 description: "A Tanchei clerk of the chancellery at Zhowen who receives papers, enters them and carries them between its halls."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Clerk

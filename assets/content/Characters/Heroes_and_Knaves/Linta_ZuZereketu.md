@@ -7,7 +7,7 @@ description: "A caravan scout and guard of Gar-Anlaghet, pupil of the late head 
 tags: [heroes-and-knaves, soldiery]
 data:
   banner: khelathubnr
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, woodsman]
   occupation: Caravan Guard
@@ -110,7 +110,7 @@ sohl:
     - key: quiver
       name: Quiver (leather, reinforced)
       type: miscgear
-      data: {icon: icon-quiver}
+      data: {icon: icon-delapouitequiver}
       system: {shortcode: quiver, weight: 1, value: 100, durability: 3}
     - key: climbingrope
       name: Climbing rope and grappling hook

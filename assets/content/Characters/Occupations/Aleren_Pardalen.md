@@ -6,7 +6,7 @@ subType: npc
 description: "The shaman of Sóurimel, a plain-spoken former hunter who keeps the village's observance and is heard at the Moot of the Silver Forests."
 tags: [clergy]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, woodsman]
   occupation: Shaman

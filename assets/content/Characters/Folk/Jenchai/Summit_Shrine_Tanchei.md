@@ -6,7 +6,7 @@ subType: npc
 description: A Tanchei who keeps a domain's summit shrine and its mountain record, and whose reading of the mountain's tremors is read in turn as heaven's verdict on the house beneath it.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: Tanchei

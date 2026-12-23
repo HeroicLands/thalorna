@@ -6,7 +6,7 @@ subType: character
 description: "The Tellumi elder who keeps the shrine of the Faith of Zúrathra at the seep outside Kethramír and its teaching, and who says openly that he has not taught all of it to anyone."
 tags: [heroes-and-knaves, generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: "Shaman"

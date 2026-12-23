@@ -7,7 +7,7 @@ description: "A massive solitary mountain feline built for vertical terrain and 
 tags: [animal]
 data:
   packFolder: animals
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: animal
   templatePriority: null
   archetypes: []

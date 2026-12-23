@@ -6,7 +6,7 @@ subType: npc
 description: "The Nokaran, commander of Orzara's City Watch, a veteran captain who answers to the Veramus of Order for the capital's peace, gates and fires, and who has spent years hunting the poisoner Harkis Baremides."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Commander of the Watch

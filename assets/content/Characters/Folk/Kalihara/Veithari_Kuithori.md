@@ -6,7 +6,7 @@ subType: npc
 description: "A merchant-prince of Nalurithan, born to a woman of the Kuithori, who trades at Au'Khelathu and buys news of imperial politics there from Thamiyra Geza'Uzu."
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: Merchant-Prince

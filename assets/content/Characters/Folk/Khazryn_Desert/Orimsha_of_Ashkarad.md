@@ -6,7 +6,7 @@ subType: npc
 description: "Factor of the House of Ashkarad, who runs its trade on the Vilérian Sea from Amradad and decides which craft families in Ashkarad the house lends to."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, mariner]
   occupation: Factor of the House

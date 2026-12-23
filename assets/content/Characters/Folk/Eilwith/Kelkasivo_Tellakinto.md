@@ -6,7 +6,7 @@ subType: npc
 description: "The Issaltenno of Seirasto, the lord who meets the wood's guests at its edge, fetches in the embassies it receives and gives them the Keeper's answer, and who was born after the crown was gone."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: Issaltenno of Seirasto

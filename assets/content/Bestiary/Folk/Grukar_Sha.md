@@ -7,7 +7,7 @@ description: "A frail, many-legged Grukar schemer, the colony's mind and the onl
 tags: [folk]
 data:
   packFolder: folk
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: grukar
   templatePriority: null
   archetypes: []

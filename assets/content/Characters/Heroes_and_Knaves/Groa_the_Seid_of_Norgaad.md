@@ -9,7 +9,7 @@ subType: npc
 description: "A seid raised near Gnaldurfjord in Norgaad, a wandering healer and seer who gathers companions to find relics she believes can bind Njorven, the Sea Wraith."
 tags: [heroes-and-knaves, hero, clergy]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, mage]
   occupation: Shaman

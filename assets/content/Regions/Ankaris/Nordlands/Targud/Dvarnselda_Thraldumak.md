@@ -6,7 +6,7 @@ subType: npc
 description: The queen of Targud, mistress of the hall at Tvalgard, who keeps its stores through the seasons of the wall and tends the garrison's wounded.
 tags: [nordlands]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, healer]
   occupation: Queen

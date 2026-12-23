@@ -6,7 +6,7 @@ subType: npc
 description: "The old brother of the Wall-Sworn who gives each new brother a wall-name and keeps in memory every name given and every name set aside."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, warrior]
   occupation: Keeper of the Wall-Names

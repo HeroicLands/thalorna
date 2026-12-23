@@ -6,7 +6,7 @@ subType: npc
 description: "The lost Expositor of the Tower of Silence on the bench north of Ashkarad, a gentle, exact man whose name the priests of Azravan do not say."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: "Expositor"

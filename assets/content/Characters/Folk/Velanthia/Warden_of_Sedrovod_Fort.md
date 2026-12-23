@@ -6,7 +6,7 @@ subType: npc
 description: "The paid warden of Sedrovod Fort, who answers for the post below the bell hill and says only that the man taken was on the watch."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Warden

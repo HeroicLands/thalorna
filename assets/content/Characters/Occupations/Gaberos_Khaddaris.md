@@ -6,7 +6,7 @@ subType: npc
 description: "A town guard of Ghenthos who polices the agorin under the magistrate and respects the scholars of the Epistémion."
 tags: [soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Town Guard

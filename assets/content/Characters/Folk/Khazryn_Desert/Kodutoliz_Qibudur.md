@@ -6,7 +6,7 @@ subType: npc
 description: "Dovaq of the Qibudur, a breeder who sold his first string at twelve and keeps the lines of the tribe's stallions by heart, back seven generations."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, courtier]
   occupation: Dovaq

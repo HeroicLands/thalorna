@@ -6,7 +6,7 @@ subType: npc
 description: "The Warden of the Threshold of Ts'uqil Ish'bal at K'ushi Ish'bal, who watches for souls that have come back out."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, warrior]
   occupation: Warden of the Threshold

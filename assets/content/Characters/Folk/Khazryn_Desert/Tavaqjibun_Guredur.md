@@ -6,7 +6,7 @@ subType: npc
 description: "Raid Leader of the Guredur, chosen for one raid on another tribe's camels at a time."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [skirmisher, woodsman]
   occupation: Raid Leader

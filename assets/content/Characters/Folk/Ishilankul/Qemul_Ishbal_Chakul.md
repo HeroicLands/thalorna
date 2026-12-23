@@ -6,7 +6,7 @@ subType: npc
 description: "The Master of the Living Flame at Kul'taq'an, who holds the obsidian mirrors and polished jade by which the sun's rays kindle the new fire every fifty-two years and the roster of the runners who carry it."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: "Master of the Living Flame"

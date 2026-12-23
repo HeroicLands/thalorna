@@ -6,7 +6,7 @@ subType: character
 description: "A courtesan of Pirnebris and the capital and a founder of the Theater Collective, who after thirty years in the trade is valued as much for her counsel and her silence as for her company."
 tags: [heroes-and-knaves, administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Courtesan

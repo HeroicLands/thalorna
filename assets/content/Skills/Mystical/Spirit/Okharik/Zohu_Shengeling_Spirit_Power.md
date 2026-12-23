@@ -6,7 +6,7 @@ subType: mystical
 description: "Standing with Zohu Shéngeling, zohira of the blade—what this emissary of the Flame is petitioned and interceded with."
 tags: [nkaruthar, spirit-power, draft]
 data:
-  icon: icon-psychicwaves
+  icon: icon-lorcpsychicwaves
   templatePriority: null
   parent: sohl-note-skill-spirit
   packFolder: spiritskillsokharic

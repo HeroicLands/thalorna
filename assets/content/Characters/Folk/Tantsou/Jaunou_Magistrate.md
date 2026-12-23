@@ -8,7 +8,7 @@ subType: npc
 description: "The magistrate of Jaunou, a Wohou of Mwonou Province who reads the Teng Lou in a starving town, hears the famine petitions faster than he can answer them and collects a tribute owed in a bad year as in a good one."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Magistrate

@@ -6,7 +6,7 @@ subType: npc
 description: A Holder of the One Fire raised for thirteen years as the coast's pledge at the Great Shell, whom the coast calls its own Holder.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, mariner]
   occupation: Holder

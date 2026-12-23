@@ -6,7 +6,7 @@ subType: npc
 description: "A loremaster and keeper of the archive of the Skalds' Hall at Rilthheim, who seats travelers on the long bench to hear a saga recited."
 tags: [nordlands]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Loremaster

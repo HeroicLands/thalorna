@@ -6,7 +6,7 @@ subType: npc
 description: "An elder of the Dhárgandi and the Speaker of the common council of the Áelendan tribes at Ésalosa Lodge, who keeps the council's peace and the order of speaking while its delegates divide over what to tell the crown about the Order's hired guards."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, cleric]
   occupation: Speaker of the Council

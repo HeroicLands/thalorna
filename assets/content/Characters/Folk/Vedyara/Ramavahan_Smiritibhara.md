@@ -6,7 +6,7 @@ subType: npc
 description: "Smiritibhara, the Memory-Keeper of the Rajepur Janpoda, who wants the Recitation of the Kings of Mahanodi kept true and the commentary on the dissolution read."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Smiritibhara

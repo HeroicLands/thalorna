@@ -6,7 +6,7 @@ subType: npc
 description: "A clerk of the Court of Pleas at Torvaleth who copies and keeps the plea rolls and is known for finding loopholes in regulation."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, courtier]
   occupation: Bureaucrat

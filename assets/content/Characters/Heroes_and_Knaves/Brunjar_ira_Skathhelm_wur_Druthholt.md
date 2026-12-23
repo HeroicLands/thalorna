@@ -6,7 +6,7 @@ subType: character
 description: "The youngest of the Blackpine Wolves, a freckle-faced Varokh lookout who signals the gang's ambushes with bird calls and carries a sling."
 tags: [heroes-and-knaves, blackpine-wolves, brigand, vrystwald, underworld]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: npc
   templatePriority: null
   archetypes: [skirmisher]

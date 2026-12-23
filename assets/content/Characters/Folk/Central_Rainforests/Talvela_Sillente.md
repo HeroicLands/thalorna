@@ -6,7 +6,7 @@ subType: npc
 description: "The singer who keeps the songs of the Senali enclave of Talvesto, bright among the hearths and silent with anyone else."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [entertainer, mage]
   occupation: Keeper of the Songs

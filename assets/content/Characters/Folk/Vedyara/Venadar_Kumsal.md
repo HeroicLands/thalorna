@@ -6,7 +6,7 @@ subType: npc
 description: "The head of Veniban, which keeps three years of bamboo staves seasoning in its sheds."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Bamboo-grower and village head

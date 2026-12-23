@@ -6,7 +6,7 @@ subType: character
 description: "A clothier of Hrandstead in Vithgard, a perfectionist master of an atelier and a training workshop who makes ceremonial garments for the jarl's hall and the nobles of the kingdom."
 tags: [heroes-and-knaves, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Clothier

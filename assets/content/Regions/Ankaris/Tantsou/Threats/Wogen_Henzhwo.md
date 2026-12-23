@@ -7,7 +7,7 @@ description: >-
   Forty-seven-year-old warlord risen out of the Hwenhatou, the Black Wilds north of the Empire of Tantsou—a master strategist whose steppe confederation has become the gravest external threat the imperial frontier has faced in a generation.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, skirmisher]
   occupation: Warlord

@@ -6,7 +6,7 @@ subType: npc
 description: "The senior priest of the Faith of Lizelas on the Tirellan circuit, a former levy soldier turned healer who blesses the farming villages' fields and takes the temple's sheaf in ten."
 tags: [clergy]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, warrior]
   occupation: Priest

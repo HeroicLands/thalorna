@@ -6,7 +6,7 @@ subType: npc
 description: "The Market-Warden of Kalorakaan, a reef diver of the west coast who keeps the count of the boats lost in the shifting channels for an assembly that cannot agree what to do about them."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner, trader]
   occupation: Market-Warden

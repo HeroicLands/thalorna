@@ -6,7 +6,7 @@ description: "A small copper disc placed in the hand of the deceased at crematio
 tags: []
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: religious
   weight: 0.004
   value: 0

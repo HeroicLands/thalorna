@@ -6,7 +6,7 @@ subType: character
 description: "Commander of the Imperial Guard, answerable to the Gar-Au alone, and careful never to be seen taking a side at court"
 tags: [heroes-and-knaves, generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: "Commander of the Imperial Guard"

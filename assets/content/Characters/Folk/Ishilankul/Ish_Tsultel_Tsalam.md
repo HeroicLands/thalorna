@@ -6,7 +6,7 @@ subType: npc
 description: "The Ch'imelbal posted by the Ts'enmah of Ish'ilankul to Ishtal'hun, a tribute steward who counts what the town owes in cloth, maize, cacao and feathers and sends word when it falls short."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: "Ch'imelbal"

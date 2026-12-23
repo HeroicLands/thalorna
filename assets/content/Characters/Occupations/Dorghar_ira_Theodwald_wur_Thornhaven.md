@@ -6,7 +6,7 @@ subType: npc
 description: "A huscarl of Thornhaven's war-band who guards its households and follows the War Chief for a muster."
 tags: [soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Huscarl

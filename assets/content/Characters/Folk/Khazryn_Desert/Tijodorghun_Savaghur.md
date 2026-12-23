@@ -6,7 +6,7 @@ subType: npc
 description: "The eldest shaman of the Jobizur's circle, a weather-reader of seventy-seven who mentored Razanash Mervaran from her initiation and whose reading of the sky can halt the tribe's migration."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, healer]
   occupation: Elder Shaman

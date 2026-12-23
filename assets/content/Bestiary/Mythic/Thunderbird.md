@@ -7,7 +7,7 @@ description: "An enormous apex aerial predator with a sixty-to-eighty-foot wings
 tags: [mythic]
 data:
   packFolder: mythic
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: mythic
   templatePriority: null
   archetypes: []

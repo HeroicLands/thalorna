@@ -6,7 +6,7 @@ subType: npc
 description: "Captain of the Host of Okharis, who waits at Vuthraka for a summons the King cannot give and counts the riders the clans have held back."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Captain of the Host

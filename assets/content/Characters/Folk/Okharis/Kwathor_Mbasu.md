@@ -6,7 +6,7 @@ subType: npc
 description: "Chieftain of the Dóngaru, who owes the temple smithies their charcoal and counts each stack against the tribute's rise."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman, courtier]
   occupation: Chieftain

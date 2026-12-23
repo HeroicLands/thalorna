@@ -6,7 +6,7 @@ description: "A flat sled of split birch, curled at the front, that a hunter or 
 tags: []
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: expedition
   weight: 4
   value: 12

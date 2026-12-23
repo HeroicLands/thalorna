@@ -6,7 +6,7 @@ subType: npc
 description: "A young clerk of the port's mint at Brelavesh who stamps its receipts and keeps its seal-press."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, infiltrator]
   occupation: Mint Clerk

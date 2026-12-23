@@ -6,7 +6,7 @@ subType: npc
 description: "The woman the village under Torvogor Fort sends for when someone is hurt, who goes down to the landing after a raid and sets the wounds that the wardens can only wrap."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [healer]
   occupation: Village Healer

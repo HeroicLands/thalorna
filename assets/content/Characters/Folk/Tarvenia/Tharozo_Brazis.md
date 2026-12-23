@@ -6,7 +6,7 @@ subType: npc
 description: A wealthy merchant of Herthema who approached Pálina Sánriseth for intimate counsel, was rebuffed and has begun to undermine her reputation.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: Merchant

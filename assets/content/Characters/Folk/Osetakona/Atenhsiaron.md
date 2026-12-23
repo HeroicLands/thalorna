@@ -6,7 +6,7 @@ subType: npc
 description: "The Market Warden of Ha'nal Shi'lan this season, a family head whose few watchmen take every knife and war club into keeping on market days."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, trader]
   occupation: Market Warden

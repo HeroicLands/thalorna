@@ -6,7 +6,7 @@ description: "An uncut stone, rounded by the river that carried it down from the
 tags: [kalihara]
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: jewelry
   weight: 0.02
   value: 150

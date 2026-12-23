@@ -6,7 +6,7 @@ subType: npc
 description: "The steward of the Household of Relvanninesh, who meets every guest at the gate of glass with a bowl of water and a folded cloth."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: "Steward"

@@ -6,7 +6,7 @@ description: "The Corsair League's sealed paper naming a captain and her hull as
 tags: []
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: scribe
   weight: 0.05
   value: 0

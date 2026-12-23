@@ -6,7 +6,7 @@ subType: npc
 description: The Buvordur of the royal estate at Marvstead, steward of the king's tusk and antler stores and the carvers' workshops.
 tags: [nordlands]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, artisan]
   occupation: Steward of a royal estate

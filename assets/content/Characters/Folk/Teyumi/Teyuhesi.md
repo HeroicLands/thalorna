@@ -6,7 +6,7 @@ subType: npc
 description: The house head of the Door House, of the line of the woman who opened her storerooms in the Year of Shut Doors, who feeds every family that comes down the roads from the dry towns.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: House head of the Door House

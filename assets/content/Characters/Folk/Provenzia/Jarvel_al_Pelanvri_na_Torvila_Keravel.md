@@ -8,7 +8,7 @@ subType: npc
 description: "The Marshal of the Western Army, brother to the Earl of Degavel, who holds the Tarvénian frontier from Torvila Keravel and is liege of the lesser lords of Keravel Vale."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Marshal of the Western Army

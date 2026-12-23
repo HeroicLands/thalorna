@@ -6,7 +6,7 @@ subType: npc
 description: "Senapavi of the Cattle-Road, who wants raiding a herd made more costly than buying one."
 tags: [soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, woodsman]
   occupation: Senapavi

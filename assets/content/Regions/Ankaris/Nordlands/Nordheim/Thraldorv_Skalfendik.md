@@ -6,7 +6,7 @@ subType: npc
 description: A jarl of Nordheim who holds the Raltholm province by the king's grant, a heavy, unhurried man whose levies are the realm's largest after the king's own.
 tags: [nordlands]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Jarl

@@ -6,7 +6,7 @@ subType: character
 description: "The captain of the Silent Talon, a landless son of the ruined House Dorgal, quartered with his company at Belsaren under contract to clear the bandits from its roads."
 tags: [heroes-and-knaves, hero, silent-talon, soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Mercenary Captain

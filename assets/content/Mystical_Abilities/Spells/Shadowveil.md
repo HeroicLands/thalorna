@@ -7,7 +7,7 @@ description: "Wraps in darkness; grants concealment within shadowed areas."
 tags: []
 data:
   kind: spell
-  icon: icon-firebdg
+  icon: icon-badgesfire
   assocAffiliation: thalorna-note-affiliation-pirethos
   templatePriority: null
   packFolder: spells

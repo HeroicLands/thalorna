@@ -6,7 +6,7 @@ subType: npc
 description: "The oldest and most respected pure mystic shaman of a tribe at Ésalosa Lodge, an elder healer who refers patients to Ranthor Párdalen for practical healing when her own spiritual work is insufficient."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [healer, cleric]
   occupation: Elder Healer

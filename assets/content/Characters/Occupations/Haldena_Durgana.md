@@ -6,7 +6,7 @@ subType: npc
 description: "The senior watch commander of the gates of Ornetho, from a family of gate keepers, who has served in the gate watch for twenty years."
 tags: [soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Town Guard

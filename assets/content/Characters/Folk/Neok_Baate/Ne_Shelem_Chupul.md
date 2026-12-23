@@ -6,7 +6,7 @@ subType: npc
 description: "The Master of the Dream-Chambers of the Faith of Nal'ik Ts'uqal at Ne'ok Ba'ate, who runs the sleeping halls: who is admitted, on which nights, and in which chamber the moonlight falls where it should."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, healer]
   occupation: "Master of the Dream-Chambers"

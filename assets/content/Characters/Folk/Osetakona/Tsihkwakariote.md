@@ -6,7 +6,7 @@ subType: npc
 description: The rememberer of the Loon clan at the Dawn Place, who keeps the Dawn People's memory molds and recites them at the great council.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, artisan]
   occupation: Rememberer

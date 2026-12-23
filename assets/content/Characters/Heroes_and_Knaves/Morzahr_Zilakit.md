@@ -6,7 +6,7 @@ subType: character
 description: "A timberwright of Selímara who broke with his family's timber business to steward old forest, and whose marked timber outlasts ordinary wood."
 tags: [heroes-and-knaves, guilded, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan, woodsman]
   occupation: Timberwright

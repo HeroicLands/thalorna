@@ -6,7 +6,7 @@ subType: npc
 description: A gruff merchant vessel commander who apprenticed Plantash Tredis at twelve and remains his closest professional contact.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner]
   occupation: Merchant Vessel Captain

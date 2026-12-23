@@ -6,7 +6,7 @@ subType: npc
 description: "A weaver of Serenthale whose undyed gray cloth clothes the whole enclave, and whose hearth keeps the looms the enclave weaves on."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Weaver

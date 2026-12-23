@@ -6,7 +6,7 @@ subType: npc
 description: "A wealthy advocate whose successes owe more to the arrangement of witnesses than to the law, and who is very hard to prove anything against"
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, courtier]
   occupation: "Advocate"

@@ -7,7 +7,7 @@ description: "The pilot of the Tamzir, a cheerful dyer's son of Blavera in the Z
 tags: [heroes-and-knaves, tamzir-crew, tradesfolk]
 data:
   banner: tamzirbnr
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner]
   occupation: Pilot

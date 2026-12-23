@@ -6,7 +6,7 @@ subType: character
 description: "A warrior and defender who answers a mercenary captain's siege with a duel at his clan's gate."
 tags: [paragon, heroes-of-asguard, soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Warrior and Defender

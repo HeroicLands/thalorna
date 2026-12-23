@@ -6,7 +6,7 @@ subType: npc
 description: "The head of a Kolembozi household who waters its herd at the Ékunda spring on the Kolembozi days."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, woodsman]
   occupation: Household Head

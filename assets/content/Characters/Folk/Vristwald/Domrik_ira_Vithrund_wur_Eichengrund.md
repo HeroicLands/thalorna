@@ -6,7 +6,7 @@ subType: npc
 description: The older brother of Athalwa ira Vithrúnd wur Eichengrund, who showed early aptitude for a War Chief's role and died while hunting at thirty-eight.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Warrior

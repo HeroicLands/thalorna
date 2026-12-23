@@ -6,7 +6,7 @@ subType: npc
 description: "The military therkos of Moktur, a soldier of a Mokturan provincial family who has held the province from Tirellan for eleven years, pays twelve hundred Varokh-born auxiliaries on the first of every month, and keeps the road every letter to the capital travels."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Therkos

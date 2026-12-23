@@ -6,7 +6,7 @@ subType: npc
 description: "The herb-woman of Narivothei, whose village's spring-stone has gone bone-white and whose spring runs muddy, and who wants the Council to answer the petition her Elder sent."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [healer]
   occupation: Herb-woman

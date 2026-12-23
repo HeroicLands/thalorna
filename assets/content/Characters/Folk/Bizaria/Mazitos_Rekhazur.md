@@ -6,7 +6,7 @@ subType: npc
 description: Lord Commander of the Bizarian League's Eastern March, named in Fibakon Siderakit.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Lord Commander of the Eastern March

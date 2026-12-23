@@ -8,7 +8,7 @@ subType: npc
 description: "A Leigen of Weichai, a Nouwen spirit master who stands beside the terrace heirs at the Festival of the Dead, gives the answers of their ancestors and teaches the form of the reckoning from the Hearth Account of the Third Terrace."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: Leigen

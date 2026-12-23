@@ -6,7 +6,7 @@ subType: npc
 description: "A young ice dragon of the high country behind Nordheim, about a century old, who keeps a glacier at the head of a valley and watches the highland clans from its ridges."
 tags: []
 data:
-  icon: icon-dragonheadft
+  icon: icon-faithtokendragonhead
   templatePriority: null
   archetypes: [warrior]
   occupation: null

@@ -6,7 +6,7 @@ subType: npc
 description: "Shaman of the Koserur, who keeps the storm rites and the laying-out ground of a tribe of three wells."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, healer]
   occupation: Shaman

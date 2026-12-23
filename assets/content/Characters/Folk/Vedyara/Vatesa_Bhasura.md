@@ -6,7 +6,7 @@ subType: npc
 description: "Senior priest of a Kamavrata temple of lotus pond and flowering garden below the Moon City, where newly married couples are garlanded."
 tags: [clergy]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, courtier]
   occupation: Priest of a Temple of Kamavrata

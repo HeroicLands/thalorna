@@ -6,7 +6,7 @@ subType: character
 description: "A young seaman of Delalara, orphaned at seven and raised aboard a merchant ship, who navigates by the stars and dreams of a vessel of her own."
 tags: [heroes-and-knaves, common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner]
   occupation: Common Seaman

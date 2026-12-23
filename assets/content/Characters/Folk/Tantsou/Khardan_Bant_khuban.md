@@ -6,7 +6,7 @@ subType: npc
 description: "Elder of the house of the chanting of the oath and Speaker at the Gate of Garn-guráz Hold, who gives the stronghold's answer to the Nouwen of the terraces and to the empire's officers, and wants the companies marching north kept out of the valleys."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: Speaker at the Gate

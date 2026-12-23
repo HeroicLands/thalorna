@@ -6,7 +6,7 @@ subType: npc
 description: "A soldier of the Durvalis garrison who keeps the peace in the town's lanes and is hunting the forger of the salter's mark on the spoiled winter barrels."
 tags: [soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Town Guard

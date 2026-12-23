@@ -6,7 +6,7 @@ subType: npc
 description: "A woodcutter of Odholm who finds her way through dense forest to the best trees and works beside her brothers."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Woodcutter

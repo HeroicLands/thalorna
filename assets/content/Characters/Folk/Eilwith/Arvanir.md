@@ -6,7 +6,7 @@ subType: npc
 description: "War-leader of the Seilvri, chosen by the people's fighters, who was a boy at the Hùshwùd and now holds the valley heads of Teilvari against the Order of the Just Blade with the bow."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [skirmisher, woodsman]
   occupation: War-Leader of the Seilvri

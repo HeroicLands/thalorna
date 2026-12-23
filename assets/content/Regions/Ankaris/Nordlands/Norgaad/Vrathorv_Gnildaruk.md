@@ -6,7 +6,7 @@ subType: npc
 description: The Merkberi of Norgaad, bearer of the king's standard in battle, a former miner and camp wrestler who holds a post of the highest honor and shortest life.
 tags: [nordlands]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Standard-bearer

@@ -6,7 +6,7 @@ subType: npc
 description: "A Varokh mercenary of Waldburg who has hired his sword out beyond the forest for twenty-five years and now leads the village's war-band for hire."
 tags: [soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Mercenary

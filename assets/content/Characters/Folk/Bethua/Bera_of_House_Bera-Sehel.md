@@ -6,7 +6,7 @@ subType: npc
 description: "Matriarch of House Bera-Sehel, the Great House of horse-breeders and army suppliers, with yards behind the quay at Bethura."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, courtier]
   occupation: Matriarch of House Bera-Sehel

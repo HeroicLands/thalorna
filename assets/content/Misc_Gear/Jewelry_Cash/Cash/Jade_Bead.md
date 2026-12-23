@@ -6,7 +6,7 @@ description: "A drilled bead of green jade, passed by weight and color; the mone
 tags: [jewelry_cash]
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: cash
   weight: 0.015
   value: 40

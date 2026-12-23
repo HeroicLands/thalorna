@@ -6,7 +6,7 @@ subType: npc
 description: "An elderly scribe, meticulous, and the last man in the bureau who remembers how the older filings were arranged"
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: "Scribe"

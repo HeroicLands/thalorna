@@ -7,7 +7,7 @@ description: "A two-legged, dragon-like flier of mountain peaks and high plateau
 tags: [mythic, image-needed]
 data:
   packFolder: mythic
-  icon: icon-wyvern
+  icon: icon-lorcwyvern
   category: mythic
   templatePriority: null
   archetypes: []

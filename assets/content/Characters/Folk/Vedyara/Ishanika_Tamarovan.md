@@ -6,7 +6,7 @@ subType: npc
 description: "Mistress of the Long Evening, the Sandva-matva of the Twilight House, who wants the House's knowledge left to the right hands before she dies."
 tags: [underworld]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, entertainer]
   occupation: Mistress of the Long Evening

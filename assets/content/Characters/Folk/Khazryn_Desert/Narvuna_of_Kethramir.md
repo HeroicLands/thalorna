@@ -6,7 +6,7 @@ subType: npc
 description: "Head of the House of Kethramír in exile and a Delkoshekh of the Shekhulukhem, the most rigorous of the exile theologians and author of On the Ungrantable Land, the Tellumi refutation of the Atarzád Promise."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, scholar, courtier]
   occupation: Delkoshekh

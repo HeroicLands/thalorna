@@ -6,7 +6,7 @@ subType: npc
 description: "A lyre player of Korvenara who plays the garrison inns, the pay-day market and the farm country's feasts, and dreams of the court in the capital."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [entertainer]
   occupation: Musician (Lyre)

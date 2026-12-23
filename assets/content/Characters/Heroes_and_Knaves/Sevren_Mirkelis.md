@@ -6,7 +6,7 @@ subType: character
 description: "An alchemist of Liranel who hunts an old recipe for foresight and whose road to his patron runs past a hired captain's grudge at Hélithron."
 tags: [heroes-and-knaves, hero, guilded, mages]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mage, scholar]
   occupation: Alchemist

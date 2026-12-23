@@ -6,7 +6,7 @@ subType: npc
 description: "Aldous Brandon burns charcoal in the coppice behind Thornburi for the harbor smiths and the armorers of the Republic of Ondareth."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan, woodsman]
   occupation: Charcoaler

@@ -6,7 +6,7 @@ subType: character
 description: "A huscarl of Vrathavan in Norgaad, a spear-and-shield warrior from a warrior clan who travels with the seid Tvarninda to defend her homeland."
 tags: [heroes-and-knaves, hero, soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Huscarl
@@ -112,7 +112,7 @@ sohl:
     - key: quiver
       name: Quiver (leather)
       type: miscgear
-      data: {icon: icon-quiver}
+      data: {icon: icon-delapouitequiver}
       system: {shortcode: quiver, weight: 1, value: 100, durability: 3}
     - key: whetstone
       name: Whetstone

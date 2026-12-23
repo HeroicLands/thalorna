@@ -6,7 +6,7 @@ subType: npc
 description: "A Flurnheim farmer who leads the singing of Odvar's verses at the harvest feast and measures every season against the year the crops failed."
 tags: [nordlands]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Farmer

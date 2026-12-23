@@ -6,7 +6,7 @@ subType: npc
 description: "Wilwald Dùnwell holds a small manor beside the royal forest at Kings-hollow in the Kingdom of Aldorath."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Nobility (Manor Lord)

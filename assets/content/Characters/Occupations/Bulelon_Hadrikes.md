@@ -6,7 +6,7 @@ subType: npc
 description: "A scholar of Theradon who lectures at the Epistémion chapterhouse on the Vilérian conquest and digs for what the record left out."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Scholar

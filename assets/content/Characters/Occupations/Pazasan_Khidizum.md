@@ -6,7 +6,7 @@ subType: npc
 description: "A watchman of the Sazumun quay guild who reads manifests for the gaps and kept a record of the Hitusuni warehouses' untaxed night cargoes, until it vanished from his lodgings and the house's head began calling him corrupt."
 tags: [soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Town Guard

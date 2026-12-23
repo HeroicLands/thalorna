@@ -6,7 +6,7 @@ subType: npc
 description: A speaker of the Birch People at Birches, born among the Grass People, who carries the Grove's word to the Red Quarry most summers.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Speaker

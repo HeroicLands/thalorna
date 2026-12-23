@@ -6,7 +6,7 @@ subType: npc
 description: "The Halzi'a of the Green Waters, a marshy floodbasin of flax and waterfowl."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, woodsman]
   occupation: Halzi'a

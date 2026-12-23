@@ -6,7 +6,7 @@ subType: npc
 description: "A companion, tutor or servant in a Kalidrian or Helionite household who reports what the household says to the Velvet Hand, and who is trained to be overlooked."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, infiltrator]
   occupation: Companion

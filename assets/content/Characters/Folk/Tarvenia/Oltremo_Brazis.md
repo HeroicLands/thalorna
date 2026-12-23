@@ -6,7 +6,7 @@ subType: npc
 description: "The Reeve of Threskon for the year, the head of a pan-owning house of Valthari, who keeps the salt town's order and takes its dues for the Konsezarath."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, courtier]
   occupation: Reeve of Threskon

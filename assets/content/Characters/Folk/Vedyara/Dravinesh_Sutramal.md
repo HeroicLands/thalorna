@@ -6,7 +6,7 @@ subType: npc
 description: "Koshadyoksha of the Lower Mahanodi Janpoda, who wants the granary reserve full before the rains and the tithe rolls true."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: Koshadyoksha

@@ -6,7 +6,7 @@ subType: npc
 description: "A senior master of the Scribes' Shrena of Dirmapur, who holds the line against illumination."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, artisan]
   occupation: Copyist and shrena master

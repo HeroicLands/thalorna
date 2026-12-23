@@ -7,7 +7,7 @@ description: "The driven one—the mindless undead that goes as it is driven: zo
 tags: [undead]
 data:
   packFolder: helspawn
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: helspawn
   templatePriority: null
   archetypes: []

@@ -7,7 +7,7 @@ description: "Shatters brittle object; reduces stone and glass to dust."
 tags: []
 data:
   kind: spell
-  icon: icon-anvilbdg
+  icon: icon-badgesanvil
   assocAffiliation: thalorna-note-affiliation-sideris
   templatePriority: null
   packFolder: spells

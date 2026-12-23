@@ -6,7 +6,7 @@ subType: npc
 description: "Head of an old herbalist family of Ch'al Pu'uts, who sells sealed jars of the forest's plants and the vision-vine to buyers who are told nothing of where they grew."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [healer, scholar]
   occupation: Herbalist family head

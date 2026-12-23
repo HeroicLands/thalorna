@@ -6,7 +6,7 @@ description: "Curved throwing-stick breaks fleeing game; war-variant non-returni
 tags: []
 data:
   kind: weapon
-  icon: icon-boomerang
+  icon: icon-delapouiteboomerang
   category: Thrown
   weight: 1
   value: 15

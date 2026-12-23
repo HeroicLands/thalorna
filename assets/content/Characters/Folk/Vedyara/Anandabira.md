@@ -6,7 +6,7 @@ subType: npc
 description: "The fifteen-year-old son of the Samonta of Madukupa, who does not drink the water and does not say why."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Heir of the House

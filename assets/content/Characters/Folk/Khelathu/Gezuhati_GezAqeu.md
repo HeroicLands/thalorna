@@ -6,7 +6,7 @@ subType: npc
 description: "The Halzi'a of the papyrus marshes, who sells the best sheets to the temple scribes at his own price."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: Halzi'a

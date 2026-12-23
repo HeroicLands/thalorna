@@ -6,7 +6,7 @@ subType: npc
 description: "War Captain of the Kenodur, who leads the riding parties that strike a distant graze and drive off its herds and the people who tend them."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, skirmisher]
   occupation: War Captain

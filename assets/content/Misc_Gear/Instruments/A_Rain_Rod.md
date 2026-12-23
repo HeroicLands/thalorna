@@ -6,7 +6,7 @@ description: "A living held stone of one wind-stone, shaped as a rod; held up on
 tags: [kaan-sul, kalihara]
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: instruments
   weight: 0.4
   value: 0

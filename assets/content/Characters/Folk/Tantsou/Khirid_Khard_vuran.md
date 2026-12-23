@@ -6,7 +6,7 @@ subType: npc
 description: "Elder of the house of the hold set to the rock's line, Warden of the Watch of Garn-guráz Hold and the Wohou commander of the Khazari who keep the wall's gates and the north, who counts the packs on the ridges and wants the court to believe her count."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, skirmisher]
   occupation: Warden of the Watch and Wohou commander

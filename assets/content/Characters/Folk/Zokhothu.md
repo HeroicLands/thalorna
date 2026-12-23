@@ -6,7 +6,7 @@ subType: npc
 description: "The empire's foremost locksmith, retired, whose craft passed to an apprentice rather than to his children and whose children have not forgiven it"
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: ""

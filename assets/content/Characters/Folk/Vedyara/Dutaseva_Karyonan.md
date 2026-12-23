@@ -6,7 +6,7 @@ subType: npc
 description: "Dutsa of the Cattle-Road, who wants the crown's herds brokered to river courts at the price the lineages set."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, courtier]
   occupation: Dutsa

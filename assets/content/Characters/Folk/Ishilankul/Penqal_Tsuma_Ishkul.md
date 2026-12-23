@@ -6,7 +6,7 @@ subType: npc
 description: "The First Keeper of the Keepers of the Court at Ishtal'hun, who names the third court for every suit between two cities and holds the court beside the city's solar pyramid."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, courtier]
   occupation: First Keeper

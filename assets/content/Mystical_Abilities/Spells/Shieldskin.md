@@ -7,7 +7,7 @@ description: "Hardens skin into barrier; grants deflection of blows."
 tags: []
 data:
   kind: spell
-  icon: icon-firebdg
+  icon: icon-badgesfire
   assocAffiliation: thalorna-note-affiliation-pirethos
   templatePriority: null
   packFolder: spells

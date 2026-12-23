@@ -732,7 +732,7 @@ subType: "" # character, creature, or npc
 description: "" # a short one-line description of the being
 tags: [] # `generated` if the character was machine generated, `draft` if the being is not finished
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [] # see below
   occupation: "" # name of the occupation (npc or character only)

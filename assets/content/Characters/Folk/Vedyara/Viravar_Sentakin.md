@@ -6,7 +6,7 @@ subType: npc
 description: "The head of Virastal, a Sentija elder who calls the village's muster for the sabhra."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Sentija elder and village head

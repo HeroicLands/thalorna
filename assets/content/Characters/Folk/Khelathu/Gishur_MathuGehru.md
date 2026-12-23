@@ -6,7 +6,7 @@ subType: npc
 description: A young warrior of extraordinary charisma and diplomatic skill, brought by a foreign ambassador seeking a truce, named in Sharminah Tahvan.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Prince

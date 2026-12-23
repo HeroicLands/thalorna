@@ -6,7 +6,7 @@ subType: character
 description: "The young head of the House of Dukshana in Suvargeri, who rotates crops, sets fair prices and argues for his methods in the sabhra."
 tags: [heroes-and-knaves, administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Kulena (Head of a Landholding House)

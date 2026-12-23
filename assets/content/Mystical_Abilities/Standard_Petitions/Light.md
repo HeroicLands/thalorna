@@ -7,7 +7,7 @@ description: "Lights up the area around the subject."
 tags: [tantsou]
 data:
   kind: spell
-  icon: icon-firebdg
+  icon: icon-badgesfire
   assocSkill: skill-petition
   templatePriority: null
   packFolder: stdpetitions

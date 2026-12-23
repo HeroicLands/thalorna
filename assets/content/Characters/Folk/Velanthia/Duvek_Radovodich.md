@@ -6,7 +6,7 @@ subType: npc
 description: "The keeper of the lowland prince's granary at Zhitavesh, who answers for the prince's stores, counts them against what the monasteries hold, and has twice been refused a barn."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: Keeper of the Princely Granary

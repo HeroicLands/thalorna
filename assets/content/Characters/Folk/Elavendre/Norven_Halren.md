@@ -6,7 +6,7 @@ subType: npc
 description: "A lowland poacher of Elanmere holed up in the old keepers' lodge at the Hunter's Ring with an arrow wound in his side, a boar-spear across his knees and a Warden's cloak hanging by his hearth."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman, infiltrator]
   occupation: Poacher

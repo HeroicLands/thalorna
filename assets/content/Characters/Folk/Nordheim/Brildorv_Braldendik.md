@@ -6,7 +6,7 @@ subType: npc
 description: "The smith-jarl of Vruthborg, whom the valley calls the Ashen Jarl, and who has not come down from his fortress since the winter its household was last seen."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan, courtier]
   occupation: Smith-Jarl

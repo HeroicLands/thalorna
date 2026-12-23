@@ -6,7 +6,7 @@ subType: npc
 description: "Stone-Keeper of the Voghalur, who keeps the words of the three great unions at the standing stones and may refuse the moot's choice of a dovaq."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: Stone-Keeper

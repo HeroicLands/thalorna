@@ -6,7 +6,7 @@ subType: npc
 description: "A Merchant Prince whose trading house runs the high-value and dangerous routes, and who keeps one scout on retainer for the worst of them"
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, courtier]
   occupation: "Merchant Prince"

@@ -6,7 +6,7 @@ subType: npc
 description: "A kaan-thari of Thal-ari and the Elder of the Silkari Circle, who holds that kaan-vaar has failed, convenes the circle in small company and decides who reads which slab and who goes abroad."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: Elder of the Silkari Circle

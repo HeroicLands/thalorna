@@ -6,7 +6,7 @@ subType: npc
 description: "A factor of a Bethuan Trade-House who works the quay or travels with the House's caravans."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: Factor

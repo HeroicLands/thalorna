@@ -6,7 +6,7 @@ subType: character
 description: "A master woodcrafter of Rajepur, trained under Tanavarna Shuravan, whose sound structural and farm work is relied on up and down the Mahanodi."
 tags: [heroes-and-knaves, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Woodcrafter

@@ -7,7 +7,7 @@ description: "A boundary-dwelling spirit at home in neither realm, drawn to fog,
 tags: [spirit]
 data:
   packFolder: spirit
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: spirit
   templatePriority: null
   archetypes: []

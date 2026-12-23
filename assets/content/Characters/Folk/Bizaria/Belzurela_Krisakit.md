@@ -6,7 +6,7 @@ subType: npc
 description: The chair of the Council of Twelve of Bizaris, who values Sakozes Bulides's knowledge of ceremonial matters.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Chair of the Council of Twelve

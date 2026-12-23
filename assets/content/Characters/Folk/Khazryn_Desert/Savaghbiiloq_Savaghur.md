@@ -6,7 +6,7 @@ subType: npc
 description: "Dovaq of the Savaghur, a man of about forty-five whose name means moon-banner, chosen at Bovi after the winter killed the old dovaq's herds."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, warrior]
   occupation: Dovaq

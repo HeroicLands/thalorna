@@ -6,7 +6,7 @@ subType: npc
 description: "An Order fellow of the University of Péravel who camps below the Held Hour under a crown license and sends a man down on a rope."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, mage]
   occupation: Order Fellow

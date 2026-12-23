@@ -6,7 +6,7 @@ subType: npc
 description: "A forest shaman who keeps the rim of the Silent Clearing, burns the Quiet Dead when they rise and renews the ash-paths each season."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, woodsman]
   occupation: Ash-Warden

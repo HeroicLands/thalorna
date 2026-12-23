@@ -6,7 +6,7 @@ subType: npc
 description: A mysterious old knight-errant of Ornetho's north gate, who rides a horse of extraordinary age and is on a quest to recover a stolen artifact.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Knight-Errant

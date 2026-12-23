@@ -7,7 +7,7 @@ description: "An intelligent, industrious rodent and master engineer that reshap
 tags: [animal]
 data:
   packFolder: animals
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: animal
   templatePriority: null
   archetypes: []

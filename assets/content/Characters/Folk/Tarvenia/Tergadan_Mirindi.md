@@ -6,7 +6,7 @@ subType: npc
 description: An Áelendan Warden of the Toravar's high reaches, who settles quarrels with the Tarvenan barons below one valley at a time and keeps the clans' sacred ground from their herds and loggers.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman, scholar]
   occupation: Warden

@@ -6,7 +6,7 @@ subType: npc
 description: "A decorated captain of the crown's forces who carries the crown's word to the Áelendan tribes and theirs back, from the gate-house at Gandelis, where the last royal road ends."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Liaison to the Tribes

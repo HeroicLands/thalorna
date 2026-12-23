@@ -6,7 +6,7 @@ subType: npc
 description: Royal lady and ruler of the Island of Swallows, a square, weathered woman who still goes out with its war canoes.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner, courtier]
   occupation: Ish'kanmah of the Island of Swallows

@@ -6,7 +6,7 @@ subType: npc
 description: "A chandler of Bataren City's north quarter, kindly and well thought of, who gives candles to the families who walk in from the withering country around Yarvalen."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Chandler

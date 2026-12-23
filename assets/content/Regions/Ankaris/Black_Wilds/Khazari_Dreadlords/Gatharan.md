@@ -6,7 +6,7 @@ subType: npc
 description: "A Khazár of Clan Summág, senior of the Khazari who sat on the council of Nuuvakoldi."
 tags: [gm, draft]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Dreadlord

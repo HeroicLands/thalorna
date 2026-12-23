@@ -6,7 +6,7 @@ subType: npc
 description: "A master glassworker of Herthema who has made plain, durable ware in the same furnace-house for more than thirty years and holds out for the old standard in his guild."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Glassworker

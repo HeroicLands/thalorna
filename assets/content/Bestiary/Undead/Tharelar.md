@@ -7,7 +7,7 @@ description: "A damut stripped to the bone and set at a tomb door to stand its p
 tags: [undead, image-needed]
 data:
   packFolder: helspawn
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: helspawn
   templatePriority: null
   archetypes: []

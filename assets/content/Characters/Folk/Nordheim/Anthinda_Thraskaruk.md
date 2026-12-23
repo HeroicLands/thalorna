@@ -6,7 +6,7 @@ subType: npc
 description: A Nordheim merchant captain whom Gnirthann Veturdomur respects, named in Gnirthann Veturdomur.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner, trader]
   occupation: Merchant Captain

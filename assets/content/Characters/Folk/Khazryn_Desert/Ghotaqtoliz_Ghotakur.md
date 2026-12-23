@@ -6,7 +6,7 @@ subType: npc
 description: "Dovaq of the Ghotakur, a spare man of about fifty with two fingers lost to the cold, who has gone north twenty-six winters to mend the wall in the forest."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, woodsman]
   occupation: Dovaq

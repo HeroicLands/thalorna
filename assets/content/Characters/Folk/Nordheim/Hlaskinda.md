@@ -6,7 +6,7 @@ subType: npc
 description: Jarl of Hvulgdal, a farming dale of the Nordlands, known as a wise ruler, who leaves the farming year to her steward of harvests.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Jarl

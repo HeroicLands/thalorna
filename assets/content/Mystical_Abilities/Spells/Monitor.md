@@ -7,7 +7,7 @@ description: "Creates magical eye observing distant location; relays visual info
 tags: []
 data:
   kind: spell
-  icon: icon-circle
+  icon: icon-delapouitecircle
   assocAffiliation: thalorna-note-affiliation-kentra
   templatePriority: null
   packFolder: spells

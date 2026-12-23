@@ -6,7 +6,7 @@ subType: npc
 description: The oldest woman of Weir Place, who has recited the village's shares at midwinter for most of fifty years and fed every house alike in the hungry winter.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Elder

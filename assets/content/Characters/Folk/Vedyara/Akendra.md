@@ -6,7 +6,7 @@ subType: npc
 description: "Chef of the cookhouse near the temple at Rajepur, who cooks in a style of his own, fast and over fierce heat, for the janpoda's well-off."
 tags: [tradesfolk, guilded]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [guildsperson, artisan]
   occupation: Chef

@@ -7,7 +7,7 @@ description: "Dissonant lance disrupting rival's spell mid-casting; scatters gat
 tags: []
 data:
   kind: spell
-  icon: icon-circle
+  icon: icon-delapouitecircle
   assocAffiliation: thalorna-note-affiliation-kentra
   templatePriority: null
   packFolder: spells

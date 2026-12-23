@@ -6,7 +6,7 @@ subType: npc
 description: "The senior priestess of the Lizelas temple at Liranel, who respects Velthra Othral's work among the poor but has warned that the temple cannot support her ministry indefinitely."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, healer]
   occupation: Priestess

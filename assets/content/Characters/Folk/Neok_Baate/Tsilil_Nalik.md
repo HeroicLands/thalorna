@@ -6,7 +6,7 @@ subType: npc
 description: "A boy attendant of the serpent-keepers of Ne' Ts'umul, carried along to the Red Steps to hold the Warden's lamp."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Attendant of the serpent-keepers

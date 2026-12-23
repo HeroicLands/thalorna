@@ -6,7 +6,7 @@ subType: npc
 description: "A grove-elder of the Grove Council who holds that a felled oak ring was a Council grove and asks a party to learn whose it is before the Wardens act."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, woodsman]
   occupation: Grove-Elder

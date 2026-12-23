@@ -6,7 +6,7 @@ subType: npc
 description: "The Samonta of a hill-fort in the foothills of the march, third of his line to hold the one well that never fails, who takes no toll for its water and offers every guest a cup."
 tags: [gm]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, warrior]
   occupation: Samonta

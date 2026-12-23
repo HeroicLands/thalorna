@@ -6,7 +6,7 @@ subType: npc
 description: "A sworn warrior of the Raven Guard of Odholm who wards the howes of the pass country."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Raven Guard Warrior

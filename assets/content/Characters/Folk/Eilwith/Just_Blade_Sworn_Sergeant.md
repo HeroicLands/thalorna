@@ -6,7 +6,7 @@ subType: npc
 description: A sworn sergeant of the Order of the Just Blade who keeps the posted paths at the Hùshwùd and carries the Knight-Captain’s orders.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Sworn Sergeant

@@ -6,7 +6,7 @@ subType: npc
 description: "Elder of a Diqrakur lineage, seated at the moot, whose lineage's row of stones is the longest of any but the dovaq's."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, courtier]
   occupation: Elder

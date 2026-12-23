@@ -7,7 +7,7 @@ description: "Restores objects to original condition; heals cracks, breaks, tear
 tags: []
 data:
   kind: spell
-  icon: icon-anvilbdg
+  icon: icon-badgesanvil
   assocAffiliation: thalorna-note-affiliation-sideris
   templatePriority: null
   packFolder: spells

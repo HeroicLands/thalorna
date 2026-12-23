@@ -6,7 +6,7 @@ subType: npc
 description: "First of Pashinar’s Guild Board and owner of its largest quay warehouses, defending the town’s trade as creditors buy its factors’ debts."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: ["trader", "courtier"]
   occupation: "First of the Board"

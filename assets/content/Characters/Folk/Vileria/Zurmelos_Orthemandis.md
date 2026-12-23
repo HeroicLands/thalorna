@@ -6,7 +6,7 @@ subType: npc
 description: "The new senior officer of the watch-house below the Governor's House in Alessar, a politically ambitious captain who means to cut the central district's reported crimes by hard enforcement."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Captain

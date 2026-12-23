@@ -6,7 +6,7 @@ subType: npc
 description: "The Master of Draughts of the Faith of Nal'ik Ts'uqal at Ne'ok Ba'ate, who prepares and gives the mild soporifics used under supervision and refuses them to those he judges unfit."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [healer, cleric]
   occupation: "Master of Draughts"

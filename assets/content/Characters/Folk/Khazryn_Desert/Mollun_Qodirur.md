@@ -6,7 +6,7 @@ subType: npc
 description: "Escort of the Qodirur, a rider who takes strings down the southern spur and waters them at the ring on the way to the Tellumel."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman, trader]
   occupation: Escort

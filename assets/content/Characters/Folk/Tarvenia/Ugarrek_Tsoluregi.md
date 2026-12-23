@@ -6,7 +6,7 @@ subType: npc
 description: The lord of the castle of Dúrgalis, who governs the town from the hill above its square and sees his steward speak for him in the valley's assembly.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Castle Lord

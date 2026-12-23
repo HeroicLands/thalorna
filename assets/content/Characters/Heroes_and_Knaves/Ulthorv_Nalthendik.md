@@ -6,7 +6,7 @@ subType: character
 description: "An unfree laborer on a jarl's estate near Horgsvangur in Nordheim, once a free miner, whose sworn evidence of a covered-up collapse cost him his freedom and who refuses to accept it."
 tags: [heroes-and-knaves, common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Laborer

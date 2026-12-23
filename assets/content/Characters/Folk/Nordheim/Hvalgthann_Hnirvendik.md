@@ -6,7 +6,7 @@ subType: npc
 description: "The aging harbor-reeve of Knalthstead, who tolls its wharves, rules on its holds and leaves the working of the harbor watch to Gnirthann Veturdomur."
 tags: [nordlands]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: Harbor-reeve

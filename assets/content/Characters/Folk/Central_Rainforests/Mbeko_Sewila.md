@@ -6,7 +6,7 @@ subType: npc
 description: "The kelendo of the serpent court, an old Kubindo man who knows the whole of its manners and has no voice in the tribe beyond an elder's."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [healer, cleric]
   occupation: Kelendo of the serpent court

@@ -6,7 +6,7 @@ subType: npc
 description: "The Master of the Rain-Calling, who leads the k'ishkan ch'alish on the pyramid peaks and sets the archaic chant and the pouring of the sacred water."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: Master of the Rain-Calling

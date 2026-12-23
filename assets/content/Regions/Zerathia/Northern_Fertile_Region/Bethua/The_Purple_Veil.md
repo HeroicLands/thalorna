@@ -6,7 +6,7 @@ description: "The murex-purple mantle and face-veil of the Metrissa of Bethua, w
 tags: [artifact, regalia, bethua]
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   weight: 3
   value: 0
   quality: 0

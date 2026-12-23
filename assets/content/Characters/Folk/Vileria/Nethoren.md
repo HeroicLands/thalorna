@@ -6,7 +6,7 @@ subType: npc
 description: "The freedman secretary of the therkos of Alessa, who reads the province's sealed acts from the steps of the Governor's House at Alessar for a master who keeps to his villa."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Secretary

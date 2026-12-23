@@ -6,7 +6,7 @@ subType: npc
 description: "A young nobleman of Port Aelion, cousin of the late Kenrel Kardeth, newly returned from service abroad and asking pointed questions about how his cousin died on the Elanmere road."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, warrior]
   occupation: Lord

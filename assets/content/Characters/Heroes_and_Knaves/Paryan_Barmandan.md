@@ -6,7 +6,7 @@ subType: character
 description: "A master jeweler of Qarvelakhend whose mixed-metal pieces earn commissions from the Shebarader's court and the disapproval of the traditionalist masters."
 tags: [heroes-and-knaves, guilded, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Jeweler

@@ -7,7 +7,7 @@ description: "Grants water-breathing; enables underwater respiration. effect"
 tags: []
 data:
   kind: spell
-  icon: icon-water
+  icon: icon-badgeswater
   assocAffiliation: thalorna-note-affiliation-hidalis
   templatePriority: null
   packFolder: spells

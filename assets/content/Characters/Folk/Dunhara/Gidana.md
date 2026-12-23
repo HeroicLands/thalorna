@@ -6,7 +6,7 @@ subType: npc
 description: "A lean, smiling Varakan rider who offers to take a train in at half the Kamruz price and stands as the Varakan champion when the escort is put to a contest."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Rider-champion

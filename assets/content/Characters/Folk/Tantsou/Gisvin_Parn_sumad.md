@@ -6,7 +6,7 @@ subType: npc
 description: "Elder of the house of the raising from deep ground and Master of Works of Garn-guráz Hold, who keeps the terraces' water-works and the stronghold's own and wants the fortress the empire asks him to design built where the rock will bear it."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan, scholar]
   occupation: Master of Works

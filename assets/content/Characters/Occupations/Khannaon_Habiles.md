@@ -6,7 +6,7 @@ subType: npc
 description: "A Helionite timberwright of Thirenae with three decades of work in beams for houses, bridges and ships, who tells stories as well as he joins wood."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Timberwright

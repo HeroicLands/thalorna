@@ -6,7 +6,7 @@ subType: npc
 description: "Dutsa of Chendrapur, who wants the Maharava's word carried to the passes with the seal unbroken."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, mariner]
   occupation: Dutsa

@@ -8,7 +8,7 @@ subType: npc
 description: A lord commander and military leader who has commissioned numerous military maps and occasionally funds expeditions, named in Bazebos Porfirakit.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Lord Commander

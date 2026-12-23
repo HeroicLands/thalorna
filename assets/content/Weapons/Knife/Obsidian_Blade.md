@@ -6,7 +6,7 @@ description: "Volcanic-glass blade that cuts bone clean and shatters on hard use
 tags: []
 data:
   kind: weapon
-  icon: icon-broaddagger
+  icon: icon-lorcbroaddagger
   category: Knife
   weight: 0.8
   value: 40

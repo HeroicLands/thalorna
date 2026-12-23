@@ -7,7 +7,7 @@ description: "A fire dragon of two to four centuries, twenty-four to thirty-six 
 tags: [mythic, image-needed]
 data:
   packFolder: mythic
-  icon: icon-dragonheadft
+  icon: icon-faithtokendragonhead
   category: mythic
   templatePriority: null
   archetypes: []

@@ -6,7 +6,7 @@ subType: npc
 description: "Harred Wolford cuts and embroiders clothes in Ashford."
 tags: [guilded, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Clothier

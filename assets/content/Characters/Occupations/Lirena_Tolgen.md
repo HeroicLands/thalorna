@@ -6,7 +6,7 @@ subType: npc
 description: "A Provénzian skald of Jalnasdal, trained in the north by the Skalds' Circle, who sets the northern myths against the quarrels of the capital."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Skald

@@ -6,7 +6,7 @@ subType: npc
 description: "The Keeper of the Agreements of Morakaan, a man of the Marithoa who holds the terrace assembly's record word for word and recites the oldest agreements on the common granaries before a ration is set."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Keeper of the Agreements

@@ -6,7 +6,7 @@ subType: npc
 description: "The Halzi'a of the shrine-islands, a pilgrimage selat with the fewest soldiers and the lightest tax in the delta."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, cleric]
   occupation: Halzi'a

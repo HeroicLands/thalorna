@@ -6,7 +6,7 @@ subType: npc
 description: "The Voice of Succession of the Itsani priesthood at Kul'taq'an, who puts the question to the gods when a Ts'enmah dies and declares whether the heir is sanctioned."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, courtier]
   occupation: "Voice of Succession"

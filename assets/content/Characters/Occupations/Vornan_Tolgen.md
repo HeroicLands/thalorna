@@ -6,7 +6,7 @@ subType: npc
 description: "A self-taught philosopher of Pirnebris who asks in the taverns what the march owes the men it sends over the passes, and whose student is to be tried at the Winter Assize."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Scholar

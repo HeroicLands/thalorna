@@ -6,7 +6,7 @@ subType: npc
 description: "The Thaz'Lekhau of Lut-Uzn'era, High Priestess of the temple of Uzn'era, who presides over its council and advises the Gar-Au on fertility, childbirth and health."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, healer]
   occupation: Thaz'Lekhau

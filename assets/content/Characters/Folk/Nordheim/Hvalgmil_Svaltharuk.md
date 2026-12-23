@@ -8,7 +8,7 @@ subType: npc
 description: A pirate captain operating in Knalthstead waters under a thin veneer of legitimate merchant trade, named in Gnirthann Veturdomur.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner]
   occupation: Pirate Captain

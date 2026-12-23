@@ -6,7 +6,7 @@ subType: npc
 description: "The Prince of Mwonou, fifty-seven, who holds the terraced uplands of Tantsou through a drought and a famine, buys his rice from the Prince of Wongsen at that Prince's price, and is the bitter rival of the Prince of Kwozheng."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Prince

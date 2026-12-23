@@ -6,7 +6,7 @@ subType: npc
 description: "Truce-Rider of the Bujalur, who swears the tribe's camps in under the League's truce at the outer caravanserais each autumn."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [skirmisher, courtier]
   occupation: Truce-Rider

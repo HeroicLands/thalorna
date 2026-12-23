@@ -6,7 +6,7 @@ subType: npc
 description: The cautious jarl of Snarvfjord in the songs of the Age of Halls, who decides nothing of weight without Hnirmil the Wise; also named in Snarvfjord.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Jarl

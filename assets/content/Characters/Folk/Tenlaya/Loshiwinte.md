@@ -6,7 +6,7 @@ subType: npc
 description: The lodge owner whose stretch of the flint bluff at Flint Hill is the largest, who speaks for the pits at the autumn trading.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, artisan]
   occupation: Lodge owner

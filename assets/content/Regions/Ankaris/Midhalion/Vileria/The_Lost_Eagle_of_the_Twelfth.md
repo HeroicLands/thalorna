@@ -8,7 +8,7 @@ description: "The orkaima of the Doran Hilvan, the Twelfth, which went up into t
 tags: [artifact, vylaria]
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   weight: 10
   value: 0
   quality: 0

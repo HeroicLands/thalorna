@@ -6,7 +6,7 @@ subType: npc
 description: "War-Leader of the Kelgar of the Stormwùd, whose clan's herds Stormveld's jarls took in 638 and who led the burning of the High Jarl's steadings in the Nordfells in 639."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, woodsman]
   occupation: War-Leader of the Kelgar

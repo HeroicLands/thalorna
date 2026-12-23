@@ -6,7 +6,7 @@ subType: npc
 description: "The First of the Council of Nesthiros, a shipping house head who presides over the table the council shares with the admiralty and argues the cost of keeping the galleys at sea."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, mariner]
   occupation: First of the Council

@@ -6,7 +6,7 @@ subType: npc
 description: "The Ts'ikmah of K'ushi Ish'bal, lord of the upper half of the city, who takes precedence, leads in the rites and speaks first."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, warrior]
   occupation: "Ts'ikmah"

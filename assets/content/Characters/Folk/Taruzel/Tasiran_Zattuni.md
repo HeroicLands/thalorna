@@ -6,7 +6,7 @@ subType: npc
 description: "First of Hitusel’s council for the fourth spring, trying to find who sold the reef channel without turning every fishing household against its neighbors."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: ["trader"]
   occupation: "First of the Council"

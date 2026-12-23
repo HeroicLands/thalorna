@@ -7,7 +7,7 @@ description: "The first mate of the Tamzir, a fisherman's daughter from the coas
 tags: [heroes-and-knaves, tamzir-crew, tradesfolk]
 data:
   banner: tamzirbnr
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner]
   occupation: First Mate

@@ -6,7 +6,7 @@ subType: character
 description: "A master apothecary of Orzara who fell into the underworld and now makes poisons and antidotes for those who can pay, and will not poison children."
 tags: [heroes-and-knaves, guilded, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [healer, scholar]
   occupation: Apothecary

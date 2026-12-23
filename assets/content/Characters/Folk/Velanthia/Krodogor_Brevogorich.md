@@ -6,7 +6,7 @@ subType: npc
 description: "The prince of the frontier forts, who appoints every warden, lives in the fort's upper hall, eats the lowland's grain and takes the port's silver, and wants no bargain with a nest."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Prince

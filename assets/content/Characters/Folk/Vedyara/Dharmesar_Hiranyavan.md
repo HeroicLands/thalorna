@@ -6,7 +6,7 @@ subType: npc
 description: "Purohata of Shikhalaya, who wants the Priestly Court's reading of the reign of Jvalasundi accepted at the next acclamation."
 tags: [clergy]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: Purohata

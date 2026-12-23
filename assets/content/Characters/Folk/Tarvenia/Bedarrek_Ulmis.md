@@ -6,7 +6,7 @@ subType: npc
 description: "A shepherd of the Western March who has carried the green bough down Grumagando for twenty years with the ransoms of both sides, and who went down at this year's thaw and has not come back."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Shepherd and Bough-Carrier

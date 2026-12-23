@@ -6,7 +6,7 @@ subType: npc
 description: "The Master of the Woods of the Faith of K'ayik Ch'alish at Tsa'mash, who sources and seasons the copal resin, ceiba and mahogany and judges which wood a given rite requires."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, trader]
   occupation: "Master of the Woods"

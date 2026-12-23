@@ -6,7 +6,7 @@ subType: npc
 description: "The Keeper of the Star-Houses at K'ankul, who holds the authorization list for the codices of the Faith of Ish'ilan Ch'alish and is among the most petitioned officials in the city."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, cleric]
   occupation: "Keeper of the Star-Houses"

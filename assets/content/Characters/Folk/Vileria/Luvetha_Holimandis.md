@@ -6,7 +6,7 @@ subType: npc
 description: "The beloved younger sister of the alchemist Domrithas Vishardas, of a minor noble family of Nartun, who is believed to have died young of the Withering and whose apparent death set her brother on his search for a way past death."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Noblewoman

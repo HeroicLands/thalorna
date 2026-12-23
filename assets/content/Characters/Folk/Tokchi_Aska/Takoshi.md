@@ -6,7 +6,7 @@ subType: npc
 description: "A young Coal Bearer of the Fire Holder's household, who carries his word between New Fires under the fire's protection, to towns deciding whether they take the next coal."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [skirmisher]
   occupation: Coal Bearer

@@ -6,7 +6,7 @@ subType: npc
 description: "The senior elder of the Lightning-Marked lineage of the Storm Cults, a thin, upright woman who tells no lie and softens no reading, and whose word the cults cannot set aside."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, mage]
   occupation: Ruzhogar

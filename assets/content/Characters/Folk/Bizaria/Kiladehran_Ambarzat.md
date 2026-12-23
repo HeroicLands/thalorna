@@ -6,7 +6,7 @@ subType: npc
 description: A lady of House Genumáhr who has become something of a mentor to Ghofa Kepikot.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Merchant-princess

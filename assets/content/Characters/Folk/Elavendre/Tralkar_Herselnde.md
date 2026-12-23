@@ -6,7 +6,7 @@ subType: npc
 description: "A successful merchant captain of Port Aelion whose ship ignored Tárella Pelthal's warnings and met disaster, and who publicly blames her for the lost crew and missing cargo."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner, trader]
   occupation: Merchant Captain

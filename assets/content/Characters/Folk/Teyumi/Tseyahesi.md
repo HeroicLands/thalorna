@@ -6,7 +6,7 @@ subType: npc
 description: The seed keeper of the Corn clan in a canyon town north of the South House, who let her own grandchildren go hungry rather than open the seed jars in the last dry run.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Seed keeper

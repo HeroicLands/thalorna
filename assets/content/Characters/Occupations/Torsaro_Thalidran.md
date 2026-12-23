@@ -6,7 +6,7 @@ subType: npc
 description: "A young yeoman of Dúrgalis, a freeman of the barley farms who serves in the valley's militia against the bandits who raid the farms below the pass."
 tags: [soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Yeoman Infantry

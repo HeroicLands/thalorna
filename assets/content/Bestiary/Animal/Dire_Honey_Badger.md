@@ -7,7 +7,7 @@ description: "A four-foot, four-hundred-pound honey badger scaled to lethal size
 tags: [animal]
 data:
   packFolder: animals
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: animal
   templatePriority: null
   archetypes: []

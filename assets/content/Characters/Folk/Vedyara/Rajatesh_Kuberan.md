@@ -6,7 +6,7 @@ subType: npc
 description: "Koshadyoksha of Bharyastan, who wants the tribute counted into the escort's boxes and the same count read out at the other end."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: Koshadyoksha

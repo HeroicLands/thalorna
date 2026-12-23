@@ -6,7 +6,7 @@ subType: npc
 description: "Dovaq of the Bodekur, a woman of fifty-five who can say the Word as well as its keeper and holds a tribe that rode away from one union against joining the next."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: Dovaq

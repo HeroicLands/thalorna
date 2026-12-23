@@ -6,7 +6,7 @@ description: "Royal-sealed coin of alloyed gold; the great coin of merchants, no
 tags: [jewelry_cash]
 data:
   kind: miscgear
-  icon: coinsbdg
+  icon: badgescoins
   category: cash
   weight: 0.0077
   value: 35

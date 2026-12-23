@@ -6,7 +6,7 @@ subType: npc
 description: A widow of Whale Point who went east with her husband's boat, buried him among the East People, and came home to speak against sending the boats east.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Widow

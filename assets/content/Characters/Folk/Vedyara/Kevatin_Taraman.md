@@ -6,7 +6,7 @@ subType: npc
 description: "The master of the boatmen's shrena of Bharanya, who ferries pilgrims to the temple mounds."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, mariner]
   occupation: Boatman and shrena master

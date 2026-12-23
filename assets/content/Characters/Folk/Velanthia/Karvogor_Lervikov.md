@@ -6,7 +6,7 @@ subType: npc
 description: "The prince's paid warden of Torvogor Fort, who watches the landing where raiding canoes come ashore and keeps the bell and the signal fire on the hill beside the fort."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Warden of Torvogor Fort

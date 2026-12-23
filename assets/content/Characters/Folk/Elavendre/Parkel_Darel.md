@@ -6,7 +6,7 @@ subType: npc
 description: "The sergeant of a hired company of Áuldalon sell-swords who marched into the Silver Forests to guard an Order fellow's survey and did not march out."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Mercenary Sergeant

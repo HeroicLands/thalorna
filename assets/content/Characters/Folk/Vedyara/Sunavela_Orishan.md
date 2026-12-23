@@ -6,7 +6,7 @@ subType: npc
 description: "Rojni of Bhumipal, who wants her own revenues kept apart from the crown's arrears."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Rojni

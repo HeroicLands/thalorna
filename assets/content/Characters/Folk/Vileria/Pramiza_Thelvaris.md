@@ -6,7 +6,7 @@ subType: npc
 description: "An immensely wealthy widow of Orzara and patron of the theater, who has championed the playwright Makithos Vanardis through every controversy and pays for his most ambitious productions."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Patron of the Arts

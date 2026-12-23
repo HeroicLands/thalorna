@@ -6,7 +6,7 @@ subType: npc
 description: "A Jvelita of the Agmi-pantra whose ember-vessel burns low whenever he turns toward the forest, and who asks a traveler to walk the interior with him."
 tags: [clergy]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: Jvelita

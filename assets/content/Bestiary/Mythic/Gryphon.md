@@ -7,7 +7,7 @@ description: "A three-hundred-pound eagle-lion predator of legend, lean and supr
 tags: [mythic, image-needed]
 data:
   packFolder: mythic
-  icon: icon-griffinsymbol
+  icon: icon-delapouitegriffinsymbol
   category: mythic
   templatePriority: null
   archetypes: []

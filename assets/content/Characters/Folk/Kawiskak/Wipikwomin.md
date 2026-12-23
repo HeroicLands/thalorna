@@ -6,7 +6,7 @@ subType: npc
 description: "The eldest woman of the Beaver band, who reads the water for it and names its children, and who wants its empty beaver streams left alone until the beaver come back."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: Water-reader

@@ -6,7 +6,7 @@ description: "The wax tablet of a herald of the Imperial College of Heralds, wri
 tags: []
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: scribe
   weight: 0.5
   value: 2

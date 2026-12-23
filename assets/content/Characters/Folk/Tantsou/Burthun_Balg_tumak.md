@@ -6,7 +6,7 @@ subType: npc
 description: "Elder of the house of the trust of copper and Speaker at the Gate of Nalp-nugár Hold, among the oldest living Khazari, who answers the garrisons below the hold and the villages of the valleys and wants the Wandwo kept out of the archive."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, courtier]
   occupation: Speaker at the Gate

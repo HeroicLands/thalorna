@@ -6,7 +6,7 @@ subType: npc
 description: The king's reeve in the Málstead district, who collects his dues and holds his courts beside the marked stone.
 tags: [nordlands]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: King's reeve

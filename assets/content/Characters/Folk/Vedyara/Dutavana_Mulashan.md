@@ -6,7 +6,7 @@ subType: npc
 description: "Dutsa of the Forest Estates, who wants the mother-temples' price instructions carried to the coast and the Collective's weighing-house refused with courtesy."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: Dutsa

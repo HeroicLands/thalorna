@@ -6,7 +6,7 @@ subType: npc
 description: The ninth Lukwahakwa, chief of the Eagle House at Tsilkasis, who holds the first seat on the Cedar People's coast and has not answered the Bear House's feasts.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Chief of the Eagle House

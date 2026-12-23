@@ -6,7 +6,7 @@ subType: npc
 description: The healer of the Wolf House at Mukwasis, taught by a power of the sea, who goes to the Village of the Dead to bargain for any house's stolen soul and charges every chief the same.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [healer, cleric]
   occupation: Healer

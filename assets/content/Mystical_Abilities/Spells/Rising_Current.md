@@ -7,7 +7,7 @@ description: "Commands water flow; raises level or creates powerful currents."
 tags: []
 data:
   kind: spell
-  icon: icon-water
+  icon: icon-badgeswater
   assocAffiliation: thalorna-note-affiliation-hidalis
   templatePriority: null
   packFolder: spells

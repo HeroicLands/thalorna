@@ -6,7 +6,7 @@ subType: npc
 description: "Mistress of House Molvarates, the Elevated house of tax-farmers that holds the land-tax contracts of Hilen year by year, and offers the throne three years' silver now for the right to collect there for ten."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, courtier]
   occupation: Tax-Farmer

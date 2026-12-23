@@ -6,7 +6,7 @@ subType: npc
 description: "The Master of the Water Drums, who beats the drums that answer the god's thunder-voice at the coming of the first rains and trains the priests who beat with him."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, entertainer]
   occupation: Master of the Water Drums

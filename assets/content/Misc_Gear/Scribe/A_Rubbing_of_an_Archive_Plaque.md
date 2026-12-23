@@ -6,7 +6,7 @@ description: "A charcoal rubbing on bark-cloth of a carved slab or inscribed pla
 tags: [kalihara]
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: scribe
   weight: 0.1
   value: 0

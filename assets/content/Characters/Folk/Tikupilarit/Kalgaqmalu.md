@@ -6,7 +6,7 @@ subType: npc
 description: A hunter of Trading Shore who bargains with the Cedar People's canoes at the midsummer trade and keeps his bone armor oiled for the summers they come at night.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, warrior]
   occupation: Hunter and trader

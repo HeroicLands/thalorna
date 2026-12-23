@@ -7,7 +7,7 @@ description: "A timberwright of Khelzuret, born in the teak highlands to a famil
 tags: [heroes-and-knaves, guilded, tradesfolk]
 data:
   banner: khelathubnr
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Timberwright

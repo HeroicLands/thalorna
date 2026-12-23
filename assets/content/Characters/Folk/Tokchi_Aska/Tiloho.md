@@ -6,7 +6,7 @@ subType: npc
 description: The one-handed Shell Chief of the Last Shore, a former captain whose town's double canoes sail farther south than anyone's.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner, courtier]
   occupation: Shell Chief

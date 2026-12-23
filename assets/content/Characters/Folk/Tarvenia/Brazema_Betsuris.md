@@ -6,7 +6,7 @@ subType: npc
 description: The Master of the Fleet of Galvaren, a celebrated captain-admiral who commands the king's six galleys and has commissioned hulls from Dometh Graveth for two decades.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner, warrior]
   occupation: Captain-Admiral

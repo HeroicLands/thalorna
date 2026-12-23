@@ -6,7 +6,7 @@ subType: npc
 description: "A warden and poler of Ilkaivesto, the southern Senali conclave of Kì'ìch'chik, who knows every channel of the deep swamp and whistles the heron's call as he poles."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, woodsman]
   occupation: Warden of the Channels

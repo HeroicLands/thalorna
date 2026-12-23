@@ -6,7 +6,7 @@ subType: npc
 description: "The Delegate of the Hamlets around Noloa, a reed-cutter of the lake shore who speaks in the assembly for the farms and landings whose terraces are going under the water."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner]
   occupation: Delegate of the Hamlets of Noloa

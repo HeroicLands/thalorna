@@ -6,7 +6,7 @@ subType: npc
 description: "A delegate of Mavuranu in the terrace assembly, a tending-song teacher of the Koaluthei who speaks for the town where the return of the rains is kept at Wet-Turn."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Delegate of Mavuranu

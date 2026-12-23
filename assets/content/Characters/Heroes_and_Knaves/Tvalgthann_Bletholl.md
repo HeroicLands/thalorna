@@ -6,7 +6,7 @@ subType: character
 description: "A jester of Marvstead in Vithgard, a performer in the hersvald's hall whose wit carries messages to the powerful and who wonders what his gift is for."
 tags: [heroes-and-knaves, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Jester

@@ -6,7 +6,7 @@ subType: npc
 description: "The crown's bailiff at Bataren City, an affable officer who collects the crown's dues in the north and leases or sells the holdings that fall to the crown."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Bailiff

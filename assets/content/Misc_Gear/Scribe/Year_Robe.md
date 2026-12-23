@@ -6,7 +6,7 @@ description: "A bison robe painted with one picture for each winter, in two line
 tags: []
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: scribe
   weight: 4
   value: 40

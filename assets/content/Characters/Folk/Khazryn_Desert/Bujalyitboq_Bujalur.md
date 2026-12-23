@@ -6,7 +6,7 @@ subType: npc
 description: "Head of the easternmost Bujalur winter camp in the Eastern March's foothills, a polite and closed man of about forty who keeps his camp apart and his riders home while the League counts the camps."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, woodsman]
   occupation: Camp Head

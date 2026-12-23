@@ -6,7 +6,7 @@ subType: npc
 description: "A cooper's journeyman of Tvurnholm who tells the old riot stories in the lanes after the watch has passed."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [entertainer, artisan]
   occupation: Cooper's Journeyman

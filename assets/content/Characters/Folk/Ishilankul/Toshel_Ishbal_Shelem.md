@@ -6,7 +6,7 @@ subType: npc
 description: "The Ts'omilmah of a ward of Ish'ilankul, who keeps the ward's house of youths where its boys sleep from their fifteenth year, work the ward's labor and train for the levy and the captive-hunts."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: "Ts'omilmah"

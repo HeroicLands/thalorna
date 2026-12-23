@@ -6,7 +6,7 @@ subType: npc
 description: "Seboka, an acolyte of the Triyanga temple of Vyalendra, who wants the five years' training in all three forms finished and ordination requested."
 tags: [clergy]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: Seboka

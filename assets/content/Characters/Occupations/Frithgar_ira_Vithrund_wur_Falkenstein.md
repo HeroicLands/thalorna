@@ -6,7 +6,7 @@ subType: npc
 description: "A huscarl who fights with Falkenstein's war-band, trains its younger warriors and answers to the War Chief."
 tags: [soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Huscarl

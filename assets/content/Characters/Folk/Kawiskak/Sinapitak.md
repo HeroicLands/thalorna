@@ -6,7 +6,7 @@ subType: npc
 description: "The canoe builder and trader of the Fish band at the Fish Lake, who has sold the forest's furs and canoes to one band of the Grass People for years and has promised it canoes she has not built."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, artisan]
   occupation: Trader and canoe builder

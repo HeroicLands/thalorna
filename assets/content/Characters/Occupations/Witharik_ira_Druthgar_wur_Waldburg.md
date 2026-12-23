@@ -6,7 +6,7 @@ subType: npc
 description: "A shipwright who builds river-boats at Waldburg with his kin and apprentices for traders and war-bands."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Shipwright

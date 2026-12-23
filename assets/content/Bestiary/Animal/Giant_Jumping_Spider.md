@@ -7,7 +7,7 @@ description: "A foot-wide arachnid and active ambush hunter that stalks and poun
 tags: [animal]
 data:
   packFolder: animals
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: animal
   templatePriority: null
   archetypes: []

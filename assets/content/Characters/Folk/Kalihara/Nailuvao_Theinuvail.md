@@ -6,7 +6,7 @@ subType: npc
 description: "The Speaker of Theivao, a saddle-walker of the Theinuvail who presides over the west-coast assembly in her town's year and carries a coast whose water changes faster than its agreements."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, mariner]
   occupation: Speaker of Theivao

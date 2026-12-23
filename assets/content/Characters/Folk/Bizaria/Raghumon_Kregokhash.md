@@ -6,7 +6,7 @@ subType: npc
 description: A conservative member of the Zulen Fisera, allied with the conservatives of the chapterhouse, named in Dókhehran Fefes.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mage, scholar]
   occupation: Marendos of the Zulen Fisera

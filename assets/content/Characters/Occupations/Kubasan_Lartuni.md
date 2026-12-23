@@ -6,7 +6,7 @@ subType: npc
 description: "A scribe of Yamuzel's harbor streets who writes crews' articles, bills of lading, letters and the veterans' claims to their promised land, and writes too many of them for nothing."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Scribe

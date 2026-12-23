@@ -7,7 +7,7 @@ description: "A small, heavily armored arid-land reptile, far less deadly than l
 tags: [animal]
 data:
   packFolder: animals
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: animal
   templatePriority: null
   archetypes: []

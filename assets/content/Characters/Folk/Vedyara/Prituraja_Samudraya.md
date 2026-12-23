@@ -6,7 +6,7 @@ subType: npc
 description: "Captain-merchant of Nilatir, a chandler's son who owns two coasters and carries Vyalendra's cloth down the coast to the Moon-Mouth."
 tags: [tradesfolk, guilded]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner, trader]
   occupation: Captain-Merchant

@@ -6,7 +6,7 @@ subType: character
 description: "The head cook of the Ratnisen House Inn at Rajepur, a devotee of Rasikara, whose traditional table is known to every pilgrim and cook of the Spring Festival."
 tags: [heroes-and-knaves, common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Cook

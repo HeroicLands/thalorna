@@ -6,7 +6,7 @@ subType: npc
 description: Kalipsa’s master mason, who wants the shifted block of the Old Mole wedged before another storm opens the harbor works.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Master Mason

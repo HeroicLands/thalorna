@@ -6,7 +6,7 @@ subType: npc
 description: "Grain-Factor of the Naqkhakur, who carries the Velanthian grain east along the road and sells it at the market-camps."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, courtier]
   occupation: Grain-Factor

@@ -6,7 +6,7 @@ subType: npc
 description: "Wife of the Bujalur camp head Bujalyitboq, who keeps his tent in the easternmost winter camp in the Eastern March's foothills and answers a guest's question before her husband can."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Householder

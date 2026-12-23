@@ -6,7 +6,7 @@ subType: npc
 description: "Besikar’s First of the Council, keeping the city’s business moving while debt calls and the watch around the Monument strain its peace."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: First of the Council

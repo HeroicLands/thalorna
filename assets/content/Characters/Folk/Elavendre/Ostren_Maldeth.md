@@ -6,7 +6,7 @@ subType: npc
 description: "An inquirer of the Arcane Inquisition at Péravel, a quiet man in gray who buys papers and asks nothing about where they were found."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [infiltrator, scholar]
   occupation: Inquirer

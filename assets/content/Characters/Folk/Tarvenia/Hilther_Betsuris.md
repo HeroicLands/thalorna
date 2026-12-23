@@ -6,7 +6,7 @@ subType: npc
 description: A mendicant of the hiring yards at Valthari, who begs for the road's faith and carries the news of every company that has sailed from the quays.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Mendicant

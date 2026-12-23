@@ -6,7 +6,7 @@ subType: npc
 description: The king's reeve of the Skulfheim mining district, who weighs each camp's ore against what the king's smiths are owed.
 tags: [nordlands]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: King's reeve

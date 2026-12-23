@@ -6,7 +6,7 @@ subType: npc
 description: A monk keeper of a monastery of the Eastern Rite who acknowledges that Mivios Zapemes's work serves a purpose.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: Monk

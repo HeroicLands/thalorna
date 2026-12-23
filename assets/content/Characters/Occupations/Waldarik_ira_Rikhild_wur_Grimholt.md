@@ -6,7 +6,7 @@ subType: npc
 description: "A tentmaker who sews and repairs canvas for the river travelers and war-bands at Grimholt's landing."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Tentmaker

@@ -6,7 +6,7 @@ subType: character
 description: "A shieldmaiden and rune-student of Odvar who breaks the warlock Svulthorv's hold on a village."
 tags: [paragon, heroes-of-asguard, soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, scholar]
   occupation: Shieldmaiden

@@ -6,7 +6,7 @@ subType: npc
 description: "The Keeper of the Agreements of Theivao, a man of the Theilavori who holds the west-coast assembly's record word for word, including each turning's grounds, which are the first thing it forgets."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Keeper of the Agreements

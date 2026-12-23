@@ -6,7 +6,7 @@ subType: character
 description: "A Tellumi armorer of Kethramír's old quarter, a daughter of the Parnazar stone-traders and pupil of Vemuna Tamkerun, whose ornamented blades caravan masters and collectors buy and the traditional smiths despise."
 tags: [heroes-and-knaves, guilded, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Weaponcrafter (Armorer)

@@ -6,7 +6,7 @@ subType: npc
 description: An aging administrator who conducts much of his business from a corner table, named in Stemios Hodikot.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Quartermaster of the Silver Citadel

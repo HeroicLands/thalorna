@@ -6,7 +6,7 @@ subType: npc
 description: "The Master of the College of the Line at Péravel, a Bard of the Circle who decides which of the houses' proofs the College will hear and who must say whether it will sing the prince's line at Elanmere."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, courtier]
   occupation: Bard

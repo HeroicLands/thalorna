@@ -6,7 +6,7 @@ subType: character
 description: "A priest of The Sacred Forge in Órashion, known across the Bizarian League for rites that mend grief and broken households."
 tags: [heroes-and-knaves, clergy]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, healer]
   occupation: Priest

@@ -6,7 +6,7 @@ subType: npc
 description: "The Captain of the Meglai, a Zabu who commands the standing city guard of Galezkara and keeps the grain quays and the dole lines in order."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Captain of the Meglai

@@ -7,7 +7,7 @@ description: "A highly intelligent pack-hunting reptile up to twelve feet long, 
 tags: [animal]
 data:
   packFolder: animals
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: animal
   templatePriority: null
   archetypes: []

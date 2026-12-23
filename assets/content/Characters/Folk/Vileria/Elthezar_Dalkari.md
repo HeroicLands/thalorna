@@ -6,7 +6,7 @@ subType: npc
 description: "A niche-mason of the Necropolis of Orzara without work since the burial clubs began to bury on credit, who knows every tomb on the eastern roads by its stone."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Niche-mason

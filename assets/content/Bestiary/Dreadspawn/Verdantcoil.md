@@ -7,7 +7,7 @@ description: "A colossal, patient made snake that lurks motionless in ancient fo
 tags: [dreadspawn]
 data:
   packFolder: dreadspawn
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: dreadspawn
   templatePriority: null
   archetypes: []

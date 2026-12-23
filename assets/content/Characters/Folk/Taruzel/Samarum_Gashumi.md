@@ -6,7 +6,7 @@ subType: npc
 description: "A docker of Besikar's waterfront, Unfree and bound by the city's court to seven years' work for a debt he says he repaid in coin."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Docker

@@ -6,7 +6,7 @@ subType: npc
 description: "Preparer of the Chaya-vreta, who wants another's business prepared so the misdirection is ready and the preparer gone before it begins."
 tags: [underworld]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [infiltrator, skirmisher]
   occupation: Preparer

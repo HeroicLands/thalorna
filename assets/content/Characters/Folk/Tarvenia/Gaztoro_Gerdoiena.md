@@ -6,7 +6,7 @@ subType: npc
 description: "The Speaker of the Council of the Free Territory of Eskarath, an elder of Gerdoibun who gives each delegate his turn in the meadow at Gaztorai and goes up to Lezkora to hear the terms of the crown sworn."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: Speaker of the Council

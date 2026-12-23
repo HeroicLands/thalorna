@@ -6,7 +6,7 @@ subType: npc
 description: "Ambassador of the Republic of Ondareth, who carries the Senate's business to Veldareth and the mainland and presses the Table of Veldareth to say whose Speaker its Speaker is."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, infiltrator]
   occupation: Ambassador

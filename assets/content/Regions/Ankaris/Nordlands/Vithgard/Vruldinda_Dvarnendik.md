@@ -6,7 +6,7 @@ subType: npc
 description: The harbor-reeve of Dvarnvík, whose harbor door never bars a ship and whose tolls and quay disputes she keeps.
 tags: [nordlands]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, courtier]
   occupation: Harbor-reeve

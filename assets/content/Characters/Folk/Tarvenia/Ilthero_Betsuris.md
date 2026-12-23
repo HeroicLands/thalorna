@@ -6,7 +6,7 @@ subType: npc
 description: "The First of the Council of Ólvestra, head of a moneylending house who presides over the chartered council of merchant and moneylending houses that governs the royal city under the High King's charter."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, courtier]
   occupation: First of the Council

@@ -6,7 +6,7 @@ subType: npc
 description: "A village woman drawn from the southern cantons to the frontier posts before harvest."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Levy Woman

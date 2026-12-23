@@ -6,7 +6,7 @@ subType: npc
 description: "Sabhapavi of the Gold Mountain Janpoda and senior priest of Middle Suvargeri, who wants the three priesthoods' consultation kept alive and the gold's allocation settled before it reaches the sabhra."
 tags: [clergy]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, courtier]
   occupation: Sabhapavi

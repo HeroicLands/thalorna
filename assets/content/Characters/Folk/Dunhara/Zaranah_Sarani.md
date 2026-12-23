@@ -6,7 +6,7 @@ subType: npc
 description: "A wealthy horse-dealer and landholder of Parzavad, styled Lady, who has bought the care of her stud from Rudavah Farrud since Rudavah was a girl in Velkash's yard and shields the ostler from the officials her stubbornness offends."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: Horse-Dealer

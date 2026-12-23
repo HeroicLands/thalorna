@@ -6,7 +6,7 @@ subType: npc
 description: "A drummer of Belekos who keeps the beat for the great houses' games in the city's arena and plays their gatherings loud enough to be heard from the street."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [entertainer]
   occupation: Musician (Drums)

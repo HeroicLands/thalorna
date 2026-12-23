@@ -6,7 +6,7 @@ subType: npc
 description: The oldest company elder in the Canyon of Houses, whom its sickbeds send for, who would lead a Dry Search at the canyon feast and whose own mother was named in the last search he walked in.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [healer, cleric]
   occupation: Company elder

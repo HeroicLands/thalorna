@@ -6,7 +6,7 @@ subType: npc
 description: "A bodyguard of Sharimun hired by the merchants who come for the Arbitrators' sessions, to walk them and their papers from their lodgings to the porch of the Khurutun."
 tags: [soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Bodyguard

@@ -6,7 +6,7 @@ subType: npc
 description: "A sapper of Marthelea, trained in tunnel construction and demolition, who aspires to become a master sapper and design fortifications."
 tags: [soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, artisan]
   occupation: Man-at-Arms (Sapper)

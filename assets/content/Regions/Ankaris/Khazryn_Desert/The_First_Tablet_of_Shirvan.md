@@ -6,7 +6,7 @@ description: "The tablet the first lineage of the Tellumi carried unpressed down
 tags: [artifact, khazryn]
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   weight: 1
   value: 0
   quality: 0

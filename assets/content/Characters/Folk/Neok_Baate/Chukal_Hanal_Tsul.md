@@ -6,7 +6,7 @@ subType: npc
 description: "A forest guide of the eastern valleys of Ne'ok Ba'ate who leads traders and pilgrims along the wet-season trails and turns back when the rain takes a trail away."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Forest guide

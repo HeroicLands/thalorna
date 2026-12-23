@@ -7,7 +7,7 @@ description: "A gray-white root said to run under the dead ground of a withering
 tags: [shadowspawn, image-needed]
 data:
   packFolder: shadowspawn
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: shadowspawn
   templatePriority: null
   archetypes: []

@@ -6,7 +6,7 @@ description: "The ring an Orzaran wears on race day to show his racing faction, 
 tags: []
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: jewelry
   weight: 0.02
   value: 0.125

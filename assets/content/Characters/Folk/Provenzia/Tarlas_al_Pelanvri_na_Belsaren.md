@@ -6,7 +6,7 @@ subType: npc
 description: "The new lord of Belsaren, a Pélanvri kinsman the Marshal installed in place of a deposed Tanevar house, who must end the vale's bandit raids before the Marshal gives his lordship to someone else."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Lord of Belsaren

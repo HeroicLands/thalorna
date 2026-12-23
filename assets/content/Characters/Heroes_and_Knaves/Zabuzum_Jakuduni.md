@@ -7,7 +7,7 @@ description: "A Taruzelian veteran of the Battle of Tamzir Shoals who captains t
 tags: [heroes-and-knaves, tamzir-crew, tradesfolk]
 data:
   banner: tamzirbnr
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner]
   occupation: Ship Captain

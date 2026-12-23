@@ -6,7 +6,7 @@ subType: npc
 description: "The clerk of Pashinar's Guild Board, who has kept its books for thirty years and enters every name on the Forgetting in his own hand."
 tags: [guilded, administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, courtier]
   occupation: Bureaucrat

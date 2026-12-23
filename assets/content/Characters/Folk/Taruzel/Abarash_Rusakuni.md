@@ -6,7 +6,7 @@ subType: npc
 description: "Master designer of the Rusakuni of Bazunel, whose loft draws the Corsair League's galleys, who sits for the shipwrights on the city's council and wants his house free to sell its lines to any yard that pays."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan, guildsperson]
   occupation: Master Designer

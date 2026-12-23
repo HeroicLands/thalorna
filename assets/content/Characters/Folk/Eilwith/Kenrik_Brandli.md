@@ -6,7 +6,7 @@ subType: npc
 description: A patrolman of Sùndòrwiind who knows its yard, cistern and gorge trail.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Patrolman

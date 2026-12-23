@@ -6,7 +6,7 @@ subType: npc
 description: "The Kulumbal of Shelem, a scribe of the royal house who chooses what each new stone records of the Ts'enmah's reign and raises one at every turn of the count."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, artisan]
   occupation: Kulumbal of Shelem

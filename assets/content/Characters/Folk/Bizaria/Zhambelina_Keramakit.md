@@ -6,7 +6,7 @@ subType: npc
 description: The current head of the Teamsters' Guild, who values Órashkar Naulakit as an unofficial advisor on standards and practices.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [guildsperson]
   occupation: Guild Master

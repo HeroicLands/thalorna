@@ -7,7 +7,7 @@ description: "A giant flightless carrion bird ruling barren rocky wastes, savage
 tags: [animal]
 data:
   packFolder: animals
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: animal
   templatePriority: null
   archetypes: []

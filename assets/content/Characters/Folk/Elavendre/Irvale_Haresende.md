@@ -6,7 +6,7 @@ subType: npc
 description: "The crown's Sheriff of Éllive, a knight of the basin who holds the crown's pleas in the heartland shire from Péravel and rides out to the grain hall at Ruthelmar and the orchard court at Lámanis."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Sheriff

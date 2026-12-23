@@ -6,7 +6,7 @@ subType: npc
 description: "The Warden of the Common Stores of the Faith of K'anish Ha'kan at Ish'ilankul, who holds the granaries that feed the harvest festival and decides the ration when a season fails."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, courtier]
   occupation: "Warden of the Common Stores"

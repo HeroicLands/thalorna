@@ -6,7 +6,7 @@ subType: npc
 description: "An Outcaste of the Moon-Mouth beach who rose from the oar to Nau-senapavi, commander of Chendrapur's fleet, and holds the office on the Maharava's word without the temples' confirmation."
 tags: [heroes-and-knaves, soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner, warrior]
   occupation: Nau-senapavi

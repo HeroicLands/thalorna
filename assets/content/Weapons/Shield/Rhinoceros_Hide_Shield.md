@@ -6,7 +6,7 @@ description: "Warrior-caste heraldic shield of cured rhinoceros hide; lighter th
 tags: []
 data:
   kind: weapon
-  icon: icon-roundshield
+  icon: icon-willdabeastroundshield
   category: Shield
   weight: 3.5
   value: 210

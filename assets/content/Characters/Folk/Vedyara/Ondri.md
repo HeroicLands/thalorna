@@ -6,7 +6,7 @@ subType: npc
 description: "A path-mother of the Earth-given at the Bharava margin, who sells the float-crews lashing-cane cheap and holds that a margin that reads wrists reads the gatherers' next."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Path-mother

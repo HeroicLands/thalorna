@@ -6,7 +6,7 @@ subType: npc
 description: A mainland official of the Empire of Tantsou, taken in a coastal raid by the raiders of Rinjai and kept as a guest and a pledge in the red hall at Rinwu.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: Prefect

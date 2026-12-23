@@ -6,7 +6,7 @@ subType: npc
 description: "Purohata of the Cattle-Road, who wants the herds moved on the day the stars allow and the rite said at the first well."
 tags: [clergy]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, woodsman]
   occupation: Purohata

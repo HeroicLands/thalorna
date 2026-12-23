@@ -6,7 +6,7 @@ subType: npc
 description: "The Halzi'a of the forward forts beyond the first cataract, the empire's hardest postings."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Halzi'a

@@ -6,7 +6,7 @@ subType: npc
 description: The kettle holder of the copper smiths of Hammerstone, who has not told her speaker which answer she wants him to give the great council about the copper going south.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, artisan]
   occupation: Kettle holder

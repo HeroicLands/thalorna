@@ -6,7 +6,7 @@ subType: character
 description: "A healer of Krisamar, Academy-trained but at odds with its forms, who treats the port and the hill villages by instinct."
 tags: [heroes-and-knaves, guilded, mages]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mage, healer]
   occupation: Mage (Healing)

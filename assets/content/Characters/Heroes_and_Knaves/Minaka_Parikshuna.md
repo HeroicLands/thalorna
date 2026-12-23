@@ -6,7 +6,7 @@ subType: character
 description: "The head chef of the Devakara kitchen in Vyalendra, trained under Master Mahakirti and known across Vedyara for her exacting standards."
 tags: [heroes-and-knaves, common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Cook

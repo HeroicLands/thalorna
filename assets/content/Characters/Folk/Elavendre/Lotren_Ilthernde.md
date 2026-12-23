@@ -6,7 +6,7 @@ subType: npc
 description: "The crown's Sheriff at Valdun, who won Parthun Pelthal his clerkship and now signs what Parthun puts before him."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Sheriff

@@ -6,7 +6,7 @@ description: "A halved copper tally, one struck per caravan at the customs-house
 tags: []
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: scribe
   weight: 0.02
   value: 0

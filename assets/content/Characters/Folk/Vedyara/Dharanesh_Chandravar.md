@@ -6,7 +6,7 @@ subType: npc
 description: "Maharava of the Moon House of Chendrapur, who wants the crown's bargain with the Nine Houses kept and every refusal explained."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Maharava

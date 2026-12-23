@@ -6,7 +6,7 @@ subType: npc
 description: "The foreman of a working on released ground above Elanmere, a ruthless operative who regards Árevin Lidren's warnings as expensive obstacles to her quota."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [guildsperson, warrior]
   occupation: Foreman

@@ -6,7 +6,7 @@ subType: npc
 description: "The Warden of Morthal, the crown's captain of the riders and road-watchmen who hold the bay road round the head of Lísere Bay, and who stop at the tree line with the raiders in sight."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, woodsman]
   occupation: Warden of Morthal

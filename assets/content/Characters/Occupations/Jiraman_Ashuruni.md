@@ -6,7 +6,7 @@ subType: npc
 description: "A singer of Yamuzel's Veterans' Quarter who sings the war's songs in the veterans' halls, makes his own instruments, and is wanted on Review night both in the halls and at the banquet on the height."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Shudarum

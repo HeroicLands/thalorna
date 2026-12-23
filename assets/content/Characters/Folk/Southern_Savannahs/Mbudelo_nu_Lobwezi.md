@@ -6,7 +6,7 @@ subType: npc
 description: "Paramount of the Lobwezi, who keeps the clan's villages and their griots in one order of precedence and sits at the Great Lubemo as the keeper of its record."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: Paramount

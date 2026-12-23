@@ -6,7 +6,7 @@ subType: npc
 description: "The present chair of the Elders of Sorvadakhend, who has kept the town's stores through two bad years without opening the court's reserve."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Chair of the Elders

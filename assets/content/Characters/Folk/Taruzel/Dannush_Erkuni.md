@@ -6,7 +6,7 @@ subType: npc
 description: "A dock porter of Besikar and the son of a veteran of the harbor boats, who works the strongroom nights of a waterfront veterans' hall that keeps the Unchained oath."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [infiltrator, skirmisher]
   occupation: Dock porter

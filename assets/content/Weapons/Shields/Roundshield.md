@@ -6,7 +6,7 @@ description: "Oak circular shield with iron-domed boss; common soldier's line-wa
 tags: []
 data:
   kind: weapon
-  icon: roundshield
+  icon: willdabeastroundshield
   category: Shield
   weight: 6
   value: 50

@@ -6,7 +6,7 @@ subType: npc
 description: The Lawspeaker of Targud, who recites the law at Tvalgard and declares what it says of a bundi's duty on the wall.
 tags: [nordlands]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Lawspeaker

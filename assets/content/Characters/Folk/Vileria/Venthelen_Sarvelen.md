@@ -6,7 +6,7 @@ subType: npc
 description: "A centurion's widow who keeps a cookshop on the Spire Circle in Orzara's Warrens, where the porters eat at dawn, the stairs leave word for one another, and every rumor of the lanes is sold with the bread."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, courtier]
   occupation: Cookshop keeper

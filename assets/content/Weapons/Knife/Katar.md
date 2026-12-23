@@ -6,7 +6,7 @@ description: "H-gripped forearm-blade for knuckle-punch; tavern brawler's forcin
 tags: []
 data:
   kind: weapon
-  icon: icon-broaddagger
+  icon: icon-lorcbroaddagger
   category: Knife
   weight: 1
   value: 60

@@ -6,7 +6,7 @@ subType: npc
 description: "Winrith Alverton draws maps and landscapes in Dùnmir."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, artisan]
   occupation: Cartographer/Artist

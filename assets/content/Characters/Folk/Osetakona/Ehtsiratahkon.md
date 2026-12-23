@@ -6,7 +6,7 @@ subType: npc
 description: A girl of a trading household on the copper landing at Two Rivers.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: Daughter of a trading household

@@ -6,7 +6,7 @@ subType: npc
 description: A minor ruler on the empire's borders who turned against House Zarkedis in its moment of need.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Arsir

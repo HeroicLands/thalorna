@@ -6,7 +6,7 @@ subType: creature
 description: The hooked, jointed made thing the Sùndòrwiind garrison names for the ropes in its heights.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: []
   occupation: Khezmel

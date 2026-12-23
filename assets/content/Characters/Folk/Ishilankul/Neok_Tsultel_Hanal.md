@@ -6,7 +6,7 @@ subType: npc
 description: "The Blood-Workers' keeper of the field ledger, who enters every working a band spends against its home city's account and brings it to the Warden of the Debt at each month's close."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, cleric]
   occupation: Keeper of the Field Ledger

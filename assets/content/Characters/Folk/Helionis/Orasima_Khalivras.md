@@ -6,7 +6,7 @@ subType: npc
 description: "The headmistress of the Academy of the Silver Veil at Kalidria, a hetairin who leads the school, hears the Lessons with its teachers, and wants its graduates protected and kept out of the Velvet Hand's reach."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: Headmistress

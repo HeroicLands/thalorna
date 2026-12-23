@@ -7,7 +7,7 @@ description: "A fox-sized desert solifugid, neither venomous nor web-spinning, t
 tags: [animal, image-needed]
 data:
   packFolder: animals
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: animal
   templatePriority: null
   archetypes: []

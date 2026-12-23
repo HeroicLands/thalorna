@@ -6,7 +6,7 @@ subType: npc
 description: A Twinblade knight of Ólvestra, sworn to Árdavon's thresholds, who has sworn to bring Drazha Vezhnur of the Black Flame to justice.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Knight

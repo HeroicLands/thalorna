@@ -6,7 +6,7 @@ subType: npc
 description: An officer of the Maiju, who keep the horse pastures of Zenjai and the roll of the northern levy's mounts in the stable-yard at Buiwu.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, woodsman]
   occupation: Horse Officer

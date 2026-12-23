@@ -6,7 +6,7 @@ subType: npc
 description: "The oldest Charvad person of the Zhitavesh lowland, the district's envoy in the town at eight, which sits above the grain square by its own choice and hears every price struck there, has stayed at eight for longer than any person living remembers on young it buys from the rearers, and gives a body to every assembly of the district."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, courtier]
   occupation: Envoy of the district to Zhitavesh

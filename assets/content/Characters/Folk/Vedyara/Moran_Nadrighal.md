@@ -6,7 +6,7 @@ subType: npc
 description: "A runaway bonded servant who strips the grain barges at the Jalaghat landing from a flat boat and keeps her crew out of the order's reach."
 tags: [underworld]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner, skirmisher]
   occupation: River-pirate

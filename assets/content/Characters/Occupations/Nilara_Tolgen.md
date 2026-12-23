@@ -6,7 +6,7 @@ subType: npc
 description: "A yeoman archer of the lord of Ilovren's household in Keravel Vale, who has begun to wonder why the household's patrols always arrive too late."
 tags: [soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [skirmisher]
   occupation: Yeoman Archer

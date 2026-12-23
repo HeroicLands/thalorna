@@ -6,7 +6,7 @@ subType: npc
 description: "A factor of Lyenrik's Master of Commerce, who comes to Ibotsain with a gift for the elders and a request for a toll-road over Leparrun's pass."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: Factor

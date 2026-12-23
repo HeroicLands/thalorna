@@ -6,7 +6,7 @@ subType: npc
 description: The First Marendos of the Order of the Sealed Word, a man in his sixties who presides over the order from its mother-house in Ólvestra during a period of tension with several of the Aureldian crowns.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, cleric]
   occupation: First Marendos

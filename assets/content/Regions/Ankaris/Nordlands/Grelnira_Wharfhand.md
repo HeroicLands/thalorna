@@ -6,7 +6,7 @@ subType: npc
 description: "A Gnaldurholm ferrywoman who takes every fare before the crossing and knows who among the islet's powers is paying for which seat."
 tags: [nordlands]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: Ferrywoman

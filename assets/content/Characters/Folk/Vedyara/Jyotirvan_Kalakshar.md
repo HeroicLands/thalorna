@@ -6,7 +6,7 @@ subType: npc
 description: "Ganoka of Bharyastan, who wants the tribute escort sent out in the hour the reckoners compute and the priests accept."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, mage]
   occupation: Ganoka

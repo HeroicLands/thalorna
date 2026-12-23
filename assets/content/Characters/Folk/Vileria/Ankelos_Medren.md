@@ -6,7 +6,7 @@ subType: npc
 description: "A tenant farmer of the Kervalara villages whose cottage the imperial game-reserve's paling took last spring, and who went into the emperor's forest and has not come out."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman, skirmisher]
   occupation: Tenant farmer and poacher

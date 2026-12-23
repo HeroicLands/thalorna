@@ -6,7 +6,7 @@ subType: npc
 description: "The warden the caravansary masters of Karvashion send to keep the water of one of its caravan towns, the sweet-water cistern of Halzikos or the spring of Krenel, and to set the price a caravan pays for it."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [guildsperson]
   occupation: Water-Warden

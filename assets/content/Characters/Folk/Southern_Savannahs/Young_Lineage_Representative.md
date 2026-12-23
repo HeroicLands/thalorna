@@ -6,7 +6,7 @@ subType: npc
 description: "A young man of a clan's lineage sent to Heto Lubemo to watch and learn."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Lineage Representative

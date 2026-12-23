@@ -6,7 +6,7 @@ description: "Imperial gold coin of the Tarmeks Orzan; the largest Vilérian den
 tags: [jewelry_cash]
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: cash
   weight: 0.033
   value: 160

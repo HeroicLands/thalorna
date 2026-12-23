@@ -6,7 +6,7 @@ subType: npc
 description: "A genial drinker at the quay inns of Brelavesh who buys rounds in lowland silver and carries the news of the river from table to table."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [infiltrator, entertainer]
   occupation: Miller's Man

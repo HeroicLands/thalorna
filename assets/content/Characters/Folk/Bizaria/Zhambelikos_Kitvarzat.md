@@ -6,7 +6,7 @@ subType: npc
 description: Captain of a rival company, a competitor from a neighboring military unit chosen for a prestigious campaign over Árshazur Gavios's.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Captain of a rival company

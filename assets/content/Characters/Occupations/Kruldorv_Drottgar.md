@@ -6,7 +6,7 @@ subType: npc
 description: "An enslaved farmer of the Nalthmark frontier farms, born into slavery, strong and enduring, who has not accepted his overseers' authority."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Farmer

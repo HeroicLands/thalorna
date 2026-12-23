@@ -6,7 +6,7 @@ subType: npc
 description: "A household steward of the capital who competes for the same posts as Githiya Zab'Anlethu, and spreads what he can about her temper"
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: "Household Steward"

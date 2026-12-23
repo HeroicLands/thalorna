@@ -6,7 +6,7 @@ subType: npc
 description: "Ganoka of Bhumipal, who wants a campaign hour that is the same by the computed year and the sighted one."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, mage]
   occupation: Ganoka

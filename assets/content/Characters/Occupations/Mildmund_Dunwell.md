@@ -6,7 +6,7 @@ subType: npc
 description: "Mildmund Dùnwell tends cattle and sheep around Brinhallow."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Herder

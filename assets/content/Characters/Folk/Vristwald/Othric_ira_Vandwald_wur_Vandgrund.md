@@ -6,7 +6,7 @@ subType: npc
 description: "The keeper of the guesthouse at Dunkelholt, who opens the door before anyone knocks and sends his guests down the cellar stair to keep his wife alive."
 tags: [gm]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Guesthouse Keeper

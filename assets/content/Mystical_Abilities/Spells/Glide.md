@@ -7,7 +7,7 @@ description: "Caster descends slowly; falls without impact or harm sustained."
 tags: []
 data:
   kind: spell
-  icon: icon-water
+  icon: icon-badgeswater
   assocAffiliation: thalorna-note-affiliation-hidalis
   templatePriority: null
   packFolder: spells

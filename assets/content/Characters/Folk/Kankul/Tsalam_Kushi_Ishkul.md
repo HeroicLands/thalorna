@@ -6,7 +6,7 @@ subType: npc
 description: "The Master of the Cords at the Star House, who has each city's tables knotted into k'otsel cord for the Speaking Road and records which cord went to which city on which day."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, artisan]
   occupation: Master of the Cords

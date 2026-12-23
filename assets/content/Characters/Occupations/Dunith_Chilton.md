@@ -6,7 +6,7 @@ subType: npc
 description: "Dùnith Chilton is a priest of Ólvenia in Ashford."
 tags: [clergy]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, courtier]
   occupation: Priest

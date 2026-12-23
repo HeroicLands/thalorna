@@ -6,7 +6,7 @@ subType: npc
 description: "A Senalo of Nelpesto who grows and gathers the herbs in the forest's clearings, meets the empire's factor at the forest's edge, and is the face of the enclave to every Nouwen village that lives beside the wood."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman, healer]
   occupation: Keeper of the Clearings

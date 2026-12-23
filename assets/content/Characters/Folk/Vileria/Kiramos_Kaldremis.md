@@ -6,7 +6,7 @@ subType: npc
 description: "Head of the Sekran, keeping the Order’s hunted register and pressing cases his commission can sustain."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mage, scholar]
   occupation: Head of the Sekran

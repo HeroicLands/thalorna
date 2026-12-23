@@ -7,7 +7,7 @@ description: "The animated spirit of ancient magic-steeped plants, haunting old 
 tags: [spirit]
 data:
   packFolder: spirit
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: spirit
   templatePriority: null
   archetypes: []

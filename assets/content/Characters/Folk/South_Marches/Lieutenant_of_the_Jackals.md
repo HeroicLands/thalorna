@@ -6,7 +6,7 @@ subType: npc
 description: "A lieutenant of the Jackals who holds a western stage of Khuqet-Zalu and its well."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Lieutenant

@@ -6,7 +6,7 @@ subType: character
 description: "An astrologer of Shebarakhend who reads the sky for farmers and villagers and keeps the sowing calendar of the elders of Sorvadakhend."
 tags: [heroes-and-knaves, guilded, mages]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mage, scholar]
   occupation: Astrologer

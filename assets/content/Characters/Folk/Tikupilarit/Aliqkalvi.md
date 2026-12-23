@@ -6,7 +6,7 @@ subType: npc
 description: The ivory carver of Cliff Place, who sets out the line of lamps across the ice whenever the shaman Pinaqaklu goes beneath, and counts every lamp until she comes back.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Carver

@@ -6,7 +6,7 @@ subType: npc
 description: "The Lieutenant of the Admiral at Sarmelis, a knight who keeps the crown's three cutters at the mole and answers to the Admiral for the bay, not to the sheriff on the quay."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner, warrior]
   occupation: Lieutenant of the Admiral

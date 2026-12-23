@@ -6,7 +6,7 @@ subType: npc
 description: "A Blood-Denied woman of the camp outside the north wall of Shelem Ch'alish, who went out alone through the south gate and came back a season later."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Returner from the waste

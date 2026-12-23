@@ -6,7 +6,7 @@ subType: npc
 description: "A wealthy merchant lord whose interests reach into several trades, and the Halzi'a of the garden coast."
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, courtier]
   occupation: Halzi'a

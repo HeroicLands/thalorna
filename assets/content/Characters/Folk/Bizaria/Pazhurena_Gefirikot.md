@@ -6,7 +6,7 @@ subType: npc
 description: Hammer-Priest who leads the temple of The Sacred Forge in Krisamar, where Bokhenon Hodikot serves.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: Hammer-Priest

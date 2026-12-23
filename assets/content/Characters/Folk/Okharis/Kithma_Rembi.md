@@ -6,7 +6,7 @@ subType: npc
 description: "Chieftain of the Khamunda, whose jars fill the temple granaries and who wants every jar entered in the registers at her own count."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan, courtier]
   occupation: Chieftain

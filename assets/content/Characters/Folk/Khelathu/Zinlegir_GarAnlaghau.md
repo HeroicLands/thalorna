@@ -8,7 +8,7 @@ subType: npc
 description: A zealous church inquisitor who views the independent practice of Zanut Geza'Uzu with hostility.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: Church Inquisitor

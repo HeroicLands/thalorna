@@ -6,7 +6,7 @@ subType: npc
 description: "Hildmund Chilton prepares the dead at Kaerwiind."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Embalmer

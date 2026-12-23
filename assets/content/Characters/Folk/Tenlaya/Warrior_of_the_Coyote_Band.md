@@ -6,7 +6,7 @@ subType: npc
 description: "A society warrior of the Coyote band of the Long Grass, who paints a coyote on his shield, goes out under Kanwewiwe against the One Fire and brings home deeds for his name."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, skirmisher]
   occupation: Warrior

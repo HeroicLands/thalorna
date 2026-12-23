@@ -6,7 +6,7 @@ subType: npc
 description: "A reusable shore watcher for adventures on the Nordlands coast."
 tags: [gm]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner]
   occupation: Shore Watcher

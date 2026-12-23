@@ -6,7 +6,7 @@ subType: npc
 description: The most famous knower of the One Fire, a woman of Ash who is said to have brought a drowned Mound Chief's son back alive from the Black Water.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [healer, mage]
   occupation: Knower

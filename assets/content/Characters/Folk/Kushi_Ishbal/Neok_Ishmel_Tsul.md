@@ -6,7 +6,7 @@ subType: npc
 description: "The Ch'almah of K'ushi Ish'bal, lord of the lower half of the city, who leads its kin groups in the labor turn and in war."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, warrior]
   occupation: "Ch'almah"

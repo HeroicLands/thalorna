@@ -6,7 +6,7 @@ subType: npc
 description: "Dutsa of Bharyastan, who wants the tribute accepted at Suvargeri and the receipt carried home unhurt."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: Dutsa

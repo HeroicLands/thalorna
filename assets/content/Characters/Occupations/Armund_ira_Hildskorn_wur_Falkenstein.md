@@ -6,7 +6,7 @@ subType: npc
 description: "A jester who makes the households of Falkenstein laugh at themselves and holds no court appointment."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Jester

@@ -6,7 +6,7 @@ subType: npc
 description: "The ataman of the Sevret Host, who keeps the pass roads under the southern range for the prince of Zhitavesh and whose riders collect their own tolls if the harvest pay comes late."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, skirmisher]
   occupation: Ataman

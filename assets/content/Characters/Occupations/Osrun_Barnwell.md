@@ -6,7 +6,7 @@ subType: npc
 description: "Osrun Barnwell fires pots at Kings-hollow, using colored glazes on ordinary jugs as willingly as on pieces intended for the royal hall."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Potter

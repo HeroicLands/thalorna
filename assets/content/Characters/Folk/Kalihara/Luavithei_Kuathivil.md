@@ -6,7 +6,7 @@ subType: npc
 description: "The Delegate of the Hamlets around Nalusari, a fruit-gatherer of the Kuathivil who speaks in the assembly for the forest farms and the clearing hamlets of the lake shore."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Delegate of the Hamlets of Nalusari

@@ -6,7 +6,7 @@ subType: character
 description: "High priest of Qe'aret at Khelunu, whose judgment carries into the courts and whose enemies find it difficult to reach him"
 tags: [heroes-and-knaves, generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, courtier]
   occupation: "High Priest of Qe'aret"

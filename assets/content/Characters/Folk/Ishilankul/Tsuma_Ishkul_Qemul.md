@@ -6,7 +6,7 @@ subType: npc
 description: "The Ch'alish Ha'kan of the Faith of K'anish Ha'kan at Ish'ilankul, head of the agricultural branch, who answers for the city's stores when a season fails."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, trader]
   occupation: "Ch'alish Ha'kan"

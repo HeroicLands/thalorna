@@ -6,7 +6,7 @@ subType: npc
 description: The First of the Council of the Konsezarath, head of a house that ships wine and oil to the Taruzelian ports and the woman the other houses say cannot be trusted to argue the city's case at the narrows.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: First of the Council

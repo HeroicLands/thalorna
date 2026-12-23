@@ -6,7 +6,7 @@ subType: npc
 description: "The keeper of the house in Veridon where the Iron Wolves drink on their free evenings, who answers a question about the company with what it drinks and what it pays."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: Taverner

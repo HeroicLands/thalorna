@@ -7,7 +7,7 @@ description: "A ten-armed beast of the open water, kin to the Talimari and many 
 tags: [animal]
 data:
   packFolder: animals
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: animal
   templatePriority: null
   archetypes: []

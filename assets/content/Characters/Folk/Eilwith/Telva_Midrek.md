@@ -6,7 +6,7 @@ subType: npc
 description: "A young herder and cheesemaker of Haifold, the Vardain summer-pasture village above the tree line, who found strange tracks on the high grazing the week before the Grukar reached Vorgald's outer workings."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Herder and Cheesemaker

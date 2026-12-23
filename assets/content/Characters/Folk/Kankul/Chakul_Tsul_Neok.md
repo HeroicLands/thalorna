@@ -6,7 +6,7 @@ subType: npc
 description: "An Ish'kanmah of K'ankul, a royal lady married into the Walled City to bind it to her father's line, regent for a son too young to rule."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: "Ish'kanmah"

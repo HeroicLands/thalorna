@@ -6,7 +6,7 @@ subType: npc
 description: A regional noble of the frontier who maintains vast estates, named in Mivios Zapemes.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Frontier Noble

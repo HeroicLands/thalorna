@@ -6,7 +6,7 @@ subType: character
 description: "A perfumer of the craft quarter of Ashkarad, heir to a lineage that counts its descent from the ancient perfumer Vurinai, who blends only from plants gathered with restraint and sells through the Teghumod strings."
 tags: [heroes-and-knaves, guilded, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Perfumer

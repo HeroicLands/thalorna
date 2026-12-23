@@ -10,7 +10,7 @@ subType: character
 description: "A towering knight of the Black Flame from the Vezhnur holds, a Blazewarden of the Servants of Vezhnurikos who leads the Blazing Oath's search for the Eye of Velok."
 tags: [heroes-and-knaves, hero, soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Nobility (Knight Bachelor)

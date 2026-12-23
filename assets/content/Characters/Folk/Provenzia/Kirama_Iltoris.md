@@ -6,7 +6,7 @@ subType: npc
 description: "A young countess of Bataren City, the youngest Peer of the Council and the leader of its reformist faction, who wants chartered rights extended to more towns."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Countess

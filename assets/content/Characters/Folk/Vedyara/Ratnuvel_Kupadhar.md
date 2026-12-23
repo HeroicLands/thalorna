@@ -6,7 +6,7 @@ subType: npc
 description: "The head of Ratnakupa, whose cutters rough out the stones for the jewelers' quarter."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan, trader]
   occupation: Gem-cutter and village head

@@ -6,7 +6,7 @@ subType: npc
 description: "The Keeper of the Roll of Houses of Lyenrik, who hears the claims of houses to a higher place on the kingdom's order of precedence and moved the clerk Kolsa Iltheris's house down a place."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: Keeper of the Roll of Houses

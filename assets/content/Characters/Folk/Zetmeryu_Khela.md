@@ -6,7 +6,7 @@ subType: npc
 description: "Chief officer of the Gar-Hálzi, who holds the temple account-houses together across the empire"
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, courtier]
   occupation: "Chief Officer of the Gar-Hálzi"

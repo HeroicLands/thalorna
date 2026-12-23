@@ -6,7 +6,7 @@ subType: npc
 description: "A citizen porter of the Mirtelos quays, working beside freedmen, sojourners and slaves, who carries the grain ships' sacks into the warehouses and lives on the work that the ships bring."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Porter

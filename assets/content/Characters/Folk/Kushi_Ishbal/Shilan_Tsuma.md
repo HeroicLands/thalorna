@@ -6,7 +6,7 @@ subType: npc
 description: A novice water priestess of Ishkul Ch'alish who tastes the lake at the edge of the bitter reach at each turning of the moon's count and reports what she tastes to the Ch'alish Tq'an alone.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: Novice water priestess

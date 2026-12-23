@@ -6,7 +6,7 @@ description: "A dried cacao bean; the small money of the Kì'ìch'chik markets, 
 tags: [jewelry_cash]
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: cash
   weight: 0.002
   value: 0.025

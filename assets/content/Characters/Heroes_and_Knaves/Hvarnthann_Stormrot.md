@@ -6,7 +6,7 @@ subType: character
 description: "A common seaman born at Hrandstead in Vithgard, a navigator who has sailed merchant, fishing and patrol ships for sixteen years and refuses captaincy, smuggling and ships he distrusts."
 tags: [heroes-and-knaves, common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner]
   occupation: Common Seaman

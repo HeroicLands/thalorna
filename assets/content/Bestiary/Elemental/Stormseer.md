@@ -7,7 +7,7 @@ description: "An arrogant elemental of sky and lightning born from violent storm
 tags: [elemental]
 data:
   packFolder: elementals
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: elemental
   templatePriority: null
   archetypes: []

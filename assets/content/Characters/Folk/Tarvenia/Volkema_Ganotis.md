@@ -6,7 +6,7 @@ subType: npc
 description: "The Master of the Fair at Torvaleth, who keeps the harvest fair's peace and measures, takes its tolls and hears its quarrels on the day they arise."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, courtier]
   occupation: Master of the Fair

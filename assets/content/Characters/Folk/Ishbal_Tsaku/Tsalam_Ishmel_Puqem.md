@@ -6,7 +6,7 @@ subType: npc
 description: "The Keeper of the Sea Levy of the Storm Fleet at Ts'alam Ne', who counts every cargo entering the harbor against its cords and takes the priesthood's share before it is landed."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, mariner]
   occupation: Keeper of the Sea Levy

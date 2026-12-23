@@ -6,7 +6,7 @@ subType: npc
 description: "A noble administrator of the middle rank, diligent, and unlikely ever to be promoted past the point where diligence is enough"
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: "Noble Administrator"

@@ -6,7 +6,7 @@ subType: npc
 description: "An officer of the Northern March's customs post on the far slope of the pass, who taxes whatever the Sevret riders leave on the wagons."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [guildsperson, trader]
   occupation: Customs Officer

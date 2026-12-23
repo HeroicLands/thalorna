@@ -7,7 +7,7 @@ description: "A dark-chitined arachnid with an eighteen-to-thirty-inch leg span,
 tags: [animal]
 data:
   packFolder: animals
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: animal
   templatePriority: null
   archetypes: []

@@ -6,7 +6,7 @@ subType: npc
 description: "The Lusar of a Vilérian cohort lost at the forest margin of Áuldalon in the war at Valdun, who receives strangers at the head of the hall under the hill the drovers call the Kept Fire."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Lusar

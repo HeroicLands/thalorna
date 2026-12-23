@@ -7,7 +7,7 @@ description: "A towering ten-foot guardian of fused stone, engineered for brute 
 tags: [construct]
 data:
   packFolder: constructs
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: construct
   templatePriority: null
   archetypes: []

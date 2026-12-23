@@ -6,7 +6,7 @@ description: "A living held stone of the Warm, shaped as a rod a forearm long, w
 tags: [kaan-sul, kalihara]
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: instruments
   weight: 0.4
   value: 0

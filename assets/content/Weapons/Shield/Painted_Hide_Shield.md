@@ -6,7 +6,7 @@ description: "Round shield of rawhide stretched on a frame and painted with its 
 tags: []
 data:
   kind: weapon
-  icon: icon-roundshield
+  icon: icon-willdabeastroundshield
   category: Shield
   weight: 3
   value: 20

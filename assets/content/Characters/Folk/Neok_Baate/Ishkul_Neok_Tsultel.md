@@ -6,7 +6,7 @@ subType: npc
 description: Sun Lord of the city of Ne'ok Ba'ate, which holds the road over the isthmus, a tall, quick-tempered man with a merchant's head for numbers who resents his city's tribute.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: Ts'enmah of Ne'ok Ba'ate

@@ -7,7 +7,7 @@ description: "A small household folk of the long-held farms of Tarvénia and Pro
 tags: [folk, image-needed]
 data:
   packFolder: folk
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: folk
   templatePriority: null
   archetypes: []

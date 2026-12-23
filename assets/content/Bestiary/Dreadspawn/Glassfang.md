@@ -7,7 +7,7 @@ description: "A small, blindingly fast light-magic predator that hunts nearly in
 tags: [dreadspawn]
 data:
   packFolder: dreadspawn
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: dreadspawn
   templatePriority: null
   archetypes: []

@@ -7,7 +7,7 @@ description: "Curse upon weapon; blades dull and shatter under strain."
 tags: []
 data:
   kind: spell
-  icon: icon-anvilbdg
+  icon: icon-badgesanvil
   assocAffiliation: thalorna-note-affiliation-sideris
   templatePriority: null
   packFolder: spells

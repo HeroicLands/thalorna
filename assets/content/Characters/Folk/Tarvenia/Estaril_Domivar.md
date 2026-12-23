@@ -6,7 +6,7 @@ subType: npc
 description: The Warden of the March at Kávrenath, the king of Asturath's officer for the eastern frontier, who holds powers of war and justice along the road to the Kervaron that no lord holds in the interior.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Warden of the March

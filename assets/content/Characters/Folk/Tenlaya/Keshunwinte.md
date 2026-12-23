@@ -6,7 +6,7 @@ subType: npc
 description: A hunter of the Cairn band whom the Grass People name when they say what a man should be, who gave away the robes of his first raid before he reached his mother's lodge.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, woodsman]
   occupation: Hunter

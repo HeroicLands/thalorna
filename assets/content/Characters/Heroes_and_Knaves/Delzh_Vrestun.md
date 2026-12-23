@@ -6,7 +6,7 @@ subType: npc
 description: "Hvarn hearth-head and Turn-keeper of Nurvharn, named for the guide who died at the Ear and remembering all that is said in the long house."
 tags: [heroes-and-knaves, administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Hearth-head and Turn-keeper

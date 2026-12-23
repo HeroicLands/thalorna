@@ -6,7 +6,7 @@ subType: character
 description: "An alchemist of Nartun whose grief for his sister drives a search for immortality under Baron Kalmethar’s protection."
 tags: [heroes-and-knaves, guilded, mages]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mage, scholar]
   occupation: Alchemist

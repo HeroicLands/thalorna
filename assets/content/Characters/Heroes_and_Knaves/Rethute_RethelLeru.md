@@ -7,7 +7,7 @@ description: "An innkeeper of Galezkara, born to a household cook, who built a d
 tags: [heroes-and-knaves, tradesfolk]
 data:
   banner: khelathubnr
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [guildsperson]
   occupation: Innkeeper

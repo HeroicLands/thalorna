@@ -6,7 +6,7 @@ subType: npc
 description: "The Master of the College of Tongues at Liranel, who keeps its curriculum in Áelendi, the carved rune-row and the fragments of Senalian, and says which pupils go up the valleys as interpreters."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, entertainer]
   occupation: Master of the College

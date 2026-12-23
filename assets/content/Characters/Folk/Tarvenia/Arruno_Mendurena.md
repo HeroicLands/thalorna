@@ -6,7 +6,7 @@ subType: npc
 description: "The Host-Caller of Eskarath, an elder of Leparrun who summons the warriors of the clans once the Galtsurath has weighed a call of the ban against the terms of the crown and agreed that it stands."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, woodsman]
   occupation: Host-Caller

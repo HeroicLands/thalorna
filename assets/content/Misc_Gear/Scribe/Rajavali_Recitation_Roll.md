@@ -6,7 +6,7 @@ description: "The Memory-Keeper's own working roll—the displaced royal line's 
 tags: []
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: scribe
   weight: 2
   value: 0

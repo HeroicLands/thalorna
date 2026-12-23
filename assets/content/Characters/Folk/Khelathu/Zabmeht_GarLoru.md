@@ -6,7 +6,7 @@ subType: npc
 description: "The Halzi'a of the deepest southern fort, who keeps the empire's last writ before the tribal frontier and answers every envoy by name."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Halzi'a

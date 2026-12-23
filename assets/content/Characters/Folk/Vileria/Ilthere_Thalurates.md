@@ -6,7 +6,7 @@ subType: npc
 description: "The daughter of the master of House Thalurates and the house's face at court in Orzara, who trades political support for help with the people the house can use, and is courting the fire-mage Kalestratos Zarkedis."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Noblewoman

@@ -6,7 +6,7 @@ subType: npc
 description: The leader of the Wolf House's grease carriers, who has walked the Grease Trail over the mountains twenty-two times and carried a captive girl over it this summer.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, woodsman]
   occupation: Leader of the grease carriers

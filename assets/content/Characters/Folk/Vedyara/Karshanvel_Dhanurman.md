@@ -6,7 +6,7 @@ subType: npc
 description: "Danurachorya, Master of the Academy of the High Draw, who wants the High Draw's reserved seat on the sabhra held and its students kept from the wall's quarrels."
 tags: [soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, scholar]
   occupation: Danurachorya

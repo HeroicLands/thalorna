@@ -6,7 +6,7 @@ subType: npc
 description: The king's marshal at Thrunborg, who masters the muster and commands the garrison that holds the gate against the ice-choked coast.
 tags: [nordlands]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Hirvstjori

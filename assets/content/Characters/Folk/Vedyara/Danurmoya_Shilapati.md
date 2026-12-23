@@ -6,7 +6,7 @@ subType: npc
 description: "Sabhapavi of the Bow-Fort Janpoda and senior priest of the Mahajaya temple at Danurkot, who wants the four academies seated together on every question of war."
 tags: [clergy]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: Sabhapavi

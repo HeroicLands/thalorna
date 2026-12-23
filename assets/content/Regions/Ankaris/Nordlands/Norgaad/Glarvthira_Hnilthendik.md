@@ -6,7 +6,7 @@ subType: npc
 description: The Lawspeaker of Norgaad, who recites the law at Asgarthul and whose voice can call the Great Moot, a precise woman the five kingdoms' envoys consult.
 tags: [nordlands]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, courtier]
   occupation: Lawspeaker

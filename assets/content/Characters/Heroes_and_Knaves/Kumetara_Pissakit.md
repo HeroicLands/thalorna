@@ -6,7 +6,7 @@ subType: character
 description: "A woodcutter of Karvashion who harvests timber selectively so the forest sustains itself, and whose work builders and furniture makers seek."
 tags: [heroes-and-knaves, common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Woodcutter

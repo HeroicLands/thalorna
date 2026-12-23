@@ -6,7 +6,7 @@ subType: npc
 description: "Housemaster of the Naqkhakur, head of a winter house at Jonkhiq who sits at the moot among the housemasters."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, artisan]
   occupation: Housemaster

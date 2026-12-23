@@ -6,7 +6,7 @@ subType: npc
 description: "Ganoka of the Bow-Fort Janpoda, who wants the village water-shares computed and the ritual calendar fixed before the planting."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, mage]
   occupation: Ganoka

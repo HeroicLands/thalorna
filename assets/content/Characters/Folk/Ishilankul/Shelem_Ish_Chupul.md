@@ -6,7 +6,7 @@ subType: npc
 description: "The Speaker of the Sheaves of the Faith of K'anish Ha'kan at Ish'ilankul, who receives the Ts'enmah standing at the harvest festival, when he processes as a supplicant and not as a sovereign."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, courtier]
   occupation: "Speaker of the Sheaves"

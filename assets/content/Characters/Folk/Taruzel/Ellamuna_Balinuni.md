@@ -6,7 +6,7 @@ subType: npc
 description: "Head of the Balinuni of Kudumel, the caravan-partnership and ferry house that keeps the Auric Compact's counting house on the strait, whose votes named this year's Arch-Consul."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, courtier]
   occupation: Merchant

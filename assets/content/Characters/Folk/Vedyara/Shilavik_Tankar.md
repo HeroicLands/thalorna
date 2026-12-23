@@ -6,7 +6,7 @@ subType: npc
 description: "The head of Shilamukha, whose quarry cut the stone of all three great temples."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan, warrior]
   occupation: Quarry-master and village head

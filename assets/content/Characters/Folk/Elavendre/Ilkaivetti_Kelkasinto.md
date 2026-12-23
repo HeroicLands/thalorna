@@ -6,7 +6,7 @@ subType: npc
 description: "An elder of Serenthale who keeps the enclave's watch on the sea from the cliffs of Lirve, the one part of Serenthale that looks outward."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mage, woodsman]
   occupation: Sea-Watcher

@@ -6,7 +6,7 @@ subType: npc
 description: An ancient priest of the Temple of Árdavon in Marthelea and keeper of the tradition of its honorary Patriarchate, who relies heavily on Dumares Rafiros.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: Priest

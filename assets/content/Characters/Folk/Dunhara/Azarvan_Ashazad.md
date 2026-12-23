@@ -6,7 +6,7 @@ subType: npc
 description: "The sheikh of the Ashazad line, who speaks for the six clans of the Ashazad Confederation at the yearly renewal of the peace at Zulet'Qar and is bound by none of them past it."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, warrior]
   occupation: Sheikh

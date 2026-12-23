@@ -6,7 +6,7 @@ subType: character
 description: "A taciturn trapper of Karvashion from a frontier family of hunters who is hired to eliminate predators that threaten livestock and hunting preserves."
 tags: [heroes-and-knaves, common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Trapper

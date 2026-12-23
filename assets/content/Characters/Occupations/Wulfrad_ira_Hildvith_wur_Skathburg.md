@@ -6,7 +6,7 @@ subType: npc
 description: "The sapper who keeps Skathburg's double timber ring in repair and trains the war-band's recruits against Grukar raids."
 tags: [soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, artisan]
   occupation: Man-at-Arms (Sapper)

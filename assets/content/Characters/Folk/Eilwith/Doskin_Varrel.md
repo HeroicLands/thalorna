@@ -6,7 +6,7 @@ subType: npc
 description: "A grain farmer of Kalm in the Vardain Valleys, born a thrall on the Stormplein, who ran over the Sùndòrfells at twenty-five and still has a sister in a thrall-hall at Vuldstead."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Farmer

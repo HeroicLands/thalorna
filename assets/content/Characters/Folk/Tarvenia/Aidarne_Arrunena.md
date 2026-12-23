@@ -6,7 +6,7 @@ subType: npc
 description: "The Keeper of the Feud of the Galtsurath, an elder of Leparrun who reckons the blood owed and paid between the kindreds of Eskarath so that the sitting can settle a feud."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, courtier]
   occupation: Keeper of the Feud

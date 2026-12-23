@@ -6,7 +6,7 @@ subType: npc
 description: "The reeve of Ósselen, the reed-cutters' village in the tidal marsh below Péravel, who keeps the channel marks and wants a drowned guard buried before the sheriff's clerk comes down."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Reeve

@@ -6,7 +6,7 @@ subType: npc
 description: "A young Dunhari captain of the garrison at Gharzadez, who admires the soldiering of Delanash Ferudan and holds that desert warriors should answer to their own tradition."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Captain

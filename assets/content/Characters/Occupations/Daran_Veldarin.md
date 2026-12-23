@@ -6,7 +6,7 @@ subType: npc
 description: "The captain of the crown's garrison at Elanmere, a capable officer of a minor noble house who has risen as far as his manners allow."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Garrison Captain

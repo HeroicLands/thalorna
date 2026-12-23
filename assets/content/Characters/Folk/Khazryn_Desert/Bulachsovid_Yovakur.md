@@ -6,7 +6,7 @@ subType: npc
 description: "Headman of a farming town of settled steppe families in the oasis country of Shirvan, an ambitious man of forty-four who keeps the town's dues for its Ozhmarod landholder and means to break the animal trainer Yovaqbeyuk Qibudur's hold on the town's respect."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Town Administrator

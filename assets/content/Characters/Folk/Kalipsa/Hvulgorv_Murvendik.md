@@ -6,7 +6,7 @@ subType: npc
 description: "A master sworn to the house of Tvarnidrok who has sailed its hulls for thirty years without losing a crew, has refused a seat in three houses, and whose word on the weather the quay of Kalipsa trusts above any Councilor's."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner]
   occupation: Ship's Master

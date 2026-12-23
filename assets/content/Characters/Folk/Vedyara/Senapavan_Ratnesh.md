@@ -6,7 +6,7 @@ subType: npc
 description: "Senoni of the Gold Mountain Janpoda, who wants the gold road watched and the raiders' cairn kept clean."
 tags: [soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, skirmisher]
   occupation: Senoni

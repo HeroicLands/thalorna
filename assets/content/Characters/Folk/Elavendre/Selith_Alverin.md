@@ -6,7 +6,7 @@ subType: npc
 description: "A charcoal-burner of Sóurimel whose daughter guided an Order party into the Silver Forests and did not come out, and who will pay in honey, hazel and the village's good word to anyone who goes after her."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Charcoal-Burner

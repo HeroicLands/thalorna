@@ -6,7 +6,7 @@ subType: npc
 description: The speaker of Hammerstone on the Grove's great council, a copper smith of the Otter clan who refuses to stop the copper trade south.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan, courtier]
   occupation: Speaker and smith

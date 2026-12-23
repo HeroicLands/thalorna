@@ -6,7 +6,7 @@ subType: npc
 description: A priest of the Temple of Ólvenia in Ashford who views Dùnith Chilton as a useful asset but no more than that.
 tags: [clergy]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: Priest

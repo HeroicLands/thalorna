@@ -6,7 +6,7 @@ subType: npc
 description: "A licensed pilot of Kalipsa, of the lower quay, who boards incoming hulls off the Hounds and brings them in under the Lantern, and who has never lost a hull he took."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner, guildsperson]
   occupation: Pilot

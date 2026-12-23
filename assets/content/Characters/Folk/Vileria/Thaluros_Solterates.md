@@ -8,7 +8,7 @@ subType: npc
 description: "A retired Guildmaster of the Imperial Scribal Guild and former Master Scriptorium Director of the Imperial Scribal Academy, the most respected calligrapher of his generation and the exacting teacher of Ailema Keramyes."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, artisan]
   occupation: Master Scriptorium Director

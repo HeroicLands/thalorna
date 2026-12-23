@@ -6,7 +6,7 @@ subType: npc
 description: "A Ritrija and Ganoka of the Maharava's court at Suryagarha, trained at the Ganoka-shalda, who fixes the auspicious hour for the kingdom's acclamations and coronations."
 tags: [heroes-and-knaves, administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, courtier]
   occupation: Ganoka (Court Astrologer)

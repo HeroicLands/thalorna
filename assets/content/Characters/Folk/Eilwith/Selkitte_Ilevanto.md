@@ -6,7 +6,7 @@ subType: npc
 description: "A warden of Seirasto who keeps the northern watch, turns back whoever comes down the Crown Road from Dùnmir at its southern end, and watches the lamps of Wenlorne lit every dusk."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman, skirmisher]
   occupation: Warden of the Northern Edge

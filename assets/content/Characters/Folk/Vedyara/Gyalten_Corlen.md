@@ -6,7 +6,7 @@ subType: npc
 description: "Fee-reckoner of the Osket, setter of a season's price against a caravan's worth, who wants a season's price set against a caravan's worth and what is owed between lineages kept."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, woodsman]
   occupation: Fee-reckoner

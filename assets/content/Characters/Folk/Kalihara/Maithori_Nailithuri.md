@@ -6,7 +6,7 @@ subType: npc
 description: "A wandering seer of Vasuran, of the fern-gully lineage Nailithuri, who reads fortunes for the Taruzelian captains and their guards and told Thavonei Reithuri that his last journey is near."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mage, entertainer]
   occupation: Wandering Seer

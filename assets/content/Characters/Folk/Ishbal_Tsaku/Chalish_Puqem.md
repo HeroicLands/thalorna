@@ -6,7 +6,7 @@ subType: npc
 description: "Priestly assessor of the levy at Ish'bal Tsa'ku, who watches every major transaction and takes the temples' share from it."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, trader]
   occupation: Assessor of the temple levy

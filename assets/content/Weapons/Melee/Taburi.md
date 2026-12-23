@@ -6,7 +6,7 @@ description: "Short tapered blade; southern thrusting dagger worn at belt."
 tags: []
 data:
   kind: weapon
-  icon: broaddagger
+  icon: lorcbroaddagger
   category: Knife
   weight: 1
   value: 20

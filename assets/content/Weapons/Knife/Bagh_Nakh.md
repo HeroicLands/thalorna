@@ -6,7 +6,7 @@ description: "Curved iron claws for raking close brawl; street fighter's mercy-l
 tags: []
 data:
   kind: weapon
-  icon: icon-broaddagger
+  icon: icon-lorcbroaddagger
   category: Knife
   weight: 0.5
   value: 12

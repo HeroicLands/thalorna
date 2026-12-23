@@ -6,7 +6,7 @@ description: "Holed bronze token coin of 20 ta; the larger Tantsou small change,
 tags: [jewelry_cash]
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: cash
   weight: 0.036
   value: 2.5

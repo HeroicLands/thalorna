@@ -6,7 +6,7 @@ subType: npc
 description: "Maharava of Bhumipal, who ruled from Sandyapur the crown of the single march road and was paid its escort money when it came in."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Maharava

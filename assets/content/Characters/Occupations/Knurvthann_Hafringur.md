@@ -6,7 +6,7 @@ subType: npc
 description: "A veteran Nordheimn longshoreman of the Knalthstead quays known for his knowledge of loading and safety rules and for mentoring younger workers."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Longshoreman

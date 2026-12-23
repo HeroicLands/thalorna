@@ -6,7 +6,7 @@ description: "Plain ashwood walking-staff pressed into service by travelers in s
 tags: []
 data:
   kind: weapon
-  icon: club
+  icon: badgesclub
   category: Club
   weight: 1
   value: 6

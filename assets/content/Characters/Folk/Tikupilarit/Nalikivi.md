@@ -6,7 +6,7 @@ subType: npc
 description: "A woman of the Ice-Edge People who keeps her family's hide lodge at the edge of the Loon band's camp and cuts and shares every catch her husband brings in."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Housekeeper

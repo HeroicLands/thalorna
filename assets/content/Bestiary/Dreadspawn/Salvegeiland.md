@@ -7,7 +7,7 @@ description: "A made thing in the shape of an old oak standing on its own roots,
 tags: [dreadspawn, image-needed]
 data:
   packFolder: dreadspawn
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: dreadspawn
   templatePriority: null
   archetypes: []

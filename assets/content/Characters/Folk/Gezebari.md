@@ -6,7 +6,7 @@ subType: npc
 description: "A merchant-prince dealing in fine goods, whose caravans move what the capital's houses want and cannot get elsewhere"
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: "Merchant-Prince"

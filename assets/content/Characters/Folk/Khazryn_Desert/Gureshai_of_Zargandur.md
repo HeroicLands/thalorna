@@ -6,7 +6,7 @@ subType: npc
 description: "Heir-in-exile of the House of Zargandur, the war-house, a soldier of twenty-seven in the Kingdom of Amradad's own forces round whom the militant exiles gather, and who pays for a true count of the Zhoqarod at every gate of Zargandur."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, skirmisher, courtier]
   occupation: Cavalry Officer

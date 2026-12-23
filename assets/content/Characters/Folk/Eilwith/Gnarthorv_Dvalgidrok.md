@@ -6,7 +6,7 @@ subType: npc
 description: "Truce-Warden of Stormveld, who holds the peace declared for the common moot at Stormveil and may kill to keep it, and has said he will hold it against any hall at Midsomar."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Truce-Warden

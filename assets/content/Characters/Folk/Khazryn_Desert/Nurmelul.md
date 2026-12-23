@@ -6,7 +6,7 @@ subType: npc
 description: "The hidden Shekhul of the old rite at Shirvan, a lean gray man of sixty who teaches in a back room of the lower town."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: "Shekhul"

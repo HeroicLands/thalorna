@@ -6,7 +6,7 @@ subType: npc
 description: "A hunter of the Senali enclave at the head of the valley the upper Bharava calls the Hermits' Hollow, who keeps the paths above the renunciants' stone and watches the hostel yard from the trees."
 tags: [gm]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman, skirmisher]
   occupation: Hunter of the Hollow

@@ -8,7 +8,7 @@ subType: npc
 description: A wealthy collector of fine maps and geographical art, named in Bazebos Porfirakit.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Investress

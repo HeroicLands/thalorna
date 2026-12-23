@@ -7,7 +7,7 @@ description: "A rare being of solidified darkness and void-energy, gathering nea
 tags: [spirit]
 data:
   packFolder: spirit
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: spirit
   templatePriority: null
   archetypes: []

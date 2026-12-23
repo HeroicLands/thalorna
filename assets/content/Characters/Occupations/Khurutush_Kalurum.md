@@ -6,7 +6,7 @@ subType: npc
 description: "A swordmaster of Sharimun who keeps a fencing yard near the arena gate, where he teaches the sons of guild families and takes care never to teach them like gladiators."
 tags: [guilded, soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Swordmaster

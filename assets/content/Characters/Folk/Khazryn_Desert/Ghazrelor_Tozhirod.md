@@ -6,7 +6,7 @@ subType: npc
 description: "A Tozhirod elder of Kethramír and the Envoy of the Twelve, who carries the Council's word to foreign courts and keeps its correspondence with Amradad."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: "Envoy of the Twelve"

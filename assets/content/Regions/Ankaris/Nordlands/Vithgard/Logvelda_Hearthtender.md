@@ -6,7 +6,7 @@ subType: npc
 description: "The keeper of the hearth in Logstead's hov, where the offering and the law are bound at one fire."
 tags: [nordlands]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: Hearth-tender of the hov

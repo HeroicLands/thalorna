@@ -6,7 +6,7 @@ subType: npc
 description: The lord of Thornhill Manor on the Lyenrik plain north of Valthari, known for his hunting, whose standing rests on the politics of the court and whose huntswoman is Zórila Dómivar.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Lord

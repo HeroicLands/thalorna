@@ -6,7 +6,7 @@ subType: npc
 description: "A wine merchant of Válaren City and a patron of the courtesan Kelena Estilgon, whose wine cannot sail while hulls without colors stand off the coast."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: Merchant-Prince

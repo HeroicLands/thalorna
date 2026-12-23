@@ -6,7 +6,7 @@ description: "Sealed bronze piece at gezan weight, passing at its attested face 
 tags: [jewelry_cash]
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: cash
   weight: 0.05
   value: 2

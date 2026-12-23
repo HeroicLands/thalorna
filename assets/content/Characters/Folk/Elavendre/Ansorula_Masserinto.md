@@ -6,7 +6,7 @@ subType: npc
 description: "A Senalo of the enclave of Ethalosse who receives the Áelendan carriers in the court of worked stone, hears what they bring up from the lowlands and gives them back exactly what the enclave has said."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, mage]
   occupation: Receiver of Carriers

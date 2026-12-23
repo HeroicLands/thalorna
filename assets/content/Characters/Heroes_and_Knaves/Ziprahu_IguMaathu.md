@@ -7,7 +7,7 @@ description: "A master locksmith of Galezkara, trained under Master Zokhothu, wh
 tags: [heroes-and-knaves, guilded, tradesfolk]
 data:
   banner: khelathubnr
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Locksmith

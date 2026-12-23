@@ -6,7 +6,7 @@ subType: npc
 description: "Warden of the Flame at Vuthraka, who commands the armies of Okharis in war and answers the Oracle's silence by arming the frontier."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, cleric]
   occupation: Warden of the Flame

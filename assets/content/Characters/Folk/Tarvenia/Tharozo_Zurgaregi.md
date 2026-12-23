@@ -6,7 +6,7 @@ subType: npc
 description: "A baron of the Western March, lord of the high valley north of Kemthoza's, whose host brought home less than it took down two seasons running and who has hired a coast company for this one."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Baron of the March

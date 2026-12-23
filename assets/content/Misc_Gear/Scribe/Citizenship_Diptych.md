@@ -6,7 +6,7 @@ description: "Two hinged bronze leaves engraved at a Vilérian legionary's disch
 tags: []
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: scribe
   weight: 0.3
   value: 0

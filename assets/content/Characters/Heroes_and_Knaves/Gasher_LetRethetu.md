@@ -7,7 +7,7 @@ description: "A traveling lyre player of the merchant quarter of Galezkara, born
 tags: [heroes-and-knaves, tradesfolk]
 data:
   banner: khelathubnr
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [entertainer]
   occupation: Musician (Lyre)

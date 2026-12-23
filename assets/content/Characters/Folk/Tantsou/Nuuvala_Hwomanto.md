@@ -6,7 +6,7 @@ subType: npc
 description: "A Senalo of Orvakkasto, among the oldest of its hearths, who tends the trees the torn half left standing and the archers who come back from it wounded."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [healer, scholar]
   occupation: Healer of the Wood

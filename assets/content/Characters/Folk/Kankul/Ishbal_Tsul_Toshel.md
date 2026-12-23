@@ -6,7 +6,7 @@ subType: npc
 description: "The Warden of the Dark Moon of the Faith of Nal'ik Ts'uqal at Lishep'ikum, who keeps the calendar of the moon's dark, when the boundary thins and visions are held most reliable."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: "Warden of the Dark Moon"

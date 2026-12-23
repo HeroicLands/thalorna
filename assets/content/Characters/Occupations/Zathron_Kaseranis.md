@@ -6,7 +6,7 @@ subType: npc
 description: "The physician of Polthara, a learned and experimenting man of the propertied order whose dispensary on the square supplies the circuit priest's medicines and treats the district's hurt and sick on market days."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [healer]
   occupation: Physician

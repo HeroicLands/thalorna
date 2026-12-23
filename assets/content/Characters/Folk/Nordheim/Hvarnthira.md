@@ -6,7 +6,7 @@ subType: npc
 description: Princess of Malagna, whose royal family has begun commissioning items from Glirvrinna Snarvumak.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Princess

@@ -6,7 +6,7 @@ subType: npc
 description: "The War Chief of Thornhaven, who leads its war-band and treats with outsiders, and is ready to agree to a bargain for the season's pay and the crossing."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: War Chief

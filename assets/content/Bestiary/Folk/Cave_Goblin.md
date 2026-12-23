@@ -7,7 +7,7 @@ description: "A highly intelligent, amoral subterranean goblin living as solitar
 tags: [folk]
 data:
   packFolder: folk
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: goblin
   templatePriority: null
   archetypes: []

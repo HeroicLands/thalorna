@@ -6,7 +6,7 @@ subType: npc
 description: "A lord of the Senali enclave on the ridge the upper Bharava calls the Standing Lights, a burner of glowvines who wants the deepest hollow below the ridge burned out before more gatherers walk into it."
 tags: [gm]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, woodsman]
   occupation: Lord of Tilvaisto

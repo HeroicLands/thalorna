@@ -7,7 +7,7 @@ description: "A single made giant of the Nordlands, five times a man's height an
 tags: [dreadspawn, image-needed]
 data:
   packFolder: dreadspawn
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: dreadspawn
   templatePriority: null
   archetypes: []

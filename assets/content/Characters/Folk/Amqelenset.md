@@ -6,7 +6,7 @@ subType: npc
 description: "A powerful nobleman and architect, whose commissions shape the capital and whose favor is not lightly given"
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan, courtier]
   occupation: "Architect"

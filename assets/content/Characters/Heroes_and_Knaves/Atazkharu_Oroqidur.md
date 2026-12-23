@@ -11,7 +11,7 @@ subType: character
 description: "An Oroqidur ranger of the Khazrin called the Silent Jackal, who keeps the basin at the hunters' camp of Kherzulakhem between his journeys and guides the astrologer Amqelet-Zelemu Legulu’akun."
 tags: [heroes-and-knaves, hero, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [skirmisher, woodsman]
   occupation: Hunter

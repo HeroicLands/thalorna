@@ -6,7 +6,7 @@ subType: npc
 description: "The Halzi'a of the great southern march, a hard soldier who rules the cataract frontier by the garrison at his back."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Halzi'a

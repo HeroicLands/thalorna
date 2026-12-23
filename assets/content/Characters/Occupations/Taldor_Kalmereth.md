@@ -6,7 +6,7 @@ subType: npc
 description: "A fisher of Elanmere who has worked the lake alone for thirty years and keeps the boatmen's observances."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner]
   occupation: Fisher

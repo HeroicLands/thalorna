@@ -6,7 +6,7 @@ subType: npc
 description: "The lamp-maker of the Household of Relvanninesh, an old woman at the foot of the long table who says nothing and watches the door."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: "Lamp-Maker"

@@ -6,7 +6,7 @@ subType: npc
 description: "Elder of a Kenodur lineage and Keeper of the Feud, who records the blood owed and the ransoms paid."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, cleric]
   occupation: "Elder, Keeper of the Feud"

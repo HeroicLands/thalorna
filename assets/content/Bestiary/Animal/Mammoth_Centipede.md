@@ -7,7 +7,7 @@ description: "A glossy, dark-plated arthropod up to eight feet long, its many-le
 tags: [animal]
 data:
   packFolder: animals
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: animal
   templatePriority: null
   archetypes: []

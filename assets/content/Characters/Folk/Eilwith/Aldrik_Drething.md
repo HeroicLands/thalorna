@@ -6,7 +6,7 @@ subType: npc
 description: "The reigning king of Aldorath, of the line of Drethar, who rules from Dùnmir by the barons' consent and is asking the council of barons to accept his young son as king-to-be in his own lifetime."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, warrior]
   occupation: King

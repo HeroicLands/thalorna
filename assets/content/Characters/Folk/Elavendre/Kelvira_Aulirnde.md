@@ -6,7 +6,7 @@ subType: npc
 description: "A Bard of the College of the Line who sings for the House of Hálvireth, meets newcomers on the quays of Péravel, and goes up to the Elanmere fair each autumn to sing the house's claim to the old blood."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [entertainer, scholar]
   occupation: Bard

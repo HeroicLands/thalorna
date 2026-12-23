@@ -6,7 +6,7 @@ subType: npc
 description: An Order researcher seeking a carved specimen from the Old Mole, despite the city's prohibition on cutting its old stones.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Specimen collector for the Order

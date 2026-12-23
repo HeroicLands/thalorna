@@ -6,7 +6,7 @@ subType: npc
 description: "The reigning Orzas of the Vilérian Empire: seventy-eight, failing, and the adopter of nobody, who has no cash and keeps the power to proscribe a house, to raise one, and to sell what the throne can grant."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, cleric]
   occupation: Orzas

@@ -6,7 +6,7 @@ subType: npc
 description: "A surveyor of the Order who went down into the Held Hour on a rope with a sighting-rod and a water-clock, and whose colleagues wait at the lip."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, woodsman]
   occupation: Surveyor

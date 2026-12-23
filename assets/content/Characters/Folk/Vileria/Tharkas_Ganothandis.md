@@ -6,7 +6,7 @@ subType: npc
 description: "The old, ill master of House Ganothandis, weighing his heir’s request to settle Olkassa before the wedding."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Master of House Ganothandis

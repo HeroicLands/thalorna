@@ -6,7 +6,7 @@ subType: npc
 description: "The Halzi'a of a workmanlike mortuary selat of cavern-tombs and salt."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: Halzi'a

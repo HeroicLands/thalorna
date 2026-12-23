@@ -6,7 +6,7 @@ subType: npc
 description: Head of the family with the most dugouts on the river and this year's speaker of Ts'alukul.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: Speaker of Ts'alukul

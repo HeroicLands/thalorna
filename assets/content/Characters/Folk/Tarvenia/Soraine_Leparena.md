@@ -6,7 +6,7 @@ subType: npc
 description: "The Water-Warden of the Free Territory of Eskarath, an elder who keeps the order in which each clan draws on the spring and the pasture below it."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Water-Warden

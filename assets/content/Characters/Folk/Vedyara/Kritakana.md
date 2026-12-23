@@ -6,7 +6,7 @@ subType: npc
 description: "Yuvarava of Bharyastan, who wants the tribute road ridden and the martial council shown that he can come back from it."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, warrior]
   occupation: Yuvarava

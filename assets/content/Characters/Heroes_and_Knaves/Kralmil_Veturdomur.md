@@ -6,7 +6,7 @@ subType: character
 description: "A master woodcutter of Raltholm in Nordheim, a taciturn forester who supplies the finest timber for the district's longships and builders and holds that taking from the forest carries an obligation."
 tags: [heroes-and-knaves, common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Woodcutter

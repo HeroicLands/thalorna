@@ -6,7 +6,7 @@ subType: mystical
 description: "Standing with Kiltas, the Red Fox of the Lower Wood—how this Kindred is appeased, and how his levy is argued down."
 tags: [first-gods, spirit-power]
 data:
-  icon: icon-psychicwaves
+  icon: icon-lorcpsychicwaves
   templatePriority: null
   parent: sohl-note-skill-spirit
   packFolder: spiritskillsaelendan

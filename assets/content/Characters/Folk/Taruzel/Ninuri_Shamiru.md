@@ -6,7 +6,7 @@ subType: npc
 description: "Master of the Auric Compact's counting house in Bazunel, who quietly steers the Compact's money toward Yutalush Pushutum's clinic and asks nothing of him in return but his discretion."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, courtier]
   occupation: Merchant-Mother

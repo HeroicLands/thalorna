@@ -6,7 +6,7 @@ subType: npc
 description: "The Halzi'a of the far western desert march, who knows the trade-tracks as a caravan master does."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, trader]
   occupation: Halzi'a

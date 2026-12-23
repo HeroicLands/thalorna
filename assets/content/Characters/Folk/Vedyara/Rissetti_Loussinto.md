@@ -6,7 +6,7 @@ subType: npc
 description: "The Helsainno of the Senali enclave at the head of the valley the upper Bharava calls the Hermits' Hollow, who keeps the guest-right of its edge for the renunciants who sit there and means to turn the crowd that waits to follow one in."
 tags: [gm]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: Helsainno of Helsaisto

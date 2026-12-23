@@ -6,7 +6,7 @@ subType: npc
 description: "The reed-weaver of Ilkaivesto, the southern Senali conclave of Kì'ìch'chik, who sings the living reed into cloth and hums at her work in a key no hearth shares."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan, woodsman]
   occupation: Weaver of Living Reed

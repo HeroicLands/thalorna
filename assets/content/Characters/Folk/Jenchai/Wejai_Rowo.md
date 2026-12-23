@@ -6,7 +6,7 @@ subType: npc
 description: "Great Lord of Wejai, who holds the typhoon coast from Zuwu and keeps a foreign hull's cargo and the letters of a survivor who claims to be an envoy to the court."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner, warrior]
   occupation: Dauzhwo

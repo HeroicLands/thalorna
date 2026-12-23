@@ -6,7 +6,7 @@ description: "The split stick of olive wood a caravan master carries out of Kudu
 tags: []
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: scribe
   weight: 0.3
   value: 0

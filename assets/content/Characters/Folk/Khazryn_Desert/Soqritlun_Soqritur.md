@@ -6,7 +6,7 @@ subType: npc
 description: "The dovaq of the Soqritur, who takes the first fish of the year at Semukarov and has exchanged riders with an ataman of the nearest Host."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Dovaq

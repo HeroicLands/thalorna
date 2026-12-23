@@ -6,7 +6,7 @@ subType: npc
 description: "A supply merchant of Pirnebris who sells the Durvalis garrison its boots, rope and carts, and wants the tavern philosopher Vornan Tolgen silenced before the Winter Assize."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, courtier]
   occupation: Merchant

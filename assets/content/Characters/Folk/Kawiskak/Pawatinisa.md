@@ -6,7 +6,7 @@ subType: npc
 description: The water-reader of the Loon band, who wants the whole lake to hold a serving night for the starving strangers at Loon Lake, to see whether they have gone over.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: Water-reader

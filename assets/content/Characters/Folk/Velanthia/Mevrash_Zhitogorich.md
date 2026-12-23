@@ -6,7 +6,7 @@ subType: npc
 description: "The port houses' agent in the pass market's square, who counts the wagons that go south through the gate and pays for the lists the grain-town houses would rather not give."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [infiltrator, trader]
   occupation: House Agent

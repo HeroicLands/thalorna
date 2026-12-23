@@ -7,7 +7,7 @@ description: "A light-warping predator of paradox that dwells in mirror halls an
 tags: [dreadspawn]
 data:
   packFolder: dreadspawn
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: dreadspawn
   templatePriority: null
   archetypes: []

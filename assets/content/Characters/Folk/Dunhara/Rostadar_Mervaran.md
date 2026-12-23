@@ -6,7 +6,7 @@ subType: npc
 description: "The keeper of the largest caravanserai of Nozhavad, who speaks for the town's innkeepers and decides which trains winter there."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: Innkeeper

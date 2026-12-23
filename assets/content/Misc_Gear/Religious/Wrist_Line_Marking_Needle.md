@@ -6,7 +6,7 @@ description: "The temple's own naming instrument; cuts the two signs of tarona a
 tags: []
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: religious
   weight: 0.1
   value: 12

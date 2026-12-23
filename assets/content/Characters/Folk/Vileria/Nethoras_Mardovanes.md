@@ -6,7 +6,7 @@ subType: npc
 description: "Master of House Mardovanes, the Grain House: the best host on Selvin, who sells the capital its bread from the Hilen estates, wants a duty on foreign grain, and is marrying his daughter to the heir of Olkassa."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: Master of House Mardovanes

@@ -6,7 +6,7 @@ subType: npc
 description: The king's reeve in the Tvalgard district, who collects his dues and holds his courts through the seasons of the wall.
 tags: [nordlands]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: King's reeve

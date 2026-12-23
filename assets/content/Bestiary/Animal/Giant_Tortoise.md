@@ -7,7 +7,7 @@ description: "A centuries-old herbivorous reptile and near-indestructible walkin
 tags: [animal]
 data:
   packFolder: animals
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: animal
   templatePriority: null
   archetypes: []

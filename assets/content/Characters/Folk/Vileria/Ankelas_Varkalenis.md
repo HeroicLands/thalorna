@@ -6,7 +6,7 @@ subType: npc
 description: "The seventy-three-year-old master of House Varkalenis, guarding its precedence while three cousins wait for him to name an heir."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: ["courtier", "cleric"]
   occupation: "Master of House Varkalenis"

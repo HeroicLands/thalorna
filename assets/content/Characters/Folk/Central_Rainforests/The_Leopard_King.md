@@ -6,7 +6,7 @@ subType: npc
 description: "The sorcerer-leader of the Kpalula, said to walk the forest as a great spotted cat by night, whom his neighbors fear and feed."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mage, warrior]
   occupation: Leader of the Kpalula

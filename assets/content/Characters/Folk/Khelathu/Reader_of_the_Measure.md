@@ -6,7 +6,7 @@ subType: npc
 description: "The old priest of the Faith of Uqa'a who goes down the Measure's stair each day of the Inundation and carries the count to the Great Temple."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: Reader of the Measure

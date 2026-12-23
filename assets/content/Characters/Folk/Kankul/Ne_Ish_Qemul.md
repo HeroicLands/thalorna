@@ -6,7 +6,7 @@ subType: npc
 description: Court reckoner of Ne' Ch'akalkul, whose count of the bright star's cycle is the most exact on the continent.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, courtier]
   occupation: Court reckoner of Ne' Ch'akalkul

@@ -6,7 +6,7 @@ subType: npc
 description: "A factor of the Khelathi temples who asks, pleasantly, who has hired a stranger."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, courtier]
   occupation: Factor

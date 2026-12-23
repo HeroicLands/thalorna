@@ -7,7 +7,7 @@ description: "Senses heat variations; perceives temperature and thermal patterns
 tags: []
 data:
   kind: spell
-  icon: icon-firebdg
+  icon: icon-badgesfire
   assocAffiliation: thalorna-note-affiliation-pirethos
   templatePriority: null
   packFolder: spells

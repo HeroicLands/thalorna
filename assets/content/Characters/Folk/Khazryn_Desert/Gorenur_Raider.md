@@ -6,7 +6,7 @@ subType: npc
 description: "A rider of the Gorenur who raids the Eastern March's herds in the first storm of spring, drives them east into the grass and fights to keep them only as long as the herd is worth it."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [skirmisher, woodsman]
   occupation: Raider

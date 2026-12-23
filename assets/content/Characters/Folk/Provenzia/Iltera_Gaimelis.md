@@ -6,7 +6,7 @@ subType: npc
 description: "The Earl of Hárivren's reeve at Tremuzel, who measures the salt, takes the earl's share at the pans and means to win the valley's salt trade back from Volsater."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, mariner]
   occupation: Reeve

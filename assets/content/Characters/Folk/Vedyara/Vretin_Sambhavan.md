@@ -6,7 +6,7 @@ subType: npc
 description: "Vreta-Holder, a pilgrim under a named Ordeal of the Varnuka Pantheon, who wants the Ordeal for the god's favor completed on the day appointed."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: Vreta-Holder

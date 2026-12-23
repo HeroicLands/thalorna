@@ -6,7 +6,7 @@ subType: npc
 description: "The woman who speaks first at Mevrobor's fire, who came up the river as a girl with the first runaways and holds that the line with the nest on the ridge still stands."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Beekeeper and Headwoman

@@ -6,7 +6,7 @@ subType: npc
 description: The king's marshal at Gnarthborg, who masters the muster and commands the household men, a methodical officer of the yards' guard.
 tags: [nordlands]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Hirvstjori

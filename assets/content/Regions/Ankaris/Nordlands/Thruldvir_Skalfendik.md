@@ -6,7 +6,7 @@ subType: npc
 description: The Speaker of the Compact at Hringstead, elected by the Council of the Hall for a term to hold the mercenary Compact's day-to-day administration.
 tags: [nordlands]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, warrior]
   occupation: Speaker of the Compact

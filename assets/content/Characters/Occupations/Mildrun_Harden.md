@@ -6,7 +6,7 @@ subType: npc
 description: "Mildrun Harden keeps the Harden Inn in Brinhallow."
 tags: [guilded, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [guildsperson]
   occupation: Innkeeper

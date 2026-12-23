@@ -6,7 +6,7 @@ subType: npc
 description: "Snow-watcher of the Osket, reader of the summit at first light, who wants the summit read each dawn and the caravan moved or halted on the reading."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman, mage]
   occupation: Snow-watcher

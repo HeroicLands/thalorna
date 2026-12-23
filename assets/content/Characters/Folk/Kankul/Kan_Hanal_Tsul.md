@@ -6,7 +6,7 @@ subType: npc
 description: "A mourning-singer of the Walled City who sits at deathbeds and sings the dying out, and who is called to a house at the hour of death."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [entertainer]
   occupation: Mourning-singer

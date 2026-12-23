@@ -6,7 +6,7 @@ subType: npc
 description: "Dutsa of Vyalendra, who wants the cloth carried to the Khelathi ports and the hire with Chendrapur held to terms for more than a year."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: Dutsa

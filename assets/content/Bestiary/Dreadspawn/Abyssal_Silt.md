@@ -7,7 +7,7 @@ description: "A predatory ooze from toxic marshes and deep caverns that lurks ca
 tags: [dreadspawn]
 data:
   packFolder: dreadspawn
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: dreadspawn
   templatePriority: null
   archetypes: []

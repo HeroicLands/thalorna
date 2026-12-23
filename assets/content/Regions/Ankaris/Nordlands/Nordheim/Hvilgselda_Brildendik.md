@@ -6,7 +6,7 @@ subType: npc
 description: The queen of Nordheim, keeper of the hall's keys and stores at Knalthstead, who runs the household that feeds the king's hirv and the guests of the ting.
 tags: [nordlands]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Queen

@@ -6,7 +6,7 @@ subType: npc
 description: "The Bailiff of the Torvaleth district of Lyenrik, a knight who holds the district's court, raises its watch and keeps the count at the cattle market gate."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Bailiff

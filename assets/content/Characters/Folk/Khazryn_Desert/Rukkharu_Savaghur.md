@@ -6,7 +6,7 @@ subType: npc
 description: "War Captain of the Savaghur, whose riders raid south because the grass is poor."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, skirmisher]
   occupation: War Captain

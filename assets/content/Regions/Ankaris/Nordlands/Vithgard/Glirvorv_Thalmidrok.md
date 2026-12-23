@@ -6,7 +6,7 @@ subType: npc
 description: The jarl of Hrandstead for his life, half-brother of King Snirvmil, who holds his own ting and has no voice in the succession.
 tags: [nordlands]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Jarl

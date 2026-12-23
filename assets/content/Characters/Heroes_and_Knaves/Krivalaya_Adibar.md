@@ -6,7 +6,7 @@ subType: npc
 description: "The head of a four-generation bow-trading house of Danurkot, who wants to take a load of bows over the wall in the closed months."
 tags: [heroes-and-knaves, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, skirmisher]
   occupation: Bow-Merchant

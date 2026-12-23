@@ -6,7 +6,7 @@ subType: npc
 description: "Chieftain of the Yéshiro, who tans the herding tribes' hides with acacia bark and wants them paid back in finished leather."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan, courtier]
   occupation: Chieftain

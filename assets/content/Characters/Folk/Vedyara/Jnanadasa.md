@@ -6,7 +6,7 @@ subType: npc
 description: "The Purohata of the Samonta's household at the Sweet Well, a quiet man in gray who asks every guest which shrines they keep and teaches the fort that its well is owed a rite."
 tags: [clergy]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: Purohata

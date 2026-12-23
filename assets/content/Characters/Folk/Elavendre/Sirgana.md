@@ -6,7 +6,7 @@ subType: npc
 description: "A Warden of the Tírindi on the envoys' road below the Silver Forests, who has come to find her partner and the envoy he escorted, and knows that a Warden alone in the Hunter's Ring is prey."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, woodsman]
   occupation: Warden

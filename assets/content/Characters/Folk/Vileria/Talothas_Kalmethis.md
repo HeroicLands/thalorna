@@ -6,7 +6,7 @@ subType: npc
 description: "Orzara’s Veramus of the Grain, balancing daily bread prices and rival suppliers against a reported week of reserve."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: Veramus of the Grain

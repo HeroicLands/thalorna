@@ -6,7 +6,7 @@ subType: npc
 description: "A trade factor in Yamuzel who arranges provisions and working credit for small shipowners and follows a voyage’s accounts from loading to payment."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   archetypes: [trader]
   occupation: Trade Factor
   culture: taruzelianclt

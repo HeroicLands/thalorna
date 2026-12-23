@@ -6,7 +6,7 @@ subType: npc
 description: "Bazunel’s First of the Council, a patient listener who wants its theaters full while the houses argue over who deserves a voice."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: First of the Council

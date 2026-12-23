@@ -6,7 +6,7 @@ subType: npc
 description: "The Warden of the Approaches, a master pilot of Vailukoa who keeps the watch from Thilvari and tells the Council that the approaches hold."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner, warrior]
   occupation: Warden of the Approaches

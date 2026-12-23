@@ -7,7 +7,7 @@ description: "A four-foot iridescent-plumed pack predator of dense forests and r
 tags: [animal]
 data:
   packFolder: animals
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: animal
   templatePriority: null
   archetypes: []

@@ -6,7 +6,7 @@ subType: npc
 description: "High Speaker of the Merchant Collective of Vedyara and of the Assembly of the Compact, who wants the questions that divide the members reached by a vote only after the procedural rulings are made."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, courtier]
   occupation: High Speaker of the Collective

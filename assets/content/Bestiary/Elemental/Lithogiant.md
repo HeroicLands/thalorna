@@ -7,7 +7,7 @@ description: "A titanic earth elemental that wanders mountain ranges by inscruta
 tags: [elemental]
 data:
   packFolder: elementals
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: elemental
   templatePriority: null
   archetypes: []

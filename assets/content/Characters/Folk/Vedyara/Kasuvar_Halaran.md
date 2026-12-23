@@ -6,7 +6,7 @@ subType: npc
 description: "The headman of Ashvatir, a Karmija by birth and a graduate of the Swift Hand, who keeps the academy horses."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, woodsman]
   occupation: Headman of Ashvatir

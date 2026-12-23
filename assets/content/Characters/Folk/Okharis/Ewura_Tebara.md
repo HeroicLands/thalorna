@@ -6,7 +6,7 @@ subType: npc
 description: "The Oracle of Okharis and Prophet of Light at Zarhanis, who has given no answer this year to the King's question whether he calls the Host."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: Prophet of Light

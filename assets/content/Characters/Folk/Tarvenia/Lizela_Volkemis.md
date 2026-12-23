@@ -6,7 +6,7 @@ subType: npc
 description: "The harbor teller of Durvolka, who keeps the harbor's roll of the drowned in the last house below the passage grave on the Lantern Stair and says each drowned name aloud at its door."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: Harbor Teller

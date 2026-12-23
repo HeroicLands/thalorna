@@ -6,7 +6,7 @@ subType: npc
 description: "A potter of Valdun whose kiln yard against the town wall the Border Militia wants for a store."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Potter

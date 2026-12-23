@@ -6,7 +6,7 @@ subType: npc
 description: A wealthy trader whose hunting party was decimated by a great predator and who blames Mivios Zapemes for failing to eliminate the beast.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: Merchant-Lord

@@ -6,7 +6,7 @@ subType: npc
 description: "The Envoy of the Galtsurath, an elder of Ibotsain who carries the council's word to settled powers under the protection custom gives him while he carries it."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, woodsman]
   occupation: Envoy

@@ -6,7 +6,7 @@ subType: npc
 description: The sergeant leading Kaerwiind’s relief patrol to Sùndòrwiind, who counts his people at every turn.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Relief Patrol Sergeant

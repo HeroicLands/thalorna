@@ -6,7 +6,7 @@ subType: npc
 description: The harbor-reeve of Vrathavan, keeper of its fortified haven, who collects its tolls and settles disputes on its wharves.
 tags: [nordlands]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, courtier]
   occupation: Harbor-reeve

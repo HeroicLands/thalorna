@@ -6,7 +6,7 @@ subType: npc
 description: "The Drove-Warden of Asturath, a mountain lord who keeps the drove roads and the king's high meadows from Tsaberis, settles grazing quarrels between valleys and takes the crown's beast in forty."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman, warrior]
   occupation: Drove-Warden

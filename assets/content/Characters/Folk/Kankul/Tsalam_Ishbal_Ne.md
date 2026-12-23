@@ -6,7 +6,7 @@ subType: npc
 description: "A farm-keeper at the forest edge near Ishtal'hun, who takes in lodgers who do not talk and keeps a house at the end of her land where nobody is invited."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [healer]
   occupation: Farm-keeper

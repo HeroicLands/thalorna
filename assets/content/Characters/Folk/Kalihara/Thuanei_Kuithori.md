@@ -6,7 +6,7 @@ subType: npc
 description: "A delegate of Runavao in the south-coast assembly, a ferryman of the Kuithori river who speaks for the ford town and the lineages that cross there."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, mariner]
   occupation: Delegate of Runavao

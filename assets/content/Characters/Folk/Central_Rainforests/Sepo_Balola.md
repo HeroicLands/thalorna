@@ -6,7 +6,7 @@ subType: npc
 description: "Leader of the Balola, an edge-person at the Sengala's door into the forest whose iron is late this season."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: Leader of the Balola

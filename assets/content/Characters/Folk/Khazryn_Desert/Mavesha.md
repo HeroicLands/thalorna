@@ -6,7 +6,7 @@ subType: npc
 description: "Prophet of the Cult of the Twilight, a sect that teaches the Sacred Flame and the other gods are one light at dusk, a Tellumi woman of fifty-one hunted from quarter to quarter by Sharminah Tahvan and preaching now in the poor quarter of Zargandur."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, entertainer]
   occupation: Prophet

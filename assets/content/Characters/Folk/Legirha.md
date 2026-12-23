@@ -6,7 +6,7 @@ subType: npc
 description: "A mage of Khelzuret around whom rumor places a circle of mages"
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mage]
   occupation: ""

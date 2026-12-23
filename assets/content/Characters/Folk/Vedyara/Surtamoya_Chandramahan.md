@@ -6,7 +6,7 @@ subType: npc
 description: "Senior priest of the Surta temple at the source of the Chandramahi, who wants the Council of Three's pronouncements kept brief and clearly worded."
 tags: [clergy]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: The Council of Three

@@ -6,7 +6,7 @@ description: "Thalbezara Steel, the guarded steel of the Steel Guild of Thalbeza
 tags: []
 data:
   kind: miscgear
-  icon: icon-anvilbdg
+  icon: icon-badgesanvil
   weight: 2
   value: 80
   quality: 0

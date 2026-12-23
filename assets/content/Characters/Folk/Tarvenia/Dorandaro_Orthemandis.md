@@ -6,7 +6,7 @@ subType: npc
 description: An alderman of Nebralis and the leader of the fishing cooperative, who speaks for the common fishermen in a council the harbor's merchant houses are taking hold of.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, mariner]
   occupation: Alderman

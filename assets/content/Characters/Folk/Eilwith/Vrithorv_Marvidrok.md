@@ -6,7 +6,7 @@ subType: npc
 description: "Jarl of Vuldstead on the western edge of the Stormplein, who swore the cattle pact against a forest tribe with the jarl of Drasknes in 638 and the inlet pact with the High Jarl in 639."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, skirmisher]
   occupation: Jarl

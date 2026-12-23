@@ -6,7 +6,7 @@ subType: npc
 description: "A daughter of the Kliven wine family at Vindara, trying to build a trading future while her family’s terrace quarrel consumes its present."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: ["trader"]
   occupation: "Vintner’s daughter"

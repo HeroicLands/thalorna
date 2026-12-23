@@ -7,7 +7,7 @@ description: "A pilot of the Au'Khelathu delta and coast who serves dozens of me
 tags: [heroes-and-knaves, guilded, tradesfolk]
 data:
   banner: khelathubnr
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner, trader]
   occupation: Pilot
@@ -122,7 +122,7 @@ sohl:
     - key: quiver
       name: Quiver (leather)
       type: miscgear
-      data: {icon: icon-quiver}
+      data: {icon: icon-delapouitequiver}
       system: {shortcode: quiver, weight: 1, value: 100, durability: 3}
     - key: leathersatchel
       name: Leather satchel for navigational documents

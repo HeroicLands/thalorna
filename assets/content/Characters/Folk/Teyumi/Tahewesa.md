@@ -6,7 +6,7 @@ subType: npc
 description: "The war chief of the South House, a man of the wall company who commands the town from the moment the signal fire is lit until the ladders come down."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: War chief

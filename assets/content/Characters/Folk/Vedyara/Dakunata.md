@@ -6,7 +6,7 @@ subType: npc
 description: "The Lamp-Seller of Dahanaghat, a fallen Ritrija with a Patuta's brand hidden under a hood, who keeps a dying man's soul at the threshold and asks it questions."
 tags: [gm]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, mage]
   occupation: Lamp-Seller

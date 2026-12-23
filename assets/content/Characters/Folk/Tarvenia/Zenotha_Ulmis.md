@@ -6,7 +6,7 @@ subType: npc
 description: A shrewd noblewoman of Lezkora, welcome at both of the city's courts, who is known for her support of the Árdavonian faith and remembers everyone's children.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Noblewoman

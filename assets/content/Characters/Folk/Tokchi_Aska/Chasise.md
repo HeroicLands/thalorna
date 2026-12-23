@@ -6,7 +6,7 @@ subType: npc
 description: The best-known captain of the Last Shore, a lean, quiet man who has made the southern run nine times and tells fewer stories than anyone.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner]
   occupation: Captain

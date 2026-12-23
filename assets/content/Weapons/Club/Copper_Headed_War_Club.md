@@ -6,7 +6,7 @@ description: "Hardwood club capped with a hammered copper head; the One Fire's w
 tags: []
 data:
   kind: weapon
-  icon: icon-club
+  icon: icon-badgesclub
   category: Club
   weight: 4
   value: 30

@@ -6,7 +6,7 @@ subType: npc
 description: "A lord of Lirnasto, the central Senali conclave of Kì'ìch'chik, gentle and without hurry, who carries a staff of grown wood that bears no mark of a blade."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, woodsman]
   occupation: Lord of Lirnasto

@@ -6,7 +6,7 @@ subType: npc
 description: "The Overseer of the Sea-Gate at Gar-Anlaghet, who collects the Gar-Au's customs duty from the ten delta selatu and licenses the foreign factors."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: Overseer of the Sea-Gate

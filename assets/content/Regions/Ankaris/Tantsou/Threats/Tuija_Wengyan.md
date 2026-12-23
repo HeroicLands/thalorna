@@ -7,7 +7,7 @@ description: >-
   Forty-four-year-old Wohou general of the Empire of Tantsou turned rebel—condemned for a disobedience that won the battle it defied, and now leading the revolt that condemnation made inevitable.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Rebel general

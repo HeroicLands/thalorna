@@ -6,7 +6,7 @@ subType: character
 description: "A quiet, cautious herder of the Southern March who raises fine wool and breeding stock, sells in Bizaris, and holds to her family's ethic of care."
 tags: [heroes-and-knaves, common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Herder

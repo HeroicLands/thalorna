@@ -6,7 +6,7 @@ subType: npc
 description: "Elder of a Voghalur lineage, seated at the moot, who rode in the dovaq's father's warband."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, warrior]
   occupation: Elder

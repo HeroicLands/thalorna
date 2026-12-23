@@ -6,7 +6,7 @@ subType: npc
 description: "A Kulmah of K'ankul who holds Ne' Ch'akalkul, a lesser seat, for the Ts'enmah, takes its tribute and sends its warriors when he is called."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: "Kulmah"

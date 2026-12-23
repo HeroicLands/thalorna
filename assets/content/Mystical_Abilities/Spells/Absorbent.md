@@ -7,7 +7,7 @@ description: "Enchants surface to drink liquid far beyond natural capacity."
 tags: []
 data:
   kind: spell
-  icon: icon-water
+  icon: icon-badgeswater
   assocAffiliation: thalorna-note-affiliation-hidalis
   templatePriority: null
   packFolder: spells

@@ -6,7 +6,7 @@ subType: npc
 description: "Hearth-warden of the Osket, holder of the winter stores, who wants the winter stores kept and whoever reaches the door sheltered."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [healer]
   occupation: Hearth-warden

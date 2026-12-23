@@ -10,7 +10,7 @@ subType: npc
 description: "The Wohou officer of the Zhowou Clan near Tengmou whom the Tantsou hold up as the admired soldier, granted his name for the charge that saved a province, who has signed nothing else since."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Officer

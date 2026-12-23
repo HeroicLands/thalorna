@@ -6,7 +6,7 @@ subType: npc
 description: "Delkoshekh of the Northern Temple, the one fire-temple of Ataros in the Tellumi quarter of Kethramír, a priest of forty-nine who preaches compassion and mercy in the god's name and whom the warrior-priestess Sharminah Tahvan despises as weakness in faith."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, healer]
   occupation: Priest of the Sacred Flame

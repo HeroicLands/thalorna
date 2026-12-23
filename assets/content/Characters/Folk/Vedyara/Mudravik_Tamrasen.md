@@ -6,7 +6,7 @@ subType: npc
 description: "Mudrakara of the Adanshreni, head of the seal-makers' line, who wants the seals, charters and letters of credit of the shrena beyond forgery."
 tags: [guilded]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [guildsperson, artisan]
   occupation: Mudrakara

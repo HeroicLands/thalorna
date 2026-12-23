@@ -6,7 +6,7 @@ subType: npc
 description: The Lawspeaker of Vithgard, who recites the law at Thrunborg and holds the Sworn Hand's ruling that binds every ting in the kingdom.
 tags: [nordlands]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Lawspeaker

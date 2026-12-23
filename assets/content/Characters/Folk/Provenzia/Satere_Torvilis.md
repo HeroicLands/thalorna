@@ -6,7 +6,7 @@ subType: npc
 description: "The Tanevar innkeeper of Belsaren, who served the old lord's house, keeps the village's only inn, and has no love for the new lord."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: Innkeeper

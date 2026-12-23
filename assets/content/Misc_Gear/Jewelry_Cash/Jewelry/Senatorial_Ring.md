@@ -6,7 +6,7 @@ description: "The signet of a Vilérian kurthos, gold for a senator of a Gilded 
 tags: []
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: jewelry
   weight: 0.03
   value: 120

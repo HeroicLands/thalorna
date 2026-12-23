@@ -7,7 +7,7 @@ description: "An ice dragon in its first century or so, sixteen to twenty-four f
 tags: [mythic, image-needed]
 data:
   packFolder: mythic
-  icon: icon-dragonheadft
+  icon: icon-faithtokendragonhead
   category: mythic
   templatePriority: null
   archetypes: []

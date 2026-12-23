@@ -6,7 +6,7 @@ subType: npc
 description: The House Mother of the One Fire, who must choose the dying Fire Holder's heir between her own son and her sister's son.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: House Mother

@@ -6,7 +6,7 @@ subType: npc
 description: The hersvald who commands the hill fort at Skraldborg, named in Gnurthselda Hafringur.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Hersvald

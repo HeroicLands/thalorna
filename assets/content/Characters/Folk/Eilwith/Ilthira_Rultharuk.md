@@ -6,7 +6,7 @@ subType: npc
 description: "Ilthira Rultharuk leads a guard detail at the High Jarl's hall in Stormveil, under the household commander, Althmil Hrindaruk."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Guard Captain

@@ -6,7 +6,7 @@ subType: npc
 description: "The Master of the Order of the Burning Brand, younger sister of the Baron of Zuravlen, who keeps the order's chapter house at Jalnasdal and presses the Sacred Forge's petition for the western march against the earl her brother holds of."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Master of the Brand

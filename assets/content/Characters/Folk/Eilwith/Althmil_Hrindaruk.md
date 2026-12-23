@@ -6,7 +6,7 @@ subType: npc
 description: "The High Jarl's son and Hirvstjori of Stormveld, marshal of the High Jarl's household men at Stormveil, whose post is the charge laid against his father before the Midsomar moot."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Hirvstjori

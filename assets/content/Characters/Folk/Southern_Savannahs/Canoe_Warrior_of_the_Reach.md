@@ -6,7 +6,7 @@ subType: npc
 description: "A Kolembozi boatman with a spear who holds the water of his own reach."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, skirmisher]
   occupation: Canoe Warrior

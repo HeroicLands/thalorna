@@ -6,7 +6,7 @@ subType: character
 description: "A Kaliharan charcoaler from the kilns behind Ilovanu harbor who burns the finest charcoal in the Smoke outside Orzara, a quiet, exacting devotee of the Forge-Lord with more orders than his methods let him fill."
 tags: [heroes-and-knaves, guilded, common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan, woodsman]
   occupation: Charcoaler

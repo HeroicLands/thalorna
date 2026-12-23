@@ -6,7 +6,7 @@ subType: npc
 description: "Dovaq of the Vurakur, a woman of about fifty whose name means silver and whose four children are married across the frontier, one into each of the four largest paying communities."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: Dovaq

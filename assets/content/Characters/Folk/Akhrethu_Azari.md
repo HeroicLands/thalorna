@@ -6,7 +6,7 @@ subType: npc
 description: "A hunter of the Zeghet'Nelgu, skilled and a little too sure of it"
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [skirmisher, woodsman]
   occupation: "Hunter"

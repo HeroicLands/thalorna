@@ -6,7 +6,7 @@ subType: npc
 description: "A rider of a Bujalur winter camp in the Eastern March's foothills, from the boys who sell horses at the springs to the grown riders who guard a camp's herd and its tents."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [skirmisher, woodsman]
   occupation: Herder

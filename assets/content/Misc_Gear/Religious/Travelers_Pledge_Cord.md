@@ -6,7 +6,7 @@ description: "A cord knotted at every shrine and threshold on a journey; the Pav
 tags: []
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: religious
   weight: 0.05
   value: 2

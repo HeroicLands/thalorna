@@ -6,7 +6,7 @@ subType: npc
 description: "Founding Dirabum of the Vezakuni at Besikar, defending the guild council’s independence while its treasury and discipline divide the wardens."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: ["courtier", "trader"]
   occupation: "Dirabum"

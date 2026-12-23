@@ -6,7 +6,7 @@ subType: npc
 description: "The head of Girimarga, which keeps the mountain road mended."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Road-warden and village head

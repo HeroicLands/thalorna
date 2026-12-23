@@ -6,7 +6,7 @@ subType: npc
 description: "The Warden of the Dhárgandi who keeps the watch at the Fen Door alone since midwinter, sleeping by day in the turf hut and buying her bread from the beacon village of Harnasel."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [skirmisher, woodsman]
   occupation: Warden

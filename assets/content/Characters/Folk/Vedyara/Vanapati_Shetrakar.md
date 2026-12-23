@@ -6,7 +6,7 @@ subType: npc
 description: "Shetrapalda of an estate of the Forest Estates, who wants the estate's felling and tapping seasons opened and closed on the day the temple orders."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman, courtier]
   occupation: Shetrapalda

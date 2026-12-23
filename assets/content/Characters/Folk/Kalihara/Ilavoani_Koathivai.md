@@ -6,7 +6,7 @@ subType: npc
 description: "The Market-Warden of Vaanari, who holds the round of the Recitation as she holds the market, and whom both sides ask to decide whose count of the drowned terraces the southern shore will recite."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, trader]
   occupation: Market-Warden

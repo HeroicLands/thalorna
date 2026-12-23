@@ -6,7 +6,7 @@ subType: npc
 description: "Elissara’s shipwright master and presiding councilor, keeping the free city’s seal in his third year while outsiders gather copies of its charter."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: ["artisan", "guildsperson", "courtier"]
   occupation: "Holkelros of Elissara"

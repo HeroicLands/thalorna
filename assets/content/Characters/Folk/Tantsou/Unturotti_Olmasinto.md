@@ -6,7 +6,7 @@ subType: npc
 description: "A lord of Eikkasto, a sage who advises a human hall at court, who has gone home to the wood after a young Tanchei raised the chroniclers' claim in his hearing and has not said whether he will go back."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, courtier]
   occupation: Sage at Court

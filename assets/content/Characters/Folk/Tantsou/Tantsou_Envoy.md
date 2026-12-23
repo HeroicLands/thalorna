@@ -6,7 +6,7 @@ subType: npc
 description: An envoy of the Empire of Tantsou received at the Dawn Court in Lengwou, who asks for the return of the prefect held at Rinwu and promises nothing.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Envoy

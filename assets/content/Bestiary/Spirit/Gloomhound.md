@@ -7,7 +7,7 @@ description: "A semi-corporeal shadow-realm predator that hunts in coordinated p
 tags: [spirit]
 data:
   packFolder: spirit
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: spirit
   templatePriority: null
   archetypes: []

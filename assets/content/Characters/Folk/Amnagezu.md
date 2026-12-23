@@ -6,7 +6,7 @@ subType: npc
 description: "The elderly chancellor of records, who has outlasted several administrations by knowing exactly where every document is and saying so rarely"
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, courtier]
   occupation: "Chancellor of Records"

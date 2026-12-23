@@ -6,7 +6,7 @@ subType: character
 description: "A spear fighter and woodsman of Falkenstein who holds the crossing's watches under younger captains; the village tells his tale twice at the winter fire."
 tags: [heroes-and-knaves, hero, soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, woodsman]
   occupation: Warrior

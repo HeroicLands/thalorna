@@ -6,7 +6,7 @@ subType: npc
 description: "The governor of Shebarakhend, who holds the capital's garrison and revenue apart from the palace, keeps the gate of the Tellumi quarter, and advises the throne against every petition of the exile houses for wardens of their own."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, warrior]
   occupation: Tagemader

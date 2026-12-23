@@ -6,7 +6,7 @@ subType: npc
 description: The Shell Chief of the Great Shell, the leading shell town of the One Fire, who says the Shell Promise louder than any chief on the coast.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: Shell Chief

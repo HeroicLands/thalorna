@@ -6,7 +6,7 @@ subType: npc
 description: "The disgraced master of House Zarkedis, living in rented rooms on his son’s remittances and seeking the return of the family’s masks."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Master of House Zarkedis

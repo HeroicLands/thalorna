@@ -6,7 +6,7 @@ subType: npc
 description: The chief of the Adze House at Gwemlasis, who sells war canoes to any house that pays and is selling the most of them to the Bear House.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: Chief of the Adze House

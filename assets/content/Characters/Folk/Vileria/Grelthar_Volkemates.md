@@ -6,7 +6,7 @@ subType: npc
 description: "Head warden of the imperial forest at Kervalara, responsible for its deer, its crews and the widening boundary between the crown’s reserve and hungry villages."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: ["woodsman"]
   occupation: "Head warden"

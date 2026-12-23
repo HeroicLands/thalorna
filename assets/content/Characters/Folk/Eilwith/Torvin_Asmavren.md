@@ -6,7 +6,7 @@ subType: npc
 description: "The Sekeros of the Dúnavarre Synod, its investigator, who hunts unlicensed magic and the Umbral Court from Reivònmuur and wants the Seilvri elder brought to the Synod alive."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mage, infiltrator]
   occupation: Sekeros

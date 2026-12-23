@@ -6,7 +6,7 @@ subType: npc
 description: "The late head of the Kórisvar house of Lizela, a cautious lord who kept his head down and died in 624 AF, and whose debts may have outlived him."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Lord

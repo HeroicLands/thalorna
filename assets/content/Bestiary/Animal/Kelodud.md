@@ -7,7 +7,7 @@ description: "A pale, blind, camel-length ambusher of deep wells that hangs abov
 tags: [animal, image-needed]
 data:
   packFolder: animals
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: animal
   templatePriority: null
   archetypes: []

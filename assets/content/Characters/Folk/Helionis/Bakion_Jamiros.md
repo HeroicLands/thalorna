@@ -6,7 +6,7 @@ subType: npc
 description: A seagoing merchant and explorer of Pelagora who brings rare herbs and unusual specimens back from coastal expeditions, named in Talira Basiron.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner, trader]
   occupation: Sea Captain and Explorer

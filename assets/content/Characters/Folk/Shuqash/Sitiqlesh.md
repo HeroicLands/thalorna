@@ -6,7 +6,7 @@ subType: npc
 description: "A kinsman of the chief of North Door who carries the chief's word to other towns, announces feasts, names gifts and faults aloud, and proclaims a new chief."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, entertainer]
   occupation: Herald

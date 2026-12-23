@@ -6,7 +6,7 @@ subType: npc
 description: "A Warden of the Spine who sits the lip of the Held Hour and is one Warden short."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, skirmisher]
   occupation: Warden

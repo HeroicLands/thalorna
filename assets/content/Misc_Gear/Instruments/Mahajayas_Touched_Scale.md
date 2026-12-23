@@ -6,7 +6,7 @@ description: "The beam scale of Suvargeri's central temple weighing-station, ble
 tags: []
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: instruments
   weight: 15
   value: 0

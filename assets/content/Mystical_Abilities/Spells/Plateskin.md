@@ -7,7 +7,7 @@ description: "Caster's skin hardens like armor; deflects blows and blades."
 tags: []
 data:
   kind: spell
-  icon: icon-anvilbdg
+  icon: icon-badgesanvil
   assocAffiliation: thalorna-note-affiliation-sideris
   templatePriority: null
   packFolder: spells

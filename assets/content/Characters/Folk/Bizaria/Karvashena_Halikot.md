@@ -6,7 +6,7 @@ subType: npc
 description: A veteran of thirty years in the Bizarian mines who took Agápeia Varzanes as an informal apprentice around age sixteen.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan, guildsperson]
   occupation: Mining Overseer

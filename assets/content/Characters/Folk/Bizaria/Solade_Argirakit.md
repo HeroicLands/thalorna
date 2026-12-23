@@ -6,7 +6,7 @@ subType: npc
 description: "The First of the Council of Argirteikhos, a merchant-princess who holds the city-state's seal for her term and keeps the council's voice heard beside the military governor."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: First of the Council

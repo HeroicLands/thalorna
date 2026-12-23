@@ -7,7 +7,7 @@ description: "The common Grukar, a stocky, semi-intelligent six-limbed digging i
 tags: [folk]
 data:
   packFolder: folk
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: grukar
   templatePriority: null
   archetypes: []

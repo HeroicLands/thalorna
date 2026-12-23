@@ -6,7 +6,7 @@ subType: npc
 description: The hersvald of the district around Tvarnmark, who answers for it, leads its men to the muster and speaks for them at the ting.
 tags: [nordlands]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, trader]
   occupation: Hersvald

@@ -6,7 +6,7 @@ subType: npc
 description: An aging Crown Councilor of Lyenrik, the third lord of his name to sit in the king's council, who values the counsel of the herald Kárenna Graveth in matters of diplomacy.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: Crown Councilor

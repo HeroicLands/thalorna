@@ -6,7 +6,7 @@ subType: npc
 description: "Thalmil Braldaruk serves among the household guards at Stormveil, under Ilthann Braldaruk's instruction."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Guard

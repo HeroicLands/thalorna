@@ -6,7 +6,7 @@ subType: npc
 description: "Harpooner of the Zeghet'Nelgu and the deadliest man on the water, whose reputation rests on a precision nobody in the company disputes"
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [skirmisher, mariner]
   occupation: "Harpooner of the Zeghet'Nelgu"

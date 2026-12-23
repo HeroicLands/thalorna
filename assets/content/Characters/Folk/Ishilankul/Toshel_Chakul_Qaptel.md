@@ -6,7 +6,7 @@ subType: npc
 description: "The Master of the Scars of the Faith of K'ayik Ch'alish at Ish'ilankul, who conducts the ritual burning by which initiates mark their forearms and refuses those seeking the scar rather than the service."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, healer]
   occupation: "Master of the Scars"

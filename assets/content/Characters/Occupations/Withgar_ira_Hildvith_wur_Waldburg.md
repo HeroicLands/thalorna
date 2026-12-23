@@ -6,7 +6,7 @@ subType: npc
 description: "A smith who forges arms at Waldburg for households and visiting war-bands and is known for blades that survive use."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Weaponcrafter (Armorer)

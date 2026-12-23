@@ -7,7 +7,7 @@ description: "Compressed ice sphere detonates into razor-sharp, laceration-causi
 tags: []
 data:
   kind: spell
-  icon: icon-water
+  icon: icon-badgeswater
   assocAffiliation: thalorna-note-affiliation-hidalis
   templatePriority: null
   packFolder: spells

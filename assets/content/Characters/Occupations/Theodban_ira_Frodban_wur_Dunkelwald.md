@@ -6,7 +6,7 @@ subType: npc
 description: "A miner of Dunkelwald who works a small vein near the village with kin and hired hands and sells its metal to the village's smiths and traders."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Miner

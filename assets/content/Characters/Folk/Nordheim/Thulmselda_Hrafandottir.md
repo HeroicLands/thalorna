@@ -6,7 +6,7 @@ subType: npc
 description: "A skald's apprentice who carries her dead master's verse in memory and means to present it as her first saga."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [entertainer, scholar]
   occupation: Skald's Apprentice

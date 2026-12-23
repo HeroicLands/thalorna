@@ -6,7 +6,7 @@ subType: npc
 description: "The widow of a burial club's member, who keeps her husband's dues receipt and asks the temples for the rite his club paid for."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Widow

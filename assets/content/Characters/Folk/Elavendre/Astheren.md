@@ -6,7 +6,7 @@ subType: npc
 description: "A Warden of the Tírindi who kept the envoys' road below the Silver Forests with his partner Sírgana, and is missing with the envoy he escorted toward Ésalosa Lodge."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, woodsman]
   occupation: Warden

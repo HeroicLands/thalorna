@@ -6,7 +6,7 @@ subType: npc
 description: "High Priestess of the temple of Jnanasura at Suryagarha, on the last terrace above the citadel, with its door facing up the pass."
 tags: [clergy]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: Parema-Achorya of the Temple of Jnanasura

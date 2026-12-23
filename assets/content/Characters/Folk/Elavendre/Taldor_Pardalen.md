@@ -6,7 +6,7 @@ subType: npc
 description: "The head of the oldest line of Hendrel and the keeper of its beacon-house, whose village loses fewer people to raiders than any on the Lísere shore and treats that as nothing but care."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Beacon Keeper

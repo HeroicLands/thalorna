@@ -6,7 +6,7 @@ subType: npc
 description: "Dovaq of the Tijodur, a lean man of about forty whose name means star-patience and whose father lies under a mound the Khaaqidur owe for."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Dovaq

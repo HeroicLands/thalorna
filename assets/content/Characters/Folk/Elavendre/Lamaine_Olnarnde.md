@@ -6,7 +6,7 @@ subType: npc
 description: "The Speaker of the Council of Port Aelion, head of one of the harbor's older families, who presides over a council that governs by principles written in no law code and means to keep the harbor's quarrels out of the crown's courts."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: Speaker of the Council

@@ -6,7 +6,7 @@ subType: npc
 description: The lord of Ashenwood Manor, who keeps a feasting hall, named in Skilfvir Asgrind and Ashenwood Manor.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Lord

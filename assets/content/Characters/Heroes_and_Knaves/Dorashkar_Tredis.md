@@ -6,7 +6,7 @@ subType: character
 description: "A cook of Nesthiros who has made the kitchen of the Copper Kettle tavern a destination for merchants, scholars and travelers."
 tags: [heroes-and-knaves, common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Cook

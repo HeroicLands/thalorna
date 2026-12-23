@@ -8,7 +8,7 @@ subType: npc
 description: "A foreign merchant of forty-six whose trading classification in the Foreign Quarter of Wongsen runs out while his goods wait in a warehouse of the quarter."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: Merchant

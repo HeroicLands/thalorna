@@ -6,7 +6,7 @@ subType: npc
 description: "The twenty-year-old Emperor of Jenchai, enthroned at eleven in the peace that ended the War of the Empty Seat, who has not conferred the vacant office of Teng Ja while the houses petition him for it."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Emperor

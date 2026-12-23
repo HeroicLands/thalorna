@@ -6,7 +6,7 @@ subType: character
 description: "A tentmaker of Vithgard and veteran of its border wars, whose tents are trusted by soldiers and serious travelers."
 tags: [heroes-and-knaves, guilded, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan, warrior]
   occupation: Tentmaker

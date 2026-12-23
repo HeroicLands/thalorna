@@ -7,7 +7,7 @@ description: "Illusion hiding caster's identity and appearance; deeply deceptive
 tags: []
 data:
   kind: spell
-  icon: icon-circle
+  icon: icon-delapouitecircle
   assocAffiliation: thalorna-note-affiliation-kentra
   templatePriority: null
   packFolder: spells

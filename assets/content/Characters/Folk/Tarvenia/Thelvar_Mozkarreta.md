@@ -6,7 +6,7 @@ subType: npc
 description: The horse-judge of Thórgila's autumn fair, who reads a horse's teeth, says its age and gives the verse-duel its themes.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [guildsperson]
   occupation: Horse-Judge

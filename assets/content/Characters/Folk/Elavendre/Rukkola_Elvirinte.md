@@ -6,7 +6,7 @@ subType: npc
 description: "The Lord of the Enclave of Serenthale, raised by every voice of the most withdrawn of Élavendre's enclaves, whose name no human record holds and who decides when Serenthale speaks to anyone at all."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, mage]
   occupation: Lord of the Enclave

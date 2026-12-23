@@ -6,7 +6,7 @@ subType: npc
 description: "The Warden of the Sacred Pools of Shaq'ik Ha'nal at K'ankul, who guards the sinkholes against contamination and keeps the branch's record of treatments."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [healer, scholar]
   occupation: Warden of the Sacred Pools

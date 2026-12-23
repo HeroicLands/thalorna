@@ -6,7 +6,7 @@ subType: npc
 description: "A Grove-Keeper of the Owl Keepers, who maintains a Shik'tel K'anal near Ne' Ch'akalkul and records what the forest takes."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman, cleric]
   occupation: Keeper of the Sacred Groves

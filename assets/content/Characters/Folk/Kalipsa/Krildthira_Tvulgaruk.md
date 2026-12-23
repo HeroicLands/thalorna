@@ -6,7 +6,7 @@ subType: npc
 description: "The Master of the Watch of Kalipsa, who commands the city guard and the garrisons of the forts under the Harbormaster, and has been sent the water-carters' complaint against the locked spring-house of Vrellnes."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Master of the Watch

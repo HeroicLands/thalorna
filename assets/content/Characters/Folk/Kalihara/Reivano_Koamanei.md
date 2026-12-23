@@ -6,7 +6,7 @@ subType: npc
 description: "A silkan of Visvaan and the Bearer of the Crisis, who carries the Warm's Rod, tends the Warm with the other silkan and sits in the Council for it, and answers every question about it with the procedure."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: Bearer of the Crisis

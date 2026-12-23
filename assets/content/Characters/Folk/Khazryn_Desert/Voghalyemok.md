@@ -6,7 +6,7 @@ subType: npc
 description: "A lean Sovidur guide who has walked the road to the Tower of Silence a hundred times and takes travelers as far as the marker-stone."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: "Guide"

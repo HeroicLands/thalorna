@@ -6,7 +6,7 @@ subType: npc
 description: "A high-born priest and one of the chief judges of the Temple of Árdavon in Marthelea, famed duelist, tournament champion and founder of the Refuge of Árdavon, with a reputation for eloquence and inexorable judgment."
 tags: [clergy]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, courtier]
   occupation: Priest

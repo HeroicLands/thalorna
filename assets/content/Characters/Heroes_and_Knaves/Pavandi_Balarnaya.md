@@ -6,7 +6,7 @@ subType: character
 description: "A Danhija spice trader's daughter of Rajepur, orphaned young, who travels the janpodas and courts of Vedyara as a fool for hire and speaks the unwelcome truth in jest."
 tags: [heroes-and-knaves, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [entertainer]
   occupation: Fool

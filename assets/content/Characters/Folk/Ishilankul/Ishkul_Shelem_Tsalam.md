@@ -6,7 +6,7 @@ subType: npc
 description: "The Master of Initiates of the Itsani priesthood at Kul'taq'an, who admits the Tq'an'ik, assigns them to branches and holds the disciplines of autosacrifice by which they are trained."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: "Master of Initiates"

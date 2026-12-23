@@ -6,7 +6,7 @@ subType: npc
 description: "An adept of the Thordimalon at its small chapter in Torvaleth, who tests the age and hand of the records houses bring to the Court of Pleas and the Keeper of the Roll of Houses, and is tolerated in a mage-wary kingdom because she works for clerks and not for lords."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mage, scholar]
   occupation: Adept

@@ -6,7 +6,7 @@ subType: npc
 description: The senior figure of the Marshfeld council, an elder magistrate who mentors Fileze Stenikot.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Elder Magistrate

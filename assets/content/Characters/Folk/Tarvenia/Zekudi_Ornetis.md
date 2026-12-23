@@ -6,7 +6,7 @@ subType: npc
 description: A guard captain of Ornetho's gates, poorly paid and well praised, and the trusted subordinate of the senior watch commander Haldena Durgana.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Guard Captain

@@ -6,7 +6,7 @@ subType: npc
 description: "Sabhapavi of the Melka and senior priest of Sangema, who wants a successor for the Melka chosen who will keep the roll as honestly as he has."
 tags: [clergy]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: Sabhapavi of the Melka

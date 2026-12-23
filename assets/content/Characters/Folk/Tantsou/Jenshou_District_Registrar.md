@@ -8,7 +8,7 @@ subType: npc
 description: "The district registrar of Jenshou, a Tanchei rotated in to keep the district's rolls at the District Hall, who alone may open the sealed case that holds the entry for the flood of the seventh year."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: District Registrar

@@ -6,7 +6,7 @@ subType: npc
 description: "Family head of the Ha'nal Shi'lan Market Council, who feeds the canoes, stores their goods and brokers the bargains between the Maple People, the One Fire and the Grass People."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, courtier]
   occupation: Family head of the Market Council

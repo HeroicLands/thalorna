@@ -6,7 +6,7 @@ subType: npc
 description: Holmarendos (prelate) of the Zefaris Zulen and the elderly senior master of the Epistémion in Bizaris, named in Dókhehran Fefes.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mage, scholar]
   occupation: Holmarendos of the Zefaris Zulen

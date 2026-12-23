@@ -6,7 +6,7 @@ subType: npc
 description: "The road priest of a shrine on the common road outside Tsa'mash, who takes the slow post from anyone who pays and hands it to the next traveler bound for the next shrine."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: Road Shrine Keeper

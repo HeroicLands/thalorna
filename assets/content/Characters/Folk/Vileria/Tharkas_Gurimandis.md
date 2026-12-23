@@ -6,7 +6,7 @@ subType: npc
 description: "The admiral at Kastamar, pressing for renewed war with Taruzel while the fleet’s unpaid crews and laid-up hulls limit every order he gives."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: ["mariner", "courtier"]
   occupation: "Admiral"

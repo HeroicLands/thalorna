@@ -6,7 +6,7 @@ subType: npc
 description: The Hrafanvar's jarl, who speaks for the clan at the ting, holds the Málstead province of Malagna by the king's grant and keeps the marked stone where the kingdom's disputes are heard.
 tags: [nordlands]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Jarl

@@ -6,7 +6,7 @@ subType: npc
 description: "The Warden of the Debt of the Itsani priesthood at Kul'taq'an, who keeps the reckoning of blood owed against blood given and announces it at the close of each twenty-day month."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: "Warden of the Debt"

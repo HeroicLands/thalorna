@@ -6,7 +6,7 @@ subType: npc
 description: "The War Chief of Eichholt, who will not disarm the young war-band cutting live oak for the boats that keep rival raiders off the landing."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: War Chief

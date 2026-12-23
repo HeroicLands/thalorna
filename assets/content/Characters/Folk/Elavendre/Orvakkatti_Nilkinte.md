@@ -6,7 +6,7 @@ subType: npc
 description: "The Lord of the Enclave of Aelirosse, raised by every voice of the Senali of the Silver Forests, who holds the birch law with the Áelendan and has said nothing through Ethalosse of the bark cut from the Waking Stand."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, mage]
   occupation: Lord of the Enclave

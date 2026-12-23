@@ -6,7 +6,7 @@ subType: npc
 description: "A Threshold Keeper of Sélmoros at Durvalis, who enters the frontier's dead in the temple's record each winter and wants to say the rite of settlement over Malnebris, which no crown will give her safe conduct to reach."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: Threshold Keeper

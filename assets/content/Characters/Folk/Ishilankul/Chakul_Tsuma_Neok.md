@@ -6,7 +6,7 @@ subType: npc
 description: "The Master of the Dispatch at Kul'taq'an, a priest of the sun's branch who holds the central dispatch of the Speaking Road and the order of priority on every road."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: Master of the Dispatch

@@ -7,7 +7,7 @@ description: "A volatile fire-spirit born from pyromancers consumed by their own
 tags: [spirit]
 data:
   packFolder: spirit
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: spirit
   templatePriority: null
   archetypes: []

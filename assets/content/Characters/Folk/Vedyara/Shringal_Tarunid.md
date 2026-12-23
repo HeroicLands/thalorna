@@ -6,7 +6,7 @@ subType: npc
 description: "The headwoman of Vishanagram, where horn and sinew are prepared for the bowyers."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Horn-worker and village head

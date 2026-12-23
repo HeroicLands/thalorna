@@ -6,7 +6,7 @@ subType: npc
 description: The leading boat-holder of Whale Point, great-grandson of Imlakaklu, who holds that the Taking was the whales' choice.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner]
   occupation: Boat-holder

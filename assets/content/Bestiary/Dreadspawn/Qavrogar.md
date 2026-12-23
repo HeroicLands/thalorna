@@ -7,7 +7,7 @@ description: "A single made bird of prey of the Dunhara Desert, its wings broad 
 tags: [dreadspawn, image-needed]
 data:
   packFolder: dreadspawn
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: dreadspawn
   templatePriority: null
   archetypes: []

@@ -6,7 +6,7 @@ subType: npc
 description: The queen of Malagna, a yard-master's daughter who keeps the hall at Gnarthborg and holds neither clan's side in the Málstead quarrel.
 tags: [nordlands]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Queen

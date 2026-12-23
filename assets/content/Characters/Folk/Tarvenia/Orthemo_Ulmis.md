@@ -6,7 +6,7 @@ subType: npc
 description: The Warden of the Towers of Lyenrik, castellan of Bruthena and its bridge, who commands the chain of watchtowers down the Thalsira and takes the crown's toll on every load that crosses to Valthari.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Warden of the Towers

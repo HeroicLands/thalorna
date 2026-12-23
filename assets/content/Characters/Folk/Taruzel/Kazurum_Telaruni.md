@@ -6,7 +6,7 @@ subType: npc
 description: "The youngest of the Free Captains, a fisherman's son of Hitusel who lost his father's boat to a called debt, took a coaster and an outlawry instead, and wants a pardon more than a war."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner, warrior]
   occupation: Free Captain

@@ -6,7 +6,7 @@ subType: npc
 description: "Rojni of the Cattle-Road, who wants the winter camp's treasury, records and hostages kept through the circuit."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Rojni

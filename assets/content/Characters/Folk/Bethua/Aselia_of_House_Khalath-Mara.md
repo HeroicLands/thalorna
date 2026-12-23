@@ -6,7 +6,7 @@ subType: npc
 description: "Matriarch of House Khalath-Mara and the senior voice of the Council of Matriarchs, who has not said which way her House leans on the grain."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, courtier]
   occupation: Matriarch

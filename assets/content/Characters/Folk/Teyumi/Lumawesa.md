@@ -6,7 +6,7 @@ subType: npc
 description: A dry farmer and runner of the Cloud clan from a canyon town north of the South House, whom the canyon towns name when they say what a man should be.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Dry farmer and runner

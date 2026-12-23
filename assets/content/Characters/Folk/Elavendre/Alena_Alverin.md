@@ -6,7 +6,7 @@ subType: npc
 description: "A guide of Sóurimel, a charcoal-burner's daughter who left with an Order fellow's party for the Silver Forests and did not come back, and whose mother keeps her hearth lit."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Forest Guide

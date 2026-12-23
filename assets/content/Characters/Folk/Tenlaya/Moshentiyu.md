@@ -6,7 +6,7 @@ subType: npc
 description: A lodge owner of Bison Ford who raised her own earth lodge and opened her cache pits in midwinter to three starving bands.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan, courtier]
   occupation: Lodge owner

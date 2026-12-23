@@ -6,7 +6,7 @@ subType: npc
 description: "Elder of the Khilodur, who keeps the count of every line so that no marriage joins close kin."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, cleric]
   occupation: Elder

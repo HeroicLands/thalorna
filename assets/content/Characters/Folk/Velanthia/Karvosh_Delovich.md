@@ -6,7 +6,7 @@ subType: npc
 description: "A priest of Lizelas who comes up from the river each harvest to bless the first sheaf at the grove of Horse Oaks."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: Priest

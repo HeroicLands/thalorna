@@ -6,7 +6,7 @@ subType: npc
 description: "A herald of Thirenae from a minor noble family, with thirty years of service crying notices for the council and the town's nobility."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Herald

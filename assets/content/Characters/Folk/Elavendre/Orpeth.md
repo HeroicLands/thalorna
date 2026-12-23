@@ -6,7 +6,7 @@ subType: npc
 description: "A Warden who sits the lip of the Held Hour with his back to the light."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, skirmisher]
   occupation: Warden

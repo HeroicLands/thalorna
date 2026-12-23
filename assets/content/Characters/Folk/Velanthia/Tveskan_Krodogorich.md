@@ -6,7 +6,7 @@ subType: npc
 description: "The merchant house's buyer in the sheds at Radavesh, who grades the pelts that the Vristwald boatwomen unload and pays them in silver by the bale."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, guildsperson]
   occupation: Fur-Buyer

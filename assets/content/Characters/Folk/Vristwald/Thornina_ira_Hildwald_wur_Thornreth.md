@@ -6,7 +6,7 @@ subType: npc
 description: "A woman who bargains at Thornreth's broad gate with the Velanthian prince's wagoners, and who says the War Chief's escorts have begun setting prices."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: Gate Trader

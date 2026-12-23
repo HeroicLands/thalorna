@@ -6,7 +6,7 @@ subType: npc
 description: "The soft-spoken pyre-keeper of the Burning Landing, who will not meet a mourner's eye and is late with the conch."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Pyre-Keeper

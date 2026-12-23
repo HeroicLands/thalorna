@@ -6,7 +6,7 @@ subType: npc
 description: "A salter of Nebralis who runs a large saltworks supplying the coastal towns and tries new ways of evaporating brine, flavored salts among them."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Salter

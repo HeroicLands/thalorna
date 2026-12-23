@@ -6,7 +6,7 @@ subType: npc
 description: "The seer of Seirasto, who keeps the rite of the God of Dreams for the hearths, opens every lament on the god's name and reads the dreams the wood's dying bring."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, mage]
   occupation: Seer of Seirasto

@@ -6,7 +6,7 @@ subType: npc
 description: An Elder Hand of the Order of the Sworn Hand, one of the twelve on the Council of Hands at Logstead, patient and exact and bought by no one.
 tags: [nordlands]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, cleric]
   occupation: Elder Hand

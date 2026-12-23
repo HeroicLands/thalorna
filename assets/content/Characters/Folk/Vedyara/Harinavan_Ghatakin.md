@@ -6,7 +6,7 @@ subType: npc
 description: "Senoni of the Sarveda Mouth Janpoda, who wants the militia raised from the villages and the landing guarded between sailings."
 tags: [soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, mariner]
   occupation: Senoni

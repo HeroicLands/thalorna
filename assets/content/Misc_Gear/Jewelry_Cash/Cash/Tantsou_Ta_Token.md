@@ -6,7 +6,7 @@ description: "Holed iron token coin of 1 ta; the small change of the Tantsou mar
 tags: [jewelry_cash]
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: cash
   weight: 0.012
   value: 0.125

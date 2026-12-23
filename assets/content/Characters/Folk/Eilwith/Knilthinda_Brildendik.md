@@ -6,7 +6,7 @@ subType: npc
 description: "Lawspeaker of Stormveld, who keeps the jarldoms' law in memory and recites it at the common moot at Stormveil, and declared at Midsomar 639 that a jarls' pact binds only the jarls who swear it."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Lawspeaker

@@ -6,7 +6,7 @@ subType: npc
 description: "An austere marendos and sekeros of the Arcane Inquisition who works its western investigations, and who is asking the villages of the Eilwìth borderlands about a traveling healer whose real name he does not know."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, infiltrator]
   occupation: Marendos

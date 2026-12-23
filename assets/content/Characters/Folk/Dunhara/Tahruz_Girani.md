@@ -6,7 +6,7 @@ subType: npc
 description: "An aging merchant captain of Valmakhend, called the Venerable, who has crossed the strait for fifty years and is the closest friend of the pilot Venrad Azardan."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner, trader]
   occupation: Merchant Captain

@@ -6,7 +6,7 @@ subType: npc
 description: "A birth priestess of Shaq'ik Ha'nal at K'ankul who attends the city's significant births and sets the first water on each newborn's lips."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [healer, cleric]
   occupation: Birth priestess

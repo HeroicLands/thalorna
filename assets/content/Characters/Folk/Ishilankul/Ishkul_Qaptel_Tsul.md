@@ -6,7 +6,7 @@ subType: npc
 description: "The Ch'ikalmah of Ish'ilankul, the Lord Within, who hears appeals from every court, keeps the granaries and the treasury and holds the city while the Ts'enmah is in the field."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: "Ch'ikalmah"

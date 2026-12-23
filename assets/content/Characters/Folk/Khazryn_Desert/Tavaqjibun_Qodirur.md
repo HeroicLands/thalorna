@@ -6,7 +6,7 @@ subType: npc
 description: "Ring-Warden of the Qodirur, who keeps the gate and the stacked-stone wall of the ring at Beyuk."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, woodsman]
   occupation: Ring-Warden

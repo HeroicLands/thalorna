@@ -6,7 +6,7 @@ description: "A household's stamped tally, worn by a bonded servant as proof of 
 tags: []
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: scribe
   weight: 0.05
   value: 0

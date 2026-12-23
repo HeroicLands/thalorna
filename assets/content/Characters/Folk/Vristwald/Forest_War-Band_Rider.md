@@ -6,7 +6,7 @@ subType: npc
 description: "A rider of a forest war-band, who takes captives at the forest edge, stands behind the go-between at the ford and holds a village's fort with its prince's men."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, woodsman]
   occupation: Warrior

@@ -6,7 +6,7 @@ subType: npc
 description: The Loon kettle holder of Tsiorhenten, who refused a sweetening raid after raiders from the sea and moved her village inland.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Kettle holder

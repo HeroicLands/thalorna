@@ -7,7 +7,7 @@ description: "A massive armored herbivorous beetle six to eight feet long that f
 tags: [animal]
 data:
   packFolder: animals
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: animal
   templatePriority: null
   archetypes: []

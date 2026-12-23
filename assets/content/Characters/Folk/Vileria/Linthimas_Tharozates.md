@@ -6,7 +6,7 @@ subType: npc
 description: "Orzara’s Veramus of the Rolls, the courteous custodian of citizen records and the council’s correspondence."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: Veramus of the Rolls

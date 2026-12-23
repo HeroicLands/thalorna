@@ -6,7 +6,7 @@ subType: npc
 description: "A licensed buyer and carrier of the Danhija station, who runs her family's house on the south bank of the Bharava, buying the forest's resin, lac, wax and spice for sale at the coast."
 tags: [heroes-and-knaves, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: Licensed Buyer

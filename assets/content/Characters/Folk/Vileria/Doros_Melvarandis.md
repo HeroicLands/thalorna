@@ -6,7 +6,7 @@ subType: npc
 description: "An aging lay baron of the Holy Kingdom of Nartun who holds forest and farmland on the kingdom's edge, and whose personal archer-guard and counselor is the yeoman Erithon Uselindas."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Lord

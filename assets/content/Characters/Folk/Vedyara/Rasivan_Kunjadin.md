@@ -6,7 +6,7 @@ subType: npc
 description: "The head of Vandyadara and tender of the Rasikara shrine at the spring."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: Goat-keeper and shrine-tender

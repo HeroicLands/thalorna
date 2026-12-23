@@ -6,7 +6,7 @@ subType: npc
 description: "A plump Tellumi cloth-merchant of Kethramír who sleeps in the caravan yard of Vahurdash and offers a gift for any tablet out of the cellars."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: "Cloth-merchant"

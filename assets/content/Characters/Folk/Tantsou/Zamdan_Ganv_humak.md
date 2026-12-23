@@ -6,7 +6,7 @@ subType: npc
 description: "Elder of the house of the note of the delving and Master of Works of Tanv-durákh Hold, who keeps the terraces, the stronghold's works and the Khazari stone of the gate on the western pass, and wants the gate rebuilt before the thaw."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan, scholar]
   occupation: Master of Works

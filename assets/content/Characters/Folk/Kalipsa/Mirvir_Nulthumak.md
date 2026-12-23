@@ -6,7 +6,7 @@ subType: npc
 description: "The Clerk of the Council of Kalipsa, a salaried officer who keeps the census roll, the record of every sitting and the Captains' Council's seal, and counts the voices when the Harbormaster puts the question."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, courtier]
   occupation: Clerk of the Council

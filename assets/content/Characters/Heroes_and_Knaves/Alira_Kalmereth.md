@@ -6,7 +6,7 @@ subType: character
 description: "A shy toymaker of Valdun with a gift for making carved things seem alive, at odds with the sheriff's hall over a stall levy."
 tags: [heroes-and-knaves, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Toymaker

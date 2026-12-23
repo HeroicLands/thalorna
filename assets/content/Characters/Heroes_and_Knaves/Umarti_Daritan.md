@@ -6,7 +6,7 @@ subType: npc
 description: "A Karmija groom's daughter and graduate of the Academy of the Swift Hand, who captains one of the five hired companies of Bhumipal on the caravan road west of Ashvapada."
 tags: [heroes-and-knaves, soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, skirmisher]
   occupation: Company Captain

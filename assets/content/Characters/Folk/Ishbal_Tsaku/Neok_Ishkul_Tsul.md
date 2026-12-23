@@ -6,7 +6,7 @@ subType: npc
 description: "The serpent-keeper who speaks the binding of storms over the coast before the Storm Fleet's first voyage of each season."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, mariner]
   occupation: Binder of the Coast

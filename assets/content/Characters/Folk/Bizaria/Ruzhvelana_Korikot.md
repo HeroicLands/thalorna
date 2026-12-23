@@ -6,7 +6,7 @@ subType: npc
 description: Captain of the Watch of Krisamar, commanding the town's guard, named in Sedikon Manedes.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Captain of the Watch

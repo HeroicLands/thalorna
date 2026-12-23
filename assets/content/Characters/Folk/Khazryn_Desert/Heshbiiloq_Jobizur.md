@@ -6,7 +6,7 @@ subType: npc
 description: "War Captain of the Jobizur, whom the warband follows because the herds have been fat under his watch."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, skirmisher]
   occupation: War Captain

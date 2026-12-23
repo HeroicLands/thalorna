@@ -6,7 +6,7 @@ subType: npc
 description: "A doctor of Bison Ford who learned her songs and roots from an old doctor of the village, and who cures by finding the rule a sick person broke."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [healer, cleric]
   occupation: Doctor

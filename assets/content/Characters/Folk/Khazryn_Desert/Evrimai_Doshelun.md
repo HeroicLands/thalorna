@@ -6,7 +6,7 @@ subType: npc
 description: "Keeper of the Tablets of the House of Ushtra-ber, a Delkoshekh who reads each petition aloud before the prince hears it."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: Delkoshekh

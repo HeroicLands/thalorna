@@ -6,7 +6,7 @@ subType: npc
 description: "The rider who keeps the Tarvál Host's toll at the gate of Volkavesh, who counts what the Khazrin caravans owe and passes the silver to the ataman's yard."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, trader]
   occupation: Toll-Keeper

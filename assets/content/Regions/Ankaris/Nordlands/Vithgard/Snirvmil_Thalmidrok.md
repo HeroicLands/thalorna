@@ -6,7 +6,7 @@ subType: npc
 description: The king of Vithgard, elder son of King Tvarnthann, who holds the crown at Thrunborg under the truce sworn at Logstead and watches his half-brother's hall at Hrandstead.
 tags: [nordlands]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, warrior]
   occupation: King

@@ -6,7 +6,7 @@ subType: npc
 description: "The Sun-Sayer of Ts'en'ul Tq'an at Kul'taq'an, who computes the solstice hours and marshals the procession up the solar pyramid."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: "Ts'enbal"

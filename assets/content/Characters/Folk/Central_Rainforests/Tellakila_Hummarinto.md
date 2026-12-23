@@ -6,7 +6,7 @@ subType: npc
 description: "The Solmerinno of the Senali enclave of Solmeristo, raised by every voice of its hearths, who says aloud only what the hearths agree and has said nothing about the hungry tribe singing at the eastern edge."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: Solmerinno of Solmeristo

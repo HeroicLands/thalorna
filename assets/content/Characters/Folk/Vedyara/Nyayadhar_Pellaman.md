@@ -6,7 +6,7 @@ subType: npc
 description: "Dandanayeka of Bharyastan, who wants the district's quarrels settled on the verandah before they reach a Samonta."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Dandanayeka

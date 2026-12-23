@@ -6,7 +6,7 @@ subType: npc
 description: A ship's master of Knarvík who commands his longship and crew at sea and answers for both in the king's levy.
 tags: [nordlands]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner, warrior]
   occupation: Ship's master

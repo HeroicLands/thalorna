@@ -7,7 +7,7 @@ description: "The Halzi'a of the selat of Gar-Qeztu, a retired general of the im
 tags: [heroes-and-knaves, administration]
 data:
   banner: khelathubnr
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Nobility (Tenant-in-chief)

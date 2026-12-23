@@ -6,7 +6,7 @@ subType: npc
 description: "Singer of the Chuyelur, an old woman who has sung the tribe's raids for forty years, names its children and settles its quarrels in song."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [entertainer, cleric]
   occupation: Singer

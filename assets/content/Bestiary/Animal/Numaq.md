@@ -7,7 +7,7 @@ description: "A night-flying colony animal of eight-foot wingspan that roosts by
 tags: [animal, image-needed]
 data:
   packFolder: animals
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: animal
   templatePriority: null
   archetypes: []

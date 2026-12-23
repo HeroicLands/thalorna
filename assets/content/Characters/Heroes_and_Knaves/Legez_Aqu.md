@@ -7,7 +7,7 @@ description: "A priest of Qe'aret from Anlagh-Zetun, branded a heretic and exile
 tags: [heroes-and-knaves, hero, clergy]
 data:
   banner: khelathubnr
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: Priest

@@ -6,7 +6,7 @@ subType: npc
 description: "The captain of the sellswords the Order hired out of Liranel to camp below the Held Hour, who wants the work finished before he must explain a missing man."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Captain of Guards

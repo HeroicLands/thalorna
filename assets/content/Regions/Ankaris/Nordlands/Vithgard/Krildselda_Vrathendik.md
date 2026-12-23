@@ -6,7 +6,7 @@ subType: npc
 description: The queen of Vithgard, mistress of the king's hall at Thrunborg, who keeps its stores through the long dark when every hersvald comes within the walls.
 tags: [nordlands]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Queen

@@ -6,7 +6,7 @@ subType: npc
 description: "Quarry master and First of Sharimun’s Guild Board, protecting the town’s trade while its magistrates’ arena sentences draw unwelcome questions."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: ["trader", "courtier"]
   occupation: "First of the Board"

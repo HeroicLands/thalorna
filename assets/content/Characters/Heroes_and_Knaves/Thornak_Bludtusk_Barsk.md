@@ -11,7 +11,7 @@ subType: character
 description: "A Hrodthúl of Eichengrund who leads the village's hunting band under its boar totem and is known beyond it by the byname Bludtusk Barsk, the bloody tusk of the boar."
 tags: [heroes-and-knaves, hero, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [skirmisher, woodsman]
   occupation: Hunter

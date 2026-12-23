@@ -6,7 +6,7 @@ subType: npc
 description: "Tide-reader of the Reckoners' College, who wants the harbor tables revised each season and the coastal pilots' queue kept short."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, mariner]
   occupation: Tide-reader

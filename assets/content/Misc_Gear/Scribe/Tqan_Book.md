@@ -6,7 +6,7 @@ description: "A temple's folded record of what each sign of the 260-day count br
 tags: []
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: scribe
   weight: 1.2
   value: 200

@@ -6,7 +6,7 @@ subType: npc
 description: "The senior priestess of the Lizelas temple at Sóurimel, who is the mentor of Sárena Párdalen and supplies her for her circuit."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, healer]
   occupation: Priestess

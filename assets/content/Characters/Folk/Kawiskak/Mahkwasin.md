@@ -6,7 +6,7 @@ subType: npc
 description: "The old trail-breaker of the Copper band at the Copper Lake, who has led it through many winters and must say this autumn whether it goes north after its copper or south after its food."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Trail-breaker

@@ -6,7 +6,7 @@ subType: npc
 description: "An elder of the Ékunda who helps decide who waters at the spring and when."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, woodsman]
   occupation: Elder

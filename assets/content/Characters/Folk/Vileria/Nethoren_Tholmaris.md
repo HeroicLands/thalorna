@@ -6,7 +6,7 @@ subType: npc
 description: "Master of the Imperial College of Heralds, preparing an accession order while great houses press competing claims to precedence."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: Master of the College

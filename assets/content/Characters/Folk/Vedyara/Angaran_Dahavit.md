@@ -6,7 +6,7 @@ subType: npc
 description: "The head of Vanapada, whose charcoal-burners supply the jewelers."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Charcoal-burner and village head

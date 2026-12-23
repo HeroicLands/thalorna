@@ -7,7 +7,7 @@ description: "A made serpent of malign intelligence that haunts the dark, feedin
 tags: [dreadspawn]
 data:
   packFolder: dreadspawn
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: dreadspawn
   templatePriority: null
   archetypes: []

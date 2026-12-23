@@ -6,7 +6,7 @@ subType: npc
 description: A retainer a Jenchai house sends to watch, ask and carry its word at another house's door, as a plain-coated agent at a landing, a resident envoy in another lord's town or a liaison in another lord's hall.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, infiltrator]
   occupation: Agent

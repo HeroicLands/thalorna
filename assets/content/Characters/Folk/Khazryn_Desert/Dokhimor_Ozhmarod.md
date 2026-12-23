@@ -6,7 +6,7 @@ subType: npc
 description: "The senior priest of the Ozhmarod and the Reciter of the Covenant of the Council of the Twelve, strict, exact and listening to the Prophet."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: "Reciter of the Covenant"

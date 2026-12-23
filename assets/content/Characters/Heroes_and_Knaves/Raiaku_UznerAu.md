@@ -7,7 +7,7 @@ description: "The foremost weaponcrafter of Au'Khelathu, a member of the City Bl
 tags: [heroes-and-knaves, guilded, tradesfolk]
 data:
   banner: khelathubnr
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Weaponcrafter (Armorer)

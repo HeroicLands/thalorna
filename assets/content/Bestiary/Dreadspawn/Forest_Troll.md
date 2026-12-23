@@ -7,7 +7,7 @@ description: "A massive made woodland apex predator that moves through dense old
 tags: [dreadspawn]
 data:
   packFolder: dreadspawn
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: dreadspawn
   templatePriority: null
   archetypes: []

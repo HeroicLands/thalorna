@@ -6,7 +6,7 @@ subType: npc
 description: "A member of one of the great merchant houses of Brelavesh, who keeps a share of its ledgers and stands in the quay warehouses as the house's face."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [guildsperson, trader]
   occupation: House Member

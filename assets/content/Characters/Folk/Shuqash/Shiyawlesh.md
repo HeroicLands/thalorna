@@ -6,7 +6,7 @@ subType: npc
 description: A canoe master of Bead Island who carries Shuqwil's wood and food across the channel and tests its young chief every spring for a larger share of the cargoes.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner, trader]
   occupation: Canoe master

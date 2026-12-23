@@ -6,7 +6,7 @@ subType: npc
 description: "The accountant of a burial society at Ishtal'hun, who keeps the society's books of what each family owes for its dead."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, trader]
   occupation: Funeral accountant

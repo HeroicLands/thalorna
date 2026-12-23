@@ -6,7 +6,7 @@ subType: npc
 description: "A lamp-hand of the Beacon Families at Hendrel and a cousin of its oldest line, who calls himself a factor on the Kalipsa run and carries a leather satchel he never sets down."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, infiltrator]
   occupation: Factor

@@ -6,7 +6,7 @@ subType: npc
 description: "A singer of the pines of Hersellonku, the northern Senali conclave of Kì'ìch'chik, brisk and plain-spoken, whose hands are stained green with pitch to the wrist."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan, mage]
   occupation: Singer of the Pines

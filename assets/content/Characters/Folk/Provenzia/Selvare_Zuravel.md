@@ -6,7 +6,7 @@ subType: npc
 description: "The Baron of Zuravlen and of Kivarel, who holds the peach valley for the crown through the Earl of Hárivren from his hall above Eltrembis, and whose best land is a quickened blood-field."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: Baron

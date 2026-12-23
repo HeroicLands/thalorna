@@ -6,7 +6,7 @@ subType: npc
 description: "Wilred Barnwell compounds remedies and reads difficult texts for the households of Kings-hollow."
 tags: [mages]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mage, scholar]
   occupation: Alchemist

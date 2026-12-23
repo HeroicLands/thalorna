@@ -6,7 +6,7 @@ subType: character
 description: "The innkeeper of the Gilded Gryphon in Thálassos, a merchant-prince's daughter who chose hospitality over an arranged marriage."
 tags: [heroes-and-knaves, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [guildsperson]
   occupation: Innkeeper

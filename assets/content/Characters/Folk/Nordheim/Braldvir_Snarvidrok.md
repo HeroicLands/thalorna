@@ -6,7 +6,7 @@ subType: npc
 description: "A bundi who lost his farm and sons to the Grukar and serves as elder of a refugee camp on the shoal of the black lake."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Camp Elder

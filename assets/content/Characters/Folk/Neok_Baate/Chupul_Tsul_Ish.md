@@ -6,7 +6,7 @@ subType: npc
 description: "A Kulmah of Ne'ok Ba'ate who holds a lesser seat of Ne' Ts'umul for the city's Ts'enmah, takes its tribute and sends its warriors when he is called."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: "Kulmah"

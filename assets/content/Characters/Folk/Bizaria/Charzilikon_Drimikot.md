@@ -6,7 +6,7 @@ subType: npc
 description: Son of Alikos Drimikot, once apprenticed to him, who rejected his father's teachings and became a champion of faster, newer techniques.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Timberwright

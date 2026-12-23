@@ -6,7 +6,7 @@ subType: npc
 description: "The delegate of the Kuomanei, a wall-mender of the Kuomanei who speaks in the south-coast assembly for the crest paths and the terrace walls that fell."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Delegate of the Kuomanei

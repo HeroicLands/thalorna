@@ -6,7 +6,7 @@ subType: npc
 description: The eldest woman of the largest clan of Ash, who decides which households put out of their towns may stay in the swamp.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Clan elder

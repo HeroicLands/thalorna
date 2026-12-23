@@ -6,7 +6,7 @@ subType: npc
 description: "The old crier of Bison Ford, who walks the village at dawn calling what its council decided and adds nothing to it, even this autumn."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [entertainer]
   occupation: Crier

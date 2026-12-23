@@ -6,7 +6,7 @@ subType: mystical
 description: "Standing with Tena, hearth-kin of Ésalosa—what guest-right, the peace of the hall and the binding of an oath sworn at fire are asked through."
 tags: [first-gods, spirit-power]
 data:
-  icon: icon-psychicwaves
+  icon: icon-lorcpsychicwaves
   templatePriority: null
   parent: sohl-note-skill-spirit
   packFolder: spiritskillsaelendan

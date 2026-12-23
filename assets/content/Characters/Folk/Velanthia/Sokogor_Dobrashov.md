@@ -6,7 +6,7 @@ subType: npc
 description: "The Tarvál Host rider the prince of Brelavesh sends to Sedrovod Fort each season as a tracker, who reads the paths from the marsh for the warden while taking his orders from his ataman."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [skirmisher, woodsman]
   occupation: Scout

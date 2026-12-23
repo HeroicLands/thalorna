@@ -6,7 +6,7 @@ subType: character
 description: "A thatcher in his late forties, trusted by the regional houses of Malagna for twenty-eight years of unhurried work, who invokes Mótefnir the Maker before a major roof."
 tags: [heroes-and-knaves, common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Thatcher

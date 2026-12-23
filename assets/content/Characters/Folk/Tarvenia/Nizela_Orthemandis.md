@@ -6,7 +6,7 @@ subType: npc
 description: "The Warden of the Weights of Valthari, who keeps the standard measures in the weighing room of the Charter Hall and fines short weight, false measure and debased coin."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: Warden of the Weights

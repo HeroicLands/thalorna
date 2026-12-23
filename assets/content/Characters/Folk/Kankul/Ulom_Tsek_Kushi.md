@@ -6,7 +6,7 @@ subType: npc
 description: "The Platform-Master of the Owl Keepers, who oversees sky burial at Ne' Ch'akalkul: the exposure of bodies, the reading of the birds and the return of bone to the family."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: Master of the Platforms

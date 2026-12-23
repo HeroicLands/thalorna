@@ -6,7 +6,7 @@ subType: npc
 description: "A Helionite longshoreman of Marthelea who has worked the docks for a decade and takes the heaviest loads."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Longshoreman

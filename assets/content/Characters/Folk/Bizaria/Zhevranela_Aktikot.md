@@ -6,7 +6,7 @@ subType: npc
 description: A priestess and healer who seeks Dorashkar Tredis's help in identifying what properties in his cooking are therapeutic.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, healer]
   occupation: Priestess and Healer

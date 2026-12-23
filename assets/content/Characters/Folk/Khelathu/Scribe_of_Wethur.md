@@ -6,7 +6,7 @@ subType: npc
 description: "A scribe of a mortuary temple of Weth'ur, who records the temple's burials and keeps the genealogies of its dead."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Temple Scribe

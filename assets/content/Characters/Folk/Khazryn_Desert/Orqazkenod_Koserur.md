@@ -6,7 +6,7 @@ subType: npc
 description: "War Captain of the Koserur, captain of the Tigh'Savaran, who holds the dovaq's leave for one season to bring the captives home from the Kenodur."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, skirmisher]
   occupation: War Captain

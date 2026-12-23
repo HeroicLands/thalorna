@@ -7,7 +7,7 @@ description: "A monstrous four-hundred-pound wolf warped by fell magic into a ne
 tags: [mythic, image-needed]
 data:
   packFolder: mythic
-  icon: icon-wolfhead
+  icon: icon-lorcwolfhead
   category: mythic
   templatePriority: null
   archetypes: []

@@ -6,7 +6,7 @@ subType: npc
 description: "A healer and wise woman of the borderlands, who taught her daughter to read the spiritual significance of plants and animals before she taught her anything else"
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [healer, cleric]
   occupation: "Healer"

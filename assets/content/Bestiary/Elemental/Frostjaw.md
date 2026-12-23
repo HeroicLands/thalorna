@@ -7,7 +7,7 @@ description: "A predator of ice and deep cold given animal form, pursuing prey r
 tags: [elemental]
 data:
   packFolder: elementals
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: elemental
   templatePriority: null
   archetypes: []

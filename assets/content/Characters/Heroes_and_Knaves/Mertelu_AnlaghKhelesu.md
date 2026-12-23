@@ -7,7 +7,7 @@ description: "The head housekeeper of Zabegezu, Halzi'a of Gar-Anlaghet, a tall,
 tags: [heroes-and-knaves, common-folk]
 data:
   banner: khelathubnr
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Domestic Servant

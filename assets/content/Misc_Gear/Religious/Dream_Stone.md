@@ -6,7 +6,7 @@ description: "A smooth stone consecrated in the Dream-Stone Blessing, taken home
 tags: []
 data:
   kind: miscgear
-  icon: icon-coinsbdg
+  icon: icon-badgescoins
   category: religious
   weight: 0.3
   value: 40

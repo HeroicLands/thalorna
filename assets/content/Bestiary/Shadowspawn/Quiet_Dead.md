@@ -7,7 +7,7 @@ description: "The silent dead that rise from the gray soil of the Silent Clearin
 tags: [shadowspawn, image-needed]
 data:
   packFolder: shadowspawn
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: shadowspawn
   templatePriority: null
   archetypes: []

@@ -6,7 +6,7 @@ subType: npc
 description: "An old and wealthy lay baron of the Holy Kingdom of Nartun, afraid of dying, who is the patron and protector of the alchemist Domrithas Vishardas."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Baron

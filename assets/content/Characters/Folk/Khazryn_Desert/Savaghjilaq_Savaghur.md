@@ -6,7 +6,7 @@ subType: npc
 description: "Head of a broken Savaghur winter camp, a grave, heavy man of about fifty who lost half his beasts in the ice winter."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, woodsman]
   occupation: Camp Head

@@ -6,7 +6,7 @@ subType: npc
 description: "Harwald Helmsli trains draft animals at Kaerwiind."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [commoner]
   occupation: Animal Trainer

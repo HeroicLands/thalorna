@@ -10,7 +10,7 @@ subType: character
 description: "A Bizarian diplomat from Órashion who puts his negotiating skill and Black Flame convictions behind Kalestratos Zarkedis’s ambitions."
 tags: [heroes-and-knaves, hero, administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: Nobility (Courtier)

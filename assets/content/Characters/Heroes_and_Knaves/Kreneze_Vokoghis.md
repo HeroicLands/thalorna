@@ -6,7 +6,7 @@ subType: character
 description: "A reserved master hideworker of Bizaris who makes leather as fine art, mentors young women in the craft and has set up her own workshop outside the Collective."
 tags: [heroes-and-knaves, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Hideworker

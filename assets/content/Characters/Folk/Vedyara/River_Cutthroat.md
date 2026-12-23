@@ -6,7 +6,7 @@ subType: npc
 description: "A river hand who works for a Chinnasutra cell at the cremation stairs, with a knife for the mourner who sees too much and a cord of knotted silk for the one who will not be quiet."
 tags: [gm]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [infiltrator, warrior]
   occupation: Cutthroat

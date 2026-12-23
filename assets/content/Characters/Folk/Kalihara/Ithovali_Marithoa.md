@@ -6,7 +6,7 @@ subType: npc
 description: "The Harbor-Warden of Ilovanu, a master pilot who keeps the principal anchorage open to foreign hulls, and decides what a foreigner may see from it."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner, courtier]
   occupation: Harbor-Warden of Ilovanu

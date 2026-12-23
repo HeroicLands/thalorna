@@ -6,7 +6,7 @@ subType: npc
 description: "A daughter of a family of march officers at Durvalis, whose house is the town's winter gathering place and whose betrothed is to be tried at the Winter Assize."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Nobility (Courtier)

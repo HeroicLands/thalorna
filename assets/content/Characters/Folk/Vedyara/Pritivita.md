@@ -6,7 +6,7 @@ subType: npc
 description: "Maharava of Bharyastan, who wants the treaty renewed at the succession with the escort riding as it always has."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, warrior]
   occupation: Maharava

@@ -6,7 +6,7 @@ subType: npc
 description: "A young woman of Hildholt who walked out of a village that a raiding party took in the winter, and who keeps watch from the refuge's palisade whenever the horn blows."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [skirmisher]
   occupation: Watcher

@@ -6,7 +6,7 @@ subType: npc
 description: "The Master of the Pleas of Lyenrik, a great lord who presides over the Court of Pleas at Torvaleth and keeps its plea rolls, and whose judgments the kingdom's lords search the rolls to undo."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: Master of the Pleas

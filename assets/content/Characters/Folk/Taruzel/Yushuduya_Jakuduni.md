@@ -6,7 +6,7 @@ subType: npc
 description: "The Kubasum of the Vezakuni, founder and keeper of the Merazuni at Besikar: the banker who built the Confederation's treasury out of nothing when the war froze its accounts, and the officer the great houses would most like to replace."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, guildsperson, courtier]
   occupation: Treasurer

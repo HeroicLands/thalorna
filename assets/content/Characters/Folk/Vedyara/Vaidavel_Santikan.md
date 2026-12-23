@@ -6,7 +6,7 @@ subType: npc
 description: "House Physician of the Twilight House, who wants the Companions' health kept and what they say in sleep never written down."
 tags: [underworld]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [healer, scholar]
   occupation: House Physician

@@ -7,7 +7,7 @@ description: "A smaller, elusive tropical-forest elephant that avoids humans and
 tags: [animal]
 data:
   packFolder: animals
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: animal
   templatePriority: null
   archetypes: []

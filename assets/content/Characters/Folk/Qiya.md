@@ -6,7 +6,7 @@ subType: npc
 description: "A promising apprentice, the best her mistress has trained, and aware of it in a way that will either make her or ruin her"
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: "Apprentice"

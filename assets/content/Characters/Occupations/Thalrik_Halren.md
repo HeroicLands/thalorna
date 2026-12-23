@@ -6,7 +6,7 @@ subType: npc
 description: "A woodcutter of Port Aelion who has worked the licensed slopes above the harbor for thirty years and will not fell what the stand cannot spare."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Woodcutter

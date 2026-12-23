@@ -6,7 +6,7 @@ subType: character
 description: "A chandler of Chendrapur who turned his father's candle workshop into a business sought by the great houses and holds influence in the chandlers' shrena."
 tags: [heroes-and-knaves, guilded, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Chandler

@@ -6,7 +6,7 @@ subType: npc
 description: "Senapavi of Bharyastan, who wants the four hundred paid, mounted and ready on the day the tribute road opens."
 tags: [soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, skirmisher]
   occupation: Senapavi

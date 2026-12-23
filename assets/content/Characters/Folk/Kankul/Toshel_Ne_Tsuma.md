@@ -6,7 +6,7 @@ subType: npc
 description: "The Master of Inks of the Faith of Ish'ilan Ch'alish at Ne' Ch'akalkul, who oversees the making of bark-paper and the mixing of pigments, each stage a ritual action."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan, scholar]
   occupation: "Master of Inks"

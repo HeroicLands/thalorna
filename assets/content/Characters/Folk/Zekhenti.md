@@ -6,7 +6,7 @@ subType: npc
 description: "A wealthy trader in arms, who supplies the guard units and asks few questions about where the rest goes"
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: "Arms Trader"

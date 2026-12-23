@@ -7,7 +7,7 @@ description: "A made hunter with a bull's head on a man's heavy body that keeps 
 tags: [dreadspawn, image-needed]
 data:
   packFolder: dreadspawn
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: dreadspawn
   templatePriority: null
   archetypes: []

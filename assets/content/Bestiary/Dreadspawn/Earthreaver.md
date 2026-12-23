@@ -7,7 +7,7 @@ description: "A venomous burrowing arthropod that rules underground ecosystems t
 tags: [dreadspawn]
 data:
   packFolder: dreadspawn
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: dreadspawn
   templatePriority: null
   archetypes: []

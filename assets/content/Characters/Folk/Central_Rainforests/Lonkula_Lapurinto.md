@@ -6,7 +6,7 @@ subType: npc
 description: "The keeper of the springs of the Senali enclave of Solmeristo, old and unbending, who holds to the oldest custom of restraint and would leave the hungry tribe at the eastern edge to its own forest."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, mage]
   occupation: Keeper of the Springs

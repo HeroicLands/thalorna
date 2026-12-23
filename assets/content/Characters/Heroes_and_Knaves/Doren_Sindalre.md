@@ -6,7 +6,7 @@ subType: character
 description: "The Silent Talon's axeman, a hill farmer's son of the Talote whose village the Tarvénian raiders burned, standing with the company at Belsaren."
 tags: [heroes-and-knaves, hero, silent-talon, unguilded, soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Mercenary

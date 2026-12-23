@@ -6,7 +6,7 @@ subType: npc
 description: The military's chief weapons officer, who commissions custom arms for elite guard units, named in Raiaku Uzner'Au.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, courtier]
   occupation: Lord Commander

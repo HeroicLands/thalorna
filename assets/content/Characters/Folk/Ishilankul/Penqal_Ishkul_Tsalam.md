@@ -6,7 +6,7 @@ subType: npc
 description: "The Steward of the Sacred Foundation, who keeps the estates and hostels of Ts'omal Ch'alish and is raising new hostels on the lower slopes of Kul'taq'an for the next conclave."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: Steward of the Sacred Foundation

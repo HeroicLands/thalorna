@@ -7,7 +7,7 @@ description: "Reveals hidden world beneath earth; perceives buried metal glowing
 tags: []
 data:
   kind: spell
-  icon: icon-anvilbdg
+  icon: icon-badgesanvil
   assocAffiliation: thalorna-note-affiliation-sideris
   templatePriority: null
   packFolder: spells

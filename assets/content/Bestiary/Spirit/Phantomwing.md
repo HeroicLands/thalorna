@@ -7,7 +7,7 @@ description: "The lonely, searching spirit of a creature that died far from home
 tags: [spirit]
 data:
   packFolder: spirit
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: spirit
   templatePriority: null
   archetypes: []

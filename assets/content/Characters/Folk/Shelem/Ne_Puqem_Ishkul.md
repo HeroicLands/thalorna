@@ -6,7 +6,7 @@ subType: npc
 description: "The Ts'enilbal of Shelem, the ten-year-old son the Ts'enmah named his heir in a public rite, who stands beside his father at every rite and loves the macaw yards more than the temple."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: "Ts'enilbal of Shelem"

@@ -6,7 +6,7 @@ subType: npc
 description: "Koshapala of the Forest Estates, who wants the estate's stores counted and its takings sold at the best price the coast will pay."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, courtier]
   occupation: Koshapala

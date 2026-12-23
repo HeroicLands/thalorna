@@ -6,7 +6,7 @@ subType: npc
 description: "A scribe who keeps the death-count of the Walled City for the families who cannot read, and writes the names of the dead on the cords they tie."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Scribe of the death-count

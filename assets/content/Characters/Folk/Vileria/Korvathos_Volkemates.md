@@ -6,7 +6,7 @@ subType: npc
 description: "A border lord of the Moktur march, master of the Volkemates house and its tower in Tirellan, whose sworn household holds the frontier against the Varokh and whose health is failing while his heir waits."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, warrior]
   occupation: Lord

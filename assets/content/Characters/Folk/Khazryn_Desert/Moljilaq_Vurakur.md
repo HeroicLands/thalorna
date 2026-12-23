@@ -6,7 +6,7 @@ subType: npc
 description: "Silver-Rider of the Vurakur, who rides across the frontier each year to collect the silver the communities pay the tribe."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [skirmisher, infiltrator]
   occupation: Silver-Rider

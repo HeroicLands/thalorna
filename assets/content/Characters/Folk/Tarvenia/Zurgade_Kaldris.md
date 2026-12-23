@@ -6,7 +6,7 @@ subType: npc
 description: "The Keeper of the Salt of Galvaren, who buys the kingdom's salt by sea and sells it to the curing houses at the crown's price from the salt-house at the Lyenrik Gate, and is the most resented man on the coast."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, courtier]
   occupation: Keeper of the Salt

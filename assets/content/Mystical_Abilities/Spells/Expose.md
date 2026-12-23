@@ -7,7 +7,7 @@ description: "Reveals hidden things; penetrates concealment and shows true natur
 tags: []
 data:
   kind: spell
-  icon: icon-circle
+  icon: icon-delapouitecircle
   assocAffiliation: thalorna-note-affiliation-kentra
   templatePriority: null
   packFolder: spells

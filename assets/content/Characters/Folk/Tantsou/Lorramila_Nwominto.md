@@ -6,7 +6,7 @@ subType: npc
 description: "A Senalo of Nelpesto, one of the oldest of its hearths, who keeps the calendar of the forest's clearings, advises the Nelpenno on what the empire may be sent, and is the Tanchei the court consults when a plant's name is in dispute."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, mage]
   occupation: Keeper of the Clearing Calendar

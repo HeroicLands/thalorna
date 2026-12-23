@@ -6,7 +6,7 @@ subType: npc
 description: "A senior marendos on the council of the Order's chapter at Velisara, a veteran of the Pirethos fellowship and of the Sekran, who trained Kalestratos Zarkedis and still guides him from a distance."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mage, scholar]
   occupation: Marendos

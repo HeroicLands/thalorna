@@ -7,7 +7,7 @@ description: "Focuses immense pressure; compresses target or ruins structures ut
 tags: []
 data:
   kind: spell
-  icon: icon-anvilbdg
+  icon: icon-badgesanvil
   assocAffiliation: thalorna-note-affiliation-sideris
   templatePriority: null
   packFolder: spells

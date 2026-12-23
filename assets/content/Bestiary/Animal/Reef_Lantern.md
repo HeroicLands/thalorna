@@ -7,7 +7,7 @@ description: "A drifting, bell-shaped sea animal two to three feet across with t
 tags: [animal, creature, image-needed]
 data:
   packFolder: animals
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: animal
   templatePriority: null
   archetypes: []

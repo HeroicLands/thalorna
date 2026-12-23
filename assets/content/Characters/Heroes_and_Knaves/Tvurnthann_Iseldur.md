@@ -6,7 +6,7 @@ subType: character
 description: "An aging spirit-worker of Thrunborg in Vithgard, a sealer-captain's son and ergi seer trained by the velva Aldurhildur, who teaches a few young spirit-workers in a private house on the town's northern edge."
 tags: [heroes-and-knaves, guilded, mages]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mage, cleric]
   occupation: Mage (Spirit)

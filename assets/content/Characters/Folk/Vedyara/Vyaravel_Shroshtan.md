@@ -6,7 +6,7 @@ subType: npc
 description: "Shroshtin of the Adanshreni under the charter of Chendrapur, who wants the shrena's charter renewed under Chendrapur on terms that do not stop at the border."
 tags: [guilded]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [guildsperson, trader]
   occupation: Shroshtin

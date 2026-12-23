@@ -6,7 +6,7 @@ subType: npc
 description: The deceased uncle of Stemios Hodikot, proprietor of the celebrated inn called the Starlight Crown.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: Innkeeper

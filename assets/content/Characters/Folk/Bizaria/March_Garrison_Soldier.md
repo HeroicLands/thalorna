@@ -6,7 +6,7 @@ subType: npc
 description: "A League conscript of the Eastern March's garrison, a farm boy of the plateau or the coast serving a term under a commissioned captain at a way-fort, a spring-fort or an outer caravanserai."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Conscript

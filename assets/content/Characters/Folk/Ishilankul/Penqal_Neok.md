@@ -6,7 +6,7 @@ subType: npc
 description: Elder of the Patterned Cloaks at Ishtal'hun, who has walked a treaty field as Marshal more often than anyone alive.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Elder of the Patterned Cloaks

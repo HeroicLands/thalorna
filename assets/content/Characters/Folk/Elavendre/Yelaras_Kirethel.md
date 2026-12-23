@@ -6,7 +6,7 @@ subType: npc
 description: "Heir to the crown of Élavendre and only son of Queen Áurenthe, schooled at the University of Péravel, who means to answer the bards' doubts by having his line sung at the Elanmere fair."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: Prince

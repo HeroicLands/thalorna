@@ -6,7 +6,7 @@ subType: npc
 description: "A sworn member of the Iron Wolves Company at its compound outside Veridon, bound by the company's articles to a share of what it takes and to whatever contract it signs."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Mercenary

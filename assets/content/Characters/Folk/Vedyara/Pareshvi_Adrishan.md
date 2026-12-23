@@ -6,7 +6,7 @@ subType: npc
 description: "Reckoner of the Hall of the Reckoners' College, who wants the examination questions set fresh each year and the boards sat without favor."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Reckoner of the Hall

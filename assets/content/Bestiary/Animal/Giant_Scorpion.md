@@ -7,7 +7,7 @@ description: "A ten-foot armored arachnid ambusher that waits motionless for pre
 tags: [animal]
 data:
   packFolder: animals
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: animal
   templatePriority: null
   archetypes: []

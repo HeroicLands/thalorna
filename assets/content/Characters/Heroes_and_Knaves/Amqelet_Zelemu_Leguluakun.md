@@ -7,7 +7,7 @@ description: "An astrologer of Amqelu-Legez, born to a family of court scholars 
 tags: [heroes-and-knaves, hero, mages]
 data:
   banner: khelathubnr
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mage, scholar]
   occupation: Astrologer

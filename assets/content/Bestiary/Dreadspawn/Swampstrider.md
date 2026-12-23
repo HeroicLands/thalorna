@@ -7,7 +7,7 @@ description: "A massive, supernaturally intelligent amphibian that ambushes prey
 tags: [dreadspawn]
 data:
   packFolder: dreadspawn
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: dreadspawn
   templatePriority: null
   archetypes: []

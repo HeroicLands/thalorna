@@ -7,7 +7,7 @@ description: "A horse-sized ambush spider that scales sheer cliffs in near silen
 tags: [animal]
 data:
   packFolder: animals
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: animal
   templatePriority: null
   archetypes: []

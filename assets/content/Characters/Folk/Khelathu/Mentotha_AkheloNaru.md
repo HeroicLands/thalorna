@@ -6,7 +6,7 @@ subType: npc
 description: "The Halzi'a of the smallest upper selat, a gorge where the valley pinches almost shut."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Halzi'a

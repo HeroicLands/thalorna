@@ -6,7 +6,7 @@ subType: character
 description: "A gaunt Varokh timber cutter turned woodsman of the Blackpine Wolves, nicknamed the Crow, who bears the Vilérian Empire a cold, personal grudge."
 tags: [heroes-and-knaves, blackpine-wolves, brigand, vrystwald, underworld]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [skirmisher, woodsman]
   occupation: Brigand

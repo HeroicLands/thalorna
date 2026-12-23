@@ -6,7 +6,7 @@ subType: npc
 description: "Headman of the Hasembe, who sells the tribe's riders and water to the caravans of the eastern wells and is determined that the Jackals not be the ones who escort them."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: Headman

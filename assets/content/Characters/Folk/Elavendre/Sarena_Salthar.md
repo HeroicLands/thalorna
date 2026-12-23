@@ -6,7 +6,7 @@ subType: npc
 description: "The keeper of the pilgrim-house at Kalvanel, a widow who has fed pilgrims for thirty years and counts them out as carefully as she counted them in."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [healer]
   occupation: Pilgrim-House Keeper

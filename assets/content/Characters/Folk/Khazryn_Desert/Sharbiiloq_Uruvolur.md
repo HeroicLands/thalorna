@@ -6,7 +6,7 @@ subType: npc
 description: "Shaman of an Uruvolur band, who reads the sand and the stars for the days a well will hold."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, mage]
   occupation: Shaman

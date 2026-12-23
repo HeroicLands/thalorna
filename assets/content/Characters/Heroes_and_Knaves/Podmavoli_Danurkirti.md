@@ -6,7 +6,7 @@ subType: character
 description: "A cartographer and scholar of Suvargeri who writes her commentary at an academy of Chendrapur and is drawing the Great Map for the Assembly of the Compact."
 tags: [heroes-and-knaves, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan, scholar]
   occupation: Cartographer/Artist

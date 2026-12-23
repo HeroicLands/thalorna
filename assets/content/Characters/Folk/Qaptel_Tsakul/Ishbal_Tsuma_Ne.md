@@ -6,7 +6,7 @@ subType: npc
 description: "The chief cord-keeper of Q'aptel Tsa'kul, who knots the realm's households, its stores and every party that passes south into the k'otsel and reads them aloud to the Q'aptelmah."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, cleric]
   occupation: "K'otselbal of Q'aptel Tsa'kul"

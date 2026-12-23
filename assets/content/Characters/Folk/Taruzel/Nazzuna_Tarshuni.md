@@ -6,7 +6,7 @@ subType: npc
 description: "A Free Captain of the island channels, outlawed with the flotilla's masters after the war, who keeps the bundle of Hitusuni warehouse receipts the outlaw captains hold for their prize cargoes."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner, skirmisher]
   occupation: Free Captain

@@ -6,7 +6,7 @@ subType: npc
 description: "Vanapalda of the Forest Estates, who wants every tree marked for felling and every gatherer turned back who lacks a license."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Vanapalda

@@ -6,7 +6,7 @@ subType: npc
 description: "Tally-Keeper of the Vardain Valleys at Hudakal, of one of the four tally families, who keeps the reckoning of everything owed up to Vorgald and is the one person in the valleys who knows how to send a question up to the Gate."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, guildsperson]
   occupation: Tally-Keeper

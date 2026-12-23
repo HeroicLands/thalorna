@@ -7,7 +7,7 @@ description: "Increases the intensity of flames."
 tags: [tantsou]
 data:
   kind: spell
-  icon: icon-firebdg
+  icon: icon-badgesfire
   assocSkill: skill-petition
   templatePriority: null
   packFolder: stdpetitions

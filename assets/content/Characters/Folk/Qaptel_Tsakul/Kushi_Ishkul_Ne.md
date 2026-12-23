@@ -6,7 +6,7 @@ subType: npc
 description: "The Ts'ikmah of Q'aptel Tsa'kul, lord of the upper half of the fortress-temple's town, who leads in the rites, speaks first and keeps his kin groups at the deep wells."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: "Ts'ikmah of Q'aptel Tsa'kul"

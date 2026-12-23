@@ -6,7 +6,7 @@ subType: npc
 description: "Koshadyoksha of the Bow-Fort Janpoda, who wants the academies' stipends and the wall's upkeep paid without the closed months stopping the trade."
 tags: [administration]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, trader]
   occupation: Koshadyoksha

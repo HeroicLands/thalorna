@@ -6,7 +6,7 @@ subType: npc
 description: "A clothier of Velisara's forum who turns, mends and refits the old families' patrician robes so that their council still looks as it did when the city could afford it."
 tags: [tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Clothier

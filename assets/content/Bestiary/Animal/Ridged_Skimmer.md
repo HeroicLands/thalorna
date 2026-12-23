@@ -7,7 +7,7 @@ description: "A semi-aquatic ambush predator up to eight feet long plus tail, lu
 tags: [animal]
 data:
   packFolder: animals
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: animal
   templatePriority: null
   archetypes: []

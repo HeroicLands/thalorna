@@ -7,7 +7,7 @@ description: "A solitary dire mustelid of cold forests and tundra, fearless and 
 tags: [animal]
 data:
   packFolder: animals
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: animal
   templatePriority: null
   archetypes: []

@@ -6,7 +6,7 @@ subType: npc
 description: "A temple-estate elephant-driver who hauls felled timber out of the Bharava forest and lives in the stall-yard with a bull that is losing its temper."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman, artisan]
   occupation: Elephant-driver

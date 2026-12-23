@@ -6,7 +6,7 @@ subType: npc
 description: "The Halzi'a of the caravan-head of the eastern desert roads, a lord of the eastern reaches who keeps a performer at his house."
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Halzi'a

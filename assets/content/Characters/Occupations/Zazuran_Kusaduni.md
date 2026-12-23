@@ -6,7 +6,7 @@ subType: npc
 description: "A carter of Sharimun who drives the quarries' pale stone north along the coast road to the guild houses of Besikar, two days each way behind a team of oxen."
 tags: [common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: Teamster

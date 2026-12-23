@@ -6,7 +6,7 @@ subType: npc
 description: "War Captain of an Uruvolur band, who leads the few riders that guard a band's secret water."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, woodsman]
   occupation: War Captain

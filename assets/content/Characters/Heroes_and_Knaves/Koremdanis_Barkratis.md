@@ -6,7 +6,7 @@ subType: character
 description: "Counted the foremost swordmaster of the Vilérian Empire and one of the three living masters of the Path of Breath, who keeps a fencing academy at Delalara for the children of powerful houses."
 tags: [heroes-and-knaves, soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Swordmaster

@@ -6,7 +6,7 @@ subType: npc
 description: A wealthy merchant-lord of Torvaleth's cattle and harvest markets, who holds documented evidence of the herald Kárenna Graveth's conflicts of interest and offers her a bargain.
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: Merchant-Lord

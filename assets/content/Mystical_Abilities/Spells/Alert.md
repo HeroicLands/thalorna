@@ -7,7 +7,7 @@ description: "Traces invisible boundary; warns caster of crossers with sensation
 tags: []
 data:
   kind: spell
-  icon: icon-circle
+  icon: icon-delapouitecircle
   assocAffiliation: thalorna-note-affiliation-kentra
   templatePriority: null
   packFolder: spells

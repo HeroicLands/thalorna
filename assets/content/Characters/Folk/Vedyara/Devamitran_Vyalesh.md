@@ -6,7 +6,7 @@ subType: npc
 description: "Triyacharya of the Triyanga temple of Vyalendra, who wants the temple's observance of all three forms kept in proportion and the Council asking before it acts."
 tags: [clergy]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, scholar]
   occupation: Triyacharya

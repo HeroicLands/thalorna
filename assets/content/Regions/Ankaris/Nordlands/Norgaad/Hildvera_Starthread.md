@@ -6,7 +6,7 @@ subType: npc
 description: "An Asgarthul embroiderer whose work follows the wedding gown that made the town a destination for fine handiwork."
 tags: [nordlands]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan]
   occupation: Embroiderer

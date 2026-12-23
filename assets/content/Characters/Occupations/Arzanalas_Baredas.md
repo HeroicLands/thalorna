@@ -6,7 +6,7 @@ subType: npc
 description: "An old huscarl of the Volkemates household at Tirellan, sworn to the house at seventeen, who now trains its young men in the yard of its tower and keeps its street."
 tags: [soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Huscarl

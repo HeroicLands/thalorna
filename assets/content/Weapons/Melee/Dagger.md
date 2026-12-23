@@ -6,7 +6,7 @@ description: "Short double-edged blade for parry and stab; universal sidearm."
 tags: []
 data:
   kind: weapon
-  icon: broaddagger
+  icon: lorcbroaddagger
   category: Knife
   weight: 1
   value: 25

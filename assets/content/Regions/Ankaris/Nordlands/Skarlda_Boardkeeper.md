@@ -6,7 +6,7 @@ subType: npc
 description: "The keeper of the long board outside the Compact-Hall at Hringstead, where hunters of men drink side by side under the Hall's Truce."
 tags: [nordlands]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader]
   occupation: Innkeeper

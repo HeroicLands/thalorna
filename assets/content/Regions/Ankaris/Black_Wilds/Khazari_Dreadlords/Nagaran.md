@@ -6,7 +6,7 @@ subType: npc
 description: "A Khazár of Clan Gurráz, guardian of the gates of the council of Nuuvakoldi."
 tags: [gm, draft]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Dreadlord

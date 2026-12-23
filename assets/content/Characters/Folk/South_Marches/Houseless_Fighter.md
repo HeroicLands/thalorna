@@ -6,7 +6,7 @@ subType: npc
 description: "A fighter of the Jackals' Houseless core, an exiled Bethuan woman or a cast-out Spada who fights in a close line."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Fighter

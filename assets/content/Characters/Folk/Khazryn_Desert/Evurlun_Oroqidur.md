@@ -6,7 +6,7 @@ subType: npc
 description: "Dovaq of the Oroqidur, whose given name means sky, the tribe's best reader of the stars after its eldest singer."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: Dovaq

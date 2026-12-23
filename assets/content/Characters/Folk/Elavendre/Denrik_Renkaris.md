@@ -6,7 +6,7 @@ subType: npc
 description: "A marendos of the Order's Sideris and a Fellow of the University of Péravel who led a licensed survey into the Silver Forests, which the Order records as lost in the northern interior."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mage, scholar]
   occupation: Order Scholar

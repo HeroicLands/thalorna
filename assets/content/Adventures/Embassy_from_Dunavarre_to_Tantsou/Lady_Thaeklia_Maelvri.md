@@ -6,7 +6,7 @@ subType: npc
 description: "Diplomatic aide of Dúnavarre’s embassy to Tantsou, who interprets in its negotiations and knows the customs of the eastern courts."
 tags: [embassy-to-tantsou]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: Diplomatic Aide

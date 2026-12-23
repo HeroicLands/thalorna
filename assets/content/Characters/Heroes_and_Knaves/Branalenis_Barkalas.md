@@ -6,7 +6,7 @@ subType: character
 description: "A seaman of Delalara of rare skill, raised aboard a merchant ship and now hired from crew to crew, who has never held the rank her work earned."
 tags: [heroes-and-knaves, common-folk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [mariner]
   occupation: Common Seaman

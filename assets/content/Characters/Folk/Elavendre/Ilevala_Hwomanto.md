@@ -6,7 +6,7 @@ subType: npc
 description: "An Oak-Warden of Aelirosse, once the Oak-Pupil to whom Olmasitti Ropelinto gave his sayings, who has set four acorns by the water-court and waits to have a saying of her own."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [healer, mage]
   occupation: Oak-Warden

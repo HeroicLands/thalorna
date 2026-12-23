@@ -6,7 +6,7 @@ subType: npc
 description: "The Halzi'a of the smith-towns of Lut-Getha-Zalu, a scholar-collector who funds craftsmen of the first rank."
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, courtier]
   occupation: Halzi'a

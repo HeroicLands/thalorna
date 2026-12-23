@@ -6,7 +6,7 @@ subType: npc
 description: "A widow who came to Draskborg as a refugee from the burned farms and keeps a camp of refugees on the stone shoal of the black lake."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: Camp Keeper

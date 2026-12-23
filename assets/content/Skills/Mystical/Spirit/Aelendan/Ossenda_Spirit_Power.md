@@ -6,7 +6,7 @@ subType: mystical
 description: "Standing with Óssenda, the White Owl of the Hollow—how this Kindred is approached, and asked about the recently dead."
 tags: [first-gods, spirit-power]
 data:
-  icon: icon-psychicwaves
+  icon: icon-lorcpsychicwaves
   templatePriority: null
   parent: sohl-note-skill-spirit
   packFolder: spiritskillsaelendan

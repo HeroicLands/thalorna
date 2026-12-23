@@ -6,7 +6,7 @@ subType: npc
 description: "A freed slave who fights in the arena of Belekos under contract to a great house, by a code the crowd knows: he does not strike a fallen man or lose a bout he is paid to lose."
 tags: [soldiery]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Gladiator

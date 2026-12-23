@@ -6,7 +6,7 @@ subType: npc
 description: "The Warden of the White Roads of Shilan Ish'lan at Ish'ilankul, who holds a stretch of causeway and convenes the trading fairs under the god's peace."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, trader]
   occupation: Warden of the White Roads

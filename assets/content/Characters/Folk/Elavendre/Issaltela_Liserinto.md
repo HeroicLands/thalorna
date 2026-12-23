@@ -6,7 +6,7 @@ subType: npc
 description: "A lord of Ethalosse who keeps the account of the Gathering on the End, gave it to the court's carriers over three evenings, and gave them the gathering's one-word standing the day they asked."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [entertainer, scholar]
   occupation: Lord

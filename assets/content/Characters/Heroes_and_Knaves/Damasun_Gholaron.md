@@ -7,7 +7,7 @@ description: "A Helionite priest from the southern hill country, known as Kléan
 tags: [heroes-and-knaves, tamzir-crew, clergy]
 data:
   banner: tamzirbnr
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: Priest

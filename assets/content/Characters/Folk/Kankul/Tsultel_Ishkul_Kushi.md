@@ -6,7 +6,7 @@ subType: npc
 description: Sun Lord of K'ankul, a thin, nearsighted former court reckoner who still checks his own reckoner's figures.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, scholar]
   occupation: Ts'enmah of K'ankul

@@ -6,7 +6,7 @@ subType: npc
 description: "The head of Yanchai Zhau, thirty-four, who has vowed to restore a noble house of the Tantsou court brought low in the Jade Fan Dance by any means that work."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Head of the House

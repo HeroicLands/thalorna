@@ -6,7 +6,7 @@ subType: npc
 description: "The foremost general of his age, whose granted name is still sung."
 tags: [draft]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior]
   occupation: Dreadlord

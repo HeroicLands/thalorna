@@ -6,7 +6,7 @@ subType: npc
 description: "The headman of the nearest village to the grove at Horse Oaks, who keeps its paths and its fence and sells windfall and nothing standing."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, woodsman]
   occupation: Headman

@@ -6,7 +6,7 @@ subType: npc
 description: "An ordained priest of the temple at the First Flame, a Talithari Nkaring, who keeps the Flame's doctrine and reads the temple's registers."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar, cleric]
   occupation: Scholar of the Fire

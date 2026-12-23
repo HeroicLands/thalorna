@@ -7,7 +7,7 @@ description: "A carrion bird of nine-foot wingspan that follows a caravan for da
 tags: [animal, image-needed]
 data:
   packFolder: animals
-  icon: icon-person
+  icon: icon-delapouiteperson
   category: animal
   templatePriority: null
   archetypes: []

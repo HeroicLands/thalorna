@@ -6,7 +6,7 @@ subType: character
 description: "A thief and spy who steals the Crown of Ages from a jarl's vault."
 tags: [hero, heroes-of-asguard, unguilded, underworld]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [infiltrator]
   occupation: Thief and Spy

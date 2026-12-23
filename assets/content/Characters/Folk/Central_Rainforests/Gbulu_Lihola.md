@@ -6,7 +6,7 @@ subType: npc
 description: "Leader of the Lihola, a river-keeper named by the elders at the landing whose tribe's metal is running thin."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [woodsman]
   occupation: Leader of the Lihola

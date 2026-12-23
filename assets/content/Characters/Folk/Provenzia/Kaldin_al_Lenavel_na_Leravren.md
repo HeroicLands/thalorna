@@ -6,7 +6,7 @@ subType: npc
 description: "The Black Flame lord of Leravren, of the Lénavel branch of the Zuravel clan, who tolls the road the march's timber and ore come down and wants the Maul of Gashang in the Flame's keeping."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, cleric]
   occupation: Lord of Leravren

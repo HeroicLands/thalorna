@@ -6,7 +6,7 @@ subType: npc
 description: "An _usa_ (prefect) of the Imperial Offices sent from the capital to Alessar with orders to strengthen imperial authority in the province, who has made an enemy of the rider Brakos Harlanis for contradicting her."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier]
   occupation: Usa

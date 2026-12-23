@@ -6,7 +6,7 @@ subType: npc
 description: Eldest of the merchant guild's elders at Tsa'mash, who owns more cacao groves than anyone alive.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [trader, courtier]
   occupation: Ch'eshmah of the merchant guild at Tsa'mash

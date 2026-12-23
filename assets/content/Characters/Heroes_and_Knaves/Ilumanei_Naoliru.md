@@ -6,7 +6,7 @@ subType: character
 description: "A scribe of Vasuran who draws up, witnesses and seals documents for porters, boatmen and merchants alike in a disused temple archive, trained at the wardens' register in Ilovanu and resented by the port's Scribes' Guild for working for clients who cannot pay its fees."
 tags: [heroes-and-knaves, guilded, tradesfolk]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [scholar]
   occupation: Scribe

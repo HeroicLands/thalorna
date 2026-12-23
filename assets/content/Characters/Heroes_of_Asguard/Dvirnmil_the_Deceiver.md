@@ -6,7 +6,7 @@ subType: character
 description: "A thief and con artist of the slums who robs Jarl Snarvthann by posing as a disgraced nobleman."
 tags: [hero, heroes-of-asguard, unguilded, underworld]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [infiltrator]
   occupation: Thief and Con Artist

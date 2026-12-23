@@ -6,7 +6,7 @@ subType: npc
 description: The head priest, who shares Kumetara Pissakit's conservation philosophy.
 tags: [generated]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric]
   occupation: Head Priest

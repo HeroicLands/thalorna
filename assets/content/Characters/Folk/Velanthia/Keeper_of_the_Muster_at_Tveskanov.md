@@ -6,7 +6,7 @@ subType: npc
 description: "The rider who holds the banner and the roll of the Sevret Host in the muster town of Tveskanov."
 tags: []
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [warrior, scholar]
   occupation: Keeper of the Muster

@@ -6,7 +6,7 @@ subType: character
 description: "A smooth-spoken Varokh confidence man and gambler who gathers word of caravans for the Blackpine Wolves in the taverns of the border towns."
 tags: [heroes-and-knaves, blackpine-wolves, brigand, vrystwald, underworld]
 data:
-  icon: icon-person
+  icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [infiltrator]
   occupation: Brigand
