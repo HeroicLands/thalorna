@@ -1,5 +1,5 @@
 ---
-shortcode: mithral
+shortcode: orelene
 name: {full: Orelene}
 type: miscgear
 description: "Rare silvery metal harder than steel; prized by weaponcrafters and crown."
