@@ -453,7 +453,7 @@ Hrandrinna stands 5'7" tall with a light build. She has light fair skin, blonde 
 
 Hrandrinna Drekanótt was born into a family of thatchers in the northern reaches of the [[affiliation-kingdomlgn|Kingdom of Malagna]], where the winters are long and harsh and a roof must hold against them. Her father, [Druskthann Drekanótt]{.name data-type="being/npc"}, was a skilled and well-known thatcher, and her mother, [Glarvselda]{.name data-type="being/npc"}, a timber merchant's daughter, had a shrewd head for business. From early childhood Hrandrinna had her father's skill with materials and with how a roof stands, and her mother's eye for a better method and for money.
 
-Her father let her work beside him on the roofs, and encouraged it, instead of keeping her to the household tasks expected of a girl. By twelve she was assisting on full contracts. By sixteen she was doing large jobs largely on her own, with her father supervising and providing guidance rather than doing the work himself. Conservative villages frowned on a girl on the roofs, but her work was good, and in a trade that valued good work above convention she was gradually accepted.
+Her father let her work beside him on the roofs, and encouraged it, instead of keeping her to the household tasks expected of a girl. By twelve she was assisting on full contracts. By sixteen she handled most of the work on large jobs herself, with her father watching and advising. Conservative villages frowned on a girl on the roofs, but her work was good, and in a trade that valued good work above convention she was gradually accepted.
 
 ### The Accident and Its Aftermath
 
@@ -463,7 +463,7 @@ Everyone, Hrandrinna included, thought her working life was finished, and her fa
 
 ### The Master Years
 
-From her early twenties Hrandrinna was counted among the best thatchers in the Kingdom. She was known for three things: work of the highest quality, new designs that made a thatched roof handsomer than it had been, and care for her clients' needs and purses. Her father charged high rates and kept to his old methods; Hrandrinna worked for rich and poor alike, taking small jobs that sharpened her skills and large, prestigious commissions that stretched them.
+From her early twenties Hrandrinna was counted among the best thatchers in the Kingdom. She was known for three things: work of the highest quality, new designs that made a thatched roof handsomer than it had been, and care for her clients' needs and purses. Her father charged high rates and kept to his old methods; Hrandrinna worked for rich and poor alike, and she took small jobs as readily as large commissions.
 
 She never married, though she had several offers and at least two courtships that might have led to marriage. She kept to her work instead, and in time took on a few apprentices and assistants who work under her direction, so that she can take larger contracts and still hold them to her own standards.
 
@@ -473,9 +473,9 @@ Her yard stands at [[place-hvalgvik|Hvalgvík]], where the bay lies calm behind 
 
 ### Personality
 
-Hrandrinna is direct and competent, and she cares little for social convention. She says what she thinks, owns a problem when it arises, and sets to work on it at once. Practical people like her for it; those who expect more delicacy in company do not.
+Hrandrinna is blunt and cares little for convention. She says what she thinks, owns a problem when it arises, and sets to work on it at once. Practical people like her for it; those who expect more delicacy in company do not.
 
-Her ambition is for harder and larger work and an ever finer craft, and she cares little for wealth or status. She is competitive, and measures her work against the best of other thatchers in her region and in the craft as a whole.
+Her ambition is for harder and larger work and an ever finer craft, and wealth and rank mean little to her. She is competitive, and measures her work against the best of other thatchers in her region and in the craft as a whole.
 
 She is restless, too, and fills idle time with more projects, improvements to her tools or trials of new techniques. The restlessness reaches her contracts and her partnerships: she has left jobs half done when a more interesting one came up, and broken off working partnerships she felt were holding her back.
 
@@ -490,17 +490,17 @@ She is afraid that her leg will fail her: that the scar will worsen with age, or
 Skill and New Methods
 : Hrandrinna has mastered the traditional techniques of thatching, and unlike more conventional thatchers she tries new approaches and takes up methods that improve the craft. Her roofs are sound, and handsomer than most.
 
-Rapid Problem-Solving
+Quick on the Roof
 : Her quick mind lets her meet unexpected trouble on a roof as it comes. When the usual way fails, she finds another that keeps the quality and meets the new difficulty.
 
-Reliability and Integrity
-: Hrandrinna generally delivers what she promises, on time and in excellent condition. Her word is reliable, and her reputation rests on it.
+Her Word
+: Hrandrinna usually finishes what she promises, well and on the day she named. Her reputation rests on it.
 
-Physical Capability
-: Hrandrinna climbs better than most men in spite of her leg, and she is strong, with superb balance and coordination. She has learned what the leg will bear and works within it.
+Sure-Footed
+: Hrandrinna climbs better than most men in spite of her leg, and she is strong and keeps her balance well. She has learned what the leg will bear and works within it.
 
-Independent Judgment
-: She does not accept work she believes is compromised in quality, even when clients pressure her to rush or cut corners. She maintains her standards even when it costs her financially.
+No Shortcuts
+: She refuses work she believes would be poorly done, even when clients press her to rush or cut corners. She keeps her standards even when it costs her money.
 
 ### Weaknesses
 
@@ -535,12 +535,12 @@ Hofgudi [Rilthorv]{.name data-type="being/npc"} of the hov of [[affiliation-thru
 ### Enemies
 
 [Dvilgthann the Conventional]{.name data-type="being/npc"}
-: A neighboring thatcher of considerable age and conservative methods, Dvilgthann views Hrandrinna's new methods as dangerous shortcuts that compromise quality. He has criticized her work in public and tried to draw clients away from her, and he sees her success as a threat to the craft as he learned it. The quarrel over the craft has turned personal.
+: An old neighboring thatcher who keeps to the old methods. Dvilgthann calls Hrandrinna's new methods dangerous shortcuts that make a poorer roof. He has criticized her work in public and tried to draw clients away from her, and he sees her success as a threat to the craft as he learned it. The quarrel over the craft has turned personal.
 
 ### Affiliations
 
 The Craftspeople of Malagna
-: Though she belongs to no body of craftsmen that would require her to follow more conservative standards, Hrandrinna maintains good relationships with the broader community of craftspeople and occasionally collaborates on large projects.
+: Hrandrinna belongs to no body of craftsmen, so none holds her to older standards. She keeps on good terms with other craftspeople and sometimes joins them on large projects.
 
 ## Plot Hooks
 

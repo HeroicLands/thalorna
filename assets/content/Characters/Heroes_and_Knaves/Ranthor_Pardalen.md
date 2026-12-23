@@ -463,7 +463,7 @@ Ranthor Párdalen is a 47-year-old man who stands 5'9" tall and is of medium bui
 
 **Service in Arms**
 
-Ranthor Párdalen came to the spirit-ways by a road of soldiering, hard experience and need. In his youth he served the [[affiliation-kngdmlvndr|Kingdom of Élavendre]] in arms on the eastern march and rose to knighthood and a captain's charge. During a campaign against [[lore-grukarfolk|Grukar]] bands in the hills he was wounded and lost beyond the tree line, and he was found dying by [[lore-aelendnppl|Áelendan]] hunters. Their healers, the elder [[being-serdaleliser|Sérdale Lísernde]] among them, kept him through a winter, and saw in him a sensitivity to the spirits that his soldiering had buried. They taught him what a lowlander may be taught. When he came back down to the march in the spring, he could no longer serve purely as a soldier, nor ignore what he had begun to perceive.
+Ranthor Párdalen came to spirit-work from soldiering. In his youth he served the [[affiliation-kngdmlvndr|Kingdom of Élavendre]] in arms on the eastern march and rose to knighthood and a captain's charge. During a campaign against [[lore-grukarfolk|Grukar]] bands in the hills he was wounded and lost beyond the tree line, and he was found dying by [[lore-aelendnppl|Áelendan]] hunters. Their healers, the elder [[being-serdaleliser|Sérdale Lísernde]] among them, kept him through a winter, and saw in him a sensitivity to the spirits that his soldiering had buried. They taught him what a lowlander may be taught. When he came back down to the march in the spring, he could no longer serve purely as a soldier, nor ignore what he had begun to perceive.
 
 **The Practical Path**
 
@@ -471,15 +471,15 @@ He left the crown's service and settled at [[place-valdun|Valdun]], and built a 
 
 **The Crown and the Question**
 
-The tattoo of a crown on his chest is a matter of speculation in Valdun. One story makes him of noble or even royal blood, a man who gave up his place for the spirits; another says the crown is something the spirits gave him. Ranthor says only that he once served crowns and now serves the tribes as well, and that this is growth and not loss.
+People in Valdun argue over the tattoo of a crown on his chest. One story makes him of noble or even royal blood, a man who gave up his place for the spirits; another says the crown is something the spirits gave him. Ranthor says only that he once served crowns and now serves the tribes as well, and that he counts the change a gain.
 
-Valdun is long on opinions this year. Men hired by the [[affiliation-ordoarcanis|Order]] come back over the margin hurt and complain to the royal court that they were never warned, and [[being-vargenhalmes|Lord Vargen Hálmesende]] says in company that the tribes' ground should be opened to the crown's roads. Both put Ranthor's work at risk.
+Two quarrels in Valdun put Ranthor's work at risk this year. Men hired by the [[affiliation-ordoarcanis|Order]] come back over the margin hurt and complain to the royal court that they were never warned, and [[being-vargenhalmes|Lord Vargen Hálmesende]] says in company that the tribes' ground should be opened to the crown's roads.
 
 ## Psyche
 
 ### Personality
 
-Ranthor is a man of few words and direct speech. Asked for guidance, he says plainly what he thinks should be done. Warriors, hunters and other practical people seek him out for it, and the more traditionally mystical shamans dismiss or despise his approach as reductive. He has a dry humor, often aimed at the grandiosity of other shamans and at the follies of nobility and hierarchy.
+Ranthor speaks little and plainly. Asked for guidance, he says plainly what he thinks should be done. Warriors, hunters and other practical people seek him out for it. Shamans of the older, more mystical way dismiss his approach as shallow, and some despise it. He has a dry humor, often aimed at the pomp of other shamans and of nobles.
 
 He has a sharp mind and real compassion for those who suffer, and he shows it in what he does for them. He respects competence and honesty in people of every station, and he has little patience for pretense, self-deception or cruelty. He is fair, though seldom warm, and the people who work with him respect him for it. He is a melancholy man. He was wounded and lost in the hills and found dying, and he has seen the worst of both the settled lands and the wilderness; he has made peace with neither, and takes both as they are.
 
@@ -489,43 +489,43 @@ Ranthor wants to spare others the suffering he saw in the fighting between the s
 
 ### Strengths
 
-Combat-Ready Spiritual Training
-: Unlike most shamans, Ranthor is a dangerous fighter, in melee or at range, and he works shamanic techniques into his fighting.
+A Soldier's Arms
+: Unlike most shamans, Ranthor is a dangerous fighter, close in or at range, and he works shamanic techniques into his fighting.
 
-Mediation
+Peacemaking
 : Ranthor has brokered peace between groups that seemed implacably opposed; he understands both sides of a dispute and finds compromises that let each save face.
 
-Practical Ritual Mastery
+Rites That Work
 : His rituals aim at effects a person can see or feel: they heal injuries, calm anxious minds and steady warriors' resolve.
 
-Political Understanding
+Court and Council
 : His years in royal service and his shamanic training have shown him how power works in both court and tribe, and he handles political tangles with skill.
 
-Moral Authority
-: His words and judgments carry weight, and even those who dislike him respect his honesty and consistency.
+His Word
+: Chiefs and march officers both accept his judgment, because he tells each of them the same thing.
 
-Mixed Heritage Insight
+Two Worlds Known
 : He knows the settled lands and the tribes, the soldier's training and the spirit-worker's, from the inside, and he can explain each to the other.
 
 ### Weaknesses
 
-Dismissal of Mysticism
+A Skeptic's Blind Spot
 : His pragmatism can keep him from recognizing true mystical phenomena that do not fit his reasoning, and he may dismiss a real spiritual threat as superstition.
 
-Limitations in Work
+No Gift for Vision
 : He is much less able than the purely mystical shamans to reach the deepest communion with the spirit realm, to travel out of the body or to work in visions.
 
-Isolation Among Peers
+An Outsider at the Fire
 : His plainness and skepticism leave him isolated among the spirit-workers of the tribes, and he lacks the support among them that a born Áelendan would have.
 
 Few Close Ties
 : He keeps his distance and lets few people close enough to know him.
 
-Past Conflicts Unresolved
+Old Secrets
 : His service to both kingdom and tribe, and the unexplained crown on his chest, point to old quarrels or secrets that could hurt him if they came out.
 
-Underestimation of Subtle Threats
-: He trusts what is concrete and observable, and he can miss elaborate conspiracies, subtle magic, or threats that work through indirection rather than direct confrontation.
+Blind to Subtlety
+: He trusts what he can see and touch, and he can miss elaborate conspiracies, subtle magic, or threats that never show themselves openly.
 
 ## Social
 

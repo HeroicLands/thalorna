@@ -457,7 +457,7 @@ Gulranah is a tall, slender woman of 6'1" with light olive skin, dark brown hair
 
 ### Early Years
 
-Born to the [Gazvan clan]{.name data-type="affiliation/lineage"} in the [[affiliation-kngdmmrdd|Kingdom of Amradad]] during a season of great drought, Gulranah was drawn to fire and ash from early childhood. While other children played at buying and selling, she watched the charcoalers turn wood into charcoal. Her mother, a respected herbalist named [Pezhinah Gazvan]{.name data-type="being/npc"}, saw where the girl's bent lay and, rather than resist it as unseemly, arranged apprenticeship with the master charcoaler **[Zalmor Kharvan]{.name data-type="being/npc"} of the [Northern Kiln]{.name data-type="place/structure"}**, a rare honor for a child of noble guild-standing.
+Born to the [Gazvan clan]{.name data-type="affiliation/lineage"} in the [[affiliation-kngdmmrdd|Kingdom of Amradad]] during a season of great drought, Gulranah was drawn to fire and ash from early childhood. While other children played at buying and selling, she watched the charcoalers turn wood into charcoal. Her mother, a respected herbalist named [Pezhinah Gazvan]{.name data-type="being/npc"}, saw where the girl's bent lay. She did not oppose it as unseemly, and she arranged apprenticeship with the master charcoaler **[Zalmor Kharvan]{.name data-type="being/npc"} of the [Northern Kiln]{.name data-type="place/structure"}**, a rare honor for a child of noble guild-standing.
 
 ### Training and Mastery
 
@@ -473,7 +473,7 @@ At twenty-eight winters, Gulranah is known for her kilns throughout Amradad's tr
 
 Gulranah says little. At the kilns she is calm and wholly absorbed in the work. Away from them she grows tense and restless, and idle hours wear on her. She feels no contempt for others, but she finds the ordinary courtesies of company hard to keep up. The charcoal masters respect her skill, and few of them call her a friend.
 
-Gulranah keeps her word, and she will not trade quality for profit or safety for speed. That has made her enemies among those who want to use her talent to cut corners, and it has won her the loyalty of those who want the work done properly. When she does talk, her remarks are sharp and often uncomfortably perceptive.
+Gulranah keeps her word, and she will not trade quality for profit or safety for speed. Traders who wanted her to cut corners have become her enemies for it, and buyers who want sound work stay with her. When she does talk, her remarks are sharp, and they often name what others would rather leave unsaid.
 
 ### Motivation
 
@@ -487,13 +487,13 @@ Master Charcoaler
 Fire Sense
 : Judges a kiln's heat, moisture and the progress of its burn by eye, from long experience
 
-Physical Endurance
+Kiln-Hardened
 : Works long hours in great heat without tiring, hardened by years at the kilns
 
-Integrity
+Honest Measure
 : Never trades safety or quality for money or for her own comfort
 
-Keen Perception
+A Sharp Eye
 : Notices details others miss in ash, in behavior and in circumstance
 
 ### Weaknesses
@@ -505,10 +505,10 @@ Few Words
 : Struggles to put her knowledge or needs into words; answers in single words that frustrate would-be allies and patrons
 
 Stubbornness
-: Refuses to adapt methods even when alternatives might suit clients better; her way is the only way
+: Refuses to change her methods even when another way might suit a buyer better
 
-Coldness Toward Others
-: Forms few ties with people, and judges each person as either useful to her work or beside the point
+Few Ties
+: Keeps few friends, and judges each person as either useful to her work or beside the point
 
 Fixation
 : Once she fastens on a problem or an improvement, she neglects everything else in her life and work until it is solved
@@ -554,11 +554,11 @@ The Temple's Braziers
 : The [[place-grtfiretmpl|Great Fire-Temple]] buys charcoal for its braziers, hauled on donkeys from the scrub hills, and its steward wants a smokeless grade for the observatory. Gulranah asks a party to guard the first load on the road and to bring back what the Delkoshekh of Astronomy thinks of it.
 
 The Burned Kiln
-: The gray-market traders again ask Gulranah for a specialized charcoal she will not make, and a kiln of hers burned in the night. She asks a party to learn who is behind the fire before she decides whether to refuse.
+: The gray-market traders again ask Gulranah for a specialized charcoal she has refused to make before. One of her kilns burned in the night. She asks a party to learn who is behind the fire before she decides whether to refuse.
 
 Rozhvan's Rumor
 : Rozhvan Durmand tells the caravan quarter that her kilns are cursed. She asks a party to follow the rumor to its source and bring the source to her yard.
 
 :::secret {title="What the Game Master knows"}
-Gulranah wonders whether perfecting her craft might earn her a place in the cycles of [[lore-zurathradty|Zúrathra]]'s eternal fertility, so that her work feeds the world's growth beyond what can be seen. She has told no one, and it is why she refuses any commission that would burn her charcoal to an end she judges profane.
+Gulranah wonders whether perfecting her craft might earn her a place in the cycles of [[lore-zurathradty|Zúrathra]]'s eternal fertility, so that her work feeds the world's growth beyond what can be seen. She has told no one. That hope is why she refuses any commission that would burn her charcoal to an end she judges profane.
 :::
