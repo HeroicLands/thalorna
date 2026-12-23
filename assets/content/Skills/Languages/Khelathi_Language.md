@@ -8165,6 +8165,7 @@ data:
     - {name: khanigel, tongue: khelathi, built: [khanur, igelu], gloss: the river-hound}
     - {name: makhalar, tongue: khelathi, built: [makhal, -ar], gloss: the fighter}
     - {name: thazmakhalar, tongue: khelathi, built: [thaz, makhalar], gloss: the great fighter}
+    - {name: gul'raznu, tongue: khelathi, built: [gul, raznu], gloss: the Spirit Voice}
     - {name: meqes, tongue: khelathi, kind: given}
     - {name: uqa'a, tongue: khelathi, kind: deity}
     - {name: amqel'uzner, tongue: khelathi, kind: given}
@@ -8207,6 +8208,7 @@ data:
     - {name: khelunu, tongue: khelathi, kind: place}
     - {name: khelzuret, tongue: khelathi, kind: place}
     - {name: legha'lutu, tongue: khelathi}
+    - {name: zabet'lutu, tongue: khelathi}
     - {name: legiru, tongue: khelathi}
     - {name: legirusi, tongue: khelathi, kind: place}
     - {name: lem'nelgir, tongue: khelathi}
@@ -8261,6 +8263,7 @@ data:
     - {name: yath-lemet, tongue: khelathi, kind: place}
     - {name: zebt-relepet, tongue: khelathi, kind: place}
     - {name: zelgeru, tongue: khelathi}
+    - {name: zelgút, tongue: khelathi}
     - {name: zu-qeztu, tongue: khelathi, kind: place}
     - {name: zu-zalu-legulu, tongue: khelathi, kind: place}
     - {name: zu-zel-iaqtet, tongue: khelathi, kind: place}

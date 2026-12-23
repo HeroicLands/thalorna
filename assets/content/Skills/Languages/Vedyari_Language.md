@@ -1348,6 +1348,16 @@ data:
       field: "Craft, trade and the counting-house"
       gloss: "a weight; the scale"
     - {form: dumala, class: "n", field: "Craft, trade and the counting-house", gloss: "a caravan"}
+    - form: vastuna
+      class: n
+      field: Craft, trade and the counting-house
+      gloss: a transaction; a bargain struck between two parties
+      source: {kind: coined}
+    - form: vanisa
+      class: n
+      field: Craft, trade and the counting-house
+      gloss: prosperity from trade; a merchant's gain
+      source: {kind: coined}
     - {form: dorma, class: n, field: "Duty, law and judgment", gloss: duty; the law, concept: law}
     - {form: sotya, class: n, field: "Duty, law and judgment", gloss: truth, concept: truth}
     - {form: orta, class: n, field: "Duty, law and judgment", gloss: honor, concept: honor}
@@ -5096,6 +5106,12 @@ data:
       gloss: marks a yes-or-no question at the end of an utterance
       concept: question-polar
       source: {kind: coined}
+    - form: karmata
+      class: part
+      field: Numbers and grammar words
+      gloss: may it bring; asks whether the thing named before it brings the thing named after it
+      source: {kind: coined}
+      note: 'Heard in the merchants'' greeting _vastuna karmata vanisa_, "may the transaction bring prosperity?"'
     - form: "kevu."
       class: call
       field: Speech, learning and the written word
@@ -8385,6 +8401,7 @@ data:
     - {name: Captain Samurat, tongue: translation}
     - {name: prituraja samudraya, tongue: vedyari}
     - {name: Captain-Merchant Prituraja, tongue: translation}
+    - {name: jasili, tongue: vedyari, kind: given}
     - {name: darmeja daranir, tongue: vedyari}
     - {name: Captain Darmeja, tongue: translation}
     - {name: ashvapala, tongue: vedyari}

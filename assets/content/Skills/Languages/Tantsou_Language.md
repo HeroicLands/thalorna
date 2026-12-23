@@ -5937,6 +5937,21 @@ data:
       field: "People, rank and office"
       gloss: "spirit master, a priest who deals with spirits"
       built: [lei, gen]
+    - form: yaiwo
+      class: n
+      field: "People, rank and office"
+      gloss: "a healer of the Tsaihwo caste; the healers as a body, literally heal-sacred"
+      built: [yai, wo]
+    - form: wonong
+      class: n
+      field: "People, rank and office"
+      gloss: "a common soldier of the Tsaihwo caste, who serves on the watch in peace; the common soldiers as a body, literally warrior-folk"
+      built: [wo, nong]
+    - form: gwichai
+      class: n
+      field: "People, rank and office"
+      gloss: "a magistrate, appointed by a Prince to hear cases under the Teng Lou, literally office-mountain"
+      built: [gwi, chai]
   icon: icon-speaking
   templatePriority: null
   parent: sohl-note-skill-lang
