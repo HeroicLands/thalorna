@@ -3,7 +3,7 @@ shortcode: qmlishbchkl
 name: {full: "Q'emul Ish'bal Ch'akul"}
 type: being
 subType: npc
-description: "The Master of the Living Flame at Kul'taq'an, who holds the obsidian mirrors and polished jade by which the sun's rays kindle the new fire every fifty-two years and the roster of the runners who carry it."
+description: "The Master of the Living Flame at Kul'taq'an, who holds the obsidian mirrors and polished jade by which the sun's rays kindle the new fire every sixty-eight years and the roster of the runners who carry it."
 tags: []
 data:
   icon: icon-delapouiteperson

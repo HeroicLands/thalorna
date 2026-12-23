@@ -3,7 +3,7 @@ shortcode: kayikchalixdty
 name: {full: K'ayik Ch'alish}
 type: lore
 subType: deity
-description: "The Sacred Flame of the Itsani pantheon, who alone turns the blood-offering into divine substance, and whose temple fires are let die only at the close of each fifty-two-year round."
+description: "The Sacred Flame of the Itsani pantheon, who alone turns the blood-offering into divine substance, and whose temple fires are let die only at the close of each sixty-eight-year round."
 tags: []
 data: {packFolder: deitiesitsani}
 ---
@@ -20,7 +20,7 @@ He shares an epithet and a domain with [[lore-atarosdty|Ataros]], the Sacred Fla
 
 The most fundamental act of worship is the maintenance of the eternal flames in the temples, which are fed with copal resin, ceiba wood and mahogany. Chief among them is each city's [[lore-bloodandfire#blood-flame|Blood Flame]], a working kept alive by a slow trickle of blood and an unbroken watch. To let a sacred flame die requires human sacrifice as expiation. Every offering of every other branch passes through his branch, since an offering that is not burned has not been delivered. Blood given to a working is the exception, because the working [[lore-bloodandfire#consumption|consumes]] it.
 
-A household hearth is kindled from the temple flame at the new year and is not permitted to go out during the five liminal days at the year's end. Every fifty-two years, when the [[lore-itsaniclndr#tsen|Ts'en Cycle]] and the [[lore-itsaniclndr#tqan|Tq'an Cycle]] realign, the priests end the Blood Flame's working, every fire in the city is extinguished, and the city keeps silence for a day and a night. The Master of the Living Flame then works obsidian mirrors against the rising sun until the tinder catches, and the Kindlers run the new flame to every quarter at the [K'ayik Kul'al]{.name data-type="lore/custom"} ("the Living Flame").
+A household hearth is kindled from the temple flame at the new year and is not permitted to go out during the five liminal days at the year's end. Every sixty-eight years, when the [[lore-itsaniclndr#tsen|Ts'en Cycle]] and the [[lore-itsaniclndr#tqan|Tq'an Cycle]] realign, the priests end the Blood Flame's working, every fire in the city is extinguished, and the city keeps silence for a day and a night. The Master of the Living Flame then works obsidian mirrors against the rising sun until the tinder catches, and the Kindlers run the new flame to every quarter at the [K'ayik Kul'al]{.name data-type="lore/custom"} ("the Living Flame").
 
 ## Relations
 

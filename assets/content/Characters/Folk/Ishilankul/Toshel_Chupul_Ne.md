@@ -49,7 +49,7 @@ Toshel Ch'upul Ne' is the Keeper of the Conclave of [[affiliation-itsanihierarch
 
 ## Background
 
-He was a scribe of the dispatch before he was made Keeper, and he knows the Speaking Road's cords better than any hierarch. The order of speaking has never been fixed by rule. Each Keeper sets it by precedent, by the age of each city's foundation and by the standing of each hierarch, and every city that speaks late believes it was placed there on purpose. [[affiliation-ixbaltzaku|Ish'bal Tsa'ku]] has asked to speak first.
+He was a scribe of the dispatch before he was made Keeper, and he knows the Swift Word's cords better than any hierarch. The order of speaking has never been fixed by rule. Each Keeper sets it by precedent, by the age of each city's foundation and by the standing of each hierarch, and every city that speaks late believes it was placed there on purpose. [[affiliation-ixbaltzaku|Ish'bal Tsa'ku]] has asked to speak first.
 
 ## Psyche
 

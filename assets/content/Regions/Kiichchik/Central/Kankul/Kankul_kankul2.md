@@ -23,7 +23,7 @@ The first thing a traveler sees of K'ankul, across the flat green of the lowland
 
 ## The City
 
-K'ankul is white. Its temples, its palaces and its causeways are built of the pale limestone that lies a hand's depth under the soil everywhere in the lowlands, and the plaster on them is burned from the same stone. Broad raised causeways run out from the center to the outlying temple groups, straight through the jungle. They are the city's own avenues, far wider than the narrow white roads of the temples and open to every citizen. The city's people walk them in the evening because they are cooler than the streets. Every building of the center is turned to the rising or setting point of the sun, the moon or the bright star [K'inish'ilan]{.name data-type="place/celestial"}, and a newcomer who walks the plaza at sunset on the right day sees a shadow climb a stair like a serpent.
+K'ankul is white. Its temples, its palaces and its causeways are built of the pale limestone that lies a hand's depth under the soil everywhere in the lowlands, and the plaster on them is burned from the same stone. Broad raised causeways run out from the center to the outlying temple groups, straight through the jungle. They are the city's own avenues, far wider than the narrow Ember Roads of the temples and open to every citizen. The city's people walk them in the evening because they are cooler than the streets. Every building of the center is turned to the rising or setting point of the sun, the moon or the bright star [K'inish'ilan]{.name data-type="place/celestial"}, and a newcomer who walks the plaza at sunset on the right day sees a shadow climb a stair like a serpent.
 
 The scribes' ward lies east of the plaza. Its courts are full of racks of bark paper drying in the sun, and its houses smell of the lime the paper is coated with and the soot of the black ink. K'ankul's books are written, painted and folded here, and they are prized throughout the known world. South of it lies the Street of the Kilns, where the potters live, and beyond that the salt-sellers' yards.
 
@@ -77,7 +77,7 @@ The city's white stone and its Star House are described in the sections above. K
 : the four realms of the heartland
 
 :::secret
-[[scenario-clsghtthrnd|The Close of the Eightieth Round]]
+[[scenario-clssxtfrstrnd|The Close of the Sixty-First Round]]
 : its Sun Lord believes the central hall reads more letters than it carries, and wants one carried to Ne'ok Ba'ate that no priest reads
 
 [[scenario-plumesnewfire|Plumes Before the New Fire]]

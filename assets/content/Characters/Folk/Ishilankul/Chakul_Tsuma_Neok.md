@@ -3,7 +3,7 @@ shortcode: chkltsmneok
 name: {full: "Ch'akul Ts'uma Ne'ok"}
 type: being
 subType: npc
-description: "The Master of the Dispatch at Kul'taq'an, a priest of the sun's branch who holds the central dispatch of the Speaking Road and the order of priority on every road."
+description: "The Master of the Dispatch at Kul'taq'an, a priest of the sun's branch who holds the central dispatch of the Swift Word and the order of priority on every road."
 tags: []
 data:
   icon: icon-delapouiteperson
@@ -45,7 +45,7 @@ Ch'akul Ts'uma Ne'ok is a 59-year-old man who stands 5'6" tall with a medium bui
 
 **Age 59. Master of the Dispatch. Wants the fast net to carry every word that matters, and the slow road to carry none.**
 
-Ch'akul Ts'uma Ne'ok is the Master of the Dispatch of [[affiliation-chumishlan|the Ch'um Ish'lan]], the Speaking Road. He holds the central dispatch at [[place-kultaqan|Kul'taq'an]], the long hall at the foot of the precinct's eastern wall through which every cord on the continent passes sooner or later, and he sets the order of priority on every road. He presents to the Q'emul Tq'an what the cords carry. He is a Ch'alish Tq'an of [[affiliation-tzenultqan|the Faith of Ts'en'ul Tq'an]], the sun's branch, which owns the runners once they are ordained.
+Ch'akul Ts'uma Ne'ok is the Master of the Dispatch of [[affiliation-chumishlan|the Ch'um Ish'lan]], the Swift Word. He holds the central dispatch at [[place-kultaqan|Kul'taq'an]], the long hall at the foot of the precinct's eastern wall through which every cord on the continent passes sooner or later, and he sets the order of priority on every road. He presents to the Q'emul Tq'an what the cords carry. He is a Ch'alish Tq'an of [[affiliation-tzenultqan|the Faith of Ts'en'ul Tq'an]], the sun's branch, which owns the runners once they are ordained.
 
 ## Background
 
@@ -95,8 +95,8 @@ He believes that whatever the priests know is safe, and he has stopped asking wh
 
 ## Plot Hooks
 
-1. **A cord beyond the Road.** The dispatch pays travelers bound south of [[place-qptlulneok|Q'aptel'ul Ne'ok]] to carry its cords to garrisons and expeditions where no runner goes, and the Master has one that must reach a garrison before the rains.
-2. **A runner stopped.** A lord's men delayed a runner on the white road, which the law of the runner gives to the altar, and the Master wants to know which lord before he names one.
+1. **A cord beyond the Swift Word.** The dispatch pays travelers bound south of [[place-qptlulneok|Q'aptel'ul Ne'ok]] to carry its cords to garrisons and expeditions where no runner goes, and the Master has one that must reach a garrison before the rains.
+2. **A runner stopped.** A lord's men delayed a runner on the Ember Road, which the law of the runner gives to the altar, and the Master wants to know which lord before he names one.
 
 :::secret {title="The extra copy"}
 

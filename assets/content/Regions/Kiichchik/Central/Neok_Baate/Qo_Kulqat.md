@@ -60,7 +60,7 @@ Q'o Kul'qat records its rulers on the carved stones described under The Carvers.
 : the isthmus and its highland valleys
 
 :::secret
-[[scenario-clsghtthrnd|The Close of the Eightieth Round]]
+[[scenario-clssxtfrstrnd|The Close of the Sixty-First Round]]
 : a city of Ne'ok Ba'ate, the isthmus realm that holds the one road south
 
 [[scenario-thecornerstones|The Corner Stones]]

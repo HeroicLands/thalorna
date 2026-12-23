@@ -1,9 +1,9 @@
 ---
-shortcode: clsghtthrnd
-name: {full: The Close of the Eightieth Round}
+shortcode: clssxtfrstrnd
+name: {full: The Close of the Sixty-First Round}
 type: scenario
 subType: campaign
-description: "A campaign frame for the last year of the round of fifty-two years, from the winter solstice that opens it to the conclave after the Living Flame, when every realm of the Kì'ìch'chik heartland spends what it holds to change or keep the choice of the next Q'emul Tq'an."
+description: "A campaign frame for the last year of the round of sixty-eight years, from the winter solstice that opens it to the conclave after the Living Flame, when every realm of the Kì'ìch'chik heartland spends what it holds to change or keep the choice of the next Q'emul Tq'an."
 tags: [gm]
 data:
   parents: []
@@ -51,13 +51,13 @@ data:
   packFolder: adventures
 ---
 
-In the heartland of [[place-kiichchik|Kì'ìch'chik]] one priesthood serves every city, and once in fifty-two years it chooses a new head. The choice follows the [[lore-itsaniclndr#round|Living Flame]], when every city puts out its fires and lights them again from the sun. Each city's high priest then carries a coal of the new fire to the holy city of [[place-kultaqan|Kul'taq'an]]. There the high priests choose the head of the priesthood, the Q'emul Tq'an, who holds the seat for the next fifty-two years. This frame runs the last year before the flame.
+In the heartland of [[place-kiichchik|Kì'ìch'chik]] one priesthood serves every city, and once in sixty-eight years it chooses a new head. The choice follows the [[lore-itsaniclndr#round|Living Flame]], when every city puts out its fires and lights them again from the sun. Each city's high priest then carries a coal of the new fire to the holy city of [[place-kultaqan|Kul'taq'an]]. There the high priests choose the head of the priesthood, the Q'emul Tq'an, who holds the seat for the next sixty-eight years. This frame runs the last year before the flame.
 
 **What the players want.** The party wants pay and patrons. Rulers, merchants, priests and road-keepers all need a party with no city of its own. Such a party can buy, carry, search or witness where their own people would be watched.
 
 **What goes wrong.** The heartland is divided into realms, each a group of city-states. At every conclave the new head has come from the cities of one realm, [[affiliation-ixilankul|Ish'ilankul]], and the other realms spend what they hold to change that. Bargains made in secret come into the open. A storm, a missing messenger and a fight over prisoners each put lives at risk.
 
-**What changes by the end.** A new head of the priesthood sits at Kul'taq'an for the next fifty-two years. The Game Master decides whether he comes from Ish'ilankul again. An astronomer's correction to the priesthood's calendar is public, or still hidden. The realms that spent most this year are owed something by Ish'ilankul in the next round. What the party carried, found or protected is what the cities know when the high priests meet.
+**What changes by the end.** A new head of the priesthood sits at Kul'taq'an for the next sixty-eight years. The Game Master decides whether he comes from Ish'ilankul again. An astronomer's correction to the priesthood's calendar is public, or still hidden. The realms that spent most this year are owed something by Ish'ilankul in the next round. What the party carried, found or protected is what the cities know when the high priests meet.
 
 ## The Situation and the Stakes {#the-situation}
 
@@ -65,7 +65,7 @@ In the heartland of [[place-kiichchik|Kì'ìch'chik]] one priesthood serves ever
 
 **What each realm spends.** [[affiliation-kankul|K'ankul]], the lowland realm, computes the calendar tables that every city works by. The tables say which days are open for sowing, building, marrying and war, and on which days a priest's rite takes effect. [[affiliation-neokbaate|Ne'ok Ba'ate]], the realm of the isthmus, holds the one road south. [[affiliation-xelem|Shelem]], the realm of the river towns, holds the feathers every Sun Lord needs to dress his warriors for the rites. Its merchant families buy the feathers at their own river landings and set the price there. South of the heartland, the realm of [[affiliation-ixbaltzaku|Ish'bal Tsa'ku]] asks at every conclave for a head from the south, and no conclave has chosen one.
 
-**Messages.** A message travels as a knotted cord. On the fast post, ordained runners carry cords in relays day and night on the white roads to a central hall at Kul'taq'an, where priests read and copy every cord. The slow post moves along the common roads from road shrine to road shrine with any traveler going that way, and every road priest who handles a cord reads it. A ruler who trusts neither post sends by sea or by hand ([[affiliation-chumishlan|Ch'um Ish'lan]]).
+**Messages.** A message travels as a knotted cord. On the fast post, ordained runners carry cords in relays day and night on the Ember Roads to a central hall at Kul'taq'an, where priests read and copy every cord. The slow post moves along the common roads from road shrine to road shrine with any traveler going that way, and every road priest who handles a cord reads it. A ruler who trusts neither post sends by sea or by hand ([[affiliation-chumishlan|Ch'um Ish'lan]]).
 
 **The sky.** [[affiliation-ishilanshulum|The Star House]] is the college of astronomers in K'ankul's capital, and it computes the tables for the next round. [[place-lishepikum|Lishep'ikum]] and [[place-nechakalkul|Ne' Ch'akalkul]] are two other lowland cities. Each city's astronomers copy the other city's newest tables every year. An astronomer who catches the Star House in an error gives her city something to sell.
 
@@ -188,7 +188,7 @@ Between the Two Shrines has no fixed season and runs at any stage.
 ## See Also {#see-also}
 
 [[lore-itsaniclndr|The Itsani Calendar]]
-: the four counts, the five closing days and the round of fifty-two years
+: the four counts, the five closing days and the round of sixty-eight years
 
 [[lore-lvngflmrnds|The Rounds of the Living Flame]]
 : the flames the cities remember, and the one that closes this round
@@ -197,7 +197,7 @@ Between the Two Shrines has no fixed season and runs at any stage.
 : the priesthood whose head the conclave chooses
 
 [[affiliation-chumishlan|Ch'um Ish'lan]]
-: the Speaking Road, its fast post and its slow post
+: the Swift Word, its fast post and its slow post
 
 [[place-centralkiichchik|Central Kì'ìch'chik]]
 : the heartland and its four realms

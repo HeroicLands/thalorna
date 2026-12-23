@@ -28,13 +28,13 @@ The rendering below is a Namer's, with the Warden's ending after it.
 
 I will not come in yet. You may shut the door on me after this, and I will go. Let me tell you what the owl counted.
 
-[[lore-pikultzumaqdty|Pik'ul Ts'umaq]] sat at the door of [[place-chaltzumaq|Ch'al Ts'umaq]] through four ages and into the fifth. It was the greatest of the owls of the death god's house, and its station was the door itself. It watched every soul go in, and it saw that none came back out. That was all it was asked to do.
+[[lore-pikultzumaqdty|Pik'ul Ts'umaq]] sat at the door of [[place-chaltzumaq|Ch'al Ts'umaq]] through ages past counting and into this one. It was the greatest of the owls of the death god's house, and its station was the door itself. It watched every soul go in, and it saw that none came back out. That was all it was asked to do.
 
-It counted, because it was there and the souls went past it. In the first age it counted every soul that went in. It could not see the far side, where the souls that pass the chambers come out reborn, and it asked the jaguar for that count. The jaguar said the far side was not the owl's business.
+It counted, because it was there and the souls went past it. In the earliest ages it counted every soul that went in. It could not see the far side, where the souls that pass the chambers come out reborn, and it asked the jaguar for that count. The jaguar said the far side was not the owl's business.
 
 So it counted what it could see. The lost do not stay in the rooms where they are lost. Some of them wander, and the way they wander is back toward the light, and the light they know is the door they came in by. They come and stand behind the door, on the inside, and they call. The owl counted them too.
 
-At the end of the first age, there were few behind the door. At the end of the second, more. At the end of the third, the fourth, more. In this age, the owl counted the ones behind the door, and it counted the ones going in, and it saw that before long there would be more on the inside calling than on the outside going in. It said to itself: this is not a passage. A passage does not fill.
+At the end of the earliest ages, there were few behind the door. At the end of each age after, more. In this age, the owl counted the ones behind the door, and it counted the ones going in, and it saw that before long there would be more on the inside calling than on the outside going in. It said to itself: this is not a passage. A passage does not fill.
 
 Then it opened the door.
 

@@ -133,7 +133,7 @@ K'ankul holds the land of the [[place-kankulrgn|K'ankul Region]]. Where [[affili
 
 K'ankul's political independence from Ish'ilankul is carefully balanced. While the Ch'alish Tq'an and the [[affiliation-itsanpnthn|Itsani priesthood]] maintain ultimate religious authority, K'ankul's greatest city-states have cultivated sufficient wealth and cultural prestige that they are treated as partners in the management of the faith rather than as mere tributaries. K'ankul's merchants control crucial sea routes along both coasts, and their mathematical and astronomical expertise is essential to the priestly calendar-keepers.
 
-The [[affiliation-chumishlan|Ch'um Ish'lan]] relay network connects K'ankul's major city-states to Ish'ilankul within two days, and the priesthood-controlled coastal white road allows messages to circulate between K'ankul's own cities in a day or two. The Ch'umbal way-stations here are well-maintained and generously staffed—K'ankul's scribal tradition means that the priestly decoding of k'otsel is exceptionally swift, and K'ankul's astronomers frequently use the Speaking Road to transmit time-sensitive observational data to the central dispatch at [[place-kultaqan|Kul'taq'an]].
+The [[affiliation-chumishlan|Ch'um Ish'lan]] relay network connects K'ankul's major city-states to Ish'ilankul within two days, and the priesthood-controlled coastal Ember Road allows messages to circulate between K'ankul's own cities in a day or two. The Ch'umbal way-stations here are well-maintained and generously staffed—K'ankul's scribal tradition means that the priestly decoding of k'otsel is exceptionally swift, and K'ankul's astronomers frequently use the Swift Word to transmit time-sensitive observational data to the central dispatch at [[place-kultaqan|Kul'taq'an]].
 
 ## City-States and Realms
 
@@ -153,7 +153,7 @@ K'ankul's cities compete in reckoning, and the contest is live. [[being-tsltlish
 
 ## History {#history}
 
-The understanding with the Senali Folk of Lirnasto is the one act of that people that the realm's books record, and the books do not say when or how it was made. The Senali kept the high jungle before any realm of the platform was founded, and every Ts'enmah since has held to the understanding. The astronomer-priests of the realm carve their tables in stone and carry the count of the Fifth Age forward for the others ([[lore-fifthagecnt|The Count of the Ages]]).
+The understanding with the Senali Folk of Lirnasto is the one act of that people that the realm's books record, and the books do not say when or how it was made. The Senali kept the high jungle before any realm of the platform was founded, and every Ts'enmah since has held to the understanding. The astronomer-priests of the realm carve their tables in stone and carry the count of the Sun Age forward for the others ([[lore-fifthagecnt|The Count of the Ages]]).
 
 ## See Also {#see-also}
 

@@ -26,7 +26,7 @@ Ts'alukul has no streets to speak of. It stands where four tributaries of [[plac
 
 Everything the jungle sells north passes through Ts'alukul. Canoes come down the four tributaries loaded with jaguar hides, bundles of dried feathers wrapped in leaves, sacks of cacao and sealed jars of medicinal plants, and the master merchants of the town buy them at the landings below their houses. Each merchant family keeps its own landing, its own sheds on stilts and its own fleet of long dugouts, and the family's head stands on the landing to meet the canoes from upriver himself. What the families buy goes on downriver in their own canoes, and then along the coast toward [[affiliation-kankul|K'ankul]] and [[affiliation-ixilankul|Ish'ilankul]].
 
-The town is also the farthest station of the [[affiliation-chumishlan|Ch'um Ish'lan]], the Speaking Road, on this river. Its runners are canoe-men, and the relay station stands on its own mound at the downstream end of the town with a drum hung outside it. A message from Ish'ilankul reaches it in three or four days, by the coastal road through K'ankul and then by river. Beyond Ts'alukul the Road does not go.
+The town is also the farthest station of the [[affiliation-chumishlan|Ch'um Ish'lan]], the Swift Word, on this river. Its runners are canoe-men, and the relay station stands on its own mound at the downstream end of the town with a drum hung outside it. A message from Ish'ilankul reaches it in three or four days, by the coastal road through K'ankul and then by river. Beyond Ts'alukul the Road does not go.
 
 ## The River Dolphins
 
@@ -56,7 +56,7 @@ The town stands where four tributaries of the Misty River come together, on moun
 : the river-bound jungle
 
 :::secret
-[[scenario-clsghtthrnd|The Close of the Eightieth Round]]
+[[scenario-clssxtfrstrnd|The Close of the Sixty-First Round]]
 : its speaker wants to know who is selling feathers below the landing price, and his rival on the council has the best agent in the market
 
 [[scenario-plumesnewfire|Plumes Before the New Fire]]

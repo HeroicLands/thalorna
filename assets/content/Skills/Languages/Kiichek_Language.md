@@ -50,7 +50,7 @@ data:
     third: ["Tsul", "Ish'bal", "Ts'ultel", "Shelem", "Q'emul", "K'ushi"]
   fields:
     - name: "Sky, sun and the count of days"
-      holds: "The sun, the moon, the stars and the 260-day count run side by side, and the scribe's whole craft is reading where they meet."
+      holds: "The sun, the moon, the stars and the 340-day count run side by side, and the scribe's whole craft is reading where they meet."
     - {name: Water and land, holds: "The waters, the heights and the roads between them."}
     - {name: Living things, holds: "Beasts, birds and flowers."}
     - name: "Rank, temple and court"
@@ -127,7 +127,7 @@ data:
     - form: tq'an
       class: n
       field: Sky, sun and the count of days
-      gloss: an edge, a boundary, a joining; the count of 260 days
+      gloss: an edge, a boundary, a joining; the count of 340 days
     - form: ts'umaq
       class: n
       field: Sky, sun and the count of days
@@ -157,102 +157,102 @@ data:
     - form: ne'ik
       class: name
       field: Sky, sun and the count of days
-      gloss: "the first day-sign of the 260-day count: water"
+      gloss: "the first day-sign of the 340-day count: water"
       note: "From ne', water."
     - form: ch'umik
       class: name
       field: Sky, sun and the count of days
-      gloss: "the second day-sign of the 260-day count: wind"
+      gloss: "the second day-sign of the 340-day count: wind"
       note: "From ch'umal, a wind spirit."
     - form: umaq
       class: name
       field: Sky, sun and the count of days
-      gloss: "the third day-sign of the 260-day count: night"
+      gloss: "the third day-sign of the 340-day count: night"
       note: "From ts'umaq, the night sky."
     - form: shikel
       class: name
       field: Sky, sun and the count of days
-      gloss: "the fourth day-sign of the 260-day count: seed"
+      gloss: "the fourth day-sign of the 340-day count: seed"
       note: "From shikik, seed."
     - form: akun
       class: name
       field: Sky, sun and the count of days
-      gloss: "the fifth day-sign of the 260-day count: serpent"
+      gloss: "the fifth day-sign of the 340-day count: serpent"
       note: "From ch'akun, a serpent."
     - form: ts'uqik
       class: name
       field: Sky, sun and the count of days
-      gloss: "the sixth day-sign of the 260-day count: death"
+      gloss: "the sixth day-sign of the 340-day count: death"
       note: "From ts'uqil, dead."
     - form: amuk
       class: name
       field: Sky, sun and the count of days
-      gloss: "the seventh day-sign of the 260-day count: crocodile"
+      gloss: "the seventh day-sign of the 340-day count: crocodile"
       note: "From ts'amuk, a crocodile."
     - form: k'ush
       class: name
       field: Sky, sun and the count of days
-      gloss: "the eighth day-sign of the 260-day count: maize"
+      gloss: "the eighth day-sign of the 340-day count: maize"
       note: "From k'ushi, a maize ear."
     - form: tsulik
       class: name
       field: Sky, sun and the count of days
-      gloss: "the ninth day-sign of the 260-day count: reed"
+      gloss: "the ninth day-sign of the 340-day count: reed"
       note: "From tsul, a reed."
     - form: balik
       class: name
       field: Sky, sun and the count of days
-      gloss: "the tenth day-sign of the 260-day count: jaguar"
+      gloss: "the tenth day-sign of the 340-day count: jaguar"
       note: "From ish'bal, a jaguar."
     - form: shak'il
       class: name
       field: Sky, sun and the count of days
-      gloss: "the eleventh day-sign of the 260-day count: eagle"
+      gloss: "the eleventh day-sign of the 340-day count: eagle"
       note: "From shak'nal, an eagle."
     - form: pik'il
       class: name
       field: Sky, sun and the count of days
-      gloss: "the twelfth day-sign of the 260-day count: owl"
+      gloss: "the twelfth day-sign of the 340-day count: owl"
       note: "From pik'ik, an owl."
     - form: kulim
       class: name
       field: Sky, sun and the count of days
-      gloss: "the thirteenth day-sign of the 260-day count: stone"
+      gloss: "the thirteenth day-sign of the 340-day count: stone"
       note: "From kulum, stone."
     - form: qatik
       class: name
       field: Sky, sun and the count of days
-      gloss: "the fourteenth day-sign of the 260-day count: blade"
+      gloss: "the fourteenth day-sign of the 340-day count: blade"
       note: "From k'ulqat, a knife."
     - form: p'uqul
       class: name
       field: Sky, sun and the count of days
-      gloss: "the fifteenth day-sign of the 260-day count: storm"
+      gloss: "the fifteenth day-sign of the 340-day count: storm"
       note: "From p'uqil, a thundercloud."
     - form: k'otsal
       class: name
       field: Sky, sun and the count of days
-      gloss: "the sixteenth day-sign of the 260-day count: cord"
+      gloss: "the sixteenth day-sign of the 340-day count: cord"
       note: "From k'ots-, to knot."
     - form: lanik
       class: name
       field: Sky, sun and the count of days
-      gloss: "the seventeenth day-sign of the 260-day count: road"
+      gloss: "the seventeenth day-sign of the 340-day count: road"
       note: "From ish'lan, a road."
     - form: ish'il
       class: name
       field: Sky, sun and the count of days
-      gloss: "the eighteenth day-sign of the 260-day count: star"
+      gloss: "the eighteenth day-sign of the 340-day count: star"
       note: "From ish, a star."
     - form: mel
       class: name
       field: Sky, sun and the count of days
-      gloss: "the nineteenth day-sign of the 260-day count: moon"
+      gloss: "the nineteenth day-sign of the 340-day count: moon"
       note: "From ish'mel, a moon bloom."
     - form: k'ayil
       class: name
       field: Sky, sun and the count of days
-      gloss: "the twentieth day-sign of the 260-day count: flame"
+      gloss: "the twentieth day-sign of the 340-day count: flame"
       note: "From k'ayik, a flame."
     - form: ch'ulikal
       class: name
@@ -309,40 +309,25 @@ data:
       field: Sky, sun and the count of days
       gloss: "the eleventh month of the solar year: the sunlight"
       built: [k'inish, -al]
-    - form: k'ushal
-      class: name
-      field: Sky, sun and the count of days
-      gloss: "the twelfth month of the solar year: the maize ear"
-      note: "From k'ushi, a maize ear."
     - form: k'anishal
       class: name
       field: Sky, sun and the count of days
-      gloss: "the thirteenth month of the solar year: the golden flower"
+      gloss: "the twelfth month of the solar year: the golden flower"
       built: [k'anish, -al]
-    - form: ts'opilal
-      class: name
-      field: Sky, sun and the count of days
-      gloss: "the fourteenth month of the solar year: the baskets"
-      built: [ts'opil, -al]
     - form: shok'alal
       class: name
       field: Sky, sun and the count of days
-      gloss: "the fifteenth month of the solar year: the war"
+      gloss: "the thirteenth month of the solar year: the war"
       built: [shok'al, -al]
-    - form: ish'balal
-      class: name
-      field: Sky, sun and the count of days
-      gloss: "the sixteenth month of the solar year: the jaguar"
-      built: [ish'bal, -al]
     - form: ts'uqilal
       class: name
       field: Sky, sun and the count of days
-      gloss: "the seventeenth month of the solar year: the dead"
+      gloss: "the fourteenth month of the solar year: the dead"
       built: [ts'uqil, -al]
     - form: ishanal
       class: name
       field: Sky, sun and the count of days
-      gloss: "the eighteenth month of the solar year: the sleep"
+      gloss: "the fifteenth month of the solar year: the sleep"
       built: [ishan, -al]
     - form: shots'emal
       class: name
@@ -3784,8 +3769,8 @@ data:
     - name: "Ch'um Ish'lan"
       tongue: kiichek
       built: ["ch'um-", "ish'lan"]
-      gloss: the Speaking Road
-    - {name: The Speaking Road, tongue: translation}
+      gloss: the Swift Word
+    - {name: The Swift Word, tongue: translation}
     - name: "Ch'upalel Ish'lan"
       tongue: kiichek
       built: ["ch'upalum", "-el", "ish'lan"]
@@ -5027,7 +5012,7 @@ ORDER BY position
 
 ### Sky, sun and the count of days
 
-Four counts run at once, and each has its word: _ts'en_, the sun and its year; _ts'uqal_, the moon; _ish'ilan_, the stars; and _tq'an_, the count of 260 days that is also the word for an edge or a joining. A date is written as the meeting of several counts, and the fifty-two-year _K'ayik Kul'al_, the Living Flame, falls where _ts'en_ and _tq'an_ come back into phase. Zero, _ts'amal_, is a shell: the empty thing that holds a place.
+Four counts run at once, and each has its word: _ts'en_, the sun and its year; _ts'uqal_, the moon; _ish'ilan_, the stars; and _tq'an_, the count of 340 days that is also the word for an edge or a joining. A date is written as the meeting of several counts, and the sixty-eight-year _K'ayik Kul'al_, the Living Flame, falls where _ts'en_ and _tq'an_ come back into phase. Zero, _ts'amal_, is a shell: the empty thing that holds a place.
 
 ### Water and land
 

@@ -49,7 +49,7 @@ Ne'ok Q'aptel Ish'mel keeps the register of the dead of [[place-netsumul|Ne' Ts'
 
 ## Background
 
-He trained as a reckoner and left the monuments for the register when he could not make the count of the Fifth Age's days come out to the priests' number. The register is the work he found where no one would check his arithmetic.
+He trained as a reckoner and left the monuments for the register when he could not make the count of the Sun Age's days come out to the priests' number. The register is the work he found where no one would check his arithmetic.
 
 :::secret {title="The Reckoner of the Failed"}
 He is the Reckoner of the Failed of a cell of [[affiliation-tzumaqkalanil|the Serpent Awakeners]]. He holds the count of souls the movement says [[place-chaltzumaq|Ch'al Ts'umaq]] has consumed, and the argument built on it. He has the register of a city, and the abbreviated rites in it, and he draws from it every year the number the doctrine needs. He believes the count is true, and he is the only person in the cell who has checked it against the reckoners' own tables.
@@ -94,4 +94,4 @@ None.
 ## Plot Hooks
 
 1. **The register.** A party asks him for the city's mortality for one year and finds the count of abbreviated rites stands at more than half.
-2. **A reckoner in doubt.** A reckoner of the monuments who has begun to doubt the Fifth Age's count is the one reader the scribe wants, and he asks the party to bring one.
+2. **A reckoner in doubt.** A reckoner of the monuments who has begun to doubt the Sun Age's count is the one reader the scribe wants, and he asks the party to bring one.

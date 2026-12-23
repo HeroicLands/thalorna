@@ -3,7 +3,7 @@ shortcode: ishmltslne
 name: {full: "Ish'mel Tsul Ne'"}
 type: being
 subType: npc
-description: "The Keeper of the river way-station at Ts'alukul, an old runner of the Speaking Road who keeps the tally of cords in and out and takes the River Houses' payments for the relay."
+description: "The Keeper of the river way-station at Ts'alukul, an old runner of the Swift Word who keeps the tally of cords in and out and takes the River Houses' payments for the relay."
 tags: []
 data:
   icon: icon-delapouiteperson
@@ -33,13 +33,13 @@ data:
     nose: hooked
     brow: heavy
     mouth: thin
-    extra_features: [a limp from a knee broken on the white road]
+    extra_features: [a limp from a knee broken on the Ember Road]
   packFolder: kiichchikxelem
 ---
 
 # Appearance {#appearance}
 
-Ish'mel Tsul Ne' is a 43-year-old man who stands 5'7" tall with a light build. He has brown, weathered skin, short black hair, a stubble, and dark brown eyes under heavy brows in an angular face. He limps on a knee broken on the white road.
+Ish'mel Tsul Ne' is a 43-year-old man who stands 5'7" tall with a light build. He has brown, weathered skin, short black hair, a stubble, and dark brown eyes under heavy brows in an angular face. He limps on a knee broken on the Ember Road.
 
 # Dossier {#dossier}
 
@@ -49,7 +49,7 @@ Ish'mel Tsul Ne' is a Keeper of the Way-Station of [[affiliation-chumishlan|the 
 
 ## Background
 
-He ran the fast net for twenty years until he broke a knee on the white road, and the Road gave him the river station. He cannot read the cords, so he cannot become a Reader. The Road's law says that no runner may be delayed. The landings say that the Road is very far from Kul'taq'an, and the River Houses' canoe-men are faster on the rivers than any runner of his.
+He ran the fast net for twenty years until he broke a knee on the Ember Road, and the Road gave him the river station. He cannot read the cords, so he cannot become a Reader. The Road's law says that no runner may be delayed. The landings say that the Road is very far from Kul'taq'an, and the River Houses' canoe-men are faster on the rivers than any runner of his.
 
 ## Psyche
 

@@ -18,7 +18,7 @@ sohl:
 ## Ritual: Shilan Ish'lan
 
 Working
-: The [Ish'lan Tsoqol]{.name data-type="lore/custom"}, the traveler's blessing, spoken over a caravan or a runner at the outset. A party anointed with it keeps the road: it finds the water it was told of, makes its stages on time and does not lose the way. Every road shrine keeper also speaks the day at dawn, and on that speaking rests the Reckoners' claim that the white roads carry the count
+: The [Ish'lan Tsoqol]{.name data-type="lore/custom"}, the traveler's blessing, spoken over a caravan or a runner at the outset. A party anointed with it keeps the road: it finds the water it was told of, makes its stages on time and does not lose the way. Every road shrine keeper also speaks the day at dawn, and on that speaking rests the Reckoners' claim that the Ember Roads carry the count
 
 Position
 : The day of departure. A family planning a journey pays to find it a day opened to the road, and the blessing is given on it. The blessing reaches as far as the shrines that keep the count, and no further

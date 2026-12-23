@@ -59,7 +59,7 @@ The court reckoners' long watch of K'inish'ilan is told under The Reckoners. The
 : the limestone lowlands and their sacred pools
 
 :::secret
-[[scenario-clsghtthrnd|The Close of the Eightieth Round]]
+[[scenario-clssxtfrstrnd|The Close of the Sixty-First Round]]
 : its court astronomer has the right count of the sky, finds an error in the Star House's tables and wants her count proved before every city's envoys
 
 [[scenario-plumesnewfire|Plumes Before the New Fire]]

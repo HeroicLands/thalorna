@@ -3,7 +3,7 @@ shortcode: itslivingflame
 name: {full: "The Living Flame"}
 type: mysticalability
 subType: arcaneincantation
-description: "At sunrise on the winter solstice that closes the fifty-two-year round, the Master of the Living Flame draws a new fire from the sun, and every hearth in the city is lit from it."
+description: "At sunrise on the winter solstice that closes the sixty-eight-year round, the Master of the Living Flame draws a new fire from the sun, and every hearth in the city is lit from it."
 tags: [itsani-day-working]
 data:
   kind: incantation
@@ -21,7 +21,7 @@ sohl:
 
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
 
-When the fifty-two-year round of [[lore-itsaniclndr|the Itsani Calendar]] is complete, the [K'ayik Kul'al]{.name data-type="lore/custom"} is held. On Shots'ik, the last of the doors, the priests themselves end the working of the city's [[lore-bloodandfire#blood-flame|Blood Flame]] and put out every fire in the city, the temples go dark, and the city keeps silence for a day and a night. At sunrise on the winter solstice the Presiding Ch'alish Tq'an goes up to the hearth of the flame with the highest fire-priests of [[affiliation-kayikchalix|Faith of K'ayik Ch'alish]] beside him, and the Master of the Living Flame works the obsidian mirrors and polished jade against the rising sun until the tinder catches. Blood is given to the fire as it takes, fresh from living givers, because every vessel in the city is cold. It is the greatest form of the feeding of the flame, paid in the fire god's coin, the offering itself.
+When the sixty-eight-year round of [[lore-itsaniclndr|the Itsani Calendar]] is complete, the [K'ayik Kul'al]{.name data-type="lore/custom"} is held. On Shots'ik, the last of the doors, the priests themselves end the working of the city's [[lore-bloodandfire#blood-flame|Blood Flame]] and put out every fire in the city, the temples go dark, and the city keeps silence for a day and a night. At sunrise on the winter solstice the Presiding Ch'alish Tq'an goes up to the hearth of the flame with the highest fire-priests of [[affiliation-kayikchalix|Faith of K'ayik Ch'alish]] beside him, and the Master of the Living Flame works the obsidian mirrors and polished jade against the rising sun until the tinder catches. Blood is given to the fire as it takes, fresh from living givers, because every vessel in the city is cold. It is the greatest form of the feeding of the flame, paid in the fire god's coin, the offering itself.
 
 The city believes that if the fire cannot be drawn again, [[lore-tzenultqandty|Ts'en'ul Tq'an]] has withdrawn his sanction and the age is over. On a successful test the master draws the flame, and the Kindlers run the new fire to every quarter, so that every hearth in the city is lit from that one spark. A failed test gives no guaranteed result, and the Game Master decides what follows from it.
 
@@ -46,4 +46,4 @@ The cloudy sky
 The recovery
 : on the first clear dawn the Master of the Living Flame draws the new flame, and blood is given to it as it takes. The city gives fresh blood to fill the sacred vessel again. Each priest's vessel is consecrated again beside the new flame before it holds blood warm. The priest with the cold staff walks home to have it consecrated.
 
-The solar branch supplies the sanction and the calendar, and the fire branch supplies the mechanism. The last Living Flame was drawn at the winter solstice of 590, and the next closes the eightieth round of the Fifth Age, in the winters just ahead.
+The solar branch supplies the sanction and the calendar, and the fire branch supplies the mechanism. The last Living Flame was drawn at the winter solstice of 590, and the next closes the sixty-first round of the Sun Age, in the winters just ahead.

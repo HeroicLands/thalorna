@@ -3,7 +3,7 @@ shortcode: tzuqilsilnc
 name: {full: The Night the Children Called}
 type: lore
 subType: literature
-description: "The telling a Speaker of the Trials gives a household before the night watch over its dead begins: the first mother to die in the Fifth Age, her children calling her through the night, the chamber of Ch'al Ts'umaq that called her back in her youngest child's voice, the owl that watched her go through a door that was not hers, and why kin keep silent until the Calling of the Dead."
+description: "The telling a Speaker of the Trials gives a household before the night watch over its dead begins: the first mother to die in the Sun Age, her children calling her through the night, the chamber of Ch'al Ts'umaq that called her back in her youngest child's voice, the owl that watched her go through a door that was not hers, and why kin keep silent until the Calling of the Dead."
 tags: [kiichchik]
 data:
   culture: kiichchikclt
@@ -23,7 +23,7 @@ The death-walkers teach it to every initiate in the same words, and a Speaker ch
 
 Before I begin, I tell you why you will not speak. Then I begin, and you do not speak until first light.
 
-In the first year of the Fifth Age, when the maize people were new and nobody had yet died, a mother died. The codices do not say who she was. They say she had four children and a hearth, and that she died of a fever in the night, in her house, with all of them about her.
+In the first year of the Sun Age, when the maize people were new and nobody had yet died, a mother died. The codices do not say who she was. They say she had four children and a hearth, and that she died of a fever in the night, in her house, with all of them about her.
 
 There were no death-walkers then. Nobody knew the chambers. The children did what children do. They held her hands and called her. "Mother, come back. Mother, where are you going. Mother, answer." They called her all night, each in his own voice, the eldest in a man's voice and the youngest in a child's.
 

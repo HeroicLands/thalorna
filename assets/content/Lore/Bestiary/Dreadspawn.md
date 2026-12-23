@@ -74,7 +74,7 @@ The Tanchei of the [[lore-celestlrdr|Celestial Order]] teach that [Dao Zhaulei]{
 
 ### The Builder's Living Works {#living-works}
 
-The builder-priests of the [[affiliation-piqalkulqat|Faith of P'iqal Kul'qat]] teach that [[lore-piqalkulqatdty|P'iqal Kul'qat]], the Builder, has built the world five times, that creation is never finished, and that failure is part of learning to build better. In their teaching the khezmelu of their continent are her experiments, the _Kul'ik P'iqal_, and the priests record each one as they would a building: its design, its purpose and its failure.
+The builder-priests of the [[affiliation-piqalkulqat|Faith of P'iqal Kul'qat]] teach that [[lore-piqalkulqatdty|P'iqal Kul'qat]], the Builder, has built the world again and again, that creation is never finished, and that failure is part of learning to build better. In their teaching the khezmelu of their continent are her experiments, the _Kul'ik P'iqal_, and the priests record each one as they would a building: its design, its purpose and its failure.
 
 - **The sign.** A Living Work is fitted to a place as a building is to its ground. The builders read a khezmel for the site it was set on and the work it does there, and they file a failed one as carefully as a sound one.
 - **Why the making goes on.** The builders teach that her work is not finished, and that each age is better than the one before because of what failed in it. The ruins across the continent are, in the same teaching, the traces of her earlier attempts.

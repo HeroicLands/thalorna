@@ -3,7 +3,7 @@ shortcode: kultaqan
 name: {full: "Kul'taq'an", demonym: Kul'taq'analil}
 type: place
 subType: settlement
-description: "The Seat of the Priests: the plateau city of Ish'ilankul where the Q'emul Tq'an sits at the Sacred Foundation, the Speaking Road has its central dispatch, and every pilgrim of the continent hopes to come once."
+description: "The Seat of the Priests: the plateau city of Ish'ilankul where the Q'emul Tq'an sits at the Sacred Foundation, the Swift Word has its central dispatch, and every pilgrim of the continent hopes to come once."
 tags: [city]
 data:
   lore: [kiichchikclt]
@@ -13,18 +13,18 @@ data:
   market: regional
   government: ixilankul
   packFolder: ixilankul
-  notes: "The Seat of the Priests: the plateau city of Ish'ilankul where the Q'emul Tq'an sits at the Sacred Foundation, the Speaking Road has its central dispatch, and every pilgrim of the continent hopes to come once."
+  notes: "The Seat of the Priests: the plateau city of Ish'ilankul where the Q'emul Tq'an sits at the Sacred Foundation, the Swift Word has its central dispatch, and every pilgrim of the continent hopes to come once."
 
 # terran_analog: Teotihuacan as the pilgrimage city of the great pyramid and the quarters, and Cuzco as the hub of the runners' roads; the name joins kul- (a lord's seat) to a priestly element and copies no Maya or Nahuatl place
 ---
 
 ## Overview {#overview}
 
-A pilgrim on the road from the west sees Kul'taq'an a day before he reaches it. On a cold morning a thread of white stands over the hills ahead, straight up from the summit of the [[place-tsultelchalish|Ts'ultel Ch'alish]], where the warm breath of a volcanic vent comes out of the greatest pyramid on the continent. Kul'taq'an, the Seat of the Priests, is a city of about 8,400 people in the high valleys of the [[place-ixilankulrgn|Ish'ilankul Region]], one of the city-states of [[affiliation-ixilankul|Ish'ilankul]]. It holds three things no other city has: [[place-tzomalchalix|The Sacred Foundation]] (Ts'omal Ch'alish), where the [[affiliation-itsanpnthn|Itsani Pantheon]] teaches that the creator first breathed the world into being; the seat of the Q'emul Tq'an, the supreme high priest; and the central dispatch of the [[affiliation-chumishlan|Ch'um Ish'lan]], the Speaking Road.
+A pilgrim on the road from the west sees Kul'taq'an a day before he reaches it. On a cold morning a thread of white stands over the hills ahead, straight up from the summit of the [[place-tsultelchalish|Ts'ultel Ch'alish]], where the warm breath of a volcanic vent comes out of the greatest pyramid on the continent. Kul'taq'an, the Seat of the Priests, is a city of about 8,400 people in the high valleys of the [[place-ixilankulrgn|Ish'ilankul Region]], one of the city-states of [[affiliation-ixilankul|Ish'ilankul]]. It holds three things no other city has: [[place-tzomalchalix|The Sacred Foundation]] (Ts'omal Ch'alish), where the [[affiliation-itsanpnthn|Itsani Pantheon]] teaches that the creator first breathed the world into being; the seat of the Q'emul Tq'an, the supreme high priest; and the central dispatch of the [[affiliation-chumishlan|Ch'um Ish'lan]], the Swift Word.
 
 ## The City
 
-The common road from the west and the white road beside it come in through a gate of plain dressed stone, low and broad. The city's people say a gate on the plateau needs no height, because the wind does the work of a wall. Past it the city spreads over four hillsides, one to each of its four quarters, and every quarter climbs its hill in terraces of white-plastered houses, each ward with its own small temple platform and its house of youths. Below the precinct, where the four quarters meet, lies the great plaza. The market fills it every day, and on the market days of the twenty-day cycle, which Kul'taq'an shares with [[place-tsamash|Tsa'mash]] in turn, it fills to the walls with traders and tribute-bearers from the whole plateau.
+The common road from the west and the Ember Road beside it come in through a gate of plain dressed stone, low and broad. The city's people say a gate on the plateau needs no height, because the wind does the work of a wall. Past it the city spreads over four hillsides, one to each of its four quarters, and every quarter climbs its hill in terraces of white-plastered houses, each ward with its own small temple platform and its house of youths. Below the precinct, where the four quarters meet, lies the great plaza. The market fills it every day, and on the market days of the twenty-day cycle, which Kul'taq'an shares with [[place-tsamash|Tsa'mash]] in turn, it fills to the walls with traders and tribute-bearers from the whole plateau.
 
 The great plaza is also where the city performs. On the first day of Shok'alal, the war month, two dancers in the feather-and-leather armor of the captive-hunts dance [[lore-housename|The House Name]] there to a slit drum and two shell trumpets, and the young nobles who will go out on their first campaign stand at the front to learn how a captive speaks.
 
@@ -36,12 +36,12 @@ Kul'taq'an has more priests than any other city on the continent. The Q'emul Tq'
 
 ## The Dispatch
 
-At the foot of the precinct's eastern wall stands the central dispatch: a long, low hall with a door at each end, and a runner coming in or going out of one of them at every hour of the day and night. The Ch'umbal of the Speaking Road run the white roads in relays, and every cord carried anywhere on the continent passes through this hall sooner or later. Inside, priestly scribes untie the _k'otsel_ (knotted cords), read them, copy them and send the copies on. A message crosses the plateau in a day, and the astronomers of [[affiliation-kankul|K'ankul]] send their observations here in two.
+At the foot of the precinct's eastern wall stands the central dispatch: a long, low hall with a door at each end, and a runner coming in or going out of one of them at every hour of the day and night. The Ch'umbal of the Swift Word run the Ember Roads in relays, and every cord carried anywhere on the continent passes through this hall sooner or later. Inside, priestly scribes untie the _k'otsel_ (knotted cords), read them, copy them and send the copies on. A message crosses the plateau in a day, and the astronomers of [[affiliation-kankul|K'ankul]] send their observations here in two.
 
 No lord commands a runner, and no Ts'enmah reads a cord before the priests have read it. The dispatch is the reason a Sun Lord of the plateau keeps a kinsman in Kul'taq'an, whatever city he rules.
 
 :::secret {title="The extra copy"}
-Every cord that passes through the dispatch is copied once more than its sender knows. The extra copy goes down a stair under the hall to a sealed archive kept by the Q'emul Tq'an's inner circle, and the archive holds every message the Speaking Road has carried in the present round. This year the inner circle is reading the cords that the Presiding Ch'alish Tq'an of the other cities send one another about the coming conclave, and it knows which of them mean to choose whom.
+Every cord that passes through the dispatch is copied once more than its sender knows. The extra copy goes down a stair under the hall to a sealed archive kept by the Q'emul Tq'an's inner circle, and the archive holds every message the Swift Word has carried in the present round. This year the inner circle is reading the cords that the Presiding Ch'alish Tq'an of the other cities send one another about the coming conclave, and it knows which of them mean to choose whom.
 :::
 
 ## Politics {#present}
@@ -50,11 +50,11 @@ Kul'taq'an has its own Ts'enmah, chosen from its royal line by the four P'eshalm
 
 ## The Coming Fire
 
-The present year is 4158 of the Fifth Age, Eleven Death, and the next [[lore-itsaniclndr#round|Living Flame]] falls in the coming winters, at the turn of the round. When the fire has been drawn, the Presiding Ch'alish Tq'an of every city come to Kul'taq'an, each carrying a coal of his own city's new fire in a covered jar, and choose the Q'emul Tq'an for the next fifty-two years. The **Keeper of the Conclave** is already sending to every city the cords reach, to learn whose hierarch will come and in what order they will speak. The Steward is raising new hostels on the lower slopes, and the wards are called out by turns to carry stone for them. Envoys of a dozen cities have taken houses near the plaza for the two years ahead, and in the evenings they visit one another.
+The present year is 4130 of the Sun Age, Two Death, and the next [[lore-itsaniclndr#round|Living Flame]] falls in the coming winters, at the turn of the round. When the fire has been drawn, the Presiding Ch'alish Tq'an of every city come to Kul'taq'an, each carrying a coal of his own city's new fire in a covered jar, and choose the Q'emul Tq'an for the next sixty-eight years. The **Keeper of the Conclave** is already sending to every city the cords reach, to learn whose hierarch will come and in what order they will speak. The Steward is raising new hostels on the lower slopes, and the wards are called out by turns to carry stone for them. Envoys of a dozen cities have taken houses near the plaza for the years ahead, and in the evenings they visit one another.
 
 ## History {#history}
 
-The city grew around the vent at the [[place-tzomalchalix|Sacred Foundation]], where the faith teaches that the creator first breathed the world into being at the dawn of the First Age. The Q'emul Tq'an who sits now was chosen here at the flame of 590 AF for the fifty-two years of the round, and the choice comes again at the next flame ([[lore-lvngflmrnds|The Rounds of the Living Flame]]).
+The city grew around the vent at the [[place-tzomalchalix|Sacred Foundation]], where the faith teaches that the creator first breathed the world into being at the dawn of creation. The Q'emul Tq'an who sits now was chosen here at the flame of 590 AF for the sixty-eight years of the round, and the choice comes again at the next flame ([[lore-lvngflmrnds|The Rounds of the Living Flame]]).
 
 ## See Also {#see-also}
 
@@ -74,7 +74,7 @@ The city grew around the vent at the [[place-tzomalchalix|Sacred Foundation]], w
 : the plateau and its cities
 
 :::secret
-[[scenario-clsghtthrnd|The Close of the Eightieth Round]]
+[[scenario-clssxtfrstrnd|The Close of the Sixty-First Round]]
 : the holy city where the high priests carry their coals and choose the next Q'emul Tq'an, and where the central hall keeps an extra copy of every cord
 
 [[scenario-plumesnewfire|Plumes Before the New Fire]]

@@ -47,7 +47,7 @@ P'enqal Ts'uma Ishkul is a 64-year-old man who stands 5' 10" tall with a heavy b
 
 **Age 64. First Keeper. Wants every suit settled on the floor and no Keeper taking a gift.**
 
-P'enqal Ts'uma Ishkul is the First Keeper of [[affiliation-courtkeepers|The Keepers of the Court]], chosen by the Keepers of the cities for the round of fifty-two years. He names the third court for every suit between two cities and hears any charge against a Keeper, and as Keeper of the Court at [[place-ishtalhun|Ishtal'hun]] he holds the court beside the city's solar pyramid, accepts or refuses a suit, sets its day and its count and sends each judgment to the Presiding Ch'alish Tq'an and the Warden of the Debt. He is a Ch'alish of [[affiliation-tzenultqan|Faith of Ts'en'ul Tq'an]].
+P'enqal Ts'uma Ishkul is the First Keeper of [[affiliation-courtkeepers|The Keepers of the Court]], chosen by the Keepers of the cities for the round of sixty-eight years. He names the third court for every suit between two cities and hears any charge against a Keeper, and as Keeper of the Court at [[place-ishtalhun|Ishtal'hun]] he holds the court beside the city's solar pyramid, accepts or refuses a suit, sets its day and its count and sends each judgment to the Presiding Ch'alish Tq'an and the Warden of the Debt. He is a Ch'alish of [[affiliation-tzenultqan|Faith of Ts'en'ul Tq'an]].
 
 ## Background
 

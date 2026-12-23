@@ -89,7 +89,7 @@ The compact holds, and none of the three dangers has brought its nations to act 
 ## See Also {#see-also}
 
 [[lore-hstrykiich|The History of Kì'ìch'chik]]
-: the continent's history, region by region, from the first sun of the Fifth Age to the winter of 640
+: the continent's history, region by region, from the first sun of the Sun Age to the winter of 640
 
 [[affiliation-redstncmpct|Red Stone Compact]]
 : the agreement that binds the five nations

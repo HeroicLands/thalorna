@@ -37,7 +37,7 @@ Every great working's offerings reach their god through the flame of [[affiliati
 
 ## The City's Account {#account}
 
-The **Warden of the Debt**, of the solar branch, keeps the city's account in bark-paper registers. The account counts the living blood held in the temple vessels and the captives dedicated to coming rites, and its first charge is the [[lore-bloodandfire#blood-flame|Blood Flame]]'s daily measure ([[lore-bloodandfire#ledger|The Warden's Account]]). At the close of each twenty-day month he announces where the city stands, as one figure for the whole city, and that figure is the ceiling on what the city's priests may attempt until the next announcement. The Game Master keeps the account in three plain states:
+The **Warden of the Debt**, of the solar branch, keeps the city's account in bark-paper registers. The account counts the living blood held in the temple vessels and the captives dedicated to coming rites, and its first charge is the [[lore-bloodandfire#blood-flame|Blood Flame]]'s daily measure ([[lore-bloodandfire#ledger|The Warden's Account]]). At the close of each twenty-four-day month he announces where the city stands, as one figure for the whole city, and that figure is the ceiling on what the city's priests may attempt until the next announcement. The Game Master keeps the account in three plain states:
 
 Surplus
 : the city holds more than its charges until the next announcement, the flame's measure first. A great working may be attempted and carried through its stages.
@@ -48,7 +48,7 @@ Balanced
 Deficit
 : the city holds less than its charges need. The flame's measure is still paid first, so a city deep in deficit fears for its flame. No stage that spends from the city's account may be attempted until an announcement turns the figure, and the festivals lengthen, because in the priesthood's reckoning a city in deficit is buying back its voice.
 
-The account moves between announcements without being announced. A great working is entered when it is spent. A band in the field spends against its home city, and its **Keeper of the Field Ledger** brings the spending to the Warden at the month's close, so a city learns what its army spent only after the army has spent it. The Game Master decides where the account stands from what the city has given and spent in play, and the Warden announces it every twenty days.
+The account moves between announcements without being announced. A great working is entered when it is spent. A band in the field spends against its home city, and its **Keeper of the Field Ledger** brings the spending to the Warden at the month's close, so a city learns what its army spent only after the army has spent it. The Game Master decides where the account stands from what the city has given and spent in play, and the Warden announces it every twenty-four days.
 
 ## How a Great Working Is Spoken
 
@@ -87,5 +87,5 @@ The priesthood counts the captive the deepest reserve of the city's account. A w
 :::
 
 :::secret
-The setting fixes no answer, and the priesthood's own bodies read it two ways. The orthodox reading holds that a form spoken on a day closed to its god says nothing: the grammar has no sentence, the price is paid and nothing follows, and a branch that speaks a great working on a closed day has spent the city's account on silence. The Severers' reading adds that if something follows anyway, it was not a working of the Ten, and whoever spoke it worked outside the tables; the account the Wardens of the Sealed Chambers keep, that the Fourth Age's count was broken by one working spoken on a closed day, is the reason they give. The Serpent Awakeners' workings, spoken on no day the tables open, and the Star House's silence beyond the cords are the evidence each reading must explain. The [[doc-kiichchikadvguide|Kì'ìch'chik Adventurer's Guide]] gives the readings of a foreign working spoken on a closed day.
+The setting fixes no answer, and the priesthood's own bodies read it two ways. The orthodox reading holds that a form spoken on a day closed to its god says nothing: the grammar has no sentence, the price is paid and nothing follows, and a branch that speaks a great working on a closed day has spent the city's account on silence. The Severers' reading adds that if something follows anyway, it was not a working of the Ten, and whoever spoke it worked outside the tables; the account the Wardens of the Sealed Chambers keep, that an earlier age's count was broken by one working spoken on a closed day, is the reason they give. The Serpent Awakeners' workings, spoken on no day the tables open, and the Star House's silence beyond the cords are the evidence each reading must explain. The [[doc-kiichchikadvguide|Kì'ìch'chik Adventurer's Guide]] gives the readings of a foreign working spoken on a closed day.
 :::

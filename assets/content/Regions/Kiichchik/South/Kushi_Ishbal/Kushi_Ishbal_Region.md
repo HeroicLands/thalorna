@@ -40,7 +40,7 @@ East of the lake the plateau breaks off above a lowland of slow rivers, which sp
 
 K'ushi Ish'bal has no coast. Its heart is the sacred lake, and the temple-city of [[place-ixkulchalix|Ishkul Ch'alish]] on its northern shore owns the water, the boats and the greatest herds of the plateau. The lake's southern shore is bitter, and the priests have closed it.
 
-The realm's seat, [[place-kuxiixbal2|K'ushi Ish'bal]], stands on the open plateau. The garrison town of [[place-qptlulneok|Q'aptel'ul Ne'ok]] holds its southern lip, where the last cord of the Speaking Road is read. The plateau is bordered to the north by Ish'bal Tsa'ku and to the south by the threshold of [[place-qapteltzaklrgn|Q'aptel Tsa'kul Region]].
+The realm's seat, [[place-kuxiixbal2|K'ushi Ish'bal]], stands on the open plateau. The garrison town of [[place-qptlulneok|Q'aptel'ul Ne'ok]] holds its southern lip, where the last cord of the Swift Word is read. The plateau is bordered to the north by Ish'bal Tsa'ku and to the south by the threshold of [[place-qapteltzaklrgn|Q'aptel Tsa'kul Region]].
 
 ## Trade
 

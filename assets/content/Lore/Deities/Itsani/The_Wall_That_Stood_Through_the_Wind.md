@@ -3,7 +3,7 @@ shortcode: piqalwall
 name: {full: The Wall That Stood Through the Wind}
 type: lore
 subType: literature
-description: "The telling a Master of the Foundation gives at a foundation-laying on ground where an older work has fallen: the wind that ended the Fourth Age, the one low wall the builder found still standing, the long time she spent taking it apart stone by stone before she would build again, and why an old stone goes into the first course of every new work."
+description: "The telling a Master of the Foundation gives at a foundation-laying on ground where an older work has fallen: the wind that ended an earlier age, the one low wall the builder found still standing, the long time she spent taking it apart stone by stone before she would build again, and why an old stone goes into the first course of every new work."
 tags: [kiichchik]
 data:
   culture: kiichchikclt
@@ -23,17 +23,17 @@ The builder-priests tell it alike in every city, since it is a builder's lesson 
 
 Wait. Put the stone down. Before anything goes into this trench, hear what is under it.
 
-The Fourth Age ended in wind. You know the count: a wind so strong it stripped the soil from the stone, and every work of the fourth world went down in it, every wall, every roof, every terrace, every made thing. When the wind dropped, the world was bare rock, and the gods stood on it and waited for the builder to begin again, as she had begun three times before.
+An earlier age ended in wind, so the telling goes. You know the count: a wind so strong it stripped the soil from the stone, and every work of that world went down in it, every wall, every roof, every terrace, every made thing. When the wind dropped, the world was bare rock, and the gods stood on it and waited for the builder to begin again, as she had begun many times before.
 
-[[lore-piqalkulqatdty|P'iqal Kul'qat]] did not begin. She walked the bare world looking at what had fallen. She went from ruin to ruin, and every ruin was the same: stones on their sides, the wind's way through them plain to read. Then, on a hillside turned away from the wind, she found one wall still standing. It was low. It was her own work, from the fourth world, and she did not remember building it.
+[[lore-piqalkulqatdty|P'iqal Kul'qat]] did not begin. She walked the bare world looking at what had fallen. She went from ruin to ruin, and every ruin was the same: stones on their sides, the wind's way through them plain to read. Then, on a hillside turned away from the wind, she found one wall still standing. It was low. It was her own work, from that world, and she did not remember building it.
 
 She sat down in front of it.
 
-[[lore-tzenultqandty|Ts'en'ul Tq'an]] came to her. He said: "The fifth sun is waiting. Build." She said: "I do not know why this stood. When I know, I will build." He went away, and came back, and said it again, and she gave him the same answer, and he went away again. The count does not say how long she sat. The builders say it was long enough that the sun asked her four times.
+[[lore-tzenultqandty|Ts'en'ul Tq'an]] came to her. He said: "The next sun is waiting. Build." She said: "I do not know why this stood. When I know, I will build." He went away, and came back, and said it again, and she gave him the same answer, and he went away again. The count does not say how long she sat. The builders say it was long enough that the sun asked her four times.
 
-Then she took the wall apart. She lifted each stone, turned it over and looked at the face that had been hidden, and set it down in the order it had come out. She found that the wall had stood because it was laid into the hill and not onto it; because each course leaned back against the one below; because the stones were not the largest but the best fitted. When she had taken the last stone out, she knew why it had stood, and she got up and built the fifth world.
+Then she took the wall apart. She lifted each stone, turned it over and looked at the face that had been hidden, and set it down in the order it had come out. She found that the wall had stood because it was laid into the hill and not onto it; because each course leaned back against the one below; because the stones were not the largest but the best fitted. When she had taken the last stone out, she knew why it had stood, and she got up and built the next world.
 
-She built its mountains laid into the earth and not onto it, leaning back against their roots. And she took the first stone of the wall that had stood, the bottom stone, which had held up all the others, and she put it into the first course of the Fifth Age, with jade and with her own blood. It is under everything.
+She built its mountains laid into the earth and not onto it, leaning back against their roots. And she took the first stone of the wall that had stood, the bottom stone, which had held up all the others, and she put it into the first course of the Sun Age, with jade and with her own blood. It is under everything.
 
 So. Before this trench was cut, the Warden of the Ruins read what stood here, and what fell, and in what season, and under what load, and it is written. Now bring me one stone of the old work, the best fitted one you found. It goes in first. Then the jade. Then the blood. Then you may build.
 
@@ -64,4 +64,4 @@ Ground with no fallen work on it has no old stone, and the Master lays the first
 : the builder-priests, the Warden of the Ruins and the foundation-laying
 
 [[lore-countofsuns|The Count of the Suns]]
-: the recitation of the four dead ages, each read out as a builder's record of a collapse
+: the recitation of the dead ages, each read out as a builder's record of a collapse

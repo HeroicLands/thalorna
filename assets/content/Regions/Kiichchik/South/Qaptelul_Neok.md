@@ -3,7 +3,7 @@ shortcode: qptlulneok
 name: {full: Q'aptel'ul Ne'ok, demonym: Q'aptel'ul Ne'okalil}
 type: place
 subType: settlement
-description: "The garrison town at the southern edge of K'ushi Ish'bal's plateau, where the last cord of the Speaking Road is read, the Blood-Workers keep their southern garrison, and every expedition south is outfitted."
+description: "The garrison town at the southern edge of K'ushi Ish'bal's plateau, where the last cord of the Swift Word is read, the Blood-Workers keep their southern garrison, and every expedition south is outfitted."
 tags: [garrison, town]
 data:
   lang: kiichek
@@ -14,7 +14,7 @@ data:
   type: town
   government: kuxiixbal
   packFolder: kuxiixbal
-  notes: "The garrison town at the southern edge of K'ushi Ish'bal's plateau, where the last cord of the Speaking Road is read, the Blood-Workers keep their southern garrison, and every expedition south is outfitted."
+  notes: "The garrison town at the southern edge of K'ushi Ish'bal's plateau, where the last cord of the Swift Word is read, the Blood-Workers keep their southern garrison, and every expedition south is outfitted."
 ---
 
 ## Overview {#overview}

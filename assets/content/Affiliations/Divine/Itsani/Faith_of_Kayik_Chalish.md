@@ -3,7 +3,7 @@ shortcode: kayikchalix
 name: {full: Faith of K'ayik Ch'alish, en: [The Sacred Flame], kiichek: [K'ayik Ch'alish]}
 type: affiliation
 subType: faithtradition
-description: "Fire, transformation and sacrifice—the god who alone converts the blood-offering into divine substance, and whose Blood Flame each city lets die only at the close of the fifty-two-year round."
+description: "Fire, transformation and sacrifice—the god who alone converts the blood-offering into divine substance, and whose Blood Flame each city lets die only at the close of the sixty-eight-year round."
 tags: [itsani, religion]
 data:
   culture: kiichchikclt
@@ -61,7 +61,7 @@ data:
         heldBy: 3
       Master of the Living Flame:
         description: >-
-          Holds the obsidian mirrors and polished jade with which the sun's rays are drawn into tinder at the fifty-two-year ceremony, and whenever a lost Blood Flame is kindled again. Held by a Ch'alishbal.
+          Holds the obsidian mirrors and polished jade with which the sun's rays are drawn into tinder at the sixty-eight-year ceremony, and whenever a lost Blood Flame is kindled again. Held by a Ch'alishbal.
         heldBy: 3
       Kindler:
         description: >-
@@ -105,7 +105,7 @@ Every rite performed by every other branch passes through this one at some point
 
 Domestic worship mirrors the temple's. A household hearth is kindled from the temple flame at the new year and is not permitted to go out during the five liminal days at the year's end, when the Itsani faith holds that the boundary between worlds grows thin; a family whose fire dies in that period is held to have opened a door, and a fire-priest must be fetched to close it. Ash from the year's hearth is kept, and a pinch of it is worked into the plaster when a house is repaired. Lighting a hearth from the temple is an act of worship, and it confers nothing: the hearth is an ordinary fire and sustains no vessel.
 
-Every fifty-two years, when the [[lore-itsaniclndr#tsen|Ts'en Cycle]] and the [[lore-itsaniclndr#tqan|Tq'an Cycle]] realign, the branch performs the act on which the whole tradition's nerve depends. On Shots'ik, the last of the five doors, the priests end the Blood Flame's working by their own act, and every other fire in the city is put out with it. Every vessel tied to the flame goes cold at that moment. The temples go dark; for a day and a night the city keeps silence; then the **Master of the Living Flame** goes up to the hearth with the highest hierarch and works the obsidian mirrors against the rising sun until the tinder catches. The **Kindlers** run the new flame to every quarter, and every hearth in the city is lit from one spark. Every priest's vessel must then be consecrated again beside the new flame and filled with fresh blood, as [[mysticalability-itslivingflame|The Living Flame]] describes.
+Every sixty-eight years, when the [[lore-itsaniclndr#tsen|Ts'en Cycle]] and the [[lore-itsaniclndr#tqan|Tq'an Cycle]] realign, the branch performs the act on which the whole tradition's nerve depends. On Shots'ik, the last of the five doors, the priests end the Blood Flame's working by their own act, and every other fire in the city is put out with it. Every vessel tied to the flame goes cold at that moment. The temples go dark; for a day and a night the city keeps silence; then the **Master of the Living Flame** goes up to the hearth with the highest hierarch and works the obsidian mirrors against the rising sun until the tinder catches. The **Kindlers** run the new flame to every quarter, and every hearth in the city is lit from one spark. Every priest's vessel must then be consecrated again beside the new flame and filled with fresh blood, as [[mysticalability-itslivingflame|The Living Flame]] describes.
 
 ## The Blood Flame {#blood-flame}
 

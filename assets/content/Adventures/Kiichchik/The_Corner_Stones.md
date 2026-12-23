@@ -7,7 +7,7 @@ subType: adventure
 description: A treaty-hunt between Kul'taq'an and Q'o Kul'qat brings rival takers and outside witnesses to a stone-marked field below the plateau.
 tags: [gm]
 data:
-  parents: [clsghtthrnd]
+  parents: [clssxtfrstrnd]
   locations: [ixilankulrgn, kultaqan, qokulqat]
   cast:
     - penqalneok
@@ -161,5 +161,5 @@ P'enqal honors the party's agreed pay for truthful witness work even if its test
 
 ## See Also {#see-also}
 
-[[scenario-clsghtthrnd|The Close of the Eightieth Round]]
+[[scenario-clssxtfrstrnd|The Close of the Sixty-First Round]]
 : the campaign frame this scenario belongs to

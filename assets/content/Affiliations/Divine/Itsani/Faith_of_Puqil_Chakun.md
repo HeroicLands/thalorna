@@ -3,7 +3,7 @@ shortcode: puqilchaqun
 name: {full: Faith of P'uqil Ch'akun, en: [The Feathered Storm-Serpent], kiichek: [P'uqil Ch'akun]}
 type: affiliation
 subType: faithtradition
-description: "Storms, chaos and cosmic dissolution—the feathered serpent whose rain feeds the maize and whose waking will end the Fifth Age."
+description: "Storms, chaos and cosmic dissolution—the feathered serpent whose rain feeds the maize and whose waking will end the Sun Age."
 tags: [itsani, religion]
 data:
   culture: kiichchikclt
@@ -65,7 +65,7 @@ data:
         heldBy: 3
       Reckoner of Ages:
         description: >-
-          Recites the four dead ages and their destructions in full, and holds the count of days since the last realignment. Held by a Ch'alishbal.
+          Recites the dead ages and the ways they ended in full, and holds the count of days since the last realignment. Held by a Ch'alishbal.
         heldBy: 3
       Warden of the Sealed Chambers:
         description: >-
@@ -100,7 +100,7 @@ Worship operates on two levels reflecting his dual nature. In his nourishing asp
 
 The rain-calling escalates by fixed stages as the dry season lengthens, and the people in the streets below the pyramid read each stage as it comes. A short procession and poured water is routine. A procession that returns without descending—the priests remaining on the peak through a second night—tells the city the rains are late. When the **Ch'alish Ne'tq'an** himself ascends, fasting, the city understands that the ordinary measures have failed, and the granaries begin to be rationed before any official word is given. Beyond that stage lie the captive sacrifices, and beyond those, in living memory only twice, the abandonment of the city.
 
-In his destructive aspect, worship takes the form of the [Ts'umaq'tsuqalil]{.name data-type="lore/custom"} ("Binding of the Serpent"), conducted when the god is believed most restless. The ceremony requires mass bloodletting, offerings of jade and maize, and ritual recitation of the names of all four previous ages and their destructions. The purpose is twofold: to symbolically bind the serpent with chains of blood and word, and to provide an outlet for the existential anxiety of living under an apocalyptic shadow.
+In his destructive aspect, worship takes the form of the [Ts'umaq'tsuqalil]{.name data-type="lore/custom"} ("Binding of the Serpent"), conducted when the god is believed most restless. The ceremony requires mass bloodletting, offerings of jade and maize, and ritual recitation of the names of the ages that came before and the ways they ended. The purpose is twofold: to symbolically bind the serpent with chains of blood and word, and to provide an outlet for the existential anxiety of living under an apocalyptic shadow.
 
 That second purpose is the one the serpent-keepers actually manage, and they manage it deliberately. A city that never hears the ages recited grows complacent and stops giving; a city that hears them too often stops working. The **Reckoner of Ages** therefore does not recite on a fixed calendar but on the Ch'alish Ts'umaq'ob's judgment, and the judgment is political as much as theological. Earthquakes, unseasonable storms and the failure of a harvest all bring the recitation forward. So, the other branches note sourly, does any season in which the serpent-keepers' funding is in question.
 
@@ -126,7 +126,7 @@ With [[affiliation-tzenultqan|Ts'en'ul Tq'an]] the relationship is one of fundin
 
 The serpent-keepers depend on the observatories of [[affiliation-ixilanchalix|Ish'ilan Ch'alish]] for the very calculations they keep sealed, and the arrangement is uncomfortable for both. The astronomers compute; the serpent-keepers interpret and conceal. More than one Ish'tq'an has pointed out that a branch which cannot check its own arithmetic is poorly placed to guard it, and more than one Warden of the Sealed Chambers has replied that a branch which publishes everything is poorly placed to guard anything.
 
-The god's shadow falls hardest on the tradition's worst heresy. The **[[affiliation-tzumaqkalanil|Ts'umaq K'alanil]]** ("Serpent Awakeners") teach that the [Fifth Age]{.name data-type="lore/cosmology"} is irredeemably corrupt and that hastening P'uqil Ch'akun's awakening would be a mercy—that destruction would wipe clean a stained world and let the [Sixth Age]{.name data-type="lore/cosmology"} begin pure. They are hunted and suppressed, their temples destroyed and their priests executed, and they resurface repeatedly under different names. The Ts'umaq'ob are the branch charged with running them down, which is an irony nobody inside the priesthood finds funny: the serpent-keepers and the Awakeners read the same calculations and disagree only about what to do with them. See [[affiliation-tzumaqkalanil|Ts'umaq K'alanil]] for the heresy, and [[affiliation-pikultzumaq|Pik'ul Ts'umaq]] for the fallen celestial owl behind it.
+The god's shadow falls hardest on the tradition's worst heresy. The **[[affiliation-tzumaqkalanil|Ts'umaq K'alanil]]** ("Serpent Awakeners") teach that the [Sun Age]{.name data-type="lore/cosmology"} is irredeemably corrupt and that hastening P'uqil Ch'akun's awakening would be a mercy—that destruction would wipe clean a stained world and let the next age begin pure. They are hunted and suppressed, their temples destroyed and their priests executed, and they resurface repeatedly under different names. The Ts'umaq'ob are the branch charged with running them down, which is an irony nobody inside the priesthood finds funny: the serpent-keepers and the Awakeners read the same calculations and disagree only about what to do with them. See [[affiliation-tzumaqkalanil|Ts'umaq K'alanil]] for the heresy, and [[affiliation-pikultzumaq|Pik'ul Ts'umaq]] for the fallen celestial owl behind it.
 
 ## The Present {#present}
 

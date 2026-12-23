@@ -35,7 +35,7 @@ The feather market fills the landings on the Ha'nal Ts'uma side of the ridge. Bu
 
 ## The River Spirits
 
-The priests of Shelem keep the [[affiliation-itsanpnthn|Itsani Pantheon]] rites and the count of days, and they also honor the spirits of the rivers. The river dolphins guide canoes through bad water, and a canoe-man who meets one leaves it the first fish of his catch. The anaconda bridges the world of the living and the underworld, and the temple on the ridge keeps a great one in a walled pool at the foot of its stair, fed on the first day of each twenty-day month.
+The priests of Shelem keep the [[affiliation-itsanpnthn|Itsani Pantheon]] rites and the count of days, and they also honor the spirits of the rivers. The river dolphins guide canoes through bad water, and a canoe-man who meets one leaves it the first fish of his catch. The anaconda bridges the world of the living and the underworld, and the temple on the ridge keeps a great one in a walled pool at the foot of its stair, fed on the first day of each twenty-four-day month.
 
 ## Who Governs
 

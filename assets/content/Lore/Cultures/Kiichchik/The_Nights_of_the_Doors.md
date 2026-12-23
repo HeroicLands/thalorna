@@ -22,7 +22,7 @@ data:
 
 **The Nights of the Doors**, _p'uqal kil shots'emal_, are the tales a household tells through the five days at the end of the [[lore-itsaniclndr#doors|Kì'ìch'chik year]], the _shots'emal_ (the doors), which belong to no month and to no god. A hearth must not go out in those five days. A family whose fire dies has opened a door between the worlds, and a fire-priest of [[affiliation-kayikchalix|K'ayik Ch'alish]] must be fetched at once to close it. So the family sits up in turns through five nights, feeding the fire, and borrows _k'ayish_ (firewood) if its own runs short, and tells tales to keep the one on watch awake. The children are allowed up for the tale and sent to sleep after it.
 
-Every house tells its own, and a house's tales are its own property, told the same way every year. These five are the tales of a potters' household in the Street of the Kilns in [[place-kankul2|K'ankul]], as its grandmother, [Toshel Ne']{.name data-type="being/npc"}, told them in the year 4158 of the Fifth Age. She tells one on each night and fits it to the night's name: the empty, the cold, the hush, the edge and the door. The first four are the house's; the fifth is her own, and it ends on a count the whole city was keeping that year, because the doors two years on would close the eightieth round.
+Every house tells its own, and a house's tales are its own property, told the same way every year. These five are the tales of a potters' household in the Street of the Kilns in [[place-kankul2|K'ankul]], as its grandmother, [Toshel Ne']{.name data-type="being/npc"}, told them in the year 4130 of the Sun Age. She tells one on each night and fits it to the night's name: the empty, the cold, the hush, the edge and the door. The first four are the house's; the fifth is her own, and it ends on a count the whole city was keeping that year, because the doors eighteen years on would close the sixty-first round.
 
 ## Ts'amul, the Empty
 
@@ -160,7 +160,7 @@ The child was born at the edge, on Tq'al, in the hour before dawn. The old midwi
 
 The sun-priests have been making the same argument ever since: that a child should wait for its day. They have taken it to the Presiding Ch'alish Tq'an more than once. They have never won it. Every water-priestess in K'ankul knows this tale, and when a sun-priest starts on the argument at a birth they hold the door open for him and say, "You tell her," and that is generally the end of it.
 
-And Tq'an Ne', the child born on no day? Became a runner. Ran on the Speaking Road thirty years. Never once was late. Some years this house says it was because a child born on the edge is always at the edge of somewhere, and some years it says it was because the old midwife had told it every night of its childhood that it had been born early and had better keep it up.
+And Tq'an Ne', the child born on no day? Became a runner. Ran for the Swift Word thirty years. Never once was late. Some years this house says it was because a child born on the edge is always at the edge of somewhere, and some years it says it was because the old midwife had told it every night of its childhood that it had been born early and had better keep it up.
 
 The fire is still in. Laugh if you want. That is the one for the edge.
 
@@ -168,9 +168,9 @@ The fire is still in. Laugh if you want. That is the one for the edge.
 
 Is the fire fed? Then sit where you like. This is Shots'ik, the door, the last of the doors and the thinnest, and tomorrow is the solstice, and the year opens again. Tonight's is not the house's tale. It is mine, and I am the only one in this house who can tell it, because I am the only one who was there.
 
-Every year on Shots'ik you sit up with the fire and keep it in, and at dawn you put it out yourselves and take the pot to the temple and bring the new fire home. That is every year. But once in fifty-two years, on Shots'ik, the priests come round themselves, at first light, and they put out every fire in the city. Every hearth. Every lamp. The temple fires too, the ones that are never let go out. It is the one dark the faith allows. And then for a day and a night nobody in K'ankul makes a sound, because if the fire cannot be drawn again in the morning, the sun has gone back on his word, and [[lore-itsaniclndr#round|the age is over]].
+Every year on Shots'ik you sit up with the fire and keep it in, and at dawn you put it out yourselves and take the pot to the temple and bring the new fire home. That is every year. But once in sixty-eight years, on Shots'ik, the priests come round themselves, at first light, and they put out every fire in the city. Every hearth. Every lamp. The temple fires too, the ones that are never let go out. It is the one dark the faith allows. And then for a day and a night nobody in K'ankul makes a sound, because if the fire cannot be drawn again in the morning, the sun has gone back on his word, and [[lore-itsaniclndr#round|the age is over]].
 
-I was nine years old, the last time. That was the year 4108. My mother was the age your mother is now.
+I was nine years old, the last time. That was the year 4080. My mother was the age your mother is now.
 
 I remember the priests coming down the street with their pots of water and their wet blankets, and going into every house, and the hearths hissing one after the other all down the street like a snake going by. I remember my grandfather's face when they did ours. He had kept that fire in through the doors every year of his life, and here was a priest in a wet blanket putting it out on purpose, and he had to stand there and let him. And then the lamps. And then the temple fire up on the pyramid went out, and you could see the smoke stop, because it was the last fire in the city. All that day nobody lit anything, and then the evening came, and the city was dark.
 
@@ -190,7 +190,7 @@ Then the Kindlers came down the steps with the fire, running, with torches, and 
 
 I carried it home in this pot. This one. I carried it with both hands and I did not run, because if you run with an ember it goes out, and I did not let it go out. And my grandfather knelt at the cold hearth and blew it up, and the fire that is in that hearth now, that you are feeding now, came out of that pot on that morning. It has been put out every solstice and lit again from the temple, so it is not the same fire, the priests say, and they are right. It is the same pot.
 
-He was right. I am the one who will see the next one. This is the 4158th year. One more year's doors will come and go, and at the doors after those the priests will come down the street with their wet blankets on Shots'ik, and it will be dark. I will be sixty-one, if I am anything, and I am going to be there. And you are going to be there. And you will carry the pot.
+He was right. I am the one who will see the next one. This is the 4130th year. Seventeen more years' doors will come and go, and at the doors after those the priests will come down the street with their wet blankets on Shots'ik, and it will be dark. I will be seventy-seven, if I am anything, and I am going to be there. And you are going to be there. And you will carry the pot.
 
 Don't run with it.
 

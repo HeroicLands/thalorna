@@ -86,7 +86,7 @@ Paper is also made from the inner bark of a wild fig tree. Codices made from it,
 
 ## The count of days
 
-Calendrical writing is a major part of learned scribal work. The [Ts'en]{.name data-type="lore"} of 365 days, the 260-day [Tq'an]{.name data-type="lore"}, the lunar [Ts'uqal]{.name data-type="lore"} and the stellar [Ish'ilan]{.name data-type="lore"} run simultaneously, and a formal date is written as the intersection of several of them. The fifty-two-year [K'ayik Kul'al]{.name data-type="lore/custom"}, the Living Flame, falls where two counts come back into phase.
+Calendrical writing is a major part of learned scribal work. The [Ts'en]{.name data-type="lore"} of 365 days, the 340-day [Tq'an]{.name data-type="lore"}, the lunar [Ts'uqal]{.name data-type="lore"} and the stellar [Ish'ilan]{.name data-type="lore"} run simultaneously, and a formal date is written as the intersection of several of them. The sixty-eight-year [K'ayik Kul'al]{.name data-type="lore/custom"}, the Living Flame, falls where two counts come back into phase.
 
 An account or measurement keeps its quantity and the thing counted together. A date is identified as a date; an ordinary tally does not require a reader to compute the sacred calendar. Expertise in the overlapping counts goes far beyond the numbers a miner or workshop worker needs.
 

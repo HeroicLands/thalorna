@@ -12,7 +12,7 @@ data:
   subjects: [affiliation-tzenultqan, lore-tzenultqandty, affiliation-xilanixlan, lore-housename]
   lang: kiichek
 
-# terran_analog: "Mesoamerican captive-taking for the sun's offerings and the belief that the sun's course is paid for in blood; the curse on a household for a broken oath. Departs: the god does nothing that anyone sees, the debt is a ledger entry the heirs carry without being told, the teller is a clerk reading an account rather than a priest giving a warning, and the custom it ends in is a household's daily drops at its own door."
+# terran_analog: "Mesoamerican captive-taking for the sun's offerings and the belief that captives' blood helps the fire god win the day; the curse on a household for a broken oath. Departs: the god does nothing that anyone sees, the debt is a ledger entry the heirs carry without being told, the teller is a clerk reading an account rather than a priest giving a warning, and the custom it ends in is a household's daily drops at its own door."
 ---
 
 **The Captive Who Was Ransomed** is the telling a Dedicator of Captives of the [[affiliation-tzenultqan|Faith of Ts'en'ul Tq'an]] gives a warrior on the day he dedicates his first captive to the sun. The warrior comes to the Dedicator's table below the solar pyramid to have the dedication entered in the ledger, and the Dedicator tells it before writing, with the ledger open between them. It is told alike in every city that keeps a solar pyramid, because the solar branch teaches it to its Dedicators as an account and not as a tale.
@@ -23,7 +23,7 @@ The rendering below is the one the Dedicators learn. The households that keep th
 
 Sit. Before I write your captive's name, I will tell you about a man whose captive's name was written and then struck out. It is short, and you will hear all of it.
 
-In a round of the Fifth Age whose number the ledger keeps, a warrior took a captive in the war month. The captive was a noble's son of a city across the river. The warrior brought him to this table, as you have brought yours, and the Warden of that day wrote the captive's name under the warrior's and wrote beside it the summer solstice of the next year, the day the debt would be paid. The warrior went home. He had a house, a wife, two sons and a field of maize on the terraces.
+In a round of the Sun Age whose number the ledger keeps, a warrior took a captive in the war month. The captive was a noble's son of a city across the river. The warrior brought him to this table, as you have brought yours, and the Warden of that day wrote the captive's name under the warrior's and wrote beside it the summer solstice of the next year, the day the debt would be paid. The warrior went home. He had a house, a wife, two sons and a field of maize on the terraces.
 
 In the cold months the captive's city sent jade. It came up the road with a road priest to carry the terms, as such things come, and it was more jade than the warrior's house had seen in three generations. The vow forbids it. He knew the vow forbids it. He took the jade and let the noble's son go home by night, and in the morning he came to this table and said the captive had died of a fever, and asked that the name be struck. The Warden of that day struck it. A captive who dies of fever is a debt that cannot be paid, and that is entered too.
 

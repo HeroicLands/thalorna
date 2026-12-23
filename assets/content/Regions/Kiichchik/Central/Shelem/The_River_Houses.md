@@ -78,7 +78,7 @@ In the north the families are traders, received in the courts of the Sun Lords a
 
 **The merchant guild of Ish'ilankul.** The plateau's traders send caravans to Shelem under their Ch'eshmah, and they want to buy at the forest's edge, upriver of the landings. The families keep the rivers closed to them. A northern trader buys at a landing or does not buy, and a northern caravan that hires its own canoes upriver finds that no forest trader will sell to it twice.
 
-**The Speaking Road.** The Road's relay stations on the rivers are paid by the families, which is how the Road reaches Shelem at all, and the families mean their payments to buy something. The Road's law says no runner may be delayed. The landings say the Road is very far from Kul'taq'an.
+**The Swift Word.** The Road's relay stations on the rivers are paid by the families, which is how the Road reaches Shelem at all, and the families mean their payments to buy something. The Road's law says no runner may be delayed. The landings say the Road is very far from Kul'taq'an.
 
 **Each other.** The families of a town compete for every forest trader, every buyer in the north and every seat on the council. This year the speaker of Ts'alukul is [[being-chakulneshlm|Ch'akul Ne' Shelem]], head of the family with the most dugouts on the river, and his rival on the council is [[being-nelushpuqem|Nelush Puq'em]], a narrow, quiet woman whose family has fewer dugouts and the best factor in [[place-tsamash|Tsa'mash]].
 
@@ -106,4 +106,4 @@ Each year's renewal of the council's trade agreements and gifts with the north s
 : the City of Rivers, the greatest of the river towns
 
 [[affiliation-chumishlan|The Ch'um Ish'lan]]
-: the Speaking Road, whose river stations the families pay
+: the Swift Word, whose river stations the families pay

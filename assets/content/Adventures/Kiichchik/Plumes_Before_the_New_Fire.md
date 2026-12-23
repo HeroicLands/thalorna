@@ -3,10 +3,10 @@ shortcode: plumesnewfire
 name: {full: Plumes Before the New Fire}
 type: scenario
 subType: adventure
-description: "The round of fifty-two years is near its turning, the heartland's four realms are spending what each holds to change or keep the choice of the next Q'emul Tq'an, and a Sun Lord of Kul'taq'an needs feathers that the river towns of Shelem have not decided to sell him."
+description: "The round of sixty-eight years is near its turning, the heartland's four realms are spending what each holds to change or keep the choice of the next Q'emul Tq'an, and a Sun Lord of Kul'taq'an needs feathers that the river towns of Shelem have not decided to sell him."
 tags: [gm]
 data:
-  parents: [clsghtthrnd]
+  parents: [clssxtfrstrnd]
   locations:
     - kultaqan
     - tsamash
@@ -43,7 +43,7 @@ data:
 
 ## Overview {#overview}
 
-The round of fifty-two years is near its turning. At the Living Flame every fire in every city goes out, and when the new fire is drawn the Presiding Ch'alish Tq'an of every city carries a coal of it to [[place-kultaqan|Kul'taq'an]], where together they choose the Q'emul Tq'an who heads [[affiliation-itsanihierarchy|The Itsani Hierarchy]] for the next round. The high priests of [[affiliation-ixilankul|Ish'ilankul]]'s cities have been chosen at every conclave, and its Sun Lords treat the Q'emul Tq'an as their own.
+The round of sixty-eight years is near its turning. At the Living Flame every fire in every city goes out, and when the new fire is drawn the Presiding Ch'alish Tq'an of every city carries a coal of it to [[place-kultaqan|Kul'taq'an]], where together they choose the Q'emul Tq'an who heads [[affiliation-itsanihierarchy|The Itsani Hierarchy]] for the next round. The high priests of [[affiliation-ixilankul|Ish'ilankul]]'s cities have been chosen at every conclave, and its Sun Lords treat the Q'emul Tq'an as their own.
 
 The other three realms of [[place-centralkiichchik|Central Kì'ìch'chik]] answer with what the plateau cannot do without, and each is spending it now. [[affiliation-kankul|K'ankul]] computes the day-tables every city works by. [[affiliation-neokbaate|Ne'ok Ba'ate]] holds the one road south. [[affiliation-xelem|Shelem]] holds the feathers every Sun Lord needs to dress his warriors for the rites. The party is hired in the middle of it.
 
@@ -70,12 +70,12 @@ The other three realms of [[place-centralkiichchik|Central Kì'ìch'chik]] answe
 
 - **The buyer.** Toshel Ishtem Ts'ultel hires the party to go down to the river towns and bring back plumes for his warriors before the new fire, at any price below the one his steward was quoted.
 - **The factor.** Ch'akul Ne' Shelem pays the party to find out whose feathers are being sold in Tsa'mash below the landings' price.
-- **The courier.** Ts'ultel Ishkul K'ushi asks the party to carry a letter to Ne'ok Ba'ate by any road but the Speaking Road.
+- **The courier.** Ts'ultel Ishkul K'ushi asks the party to carry a letter to Ne'ok Ba'ate by any route but the Swift Word.
 - **The reckoner.** The Star House's Keeper of Errors asks the party to learn what Ne' Ish Q'emul has found.
 
 ## The Opening {#opening}
 
-The great plaza of Kul'taq'an at midday, crowded with pilgrims, porters and the runners of the Speaking Road coming and going from the dispatch. A feather-worker's stall at the plaza's edge has a single headdress on its rack, and a steward of the Sun Lord is arguing with the worker over its price.
+The great plaza of Kul'taq'an at midday, crowded with pilgrims, porters and the runners of the Swift Word coming and going from the dispatch. A feather-worker's stall at the plaza's edge has a single headdress on its rack, and a steward of the Sun Lord is arguing with the worker over its price.
 
 > "Twice what it was at the last harvest," the worker says. "Go to Shelem and ask them why."
 
@@ -144,7 +144,7 @@ The great plaza of Kul'taq'an at midday, crowded with pilgrims, porters and the 
 
 **Clues and rewards.** Ishkul Ne'ok Ts'ultel reads K'ankul's letter and answers it the same day. Ish'bal Ne'ok K'ushi's canoes take the party where it asks, and she asks in return what it carries.
 
-**Consequences.** A party that carries letters between K'ankul and Ne'ok Ba'ate by sea has helped two realms agree on something no priest has read. A single courier breaks no law, but the Speaking Road breaks every standing channel it learns of, and the island's gourds are one.
+**Consequences.** A party that carries letters between K'ankul and Ne'ok Ba'ate by sea has helped two realms agree on something no priest has read. A single courier breaks no law, but the Swift Word breaks every standing channel it learns of, and the island's gourds are one.
 
 **If bypassed.** The letters go by the household's own gourds, and the party never learns what they said.
 
@@ -154,7 +154,7 @@ The plumes go north at the landings' price, and Toshel Ishtem Ts'ultel pays it. 
 
 ## Aftermath {#aftermath}
 
-A party that served the Sun Lord of Kul'taq'an has a patron at the holy city and the River Houses' attention. One that found whose feathers undersell the landings has given Ch'akul Ne' Shelem a weapon in his council, whoever the seller is. One that carried K'ankul's letter by sea is known to two Sun Lords as discreet, and to the Speaking Road as someone to watch.
+A party that served the Sun Lord of Kul'taq'an has a patron at the holy city and the River Houses' attention. One that found whose feathers undersell the landings has given Ch'akul Ne' Shelem a weapon in his council, whoever the seller is. One that carried K'ankul's letter by sea is known to two Sun Lords as discreet, and to the Swift Word as someone to watch.
 
 Whatever the conclave chooses, the realms that spent most this season are owed by the plateau in the next round, and each of them knows it.
 
@@ -172,5 +172,5 @@ Whatever the conclave chooses, the realms that spent most this season are owed b
 [[affiliation-riverhouses|The River Houses]]
 : the merchant families of Shelem's rivers
 
-[[scenario-clsghtthrnd|The Close of the Eightieth Round]]
+[[scenario-clssxtfrstrnd|The Close of the Sixty-First Round]]
 : the campaign frame this scenario belongs to

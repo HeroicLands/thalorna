@@ -56,12 +56,12 @@ The city's name and its rock are explained in the overview. The history of the p
 : the plateau and its cities
 
 :::secret
-[[scenario-clsghtthrnd|The Close of the Eightieth Round]]
+[[scenario-clssxtfrstrnd|The Close of the Sixty-First Round]]
 : Nelush Puq'em's agent here sells her family's feathers straight to a trading house, so they never pass the landings
 
 [[scenario-plumesnewfire|Plumes Before the New Fire]]
 : river feathers sell here below every landing's price, and the eldest of the merchant guild's elders hears of every large sale
 
 [[scenario-runnerbetween|Between the Two Shrines]]
-: a missing-runner search on the white road outside the city
+: a missing-runner search on the Ember Road outside the city
 :::

@@ -120,7 +120,7 @@ Read: night thirteen; the star-priest (`MAN MOUTH SKY STAR`, one who prays to th
 | `LORD`        | a lord; sovereignty                      | _mah_         | ma    | most readers   |
 | `LIGHT`       | light, brightness                        | _k'inish_     | ki    | most readers   |
 | `COYOTE`      | a coyote                                 | _ts'okum_     | tso   | the hunters    |
-| `EDGE`        | an edge, a joining; the 260-day count    | _tq'an_       | qa    | priests        |
+| `EDGE`        | an edge, a joining; the 340-day count    | _tq'an_       | qa    | priests        |
 | `SELF`        | I, the speaker                           | _ni_          | ni    | most readers   |
 | `YOU`         | you, the one addressed                   | _ti_          | ti    | most readers   |
 | `BIRD`        | a bird                                   | _shelem_      | she   | most readers   |

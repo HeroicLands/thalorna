@@ -41,7 +41,7 @@ Ts'ilil Ne'ts'ik is ruled by an Ish'kanmah, a royal lady who holds it in her own
 The island's quarrel is with Ts'okilkul. The two ports compete for every K'ankul cargo, and two of the island's merchant canoes have broken on the reef off Ts'okilkul in the past two years. The island's canoe-masters say the reef has moved.
 
 :::secret {title="The letters in the gourds"}
-The war canoes carry more than escorts. Sealed gourds come out to the island from the Ts'enmah of Ne'ok Ba'ate by his own messengers, and the Ish'kanmah's canoes carry them on, unopened, to his envoys and his allies along the coast, outside the Speaking Road. She reads none of them, and she knows what they are. In return the Ts'enmah has promised to ask nothing of her canoes in the new round that she does not offer. The priestesses of the spring have noticed that the war canoes go out to sea on nights when there is nothing to escort.
+The war canoes carry more than escorts. Sealed gourds come out to the island from the Ts'enmah of Ne'ok Ba'ate by his own messengers, and the Ish'kanmah's canoes carry them on, unopened, to his envoys and his allies along the coast, outside the Swift Word. She reads none of them, and she knows what they are. In return the Ts'enmah has promised to ask nothing of her canoes in the new round that she does not offer. The priestesses of the spring have noticed that the war canoes go out to sea on nights when there is nothing to escort.
 :::
 
 ## The Present {#present}
@@ -63,7 +63,7 @@ The war canoes carry more than escorts. Sealed gourds come out to the island fro
 : the goddess of the island's spring
 
 :::secret
-[[scenario-clsghtthrnd|The Close of the Eightieth Round]]
+[[scenario-clssxtfrstrnd|The Close of the Sixty-First Round]]
 : its ruler wants her war canoes to answer to her alone, and they carry the sealed gourds of Ne'ok Ba'ate's Sun Lord along the coast
 
 [[scenario-plumesnewfire|Plumes Before the New Fire]]

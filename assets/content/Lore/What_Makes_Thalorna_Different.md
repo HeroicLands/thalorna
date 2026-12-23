@@ -54,7 +54,7 @@ The priests teach that a working succeeds only on a day open to its god, and [[l
 
 [[place-worldthlrn|The World of Thalorna]] has a year of 365 days, and the equinoxes and solstices fall on the same dates every year. Every people divides that year its own way. [[lore-commoncal|The Vilérian Calendar]] has twelve months, and [[lore-khelathclndr|The Khelathi Calendar]] has three seasons, for the river's flood, for planting and for harvest.
 
-Peoples also count their years from different starting points. The Vilérians count from the founding of their empire. The Kì'ìch'chik priests count from the winter solstice that began their present age ([[lore-fifthagecnt|The Count of the Ages]]). They also keep a cycle of fifty-two years, called a round, and at its end they put out every fire in each city and light it again at sunrise. Then the cities' high priests choose a new head of the priesthood.
+Peoples also count their years from different starting points. The Vilérians count from the founding of their empire. The Kì'ìch'chik priests count from the winter solstice that began their present age ([[lore-fifthagecnt|The Count of the Ages]]). They also keep a cycle of sixty-eight years, called a round, and at its end they put out every fire in each city and light it again at sunrise. Then the cities' high priests choose a new head of the priesthood.
 
 **Hook.** The present round ends within the next few winters. Be at [[place-kultaqan|Kul'taq'an]], the seat of the Kì'ìch'chik priesthood, when the high priest of every city comes to make that choice.
 

@@ -26,14 +26,14 @@ The partition cuts across both of the others. A rain-calling on a pyramid peak d
 
 A moment stands in four counts at once, and [[lore-itsaniclndr|the Itsani Calendar]] keeps them all. Each count gives a working something different.
 
-| Count                                  | Its length                                      | What it gives a working                                                              |
-| -------------------------------------- | ----------------------------------------------- | ------------------------------------------------------------------------------------ |
-| [[lore-itsaniclndr#tsen\|Ts'en]]       | The sun's year of 365 days                      | The season, and the solstices on which the greatest workings fall                    |
-| [[lore-itsaniclndr#tqan\|Tq'an]]       | 260 days of twenty signs and thirteen numbers   | The day's sign, and the meetings of the planets that open a day to a god             |
-| [[lore-itsaniclndr#tsuqal\|Ts'uqal]]   | The moon's month of thirty days                 | The phase: the dark for dreams and the dead, the full moon for the waters            |
-| [[lore-itsaniclndr#ishilan\|Ish'ilan]] | The year of the fixed stars, and the age itself | The great festivals of the ages, and the year of the Fifth Age the working stands in |
+| Count                                  | Its length                                      | What it gives a working                                                            |
+| -------------------------------------- | ----------------------------------------------- | ---------------------------------------------------------------------------------- |
+| [[lore-itsaniclndr#tsen\|Ts'en]]       | The sun's year of 365 days                      | The season, and the solstices on which the greatest workings fall                  |
+| [[lore-itsaniclndr#tqan\|Tq'an]]       | 340 days of twenty signs and seventeen numbers  | The day's sign, and the meetings of the planets that open a day to a god           |
+| [[lore-itsaniclndr#tsuqal\|Ts'uqal]]   | The moon's month of thirty days                 | The phase: the dark for dreams and the dead, the full moon for the waters          |
+| [[lore-itsaniclndr#ishilan\|Ish'ilan]] | The year of the fixed stars, and the age itself | The great festivals of the ages, and the year of the Sun Age the working stands in |
 
-The Tq'an is the count that decides. Each of the visible planets belongs to a god, and the planets keep time with the 260 days. Where a god's planet stands in its count, and which others it meets there, is what the **Reckoner of Conjunctions** reads when he issues the days. The other three counts narrow what the Tq'an allows: a rain-calling needs a day opened to the storm _and_ the dry season, and a dream-reading needs a day opened to the moon's goddess _and_ the dark of the moon.
+The Tq'an is the count that decides. Each of the visible planets belongs to a god, and the planets keep time with the 340 days. Where a god's planet stands in its count, and which others it meets there, is what the **Reckoner of Conjunctions** reads when he issues the days. The other three counts narrow what the Tq'an allows: a rain-calling needs a day opened to the storm _and_ the dry season, and a dream-reading needs a day opened to the moon's goddess _and_ the dark of the moon.
 
 ### Opened and Closed
 
@@ -49,7 +49,7 @@ The Reckoners publish their conclusions and never their workings. A day appears 
 
 ### The Ledger
 
-A working spends blood. Blood given to the gods is the mortal share of the bargain that keeps the age running, and the **Warden of the Debt** keeps its account in bark-paper registers, entered against the celestial events each gift was meant to answer. At the close of each twenty-day month he announces whether the city stands in surplus or in deficit. That figure is the ceiling on what the city's priests may attempt.
+A working spends blood. Blood given to the gods is the mortal share of the bargain that keeps the age running, and the **Warden of the Debt** keeps its account in bark-paper registers, entered against the celestial events each gift was meant to answer. At the close of each twenty-four-day month he announces whether the city stands in surplus or in deficit. That figure is the ceiling on what the city's priests may attempt.
 
 A small working is paid from the priest's own body, his own account. Every rank of the priesthood practices autosacrifice, and a Ch'alishbal who calls rain on one field, binds one vow or blesses one caravan gives his tongue, his earlobe or his thumb and draws on nothing else. A great working is paid from the city's account, by the stages set out under [[mysticalability-itsgreatworkings|Great Workings]]. A storm brought onto a field, the serpent bound for a season, the sun held to its road at the winter solstice: these spend what the whole city has given, and in a city in deficit they cannot be attempted at all until the figure turns. That is why a deficit lengthens the festivals and brings the captives' sacrifices forward. The city is buying back its voice.
 
@@ -61,26 +61,26 @@ Three of the Ten ask little or nothing in blood. [[lore-naliktzuqaldty|Nal'ik Ts
 
 Each of the Ten has its kind of working, and each is a rite its faith already keeps, spoken on its day. The full form of each is described under its ritual.
 
-| God               | Working                                                                | Its place in the counts                                    | Its cost                                                 |
-| ----------------- | ---------------------------------------------------------------------- | ---------------------------------------------------------- | -------------------------------------------------------- |
-| Ts'en'ul Tq'an    | [[skill-tzenultqan\|The binding of the sun's return, and of vows]]     | The winter solstice; dawn on a day opened to the sun       | The Ts'enmah's own blood; captives' hearts at midsummer  |
-| Ts'uqil Ish'bal   | [[skill-tzuqilixbal\|The recitation of the trials]]                    | The night of the moon on which a person dies               | The death-walkers' blood at the descent                  |
-| P'uqil Ch'akun    | [[skill-puqilchaqun\|The rain-calling and the binding of the serpent]] | The dry months, on days opened to the storm                | Rising by stages, to captives and the whole city's blood |
-| Ish'ilan Ch'alish | [[skill-ixilanchalix\|The reckoning]]                                  | The instant of a conjunction                               | A few drops on the page                                  |
-| K'anish Ha'kan    | [[skill-kanixhakan\|The blessing of the seed]]                         | The seed month, on days opened to the Giver                | A few drops on the seed, and the labor                   |
-| K'ayik Ch'alish   | [[skill-kayikchalix\|The feeding of the flame]]                        | The hour of each feeding; the close of the fifty-two years | The offering itself                                      |
-| P'iqal Kul'qat    | [[skill-piqalkulqat\|The foundation and the dedication]]               | A day opened to the Builder, on lines set from the stars   | Jade and blood in the first course, then work            |
-| Shilan Ish'lan    | [[skill-xilanixlan\|The traveler's blessing]]                          | The day of departure                                       | A thumb's blood at the shrine                            |
-| Nal'ik Ts'uqal    | [[skill-naliktzuqal\|The true dream]]                                  | The dark of the moon                                       | No blood: cacao, flowers and spoken words                |
-| Shaq'ik Ha'nal    | [[skill-xaqikhanal\|The blessing of the waters, and healing]]          | The first full moon of the rains                           | Little blood; water carried far and poured               |
+| God               | Working                                                                | Its place in the counts                                      | Its cost                                                 |
+| ----------------- | ---------------------------------------------------------------------- | ------------------------------------------------------------ | -------------------------------------------------------- |
+| Ts'en'ul Tq'an    | [[skill-tzenultqan\|The binding of the sun's return, and of vows]]     | The winter solstice; dawn on a day opened to the sun         | The Ts'enmah's own blood; captives' hearts at midsummer  |
+| Ts'uqil Ish'bal   | [[skill-tzuqilixbal\|The recitation of the trials]]                    | The night of the moon on which a person dies                 | The death-walkers' blood at the descent                  |
+| P'uqil Ch'akun    | [[skill-puqilchaqun\|The rain-calling and the binding of the serpent]] | The dry months, on days opened to the storm                  | Rising by stages, to captives and the whole city's blood |
+| Ish'ilan Ch'alish | [[skill-ixilanchalix\|The reckoning]]                                  | The instant of a conjunction                                 | A few drops on the page                                  |
+| K'anish Ha'kan    | [[skill-kanixhakan\|The blessing of the seed]]                         | The seed month, on days opened to the Giver                  | A few drops on the seed, and the labor                   |
+| K'ayik Ch'alish   | [[skill-kayikchalix\|The feeding of the flame]]                        | The hour of each feeding; the close of the sixty-eight years | The offering itself                                      |
+| P'iqal Kul'qat    | [[skill-piqalkulqat\|The foundation and the dedication]]               | A day opened to the Builder, on lines set from the stars     | Jade and blood in the first course, then work            |
+| Shilan Ish'lan    | [[skill-xilanixlan\|The traveler's blessing]]                          | The day of departure                                         | A thumb's blood at the shrine                            |
+| Nal'ik Ts'uqal    | [[skill-naliktzuqal\|The true dream]]                                  | The dark of the moon                                         | No blood: cacao, flowers and spoken words                |
+| Shaq'ik Ha'nal    | [[skill-xaqikhanal\|The blessing of the waters, and healing]]          | The first full moon of the rains                             | Little blood; water carried far and poured               |
 
 [[lore-kayikchalixdty|K'ayik Ch'alish]] stands apart from the other nine, because every great working passes through his flame. An offering that is not burned has not been delivered, so the blood of the solstice, the jade of the serpent-binding and the first ear of the harvest all come to a fire in the end, and the fire-keepers' feeding is the act by which a working's price reaches the god it pays.
 
 ### Where the Count Is Kept
 
-A day is not a fact of the sky alone. In the Reckoners' teaching a day has a position only where the priesthood keeps the count, and they keep it at the road shrines. The reckonings travel as knotted _k'otsel_ cords on the [[affiliation-chumishlan|Ch'um Ish'lan]], the Speaking Road, and every road shrine speaks the day at dawn. The Reckoners compute their tables for the cities the cords reach, and for those cities only.
+A day is not a fact of the sky alone. In the Reckoners' teaching a day has a position only where the priesthood keeps the count, and they keep it at the road shrines. The reckonings travel as knotted _k'otsel_ cords on the [[affiliation-chumishlan|Ch'um Ish'lan]], the Swift Word, and every road shrine speaks the day at dawn. The Reckoners compute their tables for the cities the cords reach, and for those cities only.
 
-So the Reckoners' account of the framework's reach is an account of their tables. North of the great desert, where there are no white roads, the tables give no answer. At sea, out of sight of any shrine, they give none. South of [[place-qptlulneok|Q'aptel'ul Ne'ok]], where the last cord from the civilized world is decoded, they give fewer answers with every day's march. Of [[place-xelemixbalrgn|Shelem Ish'bal Region]] beyond the threshold they give none at all. The Reckoners do not say that a working fails in such places, and they do not say why the tables are silent. They say that the tables give no answer there, and they hold that the difference matters. A priest who goes past the end of the tables carries his words and his blood with him and no day to speak them into.
+So the Reckoners' account of the framework's reach is an account of their tables. North of the great desert, where there are no Ember Roads, the tables give no answer. At sea, out of sight of any shrine, they give none. South of [[place-qptlulneok|Q'aptel'ul Ne'ok]], where the last cord from the civilized world is decoded, they give fewer answers with every day's march. Of [[place-xelemixbalrgn|Shelem Ish'bal Region]] beyond the threshold they give none at all. The Reckoners do not say that a working fails in such places, and they do not say why the tables are silent. They say that the tables give no answer there, and they hold that the difference matters. A priest who goes past the end of the tables carries his words and his blood with him and no day to speak them into.
 
 ### What It Can Do, and What It Cannot
 
@@ -90,13 +90,13 @@ By its own rules it does not work on a closed day, it does not improvise, and it
 
 ### The Blank in Every Table
 
-Every table the Reckoners issue has one position it does not publish: the day the Fifth Age ends. The goddess is held to know it. The calculation of it exists, bound in serpent skin in the chambers of [[affiliation-puqilchaqun|Faith of P'uqil Ch'akun]]'s binding temples, and the **Warden of the Sealed Chambers** guards it and shows it to almost no one. A Presiding Ch'alish Tq'an may order a prediction suppressed, and more than one has.
+Every table the Reckoners issue has one position it does not publish: the day the Sun Age ends. The goddess is held to know it. The calculation of it exists, bound in serpent skin in the chambers of [[affiliation-puqilchaqun|Faith of P'uqil Ch'akun]]'s binding temples, and the **Warden of the Sealed Chambers** guards it and shows it to almost no one. A Presiding Ch'alish Tq'an may order a prediction suppressed, and more than one has.
 
 The priesthood teaches that no working can be spoken into that day, because no god will be listening. [[affiliation-tzumaqkalanil|The Serpent Awakeners]] (Ts'umaq K'alanil) teach that the age is already beyond saving, and the recently dead they speak over rise again; the Awakeners say they have pulled those souls back out of the labyrinth. The orthodox priesthood holds that whatever the Awakeners speak is spoken into no day its tables open, and that is why it counts theirs the one heresy it cannot answer by its own means: the framework has no sentence for what they do, and yet something follows when they do it.
 
 ### See Also
 
-- [[lore-itsaniclndr|The Itsani Calendar]]—the four counts and the fifty-two-year round
+- [[lore-itsaniclndr|The Itsani Calendar]]—the four counts and the sixty-eight-year round
 - [[affiliation-itsanpnthn|Itsani Pantheon]]—the Ten and the one priesthood that serves them
 - [[affiliation-ixilanchalix|Faith of Ish'ilan Ch'alish]]—the observatories and the Reckoner of Conjunctions
 - [[affiliation-tzenultqan|Faith of Ts'en'ul Tq'an]]—the solstices and the Warden of the Debt

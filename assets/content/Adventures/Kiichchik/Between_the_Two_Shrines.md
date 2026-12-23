@@ -3,10 +3,10 @@ shortcode: runnerbetween
 name: {full: Between the Two Shrines}
 type: scenario
 subType: adventure
-description: "A search for a missing Trial Runner on the common road below the white road, where a message must reach its shrine and a search party must choose whom to bring home first."
+description: "A search for a missing Trial Runner on the common road below the Ember Road, where a message must reach its shrine and a search party must choose whom to bring home first."
 tags: [gm, draft]
 data:
-  parents: [clsghtthrnd]
+  parents: [clssxtfrstrnd]
   locations: [tsamash, kultaqan]
   cast: [pqmtslishtm, tshlishkpqm, ntslmishbl, kshishtmchkl, tslne]
   factions: [chumishlan, xilanixlan, tzenultqan]
@@ -27,7 +27,7 @@ Outside [[place-tsamash|Tsa'mash]], [[being-tshlishkpqm|Toshel Ishkul Puq'em]] h
 
 ## What Is Really Happening {#what-is-really-happening}
 
-The Speaking Road carries two distinct posts. Ordained runners carry the fast closed relay through the central dispatch. The slow open post moves with travelers between road shrines. A Trial Runner learns on that slow post; Tsul is unordained. The public law forbids a lord to hinder a runner and punishes a runner who mishandles a cord. Puq'em demands that the facts be heard before anyone names a punishment.
+The Swift Word carries two distinct posts. Ordained runners carry the fast closed relay through the central dispatch. The slow open post moves with travelers between road shrines. A Trial Runner learns on that slow post; Tsul is unordained. The public law forbids a lord to hinder a runner and punishes a runner who mishandles a cord. Puq'em demands that the facts be heard before anyone names a punishment.
 
 Toshel sends Puq'em a sealed bundle of his own shrine's departure and arrival comparisons: evidence of late letters and altered outer cords. The readable plain cord outside names sender, receiver and purpose. Every road priest who handles that cord may read it. The bundle itself stays sealed under the slow post's practice. Its contents concern delivery failures; they establish neither a conspiracy nor the reason for each delay.
 
@@ -152,5 +152,5 @@ Toshel gives the party a meal and speaks of its work to travelers. Puq'em offers
 [[affiliation-chumishlan|Ch'um Ish'lan]]
 : the two posts and their disputed authority
 
-[[scenario-clsghtthrnd|The Close of the Eightieth Round]]
+[[scenario-clssxtfrstrnd|The Close of the Sixty-First Round]]
 : the campaign frame this scenario belongs to

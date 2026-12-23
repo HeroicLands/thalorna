@@ -3,7 +3,7 @@ shortcode: nktsltstsb
 name: {full: "Ne'ok Ts'ultel Ts'ab"}
 type: being
 subType: npc
-description: "The Warden of the Debt of the Itsani priesthood at Kul'taq'an, who keeps the reckoning of blood owed against blood given and announces it at the close of each twenty-day month."
+description: "The Warden of the Debt of the Itsani priesthood at Kul'taq'an, who keeps the reckoning of blood owed against blood given and announces it at the close of each twenty-four-day month."
 tags: []
 data:
   icon: icon-delapouiteperson
@@ -45,7 +45,7 @@ Ne'ok Ts'ultel Ts'ab is a 55-year-old woman who stands 5'1" tall with a light bu
 
 **Age 55. Warden of the Debt of the Itsani priesthood at Kul'taq'an. Wants the ledger to close even once.**
 
-Ne'ok Ts'ultel Ts'ab is the Warden of the Debt of [[affiliation-itsanpnthn|the Itsani Pantheon]]. She keeps one ledger for the whole of [[place-kultaqan|Kul'taq'an]]: every drop of blood the faithful owe the gods against every drop they have given. At the close of each twenty-day month she reads the surplus or the shortfall aloud from the steps of the temple, and the household whose name falls on the wrong side of the line is known to the street by evening.
+Ne'ok Ts'ultel Ts'ab is the Warden of the Debt of [[affiliation-itsanpnthn|the Itsani Pantheon]]. She keeps one ledger for the whole of [[place-kultaqan|Kul'taq'an]]: every drop of blood the faithful owe the gods against every drop they have given. At the close of each twenty-four-day month she reads the surplus or the shortfall aloud from the steps of the temple, and the household whose name falls on the wrong side of the line is known to the street by evening.
 
 ## Background
 

@@ -26,7 +26,7 @@ data: {packFolder: adventurersguides, culture: kiichchikclt}
 >
 > The crew were still counting. At the foot of the stair the priest waited for the number.
 
-_From [[place-tzokilkul|Ts'okilkul]], [[lore-itsaniclndr|The Itsani Calendar]] and [[affiliation-chumishlan|The Speaking Road]]._
+_From [[place-tzokilkul|Ts'okilkul]], [[lore-itsaniclndr|The Itsani Calendar]] and [[affiliation-chumishlan|The Swift Word]]._
 
 You come in to the same cliff on another evening, when the lamps are lit.
 
@@ -52,13 +52,13 @@ North of the great desert of Ch'akul Tsa'kul live other nations, who stand outsi
 
 The priesthood calls its magic [[lore-chumtsena|Ch'um Ts'ena]], the Speaking of the Day. A working is a set form learned whole, spoken into a day and paid for in blood: a small one from the priest's own tongue or earlobe, a great one from the whole city's account. The Warden of the Debt announces that account at the close of every twenty-day month, and a city in deficit cannot attempt its great workings until the figure turns.
 
-**The count reaches only as far as the white roads.** The tables travel as knotted _k'otsel_ cords on the Speaking Road, and every road shrine speaks the day at dawn. At sea out of sight of a shrine, and south of the last shrine on the road, the tables give no answer. The Reckoners do not say that a working fails there. They say that the tables are silent, and that the difference matters.
+**The count reaches only as far as the Ember Roads.** The tables travel as knotted _k'otsel_ cords on the Swift Word, and every road shrine speaks the day at dawn. At sea out of sight of a shrine, and south of the last shrine on the road, the tables give no answer. The Reckoners do not say that a working fails there. They say that the tables are silent, and that the difference matters.
 
 ## The Road
 
 > A drum sounds from the next rise. Before its echo has died, a young man in a short white tunic is out of the stone hut beside the road and running, and you step off the paving to let him by. He does not look at you. A little later the runner he relieved comes in at a walk, sits down in the doorway, and asks for water.
 
-The [[affiliation-chumishlan|Ch'um Ish'lan]], the Speaking Road, is two nets on the same white roads. The **fast net** belongs to the sun's ordained runners, the Ch'umbal, who run in relays day and night between way-stations half a day's hard run apart. It carries the hierarchy's day-tables, sentences, ledgers and tribute tallies, and a Sun Lord's letter goes on it only through his high priest, when the priests decide. Only a Reader of the Cords in a dispatch hall may untie its cords, and the central dispatch at [[place-kultaqan|Kul'taq'an]] reads them all.
+The [[affiliation-chumishlan|Ch'um Ish'lan]], the Swift Word, is two nets on the same Ember Roads. The **fast net** belongs to the sun's ordained runners, the Ch'umbal, who run in relays day and night between way-stations half a day's hard run apart. It carries the hierarchy's day-tables, sentences, ledgers and tribute tallies, and a Sun Lord's letter goes on it only through his high priest, when the priests decide. Only a Reader of the Cords in a dispatch hall may untie its cords, and the central dispatch at [[place-kultaqan|Kul'taq'an]] reads them all.
 
 The **slow net** is the _Ch'upalel Ish'lan_, the Carried Road, kept by the road priests of [[affiliation-xilanixlan|Shilan Ish'lan]]. Any shrine takes a message from anyone who pays the keeper a few beans of cacao for each shrine it must pass, and the next traveler bound that way carries it. A letter takes a month from Kul'taq'an to K'ankul on the Carried Road and two days on the fast net. Every road priest who touches it reads it, and the branch sells its rolls of who sent what to whom.
 
@@ -84,7 +84,7 @@ Direct contact with Ankaris is rare. A ship bound for Kalihara that misses the i
 - **[[place-tzililnetzik|The Island of Swallows]]** lies a morning's paddle off the Ne'ok Ba'ate coast. [[being-ishblnkkush|Ish'bal Ne'ok K'ushi]] rules it in her own right, because the island's royal line passes through its daughters, and her war canoes, the realm's only war fleet, answer to her alone. The two ports compete for every K'ankul cargo, and the island's canoe-masters say the reef off Ts'okilkul has moved.
 - **[[place-tzalamne|Ts'alam Ne']]**, the great port of Ish'bal Tsa'ku on the western ocean, sends its ships from one shore shrine to the next and never out of sight of one. A canoe that cannot see a shrine at dawn has lost the day, and [[affiliation-stormfleet|the Storm Fleet]] of the storm god's temple counts every cargo in the harbor mouth for the priesthood's levy.
 
-Once ashore, you walk. The white roads run raised and paved between the cities and belong to the god of paths. A stranger has no ward and is owed nothing by any household, so the road shrines feed and house you, ask nothing, and write down that you passed. Pilgrims walk the roads to the [[place-tzomalchalix|Sacred Foundation]] at Kul'taq'an, and a pilgrim on a white road may not be taken in a captive-hunt.
+Once ashore, you walk. The Ember Roads run raised and paved between the cities and belong to the god of paths. A stranger has no ward and is owed nothing by any household, so the road shrines feed and house you, ask nothing, and write down that you passed. Pilgrims walk the roads to the [[place-tzomalchalix|Sacred Foundation]] at Kul'taq'an, and a pilgrim on a Ember Road may not be taken in a captive-hunt.
 
 Money is [[lore-cacaojadecrncy|cacao and jade]], and nothing is coined. Cacao beans, counted by the twenty, buy salt and pay wages; cotton cloth goes by the piece; jade goes by weight and is the money of lords.
 
@@ -93,7 +93,7 @@ Money is [[lore-cacaojadecrncy|cacao and jade]], and nothing is coined. Cacao be
 No sovereign rules the heartland. Four realms divide [[place-centralkiichchik|Central Kì'ìch'chik]], each a group of competing city-states.
 
 [[affiliation-ixilankul|Ish'ilankul]]
-: the volcanic plateau of temples, whose city of Kul'taq'an holds the Sacred Foundation, the seat of the Q'emul Tq'an who heads the priesthood, and the Speaking Road's dispatch.
+: the volcanic plateau of temples, whose city of Kul'taq'an holds the Sacred Foundation, the seat of the Q'emul Tq'an who heads the priesthood, and the Swift Word's dispatch.
 
 [[affiliation-kankul|K'ankul]]
 : the limestone lowlands, with the Star House at its white capital. Deep in its jungle the Senali keep their conclave of [[place-lirnasto|Lirnasto]], and the realm keeps its people out by an old understanding: the causeways stop short of the old trees.
@@ -116,7 +116,7 @@ The priesthood is one ladder in every city, and its bodies quarrel. A party that
 - **The water priestesses and the sun's priests.** The water priestesses of [[affiliation-xaqikhanal|Shaq'ik Ha'nal]] give a newborn its water-marking at the hour of its birth, whatever the day. The sun's priests hold that the marking should wait for an open day, and they have never won the argument.
 - **The south and the plateau.** At every conclave the high priest of Ish'bal Tsa'ku presses for a Q'emul Tq'an from the south, and at every conclave the heartland chooses one of its own.
 
-The ports keep their own counsel. [[affiliation-riverhouses|The River Houses]] of Shelem keep the rivers closed to the plateau's merchants and pay the Speaking Road's river stations, and they mean their payments to buy something. At Ts'alam Ne' the storm god's fleet and the city's lord of the sea, [[being-chakulish|Ch'akul Ish]], share one harbor, and each holds that the other's cords are not the only ones that count its ships.
+The ports keep their own counsel. [[affiliation-riverhouses|The River Houses]] of Shelem keep the rivers closed to the plateau's merchants and pay the Swift Word's river stations, and they mean their payments to buy something. At Ts'alam Ne' the storm god's fleet and the city's lord of the sea, [[being-chakulish|Ch'akul Ish]], share one harbor, and each holds that the other's cords are not the only ones that count its ships.
 
 ## Names, Debts and Manners
 
@@ -128,7 +128,7 @@ The ports keep their own counsel. [[affiliation-riverhouses|The River Houses]] o
 
 **Ask for the day.** Nothing important is begun without an open day, and in the five days at the year's end, the doors, nothing is begun at all.
 
-**The dead are owed their words.** The Kì'ìch'chik hold that a soul goes down through [[place-chaltzumaq|Ch'al Ts'umaq]], the labyrinth under every cave and sacred spring, and passes only if someone has recited its chambers in order. The death-walkers sell the recitation. A traveler who dies on a white road is the shrine keeper's charge, and the keeper says [[lore-roadrecitation|the road recitation]] over him for nothing. The punishment the Kì'ìch'chik fear more than death is to be denied the recitation.
+**The dead are owed their words.** The Kì'ìch'chik hold that a soul goes down through [[place-chaltzumaq|Ch'al Ts'umaq]], the labyrinth under every cave and sacred spring, and passes only if someone has recited its chambers in order. The death-walkers sell the recitation. A traveler who dies on a Ember Road is the shrine keeper's charge, and the keeper says [[lore-roadrecitation|the road recitation]] over him for nothing. The punishment the Kì'ìch'chik fear more than death is to be denied the recitation.
 
 ## A Foreign Mage
 
@@ -148,7 +148,7 @@ The setting fixes no answer. [[doc-magictruth|The Truth of Magic]] holds that ev
 
 ## Three Laws That Kill a Newcomer
 
-1. **Never hinder a runner.** No lord may command, delay, inspect or hinder a runner of the Speaking Road, and a lord who does is given to the altar. A person who harms a runner is denied the recitation at death as well.
+1. **Never hinder a runner.** No lord may command, delay, inspect or hinder a runner of the Swift Word, and a lord who does is given to the altar. A person who harms a runner is denied the recitation at death as well.
 2. **Never kill on a taking field.** In the war month the cities fight captive-hunts, the _ch'utik'at_, under a law [[affiliation-takingsocs|the Taking Societies]] keep. Only a man under arms on the field may be taken, so an armed stranger on a marked field in the war month is in the hunt. Nobody kills on a treaty field, and a man who kills there is given to the other side as a captive in the dead man's place. The captives die on the pyramid at the summer solstice.
 3. **Never work where the count is kept.** A closed-day working is the Severers' to sentence, wherever the worker came from.
 
@@ -195,7 +195,7 @@ Each frame's table says what each side wants and fears when it opens.
 
 ### The Round Turns
 
-The round of fifty-two years is near its turning. When it turns, every fire is put out and drawn again from the sun, and the high priest of every city carries a coal of the new fire to Kul'taq'an to choose the next Q'emul Tq'an. Ish'ilankul's high priests have been chosen at every conclave, and each realm is spending what it holds to change the choice or keep it: K'ankul its day-tables, Ne'ok Ba'ate the one road south, Shelem the feathers every Sun Lord needs for the rites.
+The round of sixty-eight years is near its turning. When it turns, every fire is put out and drawn again from the sun, and the high priest of every city carries a coal of the new fire to Kul'taq'an to choose the next Q'emul Tq'an. Ish'ilankul's high priests have been chosen at every conclave, and each realm is spending what it holds to change the choice or keep it: K'ankul its day-tables, Ne'ok Ba'ate the one road south, Shelem the feathers every Sun Lord needs for the rites.
 
 A party with no city of its own is useful to everyone: to walk beside the litter of the high priest of [[place-nechakalkul|Ne' Ch'akalkul]], to buy plumes on the rivers, or to carry Ish'bal Tsa'ku's gifts south by hand.
 
@@ -212,7 +212,7 @@ The errand to buy plumes on the rivers runs as the scenario [[scenario-plumesnew
 | The Marshals of the treaty-hunts               | every field kept to its stones and its count                        | the two societies crowding onto one captive      |
 
 :::secret {title="The campaign frame"}
-[[scenario-clsghtthrnd|The Close of the Eightieth Round]] runs the round's last year as one campaign, from the winter solstice that opens it to the conclave after the Living Flame.
+[[scenario-clssxtfrstrnd|The Close of the Sixty-First Round]] runs the round's last year as one campaign, from the winter solstice that opens it to the conclave after the Living Flame.
 :::
 
 ### Beyond the Cords
@@ -248,7 +248,7 @@ The frame opens at the gate with the scenario [[scenario-namesouthgate|A Name at
 | Ish'bal Ne'ok K'ushi, ruler of the island   | her canoes answering to her alone                           | another canoe broken on the reef off Ts'okilkul        |
 
 :::secret {title="What the ports are already carrying"}
-The Island of Swallows already carries letters around the Speaking Road. Sealed gourds come out to the island from the Sun Lord of Ne'ok Ba'ate by his own messengers, and the war canoes of the island's ruler carry them on, unopened, to his envoys and allies along the coast. She reads none of them and knows what they are; in return he has promised to ask nothing of her canoes in the new round that she does not offer. The reef off Ts'okilkul has not moved. The Ilkanmah has twice had the true lamps covered and a false third window lit when an island canoe was expected, and the cargo that washed ashore is in his storehouses.
+The Island of Swallows already carries letters around the Swift Word. Sealed gourds come out to the island from the Sun Lord of Ne'ok Ba'ate by his own messengers, and the war canoes of the island's ruler carry them on, unopened, to his envoys and allies along the coast. She reads none of them and knows what they are; in return he has promised to ask nothing of her canoes in the new round that she does not offer. The reef off Ts'okilkul has not moved. The Ilkanmah has twice had the true lamps covered and a false third window lit when an island canoe was expected, and the cargo that washed ashore is in his storehouses.
 :::
 
 ### From the Cities
@@ -270,10 +270,10 @@ A Kì'ìch'chik character might be a Trial Runner carrying the Carried Road for 
 : the law of the closed day and the Blood-Denied
 
 [[affiliation-chumishlan|The Ch'um Ish'lan]]
-: the Speaking Road, the fast net and the Carried Road
+: the Swift Word, the fast net and the Carried Road
 
 [[lore-itsaniclndr|The Itsani Calendar]]
-: the four counts, the five doors and the round of fifty-two years
+: the four counts, the five doors and the round of sixty-eight years
 
 [[place-centralkiichchik|Central Kì'ìch'chik]]
 : the four realms of the heartland

@@ -44,7 +44,7 @@ The maritime trade is particularly significant. Ne'ok Ba'ate's merchants have es
 
 ## Current Situation {#present}
 
-Ne'ok Ba'ate quarrels with the priesthood over its own word. Every cord the isthmus sends north goes by the [[affiliation-chumishlan|Ch'um Ish'lan]], the Speaking Road, and every Sun Lord of the isthmus knows that his letters pass through priests' hands at the dispatch of [[place-kultaqan|Kul'taq'an]]. The Sun Lords have tried more than once to run messengers of their own, and the priesthood has broken each attempt. The sea offers what the road does not: the war canoes of the Island of Swallows go where no runner goes, and a letter that travels by sea is one no priest has read. The older quarrel is over tribute. The isthmus is too rich and too useful for Ish'ilankul to conquer and too small to refuse it outright, and its Sun Lords resent every round in which the north sets what they send.
+Ne'ok Ba'ate quarrels with the priesthood over its own word. Every cord the isthmus sends north goes by the [[affiliation-chumishlan|Ch'um Ish'lan]], the Swift Word, and every Sun Lord of the isthmus knows that his letters pass through priests' hands at the dispatch of [[place-kultaqan|Kul'taq'an]]. The Sun Lords have tried more than once to run messengers of their own, and the priesthood has broken each attempt. The sea offers what the road does not: the war canoes of the Island of Swallows go where no runner goes, and a letter that travels by sea is one no priest has read. The older quarrel is over tribute. The isthmus is too rich and too useful for Ish'ilankul to conquer and too small to refuse it outright, and its Sun Lords resent every round in which the north sets what they send.
 
 ## Hooks {#hooks}
 

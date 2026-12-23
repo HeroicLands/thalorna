@@ -14,13 +14,13 @@ data: {packFolder: kiichchik}
 
 ## The Guiding Principle {#principle}
 
-_The Kì'ìch'chik believe that all creation, even the gods themselves, is bound to an eternal cycle: born, destroyed, and born again, and that although the end of their world is inevitable, every additional sunrise is theirs to purchase._
+_The Kì'ìch'chik believe that all creation, even the gods themselves, is eternally born, destroyed and born again, and that although the end of their world is inevitable, every day is the fire god's victory over the water god, and their fire and blood are theirs to give to help him win._
 
-The price of a sunrise is paid in blood, and the gods receive blood through fire.
+Blood and fire are given to help the fire god win the day, and the gods receive blood through fire.
 
 ## Blood Is Living Fire {#living-fire}
 
-The Kì'ìch'chik hold that blood and fire are one substance in two forms. A child learns the teaching by watching: a living body is warm and a dead one cold, and a fire must be fed or it dies. The sun warms the earth, and the sun must be fed too.
+The Kì'ìch'chik hold that blood and fire are one substance in two forms. A child learns the teaching by watching: a living body is warm and a dead one cold, and a fire must be fed or it dies. The sun warms the earth, the gods turn it, and the fire god wins each day with the fire and blood given to help him.
 
 The heart is the hearth of the body, the household fire the heart of the house, the temple flame the heart of the city and the sun the heart of creation. Blood is what people give, and fire is how the gods receive it. [[lore-kayikchalixdty|K'ayik Ch'alish]], the Sacred Flame, is the one god who turns a mortal gift into divine substance.
 
@@ -117,7 +117,7 @@ The flame's one measure a day, twenty cups, is the floor. At a cup every forty d
 
 ### The Warden's Account {#ledger}
 
-The Warden of the Debt announces the city's account every twenty days. The figure counts the living blood in the temple vessels and the captives dedicated to coming rites, and no household is named in it. The flame's daily measure is the first charge on the account, so a city in deficit fears for its flame.
+The Warden of the Debt announces the city's account every twenty-four days. The figure counts the living blood in the temple vessels and the captives dedicated to coming rites, and no household is named in it. The flame's daily measure is the first charge on the account, so a city in deficit fears for its flame.
 
 ## Great Works and Human Sacrifice {#great-works}
 
@@ -185,7 +185,7 @@ Every connected vessel, however distant, loses its preservation at the same mome
 
 A city that loses its flame by accident performs the expiation and rekindles the flame at the next clear sunrise. Every vessel must then be consecrated again beside the new flame.
 
-At the close of each fifty-two-year round the priesthood ends every flame on purpose before [[lore-itsaniclndr#round|the Living Flame]]. Every vessel loses its preservation, and the renewal is the priesthood's most vulnerable day.
+At the close of each sixty-eight-year round the priesthood ends every flame on purpose before [[lore-itsaniclndr#round|the Living Flame]]. Every vessel loses its preservation, and the renewal is the priesthood's most vulnerable day.
 
 ### Vessels and Their Flame {#vessel-attunement}
 
@@ -285,7 +285,7 @@ Each god is ascendant on four signs, diminished on four and ordinary on the othe
 
 **The authority of the hierarchy.** [[affiliation-itsanihierarchy|The Itsani Hierarchy]] and [[affiliation-ishilanshulum|The Star House]] hold the account of how prediction, divination and the disposal of offerings bind a Sun Lord, the ruler of a city, to the temples.
 
-**The white roads.** [[affiliation-chumishlan|Ch'um Ish'lan]] runs on the narrow white roads of the temples, and ordinary travelers use the common roads that settlements keep.
+**The Ember Roads.** [[affiliation-chumishlan|Ch'um Ish'lan]] runs on the narrow Ember Roads of the temples, and ordinary travelers use the common roads that settlements keep.
 
 **Independent flames and heresy.** Every flame needs the same sunlight, blood and watch, whoever keeps it. A commission of [[affiliation-shaqalob|the Severers]] judges flames the hierarchy has not sanctioned, and the fire-keepers enforce its judgments.
 
@@ -294,7 +294,7 @@ Each god is ascendant on four signs, diminished on four and ordinary on the othe
 ## See Also {#see-also}
 
 [[lore-itsaniclndr|The Itsani Calendar]]
-: the Tq'an count, the Five Doors and the fifty-two-year round
+: the Tq'an count, the Five Doors and the sixty-eight-year round
 
 [[lore-chumtsena|Ch'um Ts'ena]]
 : the priesthood's account of how a working is spoken into a day
