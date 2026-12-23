@@ -180,31 +180,52 @@ pedges(child, parent) AS (
   FROM notes p
   WHERE p.type = 'affiliation' AND p.subType = 'polity' AND NOT list_contains(coalesce(p.tags, []), 'gm')
 ),
-held(addr) AS (
-  SELECT p.address.canonical
+polities(addr, doc, range) AS (
+  SELECT p.address.canonical, p.documentation, p.data.range
   FROM notes p
   WHERE p.type = 'affiliation'
     AND p.subType = 'polity'
     AND NOT list_contains(coalesce(p.tags, []), 'gm')
-    AND EXISTS (
-      SELECT 1
-      FROM notes l
-      JOIN lands ON l.address.canonical = lands.addr
-      WHERE (l.data.government IN (p.address.canonical, p.documentation)
-             OR list_contains(p.data.range, l.address.canonical))
-        AND NOT list_contains(coalesce(l.tags, []), 'gm')
-    )
-    AND (
-      SELECT count(*)
-      FROM notes o
-      JOIN lands ON o.address.canonical = lands.addr
-      WHERE list_contains(p.data.range, o.address.canonical)
-    ) >= (
-      SELECT count(*)
-      FROM notes o
-      WHERE list_contains(p.data.range, o.address.canonical)
-        AND o.address.canonical NOT IN (SELECT addr FROM lands)
-    )
+),
+ranges(addr, member) AS (
+  SELECT DISTINCT addr, unnest(range)
+  FROM polities
+),
+landnotes(addr, government) AS (
+  SELECT l.address.canonical, l.data.government
+  FROM notes l
+  JOIN lands ON l.address.canonical = lands.addr
+  WHERE NOT list_contains(coalesce(l.tags, []), 'gm')
+),
+touches(addr) AS (
+  SELECT p.addr
+  FROM polities p
+  JOIN landnotes l ON l.government IN (p.addr, p.doc)
+  UNION
+  SELECT r.addr
+  FROM ranges r
+  JOIN landnotes l ON l.addr = r.member
+),
+inside(addr, n) AS (
+  SELECT r.addr, count(*)
+  FROM ranges r
+  JOIN notes o ON o.address.canonical = r.member
+  JOIN lands ON o.address.canonical = lands.addr
+  GROUP BY r.addr
+),
+outside(addr, n) AS (
+  SELECT r.addr, count(*)
+  FROM ranges r
+  JOIN notes o ON o.address.canonical = r.member
+  WHERE o.address.canonical NOT IN (SELECT addr FROM lands)
+  GROUP BY r.addr
+),
+held(addr) AS (
+  SELECT t.addr
+  FROM touches t
+  LEFT JOIN inside i ON i.addr = t.addr
+  LEFT JOIN outside x ON x.addr = t.addr
+  WHERE coalesce(i.n, 0) >= coalesce(x.n, 0)
 ),
 inland(addr) AS (
   SELECT addr FROM held
@@ -256,31 +277,52 @@ pedges(child, parent) AS (
   FROM notes p
   WHERE p.type = 'affiliation' AND p.subType = 'polity' AND NOT list_contains(coalesce(p.tags, []), 'gm')
 ),
-held(addr) AS (
-  SELECT p.address.canonical
+polities(addr, doc, range) AS (
+  SELECT p.address.canonical, p.documentation, p.data.range
   FROM notes p
   WHERE p.type = 'affiliation'
     AND p.subType = 'polity'
     AND NOT list_contains(coalesce(p.tags, []), 'gm')
-    AND EXISTS (
-      SELECT 1
-      FROM notes l
-      JOIN lands ON l.address.canonical = lands.addr
-      WHERE (l.data.government IN (p.address.canonical, p.documentation)
-             OR list_contains(p.data.range, l.address.canonical))
-        AND NOT list_contains(coalesce(l.tags, []), 'gm')
-    )
-    AND (
-      SELECT count(*)
-      FROM notes o
-      JOIN lands ON o.address.canonical = lands.addr
-      WHERE list_contains(p.data.range, o.address.canonical)
-    ) >= (
-      SELECT count(*)
-      FROM notes o
-      WHERE list_contains(p.data.range, o.address.canonical)
-        AND o.address.canonical NOT IN (SELECT addr FROM lands)
-    )
+),
+ranges(addr, member) AS (
+  SELECT DISTINCT addr, unnest(range)
+  FROM polities
+),
+landnotes(addr, government) AS (
+  SELECT l.address.canonical, l.data.government
+  FROM notes l
+  JOIN lands ON l.address.canonical = lands.addr
+  WHERE NOT list_contains(coalesce(l.tags, []), 'gm')
+),
+touches(addr) AS (
+  SELECT p.addr
+  FROM polities p
+  JOIN landnotes l ON l.government IN (p.addr, p.doc)
+  UNION
+  SELECT r.addr
+  FROM ranges r
+  JOIN landnotes l ON l.addr = r.member
+),
+inside(addr, n) AS (
+  SELECT r.addr, count(*)
+  FROM ranges r
+  JOIN notes o ON o.address.canonical = r.member
+  JOIN lands ON o.address.canonical = lands.addr
+  GROUP BY r.addr
+),
+outside(addr, n) AS (
+  SELECT r.addr, count(*)
+  FROM ranges r
+  JOIN notes o ON o.address.canonical = r.member
+  WHERE o.address.canonical NOT IN (SELECT addr FROM lands)
+  GROUP BY r.addr
+),
+held(addr) AS (
+  SELECT t.addr
+  FROM touches t
+  LEFT JOIN inside i ON i.addr = t.addr
+  LEFT JOIN outside x ON x.addr = t.addr
+  WHERE coalesce(i.n, 0) >= coalesce(x.n, 0)
 ),
 inland(addr) AS (
   SELECT addr FROM held

@@ -208,26 +208,42 @@ pedges(child, parent) AS (
   FROM notes p
   WHERE p.type = 'affiliation' AND p.subType = 'polity' AND NOT list_contains(coalesce(p.tags, []), 'gm')
 ),
-held(addr) AS (
-  SELECT p.address.canonical
+polities(addr, doc, range) AS (
+  SELECT p.address.canonical, p.documentation, p.data.range
   FROM notes p
   WHERE p.type = 'affiliation'
     AND p.subType = 'polity'
     AND NOT list_contains(coalesce(p.tags, []), 'gm')
-    AND EXISTS (
-      SELECT 1
-      FROM notes l
-      JOIN lands ON l.address.canonical = lands.addr
-      WHERE (l.data.government IN (p.address.canonical, p.documentation)
-             OR list_contains(p.data.range, l.address.canonical))
-        AND NOT list_contains(coalesce(l.tags, []), 'gm')
-    )
-    AND NOT EXISTS (
-      SELECT 1
-      FROM notes o
-      WHERE list_contains(p.data.range, o.address.canonical)
-        AND o.address.canonical NOT IN (SELECT addr FROM lands)
-    )
+),
+ranges(addr, member) AS (
+  SELECT addr, unnest(range)
+  FROM polities
+),
+landnotes(addr, government) AS (
+  SELECT l.address.canonical, l.data.government
+  FROM notes l
+  JOIN lands ON l.address.canonical = lands.addr
+  WHERE NOT list_contains(coalesce(l.tags, []), 'gm')
+),
+touches(addr) AS (
+  SELECT p.addr
+  FROM polities p
+  JOIN landnotes l ON l.government IN (p.addr, p.doc)
+  UNION
+  SELECT r.addr
+  FROM ranges r
+  JOIN landnotes l ON l.addr = r.member
+),
+strays(addr) AS (
+  SELECT r.addr
+  FROM ranges r
+  JOIN notes o ON o.address.canonical = r.member
+  WHERE o.address.canonical NOT IN (SELECT addr FROM lands)
+),
+held(addr) AS (
+  SELECT addr FROM touches
+  EXCEPT
+  SELECT addr FROM strays
 ),
 inland(addr) AS (
   SELECT addr FROM held
@@ -236,15 +252,21 @@ inland(addr) AS (
   FROM pedges
   JOIN inland ON pedges.child = inland.addr
 ),
+nested(addr) AS (
+  SELECT DISTINCT q.address.canonical
+  FROM notes q
+  WHERE coalesce(len(q.data.parents), 0) > 0
+),
 tiered AS (
   SELECT p.address.slug AS slug, p.name.full AS pname, p.nameSort AS psort, p.description AS overview,
          coalesce(p.data.territorial_population.apparent, p.data.territorial_population.actual) AS people,
          (SELECT string_agg('[[' || q.address.slug || '|' || q.name.full || ']]', ', ' ORDER BY q.nameSort)
           FROM notes q
           WHERE list_contains(p.data.parents, q.address.canonical) AND NOT list_contains(coalesce(q.tags, []), 'gm')) AS within,
-         CASE WHEN coalesce(len(p.data.parents), 0) = 0 THEN 1 WHEN NOT EXISTS (SELECT 1 FROM notes q WHERE q.address.canonical = p.data.parents[1] AND coalesce(len(q.data.parents), 0) > 0) THEN 2 ELSE 3 END AS tier
+         CASE WHEN coalesce(len(p.data.parents), 0) = 0 THEN 1 WHEN nested.addr IS NULL THEN 2 ELSE 3 END AS tier
   FROM notes p
   JOIN inland ON p.address.canonical = inland.addr
+  LEFT JOIN nested ON nested.addr = p.data.parents[1]
   WHERE p.type = 'affiliation'
     AND p.subType = 'polity'
     AND NOT list_contains(coalesce(p.tags, []), 'gm')
