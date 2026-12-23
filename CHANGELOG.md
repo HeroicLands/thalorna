@@ -1,5 +1,11 @@
 # thalorna
 
+## 0.2.3
+
+**Rules and items**
+
+- The divination, polearm and psionics icons are built from the masters in the art repository, and the Noun Project copies are gone.
+
 ## 0.2.2
 
 Harholt in Vristwald is exempt from the rule that a place has a resident being, by the owner's decision on #2922, as Arnholt and Iken are.
