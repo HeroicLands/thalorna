@@ -26,12 +26,12 @@ The partition cuts across both of the others. A rain-calling on a pyramid peak d
 
 A moment stands in four counts at once, and [[lore-itsaniclndr|the Itsani Calendar]] keeps them all. Each count gives a working something different.
 
-| Count                                  | Its length                                      | What it gives a working                                                              |
-| -------------------------------------- | ----------------------------------------------- | ------------------------------------------------------------------------------------ |
-| [[lore-itsaniclndr#tsen\|Ts'en]]       | The sun's year of 365 days                      | The season, and the solstices on which the greatest workings fall                    |
-| [[lore-itsaniclndr#tqan\|Tq'an]]       | 260 days of twenty signs and thirteen numbers   | The day's sign, and the meetings of the planets that open a day to a god             |
-| [[lore-itsaniclndr#tsuqal\|Ts'uqal]]   | The moon's month of thirty days                 | The phase: the dark for dreams and the dead, the full moon for the waters            |
-| [[lore-itsaniclndr#ishilan\|Ish'ilan]] | The year of the fixed stars, and the age itself | The great festivals of the ages, and the year of the Fifth Age the working stands in |
+| Count                                  | Its length                                      | What it gives a working                                                            |
+| -------------------------------------- | ----------------------------------------------- | ---------------------------------------------------------------------------------- |
+| [[lore-itsaniclndr#tsen\|Ts'en]]       | The sun's year of 365 days                      | The season, and the solstices on which the greatest workings fall                  |
+| [[lore-itsaniclndr#tqan\|Tq'an]]       | 260 days of twenty signs and thirteen numbers   | The day's sign, and the meetings of the planets that open a day to a god           |
+| [[lore-itsaniclndr#tsuqal\|Ts'uqal]]   | The moon's month of thirty days                 | The phase: the dark for dreams and the dead, the full moon for the waters          |
+| [[lore-itsaniclndr#ishilan\|Ish'ilan]] | The year of the fixed stars, and the age itself | The great festivals of the ages, and the year of the Sun Age the working stands in |
 
 The Tq'an is the count that decides. Each of the visible planets belongs to a god, and the planets keep time with the 260 days. Where a god's planet stands in its count, and which others it meets there, is what the **Reckoner of Conjunctions** reads when he issues the days. The other three counts narrow what the Tq'an allows: a rain-calling needs a day opened to the storm _and_ the dry season, and a dream-reading needs a day opened to the moon's goddess _and_ the dark of the moon.
 
@@ -78,9 +78,9 @@ Each of the Ten has its kind of working, and each is a rite its faith already ke
 
 ### Where the Count Is Kept
 
-A day is not a fact of the sky alone. In the Reckoners' teaching a day has a position only where the priesthood keeps the count, and they keep it at the road shrines. The reckonings travel as knotted _k'otsel_ cords on the [[affiliation-chumishlan|Ch'um Ish'lan]], the Speaking Road, and every road shrine speaks the day at dawn. The Reckoners compute their tables for the cities the cords reach, and for those cities only.
+A day is not a fact of the sky alone. In the Reckoners' teaching a day has a position only where the priesthood keeps the count, and they keep it at the road shrines. The reckonings travel as knotted _k'otsel_ cords on the [[affiliation-chumishlan|Ch'um Ish'lan]], the Swift Word, and every road shrine speaks the day at dawn. The Reckoners compute their tables for the cities the cords reach, and for those cities only.
 
-So the Reckoners' account of the framework's reach is an account of their tables. North of the great desert, where there are no white roads, the tables give no answer. At sea, out of sight of any shrine, they give none. South of [[place-qptlulneok|Q'aptel'ul Ne'ok]], where the last cord from the civilized world is decoded, they give fewer answers with every day's march. Of [[place-xelemixbalrgn|Shelem Ish'bal Region]] beyond the threshold they give none at all. The Reckoners do not say that a working fails in such places, and they do not say why the tables are silent. They say that the tables give no answer there, and they hold that the difference matters. A priest who goes past the end of the tables carries his words and his blood with him and no day to speak them into.
+So the Reckoners' account of the framework's reach is an account of their tables. North of the great desert, where there are no Ember Roads, the tables give no answer. At sea, out of sight of any shrine, they give none. South of [[place-qptlulneok|Q'aptel'ul Ne'ok]], where the last cord from the civilized world is decoded, they give fewer answers with every day's march. Of [[place-xelemixbalrgn|Shelem Ish'bal Region]] beyond the threshold they give none at all. The Reckoners do not say that a working fails in such places, and they do not say why the tables are silent. They say that the tables give no answer there, and they hold that the difference matters. A priest who goes past the end of the tables carries his words and his blood with him and no day to speak them into.
 
 ### What It Can Do, and What It Cannot
 
@@ -90,7 +90,7 @@ By its own rules it does not work on a closed day, it does not improvise, and it
 
 ### The Blank in Every Table
 
-Every table the Reckoners issue has one position it does not publish: the day the Fifth Age ends. The goddess is held to know it. The calculation of it exists, bound in serpent skin in the chambers of [[affiliation-puqilchaqun|Faith of P'uqil Ch'akun]]'s binding temples, and the **Warden of the Sealed Chambers** guards it and shows it to almost no one. A Presiding Ch'alish Tq'an may order a prediction suppressed, and more than one has.
+Every table the Reckoners issue has one position it does not publish: the day the Sun Age ends. The goddess is held to know it. The calculation of it exists, bound in serpent skin in the chambers of [[affiliation-puqilchaqun|Faith of P'uqil Ch'akun]]'s binding temples, and the **Warden of the Sealed Chambers** guards it and shows it to almost no one. A Presiding Ch'alish Tq'an may order a prediction suppressed, and more than one has.
 
 The priesthood teaches that no working can be spoken into that day, because no god will be listening. [[affiliation-tzumaqkalanil|The Serpent Awakeners]] (Ts'umaq K'alanil) teach that the age is already beyond saving, and the recently dead they speak over rise again; the Awakeners say they have pulled those souls back out of the labyrinth. The orthodox priesthood holds that whatever the Awakeners speak is spoken into no day its tables open, and that is why it counts theirs the one heresy it cannot answer by its own means: the framework has no sentence for what they do, and yet something follows when they do it.
 

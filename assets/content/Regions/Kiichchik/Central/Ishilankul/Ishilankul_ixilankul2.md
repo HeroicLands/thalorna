@@ -23,7 +23,7 @@ Ish'ilankul goes dark at night as no other city on the plateau does. No fire bur
 
 ## The City
 
-Four white roads enter the city, one through each of its four quarters, and each quarter climbs its own slope in terraces of white-plastered houses, ward above ward, every ward with its small temple platform and its house of youths. The roads run straight to the center, where the pyramid of the sun stands over the great plaza. The Q'emulmah's palace fills the plaza's northern side: a long front of red-painted columns on a raised terrace, with the courts of the lord's hall behind it and the treasury and the granaries behind those.
+Four Ember Roads enter the city, one through each of its four quarters, and each quarter climbs its own slope in terraces of white-plastered houses, ward above ward, every ward with its small temple platform and its house of youths. The roads run straight to the center, where the pyramid of the sun stands over the great plaza. The Q'emulmah's palace fills the plaza's northern side: a long front of red-painted columns on a raised terrace, with the courts of the lord's hall behind it and the treasury and the granaries behind those.
 
 The market fills the plaza every day. A priest of the solar temple sits at each of its four entrances with a basket, and every trader who comes in pays him one part in twenty of what he carries, in kind or in cacao, before he sets out a mat. That is the priesthood's levy on all trade, and no market on the plateau is exempt from it.
 

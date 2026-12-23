@@ -24,7 +24,7 @@ The streets of Ishtal'hun glitter. Chips of black glass lie in the dust of every
 
 ## The Glass
 
-The ridge above the city is the best source of obsidian on the plateau. Its face is cut back in steps where generations of quarrymen have followed the glass into the hill, and on a sunny afternoon the fresh faces flash like water. The quarrymen bring the glass down in cores the size of a child, and the craft wards of the city work it. Each ward works one thing and pays its tribute in it: blades struck from the core in long, thin strips with a single blow; the ritual knives of the sun's altars; the edges set into the war-clubs of the captive-hunts; and mirrors, ground flat and polished for weeks until they show a face. The mirror-grinders' ward makes the great mirrors with which the Masters of the Living Flame draw the new fire, and every city the white roads reach has a mirror of Ishtal'hun on its pyramid.
+The ridge above the city is the best source of obsidian on the plateau. Its face is cut back in steps where generations of quarrymen have followed the glass into the hill, and on a sunny afternoon the fresh faces flash like water. The quarrymen bring the glass down in cores the size of a child, and the craft wards of the city work it. Each ward works one thing and pays its tribute in it: blades struck from the core in long, thin strips with a single blow; the ritual knives of the sun's altars; the edges set into the war-clubs of the captive-hunts; and mirrors, ground flat and polished for weeks until they show a face. The mirror-grinders' ward makes the great mirrors with which the Masters of the Living Flame draw the new fire, and every city the Ember Roads reach has a mirror of Ishtal'hun on its pyramid.
 
 ## The Taking Field
 
@@ -46,7 +46,7 @@ The ward has taken more orders than the black glass of the lower quarry face can
 
 ## History {#history}
 
-The face of the ridge above the city is cut back in steps where generations of quarrymen have followed the glass into the hill, and the mirror-grinders' ward has made the great mirrors with which the Masters of the Living Flame draw the new fire, so that every city the white roads reach has a mirror of Ishtal'hun. The taking field is where the captive-warriors of the plateau are made, and a warrior from any city who has taken a captive cleanly may come after the war month and ask the Master of Ishtal'hun to test him.
+The face of the ridge above the city is cut back in steps where generations of quarrymen have followed the glass into the hill, and the mirror-grinders' ward has made the great mirrors with which the Masters of the Living Flame draw the new fire, so that every city the Ember Roads reach has a mirror of Ishtal'hun. The taking field is where the captive-warriors of the plateau are made, and a warrior from any city who has taken a captive cleanly may come after the war month and ask the Master of Ishtal'hun to test him.
 
 The ridge above the city has been quarried for generations, and its face is cut back in steps where the quarrymen followed the glass into the hill. The taking field below, where the captive-warriors of the plateau are made, is the other half of the city's trade. The next flame is already filling the mirror-grinders' yards with the largest orders the ward has had ([[lore-lvngflmrnds|The Rounds of the Living Flame]]).
 

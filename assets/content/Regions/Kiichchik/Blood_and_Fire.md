@@ -14,13 +14,13 @@ data: {packFolder: kiichchik}
 
 ## The Guiding Principle {#principle}
 
-_The Kì'ìch'chik believe that all creation, even the gods themselves, is bound to an eternal cycle: born, destroyed, and born again, and that although the end of their world is inevitable, every additional sunrise is theirs to purchase._
+_The Kì'ìch'chik believe that all creation, even the gods themselves, is eternally born, destroyed and born again, and that although the end of their world is inevitable, every day is the fire god's victory over the water god, and their fire and blood are theirs to give to help him win._
 
-The price of a sunrise is paid in blood, and the gods receive blood through fire.
+Blood and fire are given to help the fire god win the day, and the gods receive blood through fire.
 
 ## Blood Is Living Fire {#living-fire}
 
-The Kì'ìch'chik hold that blood and fire are one substance in two forms. A child learns the teaching by watching: a living body is warm and a dead one cold, and a fire must be fed or it dies. The sun warms the earth, and the sun must be fed too.
+The Kì'ìch'chik hold that blood and fire are one substance in two forms. A child learns the teaching by watching: a living body is warm and a dead one cold, and a fire must be fed or it dies. The sun warms the earth, the gods turn it, and the fire god wins each day with the fire and blood given to help him.
 
 The heart is the hearth of the body, the household fire the heart of the house, the temple flame the heart of the city and the sun the heart of creation. Blood is what people give, and fire is how the gods receive it. [[lore-kayikchalixdty|K'ayik Ch'alish]], the Sacred Flame, is the one god who turns a mortal gift into divine substance.
 
@@ -285,7 +285,7 @@ Each god is ascendant on four signs, diminished on four and ordinary on the othe
 
 **The authority of the hierarchy.** [[affiliation-itsanihierarchy|The Itsani Hierarchy]] and [[affiliation-ishilanshulum|The Star House]] hold the account of how prediction, divination and the disposal of offerings bind a Sun Lord, the ruler of a city, to the temples.
 
-**The white roads.** [[affiliation-chumishlan|Ch'um Ish'lan]] runs on the narrow white roads of the temples, and ordinary travelers use the common roads that settlements keep.
+**The Ember Roads.** [[affiliation-chumishlan|Ch'um Ish'lan]] runs on the narrow Ember Roads of the temples, and ordinary travelers use the common roads that settlements keep.
 
 **Independent flames and heresy.** Every flame needs the same sunlight, blood and watch, whoever keeps it. A commission of [[affiliation-shaqalob|the Severers]] judges flames the hierarchy has not sanctioned, and the fire-keepers enforce its judgments.
 

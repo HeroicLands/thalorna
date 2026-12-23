@@ -3,7 +3,7 @@ shortcode: lvngflmrnds
 name: {full: The Rounds of the Living Flame}
 type: lore
 subType: history
-description: "The Living Flame that closes each fifty-two-year round of the Fifth Age: the dawn under cloud at Ne' Ts'umul in 451 BF, and the flame of 590 AF that opened the present round."
+description: "The Living Flame that closes each fifty-two-year round of the Sun Age: the dawn under cloud at Ne' Ts'umul in 451 BF, and the flame of 590 AF that opened the present round."
 tags: [history, kiichchik]
 data:
   culture: kiichchikclt
@@ -13,10 +13,10 @@ data:
       when: -451
       kind: council
       depth: region
-      stated: {calendar: itsaniclndr, text: "3069 FA"}
+      stated: {calendar: itsaniclndr, text: "3041 SA"}
       sources: [affiliation-kayikchalix, place-netsumul, lore-latefire]
       summary: >-
-        At the Living Flame that closes the fifty-ninth round of the Fifth Age, the sun does not come to the mirrors at dawn. A Reckoner of Ages declares the age ended, the high priest of the city refuses to hear it before sunset, and the fire takes in the afternoon. It is the one Living Flame in any city's record at which the sun was late.
+        At the Living Flame that closes the fifty-ninth round of the Sun Age, the sun does not come to the mirrors at dawn. A Reckoner of Ages declares the age ended, the high priest of the city refuses to hear it before sunset, and the fire takes in the afternoon. It is the one Living Flame in any city's record at which the sun was late.
       standing: attested
       where:
         locus: [place-netsumul]
@@ -44,10 +44,10 @@ data:
       when: 590
       kind: council
       depth: region
-      stated: {calendar: itsaniclndr, text: "4109 FA"}
+      stated: {calendar: itsaniclndr, text: "4081 SA"}
       sources: [affiliation-kayikchalix, affiliation-itsanpnthn]
       summary: >-
-        The Living Flame at the winter solstice closes the seventy-ninth round of the Fifth Age. Every temple fire of every city goes out and is drawn again from the sun, and the Presiding Ch'alish Tq'an of the cities come to Kul'taq'an and choose the Q'emul Tq'an who holds the hierarchy until the next flame.
+        The Living Flame at the winter solstice closes the seventy-ninth round of the Sun Age. Every temple fire of every city goes out and is drawn again from the sun, and the Presiding Ch'alish Tq'an of the cities come to Kul'taq'an and choose the Q'emul Tq'an who holds the hierarchy until the next flame.
       standing: attested
       where:
         locus: [place-kultaqan]
@@ -75,7 +75,7 @@ data:
       unresolved: [which Presiding Ch'alish Tq'an was chosen Q'emul Tq'an at the flame]
 ---
 
-The Living Flame is the one darkness the Itsani allow themselves, and it falls once in fifty-two years, when the Tq'an count and the Ts'en year come round to the same opening day. Each flame closes a round of the Fifth Age and opens the next ([[lore-itsaniclndr|The Itsani Calendar]]). In the darkness the priests end the working of every city's [[lore-bloodandfire#blood-flame|Blood Flame]], and every priest's vessel stays cold until the new flame is drawn.
+The Living Flame is the one darkness the Itsani allow themselves, and it falls once in fifty-two years, when the Tq'an count and the Ts'en year come round to the same opening day. Each flame closes a round of the Sun Age and opens the next ([[lore-itsaniclndr|The Itsani Calendar]]). In the darkness the priests end the working of every city's [[lore-bloodandfire#blood-flame|Blood Flame]], and every priest's vessel stays cold until the new flame is drawn.
 
 ## The Late Fire {#late-fire}
 

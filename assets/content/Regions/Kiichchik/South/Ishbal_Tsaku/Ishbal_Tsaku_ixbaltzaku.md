@@ -131,7 +131,7 @@ sohl: {system: {commonSkills: []}}
 
 Ish'bal Tsa'ku holds the land of the [[place-ixbaltzakurgn|Ish'bal Tsa'ku Region]], the mountains, terraced valleys, jungle rivers and western coast that are the richest country of the south. Its cities rival the great ones of [[affiliation-ixilankul|Ish'ilankul]] in grandeur, and its forges make much of the steel the warriors of [[place-kiichchik|Kì'ìch'chik Continent]] carry. The jaguar is its emblem, revered as the spotted image of divine power.
 
-The realm is fully part of the unified priesthood of the [[affiliation-itsanpnthn|Itsani Pantheon]] and bound to the heartland by the _ish'lan ch'upul_, the white roads. The [[affiliation-chumishlan|Ch'um Ish'lan]] reaches it in three to four days from Ish'ilankul, routed through [[affiliation-neokbaate|Ne'ok Ba'ate]] along the great southern white road, and the way-stations on the highland road are well kept. The celestial calendar governs planting and harvest, pilgrimage and sacrifice, and the great pyramids cast their shadows across the terraces.
+The realm is fully part of the unified priesthood of the [[affiliation-itsanpnthn|Itsani Pantheon]] and bound to the heartland by the _ish'lan ch'upul_, the Ember Roads. The [[affiliation-chumishlan|Ch'um Ish'lan]] reaches it in three to four days from Ish'ilankul, routed through [[affiliation-neokbaate|Ne'ok Ba'ate]] along the great southern Ember Road, and the way-stations on the highland road are well kept. The celestial calendar governs planting and harvest, pilgrimage and sacrifice, and the great pyramids cast their shadows across the terraces.
 
 ## Cities and Towns
 
@@ -167,7 +167,7 @@ The round of fifty-two years is near its turning, and the realm's Presiding Ch'a
 
 ## History {#history}
 
-Ish'bal Tsa'ku is bound to the heartland by the great southern white road through Ne'ok Ba'ate and by the one priesthood, and its priests have taken the levy on every cargo for as long as the realm's cords record. No conclave has chosen a Q'emul Tq'an from the south. The six smith kin of Ne' Ki'ahkul have kept the making of the south's steel among themselves, marrying only one another, and owe the Sun Lord a set weight of it each year.
+Ish'bal Tsa'ku is bound to the heartland by the great southern Ember Road through Ne'ok Ba'ate and by the one priesthood, and its priests have taken the levy on every cargo for as long as the realm's cords record. No conclave has chosen a Q'emul Tq'an from the south. The six smith kin of Ne' Ki'ahkul have kept the making of the south's steel among themselves, marrying only one another, and owe the Sun Lord a set weight of it each year.
 
 ## See Also {#see-also}
 

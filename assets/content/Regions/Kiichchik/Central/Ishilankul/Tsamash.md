@@ -63,5 +63,5 @@ The city's name and its rock are explained in the overview. The history of the p
 : river feathers sell here below every landing's price, and the eldest of the merchant guild's elders hears of every large sale
 
 [[scenario-runnerbetween|Between the Two Shrines]]
-: a missing-runner search on the white road outside the city
+: a missing-runner search on the Ember Road outside the city
 :::
