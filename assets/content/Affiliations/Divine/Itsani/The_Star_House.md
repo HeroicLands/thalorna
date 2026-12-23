@@ -51,7 +51,7 @@ data:
         heldBy: 4
       Master of the Cords:
         description: >-
-          Has each city's tables knotted into k'otsel cord and handed to the Speaking Road, and keeps the record of which cord went to which city on which day. Held by a Ts'obanal.
+          Has each city's tables knotted into k'otsel cord and handed to the Swift Word, and keeps the record of which cord went to which city on which day. Held by a Ts'obanal.
         heldBy: 4
       Examiner of Predictions:
         description: >-
@@ -98,11 +98,11 @@ Its name joins _ish'ilan_, a star and the count of the fixed stars, with _sh'ulu
 
 The Star House enables. It speaks one working, [[mysticalability-itsreckoning|The Reckoning]], a few drops of blood on the page at the instant of a conjunction, and it speaks that working more often than any other body speaks any working at all. Everything else it does is arithmetic.
 
-A day-table is the four counts joined. The **Ts'obanal** of the house each carry one count forward: the sun's year, the 260 days, the moon, the fixed stars. A **Table-Maker** joins their figures into one table for one city, because a city's sighting lines and its sacred peak set its counts apart from its neighbors' by a small, fixed amount. The finished table names, for each day of the coming twenty-day months, which of the Ten it is opened to and which it is closed to. The First of the Star House signs it, the **Master of the Cords** has it knotted into _k'otsel_ cord, and the Speaking Road carries it to the city, where the Reckoner checks it against his own stones and issues it.
+A day-table is the four counts joined. The **Ts'obanal** of the house each carry one count forward: the sun's year, the 260 days, the moon, the fixed stars. A **Table-Maker** joins their figures into one table for one city, because a city's sighting lines and its sacred peak set its counts apart from its neighbors' by a small, fixed amount. The finished table names, for each day of the coming twenty-day months, which of the Ten it is opened to and which it is closed to. The First of the Star House signs it, the **Master of the Cords** has it knotted into _k'otsel_ cord, and the Swift Word carries it to the city, where the Reckoner checks it against his own stones and issues it.
 
 The tables travel as conclusions. A city receives its days and never the arithmetic behind them, and the Star House keeps that arithmetic in K'ankul. The rest of the priesthood calls this secrecy. The house calls it the only way to keep one error in one place, where it can be found.
 
-What the tables cannot do, the house says plainly. They are computed for the cities the cords reach. Past the end of the white roads, at sea out of sight of a shrine and south of [[place-qptlulneok|Q'aptel'ul Ne'ok]], the tables give fewer answers with every day's distance, and of [[place-xelemixbalrgn|Shelem Ish'bal Region]] they give none. The house does not say why. It says that the tables give no answer there, and it refuses to compute one.
+What the tables cannot do, the house says plainly. They are computed for the cities the cords reach. Past the end of the Ember Roads, at sea out of sight of a shrine and south of [[place-qptlulneok|Q'aptel'ul Ne'ok]], the tables give fewer answers with every day's distance, and of [[place-xelemixbalrgn|Shelem Ish'bal Region]] they give none. The house does not say why. It says that the tables give no answer there, and it refuses to compute one.
 
 ## Recruitment and Standing
 
@@ -120,7 +120,7 @@ With [[affiliation-shaqalob|the Severers]] the house is aligned and uneasy. Ever
 
 With [[affiliation-tsumulob|the Blood-Workers]] the house quarrels every campaigning season. An army in the field wants its days computed months ahead and as far from the cords as it means to march. The house computes field tables, marks every day beyond the cords' reach as an answer it cannot vouch for, and refuses to open a day because a war-leader needs it. The Blood-Workers call the tables timid. The house calls a day opened to suit a war-leader the shortest road to a closed-day working.
 
-[[affiliation-tzumaqkalanil|The Serpent Awakeners]] (Ts'umaq K'alanil) are its nemesis and its standing danger. A reckoner who works the counts back far enough reaches the first day of the Fifth Age, where every count the house keeps begins. The Awakeners teach that the first day was chosen and not found in the sky, and that a count which begins by choice can end by one. A few reckoners in each generation come to believe it. The house records each one as a failed prediction, in the Keeper of Errors' book, under the reckoner's name.
+[[affiliation-tzumaqkalanil|The Serpent Awakeners]] (Ts'umaq K'alanil) are its nemesis and its standing danger. A reckoner who works the counts back far enough reaches the first day of the Sun Age, where every count the house keeps begins. The Awakeners teach that the first day was chosen and not found in the sky, and that a count which begins by choice can end by one. A few reckoners in each generation come to believe it. The house records each one as a failed prediction, in the Keeper of Errors' book, under the reckoner's name.
 
 ## What It Wants Now {#present}
 

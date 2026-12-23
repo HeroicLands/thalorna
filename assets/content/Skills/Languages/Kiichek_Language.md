@@ -3784,8 +3784,8 @@ data:
     - name: "Ch'um Ish'lan"
       tongue: kiichek
       built: ["ch'um-", "ish'lan"]
-      gloss: the Speaking Road
-    - {name: The Speaking Road, tongue: translation}
+      gloss: the Swift Word
+    - {name: The Swift Word, tongue: translation}
     - name: "Ch'upalel Ish'lan"
       tongue: kiichek
       built: ["ch'upalum", "-el", "ish'lan"]

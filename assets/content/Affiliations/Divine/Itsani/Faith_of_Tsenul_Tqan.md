@@ -3,7 +3,7 @@ shortcode: tzenultqan
 name: {full: Faith of Ts'en'ul Tq'an, en: [The Sun at the World's Edge], kiichek: [Ts'en'ul Tq'an]}
 type: affiliation
 subType: faithtradition
-description: "Order, cosmic law and the solar cycle—the sovereign of the Fifth Age, whose sunrise is bought with blood and never given freely."
+description: "Order, cosmic law and the solar cycle—the sovereign of the Sun Age, whose sunrise the gods turn and whose day the fire god wins with the help of fire and blood."
 tags: [itsani, religion]
 data:
   culture: kiichchikclt
@@ -89,7 +89,7 @@ sohl: {system: {commonSkills: [tzenultqan]}}
 
 **Domain:** Order, Cosmic Law, Solar Cycle
 
-The Faith of Ts'en'ul Tq'an venerates [[lore-tzenultqandty|Ts'en'ul Tq'an]] as the greatest and most terrible of the Itsani gods—the sovereign of the [Fifth Age]{.name data-type="lore/cosmology"}, the maintainer of cosmic order, and the celestial emperor whose constancy alone prevents the return of chaos. He is not worshipped with comfort or mercy. Rather, Ts'en'ul Tq'an demands absolute fidelity to the cosmic cycle, and his worship is one of rigid duty, sacred obligation, and the grim knowledge that upon his shoulders rests the continuation of existence itself. In this theology, the sun does not rise by divine benevolence—it rises because blood has been spilled, because the gods were satisfied with sacrifice, because mortals have kept faith with their burden. His priests preach that there is no grace in the cosmos, only the reciprocal cycle of gift and obligation.
+The Faith of Ts'en'ul Tq'an venerates [[lore-tzenultqandty|Ts'en'ul Tq'an]] as the greatest and most terrible of the Itsani gods—the sovereign of the [Sun Age]{.name data-type="lore/cosmology"}, the maintainer of cosmic order, and the celestial emperor whose constancy alone prevents the return of chaos. He is not worshipped with comfort or mercy. Rather, Ts'en'ul Tq'an demands absolute fidelity to the cosmic cycle, and his worship is one of rigid duty, sacred obligation, and the grim knowledge that upon his shoulders rests the continuation of existence itself. In this theology, the sun does not rise by divine benevolence—it rises because blood has been spilled, because the gods were satisfied with sacrifice, because mortals have kept faith with their burden. His priests preach that there is no grace in the cosmos, only the reciprocal cycle of gift and obligation.
 
 ## Worship
 
@@ -115,7 +115,7 @@ The branch's wealth comes from the tribute of the Ts'enmah's own estates, from a
 
 The solar branch's closest and least troubled partnership is with the fire-keepers of [[affiliation-kayikchalix|K'ayik Ch'alish]]. The two priesthoods share a single theological premise—that the sun is the fire at the world's edge and the hearth-flame its lesser kin—and they share the eternal flames themselves, which the fire-keepers tend and the solar priests use. At the [K'ayik Kul'al]{.name data-type="lore/custom"} ("the Living Flame") the two act as one body, and the Presiding Ch'alish Tq'an ascends the pyramid with the highest fire-priests beside him rather than behind him, a precedence granted to no other branch.
 
-With the astronomers of Ish'ilan Ch'alish the relationship is cooperative in fact and resentful in tone. The solstice hours, the eclipse warnings and the fifty-two-year realignment all come from the observatories, and the solar priesthood cannot function without them; but the goddess of knowledge is held to know when the Fifth Age will end, which is precisely the knowledge the solar branch claims to guard. Presiding Ch'alish Tq'ans have more than once ordered an astronomical prediction suppressed, and the astronomers have more than once let it be known that they were overruled.
+With the astronomers of Ish'ilan Ch'alish the relationship is cooperative in fact and resentful in tone. The solstice hours, the eclipse warnings and the fifty-two-year realignment all come from the observatories, and the solar priesthood cannot function without them; but the goddess of knowledge is held to know when the Sun Age will end, which is precisely the knowledge the solar branch claims to guard. Presiding Ch'alish Tq'ans have more than once ordered an astronomical prediction suppressed, and the astronomers have more than once let it be known that they were overruled.
 
 Toward [[affiliation-puqilchaqun|P'uqil Ch'akun]] the solar branch maintains a posture of wary containment. The storm-serpent's binding rites are necessary and the solar priests fund them, but the serpent-keepers' business is the end of the age, and every ceremony they perform reminds the city that Ts'en'ul Tq'an's sovereignty is temporary. The two branches negotiate constantly over the calendar: how many days may be given to the [Ts'umaq'tsuqalil]{.name data-type="lore/custom"} (Binding of the Serpent) before the city's mood turns from reverence to dread.
 

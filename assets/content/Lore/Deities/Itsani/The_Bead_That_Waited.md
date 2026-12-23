@@ -63,5 +63,5 @@ The road shrine keeper clears the stone at the end of each season and keeps what
 [[affiliation-xilanixlan|Faith of Shilan Ish'lan]]
 : the road priests, the shrine keepers and the Keeper of the Traveler Rolls
 
-[[affiliation-chumishlan|The Speaking Road]]
-: the slow post on the common roads and the fast net on the white roads
+[[affiliation-chumishlan|The Swift Word]]
+: the slow post on the common roads and the fast net on the Ember Roads

@@ -3,7 +3,7 @@ shortcode: piqalkulqat
 name: {full: Faith of P'iqal Kul'qat, en: [Builder of the Sacred Peak], kiichek: [P'iqal Kul'qat]}
 type: affiliation
 subType: faithtradition
-description: "Creation, building and renewal—the goddess who has raised the world five times, teaches that failure is how one learns to build better, and ranks her priests by craft rather than birth."
+description: "Creation, building and renewal—the goddess who has raised the world again and again, teaches that failure is how one learns to build better, and ranks her priests by craft rather than birth."
 tags: [itsani, religion]
 data:
   culture: kiichchikclt
@@ -91,7 +91,7 @@ sohl: {system: {commonSkills: [piqalkulqat]}}
 
 **Domain:** Creation, Building, Renewal, Craftsmanship, Architecture
 
-The Faith of P'iqal Kul'qat teaches that before time had a name, the world was chaos. [[lore-piqalkulqatdty|P'iqal Kul'qat]] took clay and stone and obsidian, and she began to build. She raised mountains, carved canyons, dug sacred pools, and built the firmament of the sky. Not once but five times—when previous ages ended and the structures crumbled back into chaos, P'iqal Kul'qat came again with her tools and knowledge, rebuilding creation anew, never quite the same, always better, always learning from what came before. The [Fifth Age]{.name data-type="lore/cosmology"} is her masterpiece, the culmination of four previous attempts. Yet her work is not finished, for she teaches that creation is never finished. Every pyramid raised by human hands is a participation in her ongoing cosmic work. She is the goddess of all intentional making—invoked by architects, mothers in labor, farmers breaking new ground, and craftspeople of every kind.
+The Faith of P'iqal Kul'qat teaches that before time had a name, the world was chaos. [[lore-piqalkulqatdty|P'iqal Kul'qat]] took clay and stone and obsidian, and she began to build. She raised mountains, carved canyons, dug sacred pools, and built the firmament of the sky. Not once but again and again—when previous ages ended and the structures crumbled back into chaos, P'iqal Kul'qat came again with her tools and knowledge, rebuilding creation anew, never quite the same, always better, always learning from what came before. The [Sun Age]{.name data-type="lore/cosmology"} is her masterpiece, the culmination of all her earlier attempts. Yet her work is not finished, for she teaches that creation is never finished. Every pyramid raised by human hands is a participation in her ongoing cosmic work. She is the goddess of all intentional making—invoked by architects, mothers in labor, farmers breaking new ground, and craftspeople of every kind.
 
 ## Worship
 
@@ -115,7 +115,7 @@ Between great works the branch hires out. Builder-priests raise the reservoirs a
 
 ## Relations
 
-With Ish'ilan Ch'alish the branch is on the easiest terms it keeps with anyone. Both advance by demonstrated competence, both are staffed largely from ordinary families, and the setting of a new sighting-stone is a joint rite. Astronomers lay the lines and builders raise the structure, and the two have between them made the white roads run straight for hundreds of miles wherever the land allows.
+With Ish'ilan Ch'alish the branch is on the easiest terms it keeps with anyone. Both advance by demonstrated competence, both are staffed largely from ordinary families, and the setting of a new sighting-stone is a joint rite. Astronomers lay the lines and builders raise the structure, and the two have between them made the Ember Roads run straight for hundreds of miles wherever the land allows.
 
 Toward [[affiliation-tzenultqan|Ts'en'ul Tq'an]] the branch is politely unimpressed. It builds the solar pyramids and is well paid for it, but its own doctrine holds that every one of them will fall, and its Warden of the Ruins keeps the evidence. The solar priesthood has never found a way to object to this that does not sound like an objection to the goddess herself.
 

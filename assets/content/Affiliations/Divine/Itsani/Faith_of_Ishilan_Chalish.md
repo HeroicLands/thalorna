@@ -112,11 +112,11 @@ Advancement is by examination, conducted in the open before the assembled priest
 
 The most sacred codices are kept in ish'ilan ch'umbal (star-houses), consulted only by authorized priests. The **Keeper of the Star-Houses** holds the authorization list and is, in consequence, one of the most petitioned officials in the city; access to the archive is the branch's chief currency in its dealings with the others, and it is spent deliberately.
 
-Unique among the Itsani gods, Ish'ilan Ch'alish is sometimes understood to know the future—to possess the knowledge of when the [Fifth Age]{.name data-type="lore/cosmology"} will end. This belief gives her priesthood an authority that at times challenges even the supreme power of the Ch'alish Tq'an.
+Unique among the Itsani gods, Ish'ilan Ch'alish is sometimes understood to know the future—to possess the knowledge of when the [Sun Age]{.name data-type="lore/cosmology"} will end. This belief gives her priesthood an authority that at times challenges even the supreme power of the Ch'alish Tq'an.
 
 ### Beyond the Temple
 
-Because the branch trains the only people on the continent who can reliably compute, its members are found far outside the observatories. Temple treasuries, royal surveys, the laying-out of the white roads and the assessment of tribute all pass through astronomer-scribes seconded from Ish'ilan Ch'alish's service, and they remain the goddess's priests while doing it. City-states compete to retain them; a Ts'enmah who mistreats a seconded astronomer finds his successor slow to arrive.
+Because the branch trains the only people on the continent who can reliably compute, its members are found far outside the observatories. Temple treasuries, royal surveys, the laying-out of the Ember Roads and the assessment of tribute all pass through astronomer-scribes seconded from Ish'ilan Ch'alish's service, and they remain the goddess's priests while doing it. City-states compete to retain them; a Ts'enmah who mistreats a seconded astronomer finds his successor slow to arrive.
 
 The branch keeps one house of its own. [[affiliation-ishilanshulum|The Star House]] at K'ankul computes the day-tables for every city the cords reach, and the astronomers of the branch train in its arithmetic before they are given an observatory.
 
@@ -128,7 +128,7 @@ The serpent-keepers of [[affiliation-puqilchaqun|P'uqil Ch'akun]] take the branc
 
 Toward [[affiliation-piqalkulqat|P'iqal Kul'qat]] the relationship is warm, since both branches advance by demonstrated competence and both are staffed largely by people of ordinary birth. Observatories are built to astronomer's specification by builder-priests, and the alignment of a new sighting-stone is a joint rite of the two branches.
 
-The road priests of [[affiliation-xilanixlan|Shilan Ish'lan]] carry the branch's corrections and observations between cities, and the branch in turn surveys their causeways; the white roads run straight for hundreds of miles wherever the land allows, because astronomers laid the lines. The dream-keepers of [[affiliation-naliktzuqal|Nal'ik Ts'uqal]] are the branch's one real intellectual rival, and the rivalry is amiable: both keep vast ordered archives of recorded phenomena, and they argue endlessly about whether a pattern found in dreams is knowledge of the same kind as a pattern found in the sky.
+The road priests of [[affiliation-xilanixlan|Shilan Ish'lan]] carry the branch's corrections and observations between cities, and the branch in turn surveys their causeways; the Ember Roads run straight for hundreds of miles wherever the land allows, because astronomers laid the lines. The dream-keepers of [[affiliation-naliktzuqal|Nal'ik Ts'uqal]] are the branch's one real intellectual rival, and the rivalry is amiable: both keep vast ordered archives of recorded phenomena, and they argue endlessly about whether a pattern found in dreams is knowledge of the same kind as a pattern found in the sky.
 
 ## The Present {#present}
 

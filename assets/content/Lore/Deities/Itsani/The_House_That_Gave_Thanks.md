@@ -66,4 +66,4 @@ The water-priests receive the line's offerings at the first stage of the rain-ca
 : the water-priests, the rain-calling and the serpent-keepers
 
 [[lore-countofsuns|The Count of the Suns]]
-: the recitation of the four dead ages at the Binding of the Serpent
+: the recitation of the dead ages at the Binding of the Serpent

@@ -27,7 +27,7 @@ It is told in every observatory in nearly the same words. [[affiliation-ishilans
 
 Stay where you are. Your failure is in the register now, beside your name, and it will be there when you are Star-Voice, if you become Star-Voice. Before you go down the steps, hear why.
 
-In an early round of the Fifth Age there was an astronomer at an observatory whose name the register keeps and I will not tell you, because he would not want it told. He was the best computer of his city. From the record of the moon and the sun he worked out that on a certain day, at noon, the moon would cross the sun and the sun would go dark. He announced it. The Ts'enmah of that city ordered the markets closed and the captives made ready, and the whole city stood in the plazas at noon on that day with its faces turned up.
+In an early round of the Sun Age there was an astronomer at an observatory whose name the register keeps and I will not tell you, because he would not want it told. He was the best computer of his city. From the record of the moon and the sun he worked out that on a certain day, at noon, the moon would cross the sun and the sun would go dark. He announced it. The Ts'enmah of that city ordered the markets closed and the captives made ready, and the whole city stood in the plazas at noon on that day with its faces turned up.
 
 The sun did not go dark. Noon came and went, and the sun stood in a clear sky, and the city went home. The Ts'enmah fined the observatory a year's tribute, and the astronomer's colleagues did not speak to him.
 
@@ -60,7 +60,7 @@ The Keeper of the Star-Houses keeps every failed prediction in a register of its
 
 :::secret {title="Hooks"}
 
-- A failed prediction entered beside a long-dead candidate's name matches what the sky did last month. The serpent-keepers want the page sealed, the Keeper of the Star-Houses refuses to hand it over, and a copy has already gone out on the Speaking Road.
+- A failed prediction entered beside a long-dead candidate's name matches what the sky did last month. The serpent-keepers want the page sealed, the Keeper of the Star-Houses refuses to hand it over, and a copy has already gone out on the Swift Word.
 - A page in an observatory's codex has been scraped and repainted. The scribe who did it says he was correcting a copying error; the Keeper wants to know what was on it before the next inspection of the serpent-keepers' seals.
   :::
 

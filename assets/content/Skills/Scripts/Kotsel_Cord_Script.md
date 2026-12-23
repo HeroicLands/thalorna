@@ -46,7 +46,7 @@ A place of thirteen is two plain knots and two wrapped ones. The shell knot is t
 
 ## How it moves
 
-Along the _ish'lan ch'upul_—the white roads, narrow raised causeways of fitted limestone—in the hands of the **Ch'umbal** relay runners, and into the priestly scribal houses at the great centers, where bundles are decoded, copied into fresh cord, and archived. A cord bundle is compact, weatherproof, unreadable to an illiterate interceptor, and cannot be skimmed: an enemy who takes one has taken a knot of string.
+Along the _ish'lan ch'upul_—the Ember Roads, narrow raised causeways of fitted limestone—in the hands of the **Ch'umbal** relay runners, and into the priestly scribal houses at the great centers, where bundles are decoded, copied into fresh cord, and archived. A cord bundle is compact, weatherproof, unreadable to an illiterate interceptor, and cannot be skimmed: an enemy who takes one has taken a knot of string.
 
 ## Who has it
 

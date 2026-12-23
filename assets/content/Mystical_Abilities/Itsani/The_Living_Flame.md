@@ -46,4 +46,4 @@ The cloudy sky
 The recovery
 : on the first clear dawn the Master of the Living Flame draws the new flame, and blood is given to it as it takes. The city gives fresh blood to fill the sacred vessel again. Each priest's vessel is consecrated again beside the new flame before it holds blood warm. The priest with the cold staff walks home to have it consecrated.
 
-The solar branch supplies the sanction and the calendar, and the fire branch supplies the mechanism. The last Living Flame was drawn at the winter solstice of 590, and the next closes the eightieth round of the Fifth Age, in the winters just ahead.
+The solar branch supplies the sanction and the calendar, and the fire branch supplies the mechanism. The last Living Flame was drawn at the winter solstice of 590, and the next closes the eightieth round of the Sun Age, in the winters just ahead.
