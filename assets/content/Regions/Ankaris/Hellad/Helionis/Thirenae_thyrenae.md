@@ -116,7 +116,7 @@ sohl: {system: {commonSkills: [helonclng]}}
 
 ## Overview
 
-Thirenae is the city-state whose name on a credential settles the question of where a scholar was taught. It is the oldest of the seven and the most prestigious, one of the three that lead them, and the birthplace of the [[affiliation-panepistmm|Epistémion]], the scholarly federation from which the [[affiliation-ordoarcanis|Thordimalon]] grew. Its academies are the most respected centers of learning in the western part of the [[place-ankrscntnnt|Ankaris Continent]], and students cross [[place-midhalnrgn|Midhalión]] to attend them. About 230,000 people live under its council, and 7,500 of them live in the town of [[place-thyrenae2|Thirenae]], its seat.
+Thirenae is the oldest of the seven city-states and the most prestigious, one of the three that lead them, and the birthplace of the [[affiliation-panepistmm|Epistémion]], the scholarly federation from which the [[affiliation-ordoarcanis|Thordimalon]] grew. Its academies are the most respected centers of learning in the western part of the [[place-ankrscntnnt|Ankaris Continent]], and students cross [[place-midhalnrgn|Midhalión]] to attend them. About 230,000 people live under its council, and 7,500 of them live in the town of [[place-thyrenae2|Thirenae]], its seat.
 
 Patron deity
 : [[lore-marendasdty|Marendas]], goddess of knowledge and wisdom
@@ -131,25 +131,25 @@ Arsir
 
 Power in Thirenae follows a reputation for learning before it follows money. A philosophical council governs the city-state, drawn from the senior scholars of the great academies and from the heads of its oldest patrician families, who have endowed chairs of philosophy, funded libraries and patronized research for generations. The most influential citizens are the most respected thinkers, and they are not always the wealthiest.
 
-A steward who keeps the accounts of a Thirenean gymnasium, asked why his master pays for the benches and the lecturers' fees out of his own purse, answers: "Because a ghimarir who gives the town a good teacher is remembered at the council table, and one who gives it a banquet is remembered by the caterer." The office is an honor that costs the holder money, and in Thirenae the honor is worth it.
+A ghimarir is the patron of a gymnasium. He pays for its benches and its lecturers' fees out of his own purse, so the office is an honor that costs the holder money. The council table remembers a ghimarir who gives the town a good teacher. A patron who gives it a banquet wins no such memory.
 
-The council works inside the constitutional forms all seven city-states keep: a sovereign assembly, a council chosen by lot, audited magistrates, an elected strátimor and an arsir who gives the year his name. [[affiliation-ctysttshlns|City-States of Helionis]] sets them out. This year's arsir is [[being-kmthsagrnds|Kumethis Agóranides]], a senior scholar of the council, who guards the line between arcane theory and practice.
+The philosophical council prepares the business of the citizens' assembly, which stays sovereign. Thirenae keeps the other common Helionite offices as well, and [[affiliation-ctysttshlns|City-States of Helionis]] sets them out. The citizens elect a strátimor to command Thirenae's forces by land and sea, and the arsir gives the year his name. This year's arsir is [[being-kmthsagrnds|Kumethis Agóranides]], a senior scholar of the council, who guards the line between arcane theory and practice.
 
 A student from abroad who stays on to study is a sojourner: taxed, liable to the levy, with no vote and no right to own land. A person can earn the most prestigious education in the west and never vote in the city-state that gave it.
 
 ## The Arcane Order and the Colleges
 
-The Arcane Order was born in these academies, and the town keeps the non-arcane colleges of the original federation, founded [[lore-panepistfnd|around 400 BF]], with real authority. A Thirenean philosopher may study arcane theory without joining the Arcane Order, as long as he does not practice. The line between theory and practice is where the tension lives.
+The Arcane Order was born in these academies, and the town keeps the non-arcane colleges of the original federation, founded [[lore-panepistfnd|around 400 BF]], with real authority. A Thirenean philosopher may study arcane theory without joining the Arcane Order, as long as he does not practice. The colleges and the Arcane Order dispute where theory ends and practice begins.
 
-A clerk of an Arcane Order chapter in [[place-helionis|Helionis]] puts the Arcane Order's side of the line in two sentences: "Read what you like and argue what you like. Our interest begins the day you do it."
+The Arcane Order's chapter in [[place-helionis|Helionis]] lets a philosopher read and argue whatever he likes. Its interest begins on the day he puts it into practice.
 
 ## The Last City
 
-Thirenae was the last city of Helionis to fall, in 312 BF, on terms its arsir [Sothanos Kosamides]{.name data-type="being/npc"} negotiated: the walls were breached at one gate only, the libraries and the colleges were left standing, and the commissioners of [[affiliation-seldan|Seldan]], the Senate, took the [[affiliation-ordoarcanis|College of Arcane Philosophy]] out of the Epistémion (the Academy of Knowledge) the same month ([[lore-heladthyrsiege|the Siege of Thirenae]]). Thirenaeans date their rivalry with [[affiliation-pelagora|Pelagora]] to [[lore-heladpelagtrty|the Treaty]] that put Pelagoran ships along their coast.
+Thirenae was the last city of Helionis to fall, in 312 BF, on terms its arsir [Sothanos Kosamides]{.name data-type="being/npc"} negotiated: the walls were breached at one gate only, the libraries and the colleges were left standing, and the commissioners of [[affiliation-seldan|Seldan]], the Senate, took the [[affiliation-ordoarcanis|College of Arcane Philosophy]] out of the Epistémion (the Academy of Knowledge) the same month ([[lore-heladthyrsiege|the Siege of Thirenae]]).
 
 ## Relations
 
-Thirenae is aligned with the [[affiliation-arldnpnthn|Aureldian pantheon]] and with the Epistémion. Among the city-states, its closest bargain is with [[affiliation-pelagora|Pelagora]]: Thirenae needs Pelagora's fleet, and Pelagora needs the diplomatic connections Thirenae has built, so the two are rivals and partners together. Thirenaeans date the rivalry to the [[lore-heladpelagtrty|Pelagoran Treaty]] of 314 BF.
+Thirenae is aligned with the [[affiliation-arldnpnthn|Aureldian pantheon]] and with the Epistémion. Among the city-states, its closest bargain is with [[affiliation-pelagora|Pelagora]]: Thirenae needs Pelagora's fleet, and Pelagora needs the diplomatic connections Thirenae has built, so the two are rivals and partners together. Thirenaeans date the rivalry to the [[lore-heladpelagtrty|Pelagoran Treaty]] of 314 BF, which put Pelagoran ships along their coast.
 
 ## Commerce and Currency
 
@@ -157,11 +157,11 @@ Thirenae uses the [[lore-vylrncrncy|Vilérian currency]] (Solden / Ardin / Ogdel
 
 ## Current Situation {#present}
 
-The colleges of the Epistémion keep real authority in the town, and the line between arcane theory and practice is the standing tension between them and the Arcane Order. The walled-up gate of the siege stays closed, and the colleges keep its day as a day of silence.
+The Arcane Order's chapter has asked the council to rule, under [[lore-heladconcordat|the Concordat of Theory]], whether a scholar who watches a working fail at a mage-warlord's seat is practicing. The walled-up gate of the siege stays closed, and the colleges keep its day as a day of silence.
 
 ## History {#history}
 
-Thirenae was the last city of Helionis to fall, in 312 BF, on terms its arsir negotiated ([[lore-heladthyrsiege|the Siege of Thirenae]]), and the colleges of the Epistémion stayed standing.
+The Epistémion was founded in Thirenae around 400 BF. The Pelagoran Treaty followed in 314 BF, and two years later Thirenae became the last city of Helionis to fall ([[lore-heladthyrsiege|the Siege of Thirenae]]).
 
 ## See Also
 

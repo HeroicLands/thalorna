@@ -18,17 +18,17 @@ data:
 
 ## Overview {#overview}
 
-In a north where most land is rock, fell or fjord, a dale that grows grain reliably is wealth of the kind a jarl guards closely, and Hvulgdal is that dale. The halls stand on the slopes and the fields lie below them, and in a good year the dale feeds more than its own people. It is a farming dale of the [[place-nrdlndsrgn|Nordlands]], held by **Jarl [[being-hlaskynda|Hlaskinda]] of Hvulgdal**.
+Hvulgdal is a farming dale of the [[place-nrdlndsrgn|Nordlands]], held by **Jarl [[being-hlaskynda|Hlaskinda]] of Hvulgdal**. Most land in the north is rock, fell or fjord. A dale that grows grain reliably is wealth there, and a jarl guards it closely. The halls stand on the slopes and the fields lie below them. In a good year the dale feeds more than its own people.
 
 ## The Jarl and Her Steward of Harvests
 
-Jarl Hlaskinda is known as a wise ruler, and the clearest proof of it is whom she listens to. She values the counsel of her steward of harvests, [[being-flrnrvsdkpr|Flirnorv Seedkeeper]], on everything that grows, and she has given him authority over the management of her lands' harvests: when the fields are sown, what is stored against the winter, and what goes to market.
+Jarl Hlaskinda is known as a wise ruler. Her steward of harvests, [[being-flrnrvsdkpr|Flirnorv Seedkeeper]], runs the dale's farming year on her authority. The sowing, the winter store and the market are his to manage, and she takes his advice on crops and fields.
 
-A farmer of Hvulgdal with a quarrel over seed-corn or a share of the threshing takes it to Flirnorv before the jarl, and the dale accepts his word on it. The dale's harvest songs remember [[being-brldrvgrnshld|Bruldorv Greenshield]], the farmer of the [[doc-heroessgrd|Heroes of Asguard]] who went into the ancient forest to end a drought in [The Age of Halls]{.name data-type="lore/calendar"}, as the counselor to whom a jarl of the dale gave the same charge. The name says what the first settlers valued: _hvulg-_ is a bay that shelters in any wind, and the generic that follows is the one for a dale.
+Farmers of Hvulgdal bring their quarrels over seed-corn and threshing shares to Flirnorv before they go to the jarl, and they accept what he decides. The dale's harvest songs remember [[being-brldrvgrnshld|Bruldorv Greenshield]], the farmer of the [[doc-heroessgrd|Heroes of Asguard]] who went into the ancient forest to end a drought in [The Age of Halls]{.name data-type="lore/calendar"}, as the counselor to whom a jarl of the dale gave the same charge. Hvulgdal's name tells what the first settlers valued. _Hvulg-_ means a bay sheltered from every wind. The rest of the name means a dale.
 
 ## The Present {#present}
 
-The dale's seed-corn sits in a store under the jarl's hall, and Flirnorv Seedkeeper keeps the key to it; the byname comes from that key. Jarl Hlaskinda governs from the halls on the slopes by leaving the farming year to him and keeping for herself the questions only a jarl answers.
+The dale's seed-corn sits in a store under the jarl's hall, and Flirnorv Seedkeeper keeps the key to it; the byname comes from that key. A trader who wants more of the dale's surplus has to bargain with him, not with the jarl.
 
 ## Hooks {#hooks}
 

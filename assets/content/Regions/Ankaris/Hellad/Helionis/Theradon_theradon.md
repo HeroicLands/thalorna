@@ -104,7 +104,7 @@ sohl: {system: {commonSkills: [helonclng]}}
 
 ## Overview {#overview}
 
-Theradon is governed by the citizens who are most certain they ought to be. Its assembly is made up of the wealthiest and most educated of them, who hold that this makes them uniquely qualified to guide the city-state toward justice and virtue, and the same conviction shapes the city-state's manners toward everyone else. It is a Helionite city-state of terraced hillsides in the Helionite interior, known for its philosophers, physicians and natural historians and for an [[affiliation-panepistmm|Epistémion]] chapterhouse. About 190,000 people live under its assembly, and 6,000 of them in the town of [[place-theradon2|Theradon]]. Theradon fell to the [Vilérian Republic]{.name data-type="affiliation/polity"} in 330 BF, the first city of the war to fall, and lost its mage-warlord and his workshop in the same season. The chapterhouse does not teach that year.
+Theradon is a Helionite city-state of terraced hillsides in the Helionite interior, known for its philosophers, physicians and natural historians and for an [[affiliation-panepistmm|Epistémion]] chapterhouse. The wealthiest and most educated citizens dominate its assembly. They hold that wealth and learning make them uniquely qualified to guide the city-state toward justice and virtue, and the same conviction shapes the city-state's manners toward everyone else. About 190,000 people live under its assembly, and 6,000 of them in the town of [[place-theradon2|Theradon]]. Theradon fell to the [Vilérian Republic]{.name data-type="affiliation/polity"} in 330 BF, the first city of the war to fall, and lost its mage-warlord and his workshop in the same season. The chapterhouse does not teach what happened in 330 BF.
 
 Government
 : oligarchic assembly of the wealthiest and most educated citizens
@@ -117,19 +117,19 @@ Arsir
 
 ## Who Decides
 
-The constitution is oligarchic, and it works inside the forms the seven city-states share: a sovereign assembly, a council chosen by lot, audited magistrates, an elected strátimor and a year-naming arsir. What sets Theradon apart is who it admits to the work. The wealthiest and most educated citizens run the city-state, and they treat government as a branch of philosophy. This year's arsir is one of them, [[being-nmdrsafrs|Namidrós Afiros]], a philosopher of the colonnades who has the roads of three hinterland towns in his keeping.
+Every citizen by descent votes in the assembly, but its weight lies with the wealthiest and most educated, and they treat government as a branch of philosophy. A council chosen by lot prepares the business they debate. Each magistrate is audited at the end of his year. The strátimor, elected without limit of terms, commands Theradon's forces by land and sea. The arsir gives the year his name and is drawn from the learned few. This year's arsir is one of them, [[being-nmdrsafrs|Namidrós Afiros]], a philosopher of the colonnades.
 
-The result is real intellectual achievement beside real arrogance. A student from abroad who has been called a barbarian in Theradon describes it this way: "They call everyone beyond the last olive terrace a barbarian, and they say it so kindly that you cannot even be offended properly." The citizens' disdain for the "barbarous" lands beyond [[place-helionis|Helionis]] is barely concealed, yet their philosophers have taken the hard questions of justice, knowledge and the good life seriously, and their work is argued over throughout the civilized world.
+The citizens barely conceal their disdain for the "barbarous" lands beyond [[place-helionis|Helionis]]. They call everyone beyond the last olive terrace a barbarian, the students from abroad included, and they say it kindly. Their philosophers have also taken the hard questions of justice, knowledge and the good life seriously, and their work is argued over throughout the civilized world.
 
 ## Learning and Faith
 
 Scholars from across the realms come to study with Theradon's philosophers, physicians and natural historians. Theradon's libraries hold some of the oldest written texts in the western part of the [[place-ankrscntnnt|Ankaris Continent]], and its colonnades are full of students in dialectic with their teachers. The Epistémion (the Academy of Knowledge) chapterhouse, part of the federation [[lore-panepistfnd|founded around 400 BF]], gives Theradon its standing as a place of study.
 
-The temples of the [[affiliation-arldnpnthn|Aureldian pantheon]] keep high standards of ritual propriety, but the academy is the center of spiritual life, because the pursuit of wisdom is treated here as a sacred duty. Markets are orderly and regulated, and art and architecture are built to elevate the soul and sharpen the intellect. Theradon is sublime and stifling in the same afternoon: beauty and insight beside a narrow certainty about what counts as truth and a proper life.
+The temples of the [[affiliation-arldnpnthn|Aureldian pantheon]] keep high standards of ritual propriety, but the academy is the center of spiritual life, because the pursuit of wisdom is treated here as a sacred duty. Markets are orderly and regulated, and art and architecture are built to elevate the soul and sharpen the intellect. Theradon's beauty and insight stand beside a narrow certainty about what counts as truth and a proper life.
 
 ## Current Situation {#present}
 
-Theradon holds three of the twelve hinterland towns: [[place-nafrithos|Nafrithos]] with its silver, [[place-tumaron|Tumaron]] with its tin and [[place-mubaria|Mubaria]], a caravan town. Hill bands try the gorge road to Tumaron, the silver loads of Nafrithos are the mark every marauder in the mountains wants, and steppe bands raid the road at Mubaria.
+Theradon holds three of the twelve hinterland towns. Its silver comes from [[place-nafrithos|Nafrithos]] and its tin from [[place-tumaron|Tumaron]], and [[place-mubaria|Mubaria]] is its caravan town. This year's arsir has the roads of these three hinterland towns in his keeping, and raiders work all three roads. Hill bands try the gorge road to Tumaron, and every marauder in the mountains wants the silver loads of Nafrithos. Steppe bands raid the road at Mubaria.
 
 ## Commerce and Currency {#commerce}
 

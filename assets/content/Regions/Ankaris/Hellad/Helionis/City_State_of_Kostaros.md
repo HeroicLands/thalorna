@@ -56,7 +56,7 @@ sohl: {system: {commonSkills: [helonclng]}}
 
 ## Overview {#overview}
 
-"Twenty years I have paid the tax and stood the levy," says a sojourner who has kept a shop on the Kostaros coast for that long, "and the assembly has never once asked what I think." A resident foreigner's lot is the same in every Helionite city-state, and what marks Kostaros is its land. It is a coastal city-state of about 70,000 people that governs the district around it, the [[place-kostarosdst|Kostaros District]], which takes in the city of [[place-myrtillos|Mirtelos]]. Kostaros and Mirtelos hold about 50,000 of those people, and the land cannot feed them: the city-state buys its grain by sea. An oligarchy of its wealthy patron families holds the government.
+Kostaros is a coastal city-state of about 70,000 people. It governs the district around it, the [[place-kostarosdst|Kostaros District]], which takes in the city of [[place-myrtillos|Mirtelos]]. Kostaros and Mirtelos hold about 50,000 of those people. The land cannot feed them, so the city-state buys its grain by sea. An oligarchy of its wealthy patron families holds the government.
 
 > Not to be confused with the Bizarian port town of the same name in the [[affiliation-byzarianlg|Bizarian League]], which is the city-state's daughter-port from the colonizing centuries ([[lore-daughtercts|the Daughter-Cities]]).
 
@@ -71,21 +71,21 @@ Arsir
 
 ## Who Decides
 
-Kostaros works inside the forms the seven city-states share. The assembly of citizens is sovereign, a council chosen by lot prepares its business for a year, magistrates answer to an auditor, the citizens elect a strátimor and the arsir names the year. The patron families hold the city's government within those forms. This year's arsir is [[being-ghgnrntzns|Ghígnirion Tázines]], of a patron family in the coasting trade, who wants Kostaros seated among the arbiters before his year ends.
+The patron families run Kostaros, but the assembly of citizens stays sovereign over them. Its business is prepared by a council of citizens chosen by lot for one year and never twice. The magistrates of the markets, walls, treasury and courts serve a year each. At the end of the year an auditor reads each magistrate's year against the oath he swore at the altar of Árdavon. The citizens elect the strátimor, who commands the city-state's forces, and the arsir names the year. This year's arsir is [[being-ghgnrntzns|Ghígnirion Tázines]], of a patron family in the coasting trade, who wants Kostaros seated among the arbiters before his year ends.
 
-Standing is the common Helionite ladder, and the sojourner's complaint belongs to its middle rung: a resident foreigner is taxed and liable to the levy, with no vote and no right to own land. A citizen by descent votes in the assembly and serves in the militia.
+A sojourner of the Kostaros coast is a resident foreigner. He is taxed and liable to the levy, but he has no vote and no right to own land, and the assembly does not ask his opinion. A shopkeeper can pay the tax and stand the levy for twenty years and never once be asked what he thinks. The sojourner's lot is the same in every Helionite city-state. A citizen by descent votes in the assembly and serves in the militia.
 
 ## Current Situation {#present}
 
-Kostaros joined the Games late. The older six city-states let it compete but not sit on the bench of arbiters, and it resents the exclusion. It holds none of the twelve hinterland towns, which five of the seven city-states hold between them, and it feeds its 50,000 people in Kostaros and Mirtelos by sea.
+The older six city-states let Kostaros compete at the Games but not sit on the bench of arbiters, and it resents the exclusion. It has no foothold in [[place-khaddaria|Khaddaria]], the hinterland, where five of the other six city-states hold the twelve fortified towns.
 
 ## History {#history}
 
-In the colonizing centuries, when Helionite cities with more sons than land sent settlers over the sea, Kostaros sent a daughter-port to the Bizarian coast that keeps its mother's name, and the two have been taken for one another since ([[lore-daughtercts|the Daughter-Cities]]). Kostaros fell to the [Vilérian Republic]{.name data-type="affiliation/polity"} in the conquest of 335 to 312 BF ([[lore-helionscnq|The Conquest of Helionis]]). It joined the Games later than the older six, and its place in the Truce rests on that late entry: it keeps the Truce and competes under it, and it is not seated among the arbiters who enforce it.
+In the colonizing centuries, when Helionite cities with more sons than land sent settlers over the sea, Kostaros sent a daughter-port to the Bizarian coast that keeps its mother's name, and the two have been taken for one another since ([[lore-daughtercts|the Daughter-Cities]]). Kostaros fell to the [Vilérian Republic]{.name data-type="affiliation/polity"} in the conquest of 335 to 312 BF ([[lore-helionscnq|The Conquest of Helionis]]). Because it joined the Games after the older six, it keeps the Truce and competes under it without a seat among the arbiters who enforce it.
 
 ## Relations {#relations}
 
-Kostaros is aligned with the [[affiliation-arldnpnthn|Aureldian pantheon]] and shares the [[skill-helonclng|Helonik tongue]] and the festivals of the other six city-states. Within its land lies Mirtelos, a city of 20,000.
+Kostaros is aligned with the [[affiliation-arldnpnthn|Aureldian pantheon]]. Its people speak the [[skill-helonclng|Helonik tongue]], and its festivals are the ones all seven city-states keep. Mirtelos, a city of 20,000, lies within the land it governs.
 
 ## See Also {#see-also}
 

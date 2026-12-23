@@ -42,8 +42,8 @@ Hlaskinda is a 55-year-old woman of medium build who stands 5'9" tall and weighs
 
 # Dossier {#dossier}
 
-Hlaskinda is the [[lore-jarlrnk|jarl]] of [[place-hvulgdal|Hvulgdal]], a farming dale of the [[place-nrdlndsrgn|Nordlands]], and she is known as a wise ruler. In a north where most land is rock, fell or fjord, a dale that grows grain reliably is wealth of the kind a jarl guards closely, and in a good year Hvulgdal feeds more than its own people.
+Hlaskinda is the [[lore-jarlrnk|jarl]] of [[place-hvulgdal|Hvulgdal]], a farming dale of the [[place-nrdlndsrgn|Nordlands]], and she is known as a wise ruler. Her dale grows grain reliably in a north of rock, fell and fjord, and she guards it closely. In a good year Hvulgdal feeds more than its own people.
 
-The clearest proof of her wisdom is whom she listens to. She values the counsel of [[being-flrnrvsdkpr|Flirnorv Seedkeeper]] on everything that grows, and she has made him her steward of harvests, with authority over the management of her lands' harvests: when the fields are sown, what is stored against the winter, and what goes to market. A farmer of the dale with a quarrel over seed-corn or a share of the threshing takes it to Flirnorv before her, and the dale accepts his word.
+Her steward of harvests is [[being-flrnrvsdkpr|Flirnorv Seedkeeper]], a farmer of the lower dale who saved its seed-corn in a wet year. She trusts his judgment on the crops. She has given him charge of the sowing, of the grain kept for winter and of what goes to market. A quarrel over seed-corn or threshing goes to him before it comes to her, and the dale accepts his word.
 
-Her halls stand on the slopes above the fields. She governs the dale from there by leaving the farming year to the man who understands it and keeping for herself the questions only a jarl answers.
+She governs from her halls on the slopes above the fields. She leaves the farming year to her steward and rules on the matters that belong to a jarl.
