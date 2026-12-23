@@ -1644,7 +1644,7 @@ SELECT p.address.slug AS _ref,
        p.name.full AS "Province",
        g.name.full AS "Group"
 FROM notes p
-JOIN notes g ON list_contains(p.data.parents, g.address.canonical)
+JOIN notes g ON list_contains(p.data.parents, 'thalorna-note-' || g.address.slug)
   AND g.type = 'affiliation' AND g.subType = 'polity'
   AND g.state = 'full' AND g.documents IS NULL
   AND NOT list_contains(coalesce(g.tags, []), 'gm')
@@ -1652,7 +1652,7 @@ WHERE p.type = 'affiliation' AND p.subType = 'polity'
   AND p.state = 'full' AND p.documents IS NULL
   AND NOT list_contains(coalesce(p.tags, []), 'gm')
   AND (list_contains(g.data.parents, 'thalorna-note-affiliation-empireakhlth')
-       OR p.address.canonical = 'thalorna-note-affiliation-capitalselat')
+       OR p.address.slug = 'affiliation-capitalselat')
 ORDER BY g.nameSort COLLATE NOACCENT.NOCASE, p.nameSort COLLATE NOACCENT.NOCASE
 ```
 
