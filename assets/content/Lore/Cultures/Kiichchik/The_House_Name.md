@@ -20,7 +20,7 @@ data:
 # terran_analog: "The Rabinal Achí, the K'iche' Maya dance-drama in which a captured warrior and his captor answer each other in long formal speeches and the captive is granted his last requests before his death; Classic Maya captive-taking for the sun's offerings. Departs: the requests turn on names and a ledger, the captive's city tries to ransom him and the vow refuses it, and the reconciliation is one word apiece."
 ---
 
-**The House Name**, _k'elal kil sh'ulum_, is a word-dance of [[place-kultaqan|Kul'taq'an]], the city of [[affiliation-ixilankul|Ish'ilankul]] where the central dispatch of the Speaking Road stands. Two dancers perform it in the great plaza on the first day of Shok'alal, the war month, when the harvest is in and the campaigning season opens, to a slit drum and two shell trumpets. They wear the armor of feathers and leather that a warrior of the plateau wears in procession, and they circle each other, and each of them stops to speak and turns away when he has spoken. The dancer of the captive is a young noble who has not yet been on a campaign. The dance teaches him how a captive speaks.
+**The House Name**, _k'elal kil sh'ulum_, is a word-dance of [[place-kultaqan|Kul'taq'an]], the city of [[affiliation-ixilankul|Ish'ilankul]] where the central dispatch of the Swift Word stands. Two dancers perform it in the great plaza on the first day of Shok'alal, the war month, when the harvest is in and the campaigning season opens, to a slit drum and two shell trumpets. They wear the armor of feathers and leather that a warrior of the plateau wears in procession, and they circle each other, and each of them stops to speak and turns away when he has spoken. The dancer of the captive is a young noble who has not yet been on a campaign. The dance teaches him how a captive speaks.
 
 It is the speech of a war-leader of Kul'taq'an and of the noble he took in a _ch'utik'at_, a captive-hunt, from the independent city of [[place-qokulqat|Q'o Kul'qat]] (the "Twin Pyramid") in [[affiliation-neokbaate|Ne'ok Ba'ate]], across the days between the capture and the summer solstice, when the captive goes up the pyramid of [[lore-tzenultqandty|Ts'en'ul Tq'an]]. Nobody in Kul'taq'an says when the capture was, and the dance gives no Ts'enmah's name. It turns on the rule of [[skill-kiichek|Kì'ì'chek Language]]. A noble's name has three or more elements; kin, the household and equals use its first element alone, and a person of lower standing never does. The war-leader and the captive are of equal standing, so either may use the other's house name, and through the whole dance neither does. Each calls the other by his full name and his title at every speech, so that the audience hears the full names spoken more than twenty times before the end.
 
@@ -46,11 +46,11 @@ The drum stops before each speech and starts again after it. The speeches are gi
 
 **The captive.** Then I have nothing to teach you, and we can go on.
 
-## The Third Speech, at the Road
+## The Third Speech, at the Swift Word
 
 The drum is slow here, and the trumpets are silent. A dancer in a runner's dress crosses the plaza between the two warriors and does not stop, because no one stops a runner.
 
-**The captor.** Ha'maq Ts'alam K'anul Ishkul, noble of the court of Q'o Kul'qat, the road priests have come to my house. Your city has sent to mine on the Speaking Road. Your Ts'enmah has sent jade, two loads of it, the green that comes out of the mountains behind your city. Your house has sent cacao, more than my house has seen in my life. They are at my door. The road priests have carried them, and the road priests want their share for the carrying, and they will have it, because they carry everything and they sell to everyone. Your city wants you home.
+**The captor.** Ha'maq Ts'alam K'anul Ishkul, noble of the court of Q'o Kul'qat, the road priests have come to my house. Your city has sent to mine on the Swift Word. Your Ts'enmah has sent jade, two loads of it, the green that comes out of the mountains behind your city. Your house has sent cacao, more than my house has seen in my life. They are at my door. The road priests have carried them, and the road priests want their share for the carrying, and they will have it, because they carry everything and they sell to everyone. Your city wants you home.
 
 **The captive.** Kul'iq Shak'nal Ts'umul Ishtem, war-leader of Kul'taq'an, I know my city wants me home. I know what two loads of jade is. You know what it is to dedicate a captive and then take a ransom for him.
 
@@ -167,4 +167,4 @@ The city tells the matter of the third request two ways. In the warrior houses t
 : who may use the first element of a name alone, and who may never
 
 [[place-kiichchik|Kì'ìch'chik]]
-: the Speaking Road, its runners and the priests who carry everything
+: the Swift Word, its runners and the priests who carry everything
