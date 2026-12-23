@@ -43,7 +43,7 @@ She was one of the hands who worked the wedding gown for the jarl. The commissio
 
 ### Personality
 
-She is spare, exact and quietly proud. She speaks to the jarl and to a farm girl in the same tone, and she corrects a poor stitch wherever she sees it. She is dry, and her dryness is a form of kindness to apprentices who can take it.
+She is exact and quietly proud. She speaks to the jarl and to a farm girl in the same tone, and she corrects a poor stitch wherever she sees it. She is dry with the apprentices who can take it, and she means it kindly.
 
 ### Motivation
 
@@ -51,7 +51,7 @@ She wants the craft to outlast her. The gown made the town's name, and she fears
 
 ### Strengths
 
-Her hands are fine and steady, her eye is true and she can judge a piece at a glance and name its maker by the knot. She is trusted to price a work and to tell a patron what it is worth.
+She can judge a piece at a glance and name its maker by the knot. She is trusted to price a work and to tell a patron what it is worth.
 
 ### Weaknesses
 

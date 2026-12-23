@@ -22,19 +22,17 @@ ships.
 
 ## The Trade
 
-Wool, hides, salt-fish and timber go out; wine, iron, cloth and manufactures come in. It is a small port
-by any standard but its own, and its shipmasters are competent, conservative and deeply attached to
+Wool, hides, salt-fish and timber go out; wine, iron, cloth and manufactures come in. It is a small port, and its shipmasters are competent, conservative and deeply attached to
 routes their grandfathers used.
 
 Every one of those routes now runs through [[place-ravenmoor|Reivònmuur]] first. Greiwater hulls
 bound for the mainland must call at the Dúnavarren capital to be inspected before they may leave, and
 must call again on the way home; Greiwater regards this as an imposition, has regarded it so for
-generations, and complies without exception. The town's opinion of the [[affiliation-dunavarsynod|Synod]] is unprintable and entirely
-private.
+generations, and complies without exception. The town keeps its opinion of the [[affiliation-dunavarsynod|Synod]] to itself.
 
 ## The Water
 
-The name is honest. The river runs gray with the peat of the interior, the tidal flats below the town
+The river runs gray with the peat of the interior, which gives the town its name. The tidal flats below the town
 are extensive and treacherous, and pilotage into Greiwater is a hereditary trade whose families guard
 their knowledge as closely as any guild.
 

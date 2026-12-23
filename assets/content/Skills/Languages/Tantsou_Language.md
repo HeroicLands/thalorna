@@ -7239,7 +7239,7 @@ sohl:
 # terran_analog: Tantsou is Chinese-shaped, on the model of Mandarin: one syllable to a morpheme, an initial, a final and a tone, words of one or two syllables compounded modifier-first. It leaves out Mandarin's -ang, its bare -e, its q, x, c and z, and every medial glide but w before o, i and en, and y before e and au. A root collides only when it is the Mandarin syllable for the same meaning; a written word of two or more syllables collides when it is a common Mandarin word or a well-known name.
 ---
 
-Tantsou is a tonal tongue of single-syllable words. Fluency measures how much of Tantsou a speaker commands, from a traveler's few words to the full speech of a native speaker. As with all specific languages, this skill inherits its mechanics from the general [[sohl-none-docskill-lang|Language]] skill.
+Tantsou is a tonal tongue built from single-syllable roots. Fluency measures how much of Tantsou a speaker commands, from a traveler's few words to the full speech of a native speaker. As with all specific languages, this skill inherits its mechanics from the general [[sohl-none-docskill-lang|Language]] skill.
 
 The language is known natively as **Tantsou**, the name of the people (_tan_, celestial, and _tsou_, people) and of the country they hold. It is the common tongue of the [[affiliation-tantsouempr|Tantsou empire]]; [[skill-jurthatlng|Jurthati]] is its island daughter. This document gives the sounds, the grammar, the way names are built and the compound words of the court, the calendar and the [[lore-celestlrdr|Celestial Order]]. [[skill-tantsoulng#lexicon|The lexicon]] holds the full word-hoard.
 
@@ -7247,7 +7247,7 @@ The language is known natively as **Tantsou**, the name of the people (_tan_, ce
 
 ## How Tantsou sounds
 
-Tantsou is built of single syllables set side by side. Each syllable is short and complete: one consonant, a vowel, a vowel pair or a vowel after a gliding _w_ or _y_, and at most a soft _-n_ or _-ng_. Most words have one or two syllables, and two is the commonest.
+Tantsou words are built of single-syllable roots set side by side. Each syllable is short and complete: one consonant, a vowel, a vowel pair or a vowel after a gliding _w_ or _y_, and at most a soft _-n_ or _-ng_. Most words have one or two syllables, and two is the commonest.
 
 **The vowels.** Syllables rest on _-ou_, _-ei_, _-o_, _-wo_, _-a_, _-au_, _-wi_, _-ai_ or _-i_, or close on _-en_, _-eng_, _-an_, _-ing_, _-in_ or _-ong_. _-ye_, _-wen_ and _-yau_ are rare. After _w_ and _y_, and in _tui_, the vowels stand without a glide: _-ui_. These finals are the whole of them.
 
@@ -7261,13 +7261,13 @@ Tantsou is built of single syllables set side by side. Each syllable is short an
 
 **Roots that sound alike.** Two or three roots may share a written form, never more, and each root that builds names has a form of its own, except _wo_, which carries both of its senses, divine and warrior, in the names it builds. Roots that share a form share one entry in the lexicon, whose gloss gives each sense in turn.
 
-**What Tantsou leaves out.** _p_, _v_, _x_ and _q_; a _z_ standing alone; a syllable that opens on a vowel; a closing consonant other than _n_ and _ng_; the endings _-ang_ and a bare _-e_; and any mark on a letter. Tone is not written, and a level voice is correct.
+**What Tantsou leaves out.** _p_, _v_, _x_ and _q_; a _z_ standing alone; a syllable that opens on a vowel; a closing consonant other than _n_ and _ng_; the endings _-ang_ and a bare _-e_; and any mark on a letter.
 
 ## Pronunciation Guide
 
-The sound of Tantsou is sung. A syllable is an **initial** and a **final**. It opens on a consonant, rests on an open vowel, a vowel pair or a vowel after a gliding _w_ or _y_, and may close on a soft _-n_ or _-ng_. No hard stop ends a syllable, so speech runs on in a flowing line.
+A syllable is an **initial** and a **final**. The initial is its opening consonant. The final is the rest: the vowel, any glide before it and any _-n_ or _-ng_ after it. No hard stop ends a syllable, so speech runs on in a flowing line.
 
-Speakers lift and lower their voices as they sing a line, but the roman writes no tone, and saying every syllable on a level voice, with only its stress, is correct.
+Speakers lift and lower their voices as they speak, so Tantsou sounds sung. The roman writes no tone, and saying every syllable on a level voice, with only its stress, is correct.
 
 ---
 
@@ -7286,7 +7286,7 @@ Sample phrases and sentences:
 - _Zho teng cheng._ = dragon (_zho_) + sky (_teng_) + ascends (_cheng_) > "The dragon ascends the sky."
 - _Lei wa._ = spirit (lei) + answers (_wa_) > "The spirit answers."
 - _Shou jong._ = water (_shou_) + falls (_jong_) > "The water falls."
-- _Dau chen tsou wa._ = great (_dau_) + emperor (_chen_) + people (_tsou_) + answers (_wa_) > "The people answer the great emperor."
+- _Tsou dau chen wa._ = people (_tsou_) + great (_dau_) + emperor (_chen_) + answers (_wa_) > "The people answer the great emperor."
 
 ### Compounding
 
@@ -7563,7 +7563,7 @@ Names follow a **family-name-first pattern**. The family name (_zhau_) precedes 
 
 ### Example Names
 
-**Male:** Tanzho (Celestial Dragon), Tuija (Iron Blade), Wodao (Great Warrior), Rauleng (Thunder Dawn), Cheiwo (Sacred Scholar), Jingzhin (Golden Boar), Houweng (Calm Wind), Dauhen (Great Tiger), Hozho (Fire Dragon), Mouwo (Sacred Wood)
+**Male:** Tanzho (Celestial Dragon), Tuija (Iron Blade), Dauwo (Great Warrior), Rauleng (Thunder Dawn), Cheiwo (Sacred Scholar), Jingzhin (Golden Boar), Houweng (Calm Wind), Dauhen (Great Tiger), Hozho (Fire Dragon), Mouwo (Sacred Wood)
 
 **Female:** Lwoleng (Lotus-Dawn), Youzhen (Moon-Snow), Meizhi (Dream Star), Weilwo (Jade Flower), Zhouleng (Azure Dawn), Bwiyou (Silver Moon), Houlwo (Peaceful Lotus), Rinyan (Red Cloud), Wongwei (Sea Jade), Lengmei (Radiant Dream)
 

@@ -52,11 +52,11 @@ He has not been seen in Alessar since the spring. He has kept to his villa on th
 
 ### Personality
 
-He is old, and the house on the north hill holds him. His household speaks of him carefully and to nobody outside it.
+His household speaks of him carefully and to nobody outside it.
 
 ### Motivation
 
-He keeps to his villa and receives no one, and his household speaks for him.
+He receives no one, and his household speaks for him.
 
 ### Strengths
 

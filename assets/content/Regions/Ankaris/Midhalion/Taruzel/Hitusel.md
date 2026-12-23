@@ -43,7 +43,7 @@ Hitusel has no watch. A theft from a boat or a house is taken to the council, an
 
 ## The Present {#present}
 
-Hitusel's pits are failing with their master. [[being-dpmnjkdn|Dapuman Jakuduni]] has no son and no apprentice, and the Sazumun buyers who ride up for his hides fear the old way of tanning will end with him. The council's quarrel is the reef. A boat from Sazumun went out round it at night with no Hitusel man aboard and came back whole, so somebody in the town has shown the channel to strangers. The fishermen want the seller found, and [[being-tasrnzttni|Tasiran Zattuni]], First of the Council for the fourth spring, will have to judge a neighbor.
+[[being-dpmnjkdn|Dapuman Jakuduni]] has no son and no apprentice, and the Sazumun buyers fear the old way of tanning will end with him. The council's quarrel is the reef. A boat from Sazumun went out round it at night with no Hitusel man aboard and came back whole, so somebody in the town has shown the channel to strangers. The fishermen want the seller found, and [[being-tasrnzttni|Tasiran Zattuni]], First of the Council for the fourth spring, will have to judge a neighbor.
 
 ## History {#history}
 
@@ -52,7 +52,7 @@ No account dates the first boats on Hitusel's coves. The households of the town 
 ## Hooks {#hooks}
 
 - **The apprentice.** One of the Sazumun buyers offers a party the price of a good horse to find a young hideworker in the city willing to go to Hitusel and learn the old way from Dapuman Jakuduni.
-- **The stranger's boat.** A boat from Sazumun went out round the reef at night without a Hitusel man aboard and came back without striking it. The fishermen want to know who in the town sold the channel.
+- **The stranger's boat.** The fishermen ask a party to find who in the town showed the reef channel to the Sazumun boat.
 
 ## See Also {#see-also}
 

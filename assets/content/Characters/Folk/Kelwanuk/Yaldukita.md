@@ -56,9 +56,7 @@ She knows what he has not admitted. Each strand buys less every year, the debts 
 
 ## Background
 
-Yaldukita was raised at the mouth of the South River, where the Northern Strand arrives each spring. He took the name when the Bear House was small among the coast's houses.
-
-His house has been rising since he took its name, and he has found that the surest way to rise is to give more than the house above him can answer.
+Yaldukita was raised at the mouth of the South River, where the Northern Strand arrives each spring. He took the name when the Bear House was small among the coast's houses, and the house has risen since. He has found that the surest way to rise is to give more than the house above him can answer.
 
 ## Psyche
 
@@ -68,7 +66,7 @@ Yaldukita is generous, loud and watchful. He treats a guest as an honored one an
 
 ### Motivation
 
-He wants the first seat on the coast, and his house remembered as the one that took it. He gives in order to be remembered.
+He wants the first seat on the coast, and his house remembered as the one that took it.
 
 ### Strengths
 
@@ -84,13 +82,13 @@ Welcome
 ### Weaknesses
 
 Every feast raises the next
-: He gives a third feast this winter, and a feast that fails would cost him the seat.
+: If this winter's feast fails, the Bear House loses its chance at the first seat.
 
 Dependent on his captains
 : His wealth comes from raids that his captains lead, and a captain with ambitions of his own is a danger.
 
 Overreaching
-: He means to take the seat before the Eagle House can answer, and a failed feast would cost him more than it costs any other house.
+: He means to take the seat before the Eagle House can answer.
 
 ## Social
 

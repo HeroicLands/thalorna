@@ -43,11 +43,11 @@ The Rulers of Tvurnholm are the governing council of [[place-tvurnholm|Tvurnholm
 
 ## How It Governs {#how-it-governs}
 
-The council posts the gate watch and pays it.
+The council posts the gate watch and pays it. Its watch-captain is [[being-knrvrvskldrk|Knurvorv Skalfaruk]], the marshal of the watch, who answers to the council for the order of the streets.
 
 ## Current Situation {#present}
 
-At every new year the council reads the bounty on Skulfmil Fire-Tongue into its rolls again, and the gate watch looks twice at every bard.
+At every new year the council reads the bounty on Skulfmil Fire-Tongue into its rolls again, and the gate watch looks twice at every bard. This year someone tells the old tale of the riots in the lanes after the watch has passed. The marshal wants the teller found before the reading.
 
 ## History {#history}
 

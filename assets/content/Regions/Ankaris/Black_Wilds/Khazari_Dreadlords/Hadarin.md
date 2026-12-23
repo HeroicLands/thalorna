@@ -64,5 +64,4 @@ The risen Elder dead hunger to destroy all life. Hadarin could not refuse the So
 
 ## Plot Hooks
 
-1. **Knowledge long passed.** What Hadarin knew before the Wall is in the Sovereign's hands, and nothing the living do now recalls it.
-2. **The clan's question.** A Khazár of Clan [Gullád]{.name data-type="affiliation/lineage"} asks a party bound north what is known of how Hadarin was destroyed, and the Game Master decides what the party finds.
+1. **The clan's question.** A Khazár of Clan [Gullád]{.name data-type="affiliation/lineage"} asks a party bound north what is known of how Hadarin was destroyed, and the Game Master decides what the party finds.

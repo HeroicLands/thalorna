@@ -67,7 +67,7 @@ The Faith of [[lore-pozerasdty|Pozeras]] is the faith of travelers, and its prie
 
 ## Worship
 
-The worship of Pozeras is a worship of the road. His faith keeps temples and shrines in cities, but its most characteristic rites take place on roads, at crossroads, in harbor towns, and wherever travelers gather to prepare for journeys. The faithful approach Pozeras with reverence and with practical requests, treating him both as a spiritual guide and as a protector against the ordinary dangers of travel.
+The faith of Pozeras keeps temples and shrines in cities, but its most characteristic rites take place on roads, at crossroads, in harbor towns, and wherever travelers gather to prepare for journeys. The faithful approach Pozeras with reverence and with practical requests, treating him both as a spiritual guide and as a protector against the ordinary dangers of travel.
 
 The greatest festival honoring Pozeras is the [Wanderer's Blessing]{.name data-type="lore/gathering"}, celebrated at the spring equinox when travel becomes safer and more common after the winter season. During this festival, temples of Pozeras open their doors to blessing ceremonies where merchants departing on trade voyages, soldiers marching to distant postings, and adventurers setting out on a venture come before the priesthood to be blessed for the road. The priest anoints the traveler with oil, provides them with a symbol of Pozeras (often a small carved staff or compass), and offers prayers for safe passage and a journey completed. The ceremony includes an oath: the traveler swears to travel honorably, to aid other travelers in distress, and to return safely if possible to make a further offering to the god.
 
@@ -81,7 +81,7 @@ The priesthood of Pozeras is the most decentralized and mobile of the Aureldian 
 
 Below the Tramar stand the **Tramori**, the Keepers of Roads, a scattered body of perhaps fifty to one hundred ordained priests stationed at major junctions, ports, and city centers throughout western Ankaris. These priests maintain temples and waystations, oversee the network of way-shrines along major trade routes, and guide and advise traveling merchants, soldiers, and adventurers. Many Tramori are former travelers themselves, individuals who have spent years on the road and who know their territories well. Some specialize in overland routes, others in coastal and maritime navigation; some are experts in desert crossing, others in mountain passage.
 
-The **Acolytes of the Road**, young initiates serving apprenticeships within the faith, often spend years traveling with experienced priests, learning the routes, the practical skills of navigation, and the spiritual significance of journeys. Their training happens on the road, by doing, and seldom in one place. Many never advance to full priestly status and remain traveling companions, guides and practical assistants.
+The **Acolytes of the Road**, young initiates serving apprenticeships within the faith, often spend years traveling with experienced priests, learning the routes, the practical skills of navigation, and the spiritual significance of journeys. Many never advance to full priestly status and remain traveling companions, guides and practical assistants.
 
 The priesthood keeps the network of **Way-Shrines**, thousands of small temples and way-stations maintained along the major routes of western Ankaris. These range from elaborate stone structures at major junctions to simple roadside shelters that offer protection from weather and space for brief prayer. The shrines are kept up by donations from grateful travelers and by the labor of the faithful. Many individuals fulfill vows by paying to build or repair a particular way-shrine, and that money keeps the network open to all.
 
@@ -97,7 +97,7 @@ Pozeras’s faith and the [[affiliation-ardavon|Faith of Árdavon]] respect each
 
 Pozeras's faith keeps a distant respect for [[affiliation-sacredforge|the Sacred Forge]], whose master smiths forge the weapons, tools, and talismans that travelers carry with them. Some temples of Pozeras keep close ties with Sacred Forge craftspeople and commission from them the blessed talismans and protective objects they give to travelers.
 
-Pozeras’s faith is understood to oppose tyranny, isolation and anyone who restricts travel or knowledge. [[affiliation-blackflame|The Black Flame]]'s followers hoard power and close off distant lands, and so stand against Pozeras's free movement and the sharing of knowledge across borders. The priesthood of Pozeras does not engage in direct warfare or active resistance.
+Pozeras’s faith opposes tyranny, isolation and anyone who restricts travel or knowledge. [[affiliation-blackflame|The Black Flame]]'s followers hoard power and close off distant lands, and so stand against Pozeras's free movement and the sharing of knowledge across borders. The priesthood of Pozeras does not engage in direct warfare or active resistance.
 
 ## Politics {#present}
 

@@ -422,15 +422,15 @@ At drill Dorghár works the young fighters as hard as he fights, to have them re
 
 ### Strengths
 
-He is physically strong, experienced in hand-to-hand combat and a natural leader.
+He is physically strong and experienced in hand-to-hand combat, and he leads the younger fighters at drill.
 
 ### Weaknesses
 
-He cannot say what he feels outside a fight, and his aggression marks the young fighters he trains.
+He cannot say what he feels outside a fight.
 
 ## Social
 
-Dorghár stands with Thornhaven’s war-band and guards its households when danger comes. He follows the War Chief for a muster, not a lord for a lifetime.
+Dorghár follows the War Chief from one muster to the next and owes no lord a lifetime's service.
 
 ### Allies
 
@@ -444,7 +444,7 @@ He has no feud of his own. The Velanthian wardens of the forest posts remember h
 ## Plot Hooks
 
 The Velanthian Agent at the Gate
-: A Velanthian river-prince's agent reaches Thornhaven before a council can meet, and Dorghár is on the gate the day he arrives. The War Chief answers him, and a Velanthian auxiliary is useful and never fully trusted.
+: A Velanthian river-prince's agent reaches Thornhaven before a council can meet, and Dorghár is on the gate the day he arrives. The War Chief answers him. The Velanthian princes find Thornhaven useful as an auxiliary and never fully trust it.
 
 Trained Beside the Band
 : Dorghár trains younger fighters beside the people who have fought with him for years, and the War Chief asks which of them are ready for the next muster. He struggles to say what he feels and asks a party to watch the drill and tell him whether his own aggression has marked the young fighters.

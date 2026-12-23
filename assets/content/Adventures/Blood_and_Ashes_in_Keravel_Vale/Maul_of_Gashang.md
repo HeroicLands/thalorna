@@ -95,7 +95,7 @@ The stone door stands in the back of the cave mouth, carved with the Flame's sig
 
 **Situation.** A large chamber lit by flickering ember-light. The guardian stands in its center and turns toward the party.
 
-**NPCs and threats.** The bound guardian, towering and wreathed in flame, which attacks the unworthy with strength and fire and is not harmed by ordinary weapons.
+**NPCs and threats.** The bound guardian, which attacks the unworthy with strength and fire and is not harmed by ordinary weapons.
 
 **Player choices.** Fight it, invoke the Flame's phrases to make it falter, pass as devotees, or retreat.
 

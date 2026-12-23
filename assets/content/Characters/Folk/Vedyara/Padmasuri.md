@@ -410,7 +410,7 @@ Padmasuri holds the office of **Rojni** in [[affiliation-bharyastan|the Kingdom 
 
 ### The Present
 
-The tribute is renewed at every succession, the Maharava is old, and the martial council has passed over an heir once before for staying home. Her husband is the Maharava [[being-pritivita|Pritivita]], her son is the Yuvarava [[being-kritakana|Kritakana]], and she watches every muster as a mother and as the Rojni.
+The tribute is renewed at every succession, the Maharava is old, and the martial council has passed over an heir once before for staying home. Her husband is the Maharava [[being-pritivita|Pritivita]], her son is the Yuvarava [[being-kritakana|Kritakana]], and she watches every muster.
 
 ## Psyche
 
@@ -420,7 +420,7 @@ Padmasuri is kind, firm and fond of horses. She is liberal with a guest's plate 
 
 ### Motivation
 
-She wants the household's stores intact through every spring's escort. The escort that carries the gold up each spring is the kingdom's yearly proof of itself.
+She wants the household's stores to last through the spring ride that brings the gold tribute home.
 
 ### Strengths
 

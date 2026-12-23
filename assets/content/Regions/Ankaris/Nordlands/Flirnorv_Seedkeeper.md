@@ -43,7 +43,7 @@ He is patient, plain and stubborn. He hears a quarrel to its end before he speak
 
 ### Motivation
 
-He wants the dale to come through every winter with seed left for the spring. A full market is good; an empty seed store is a disaster, and he weighs every bargain on that rule.
+He wants the dale to come through every winter with seed left for the spring. He weighs every bargain against the seed store, and he would rather leave the market short than the store empty.
 
 ### Strengths
 
@@ -61,7 +61,7 @@ He trusts the dale's ways more than any stranger's, and he is slow to bargain wi
 
 ### Enemies
 
-- Traders who want more of the dale's surplus than he will release, and who say the jarl's name ought to shorten the bargain.
+- Traders who want more of the dale's surplus than he will release.
 
 ### Affiliations
 
@@ -69,6 +69,6 @@ He trusts the dale's ways more than any stranger's, and he is slow to bargain wi
 
 ## Plot Hooks
 
-1. **The seed-corn quarrel.** Two farmers bring Flirnorv a dispute over seed-corn, and he asks the party to witness his ruling so that neither can say afterward what was decided.
+1. **The seed-corn quarrel.** Two farmers bring Flirnorv a dispute over seed-corn. He asks the party to witness his ruling so neither farmer can later deny what he decided.
 2. **What goes to market.** A trader wants more of the dale's surplus than Flirnorv will sell, and asks the party to find what would change his mind.
 3. **The empty store.** Seed-corn has gone missing from the store under the jarl's hall, and Flirnorv holds the only key.
