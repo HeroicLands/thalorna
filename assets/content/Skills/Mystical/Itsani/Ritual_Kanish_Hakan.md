@@ -18,7 +18,7 @@ sohl:
 ## Ritual: K'anish Ha'kan
 
 Working
-: The blessing of the seed at the [Chuqtik]{.name data-type="lore/custom"}. Seed inspected by the Ul'omal, blessed, and sown on a day opened to the Giver comes up true to its line and suited to its soil. The working has a second form, the speaking over a failed field, by which a crop that did not ripen is cut, burned and given back as an offering, so that the field's debt is paid
+: The blessing of the seed at the [Chuqtik]{.name data-type="lore/custom"}. Seed inspected by the Ul'omal, blessed and sown comes up true to its line and suited to its soil. The working has a second form, the speaking over a failed field, by which a crop that did not ripen is cut, burned and given back as an offering, so that the field's debt is paid
 
 Position
 : The seed month of the Ts'en count, Shikal, on the days the temple has opened for sowing; the harvest rites fall in K'anishal, the golden flower

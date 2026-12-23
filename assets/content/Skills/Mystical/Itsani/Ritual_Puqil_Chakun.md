@@ -24,10 +24,10 @@ Working
 : Two, for the god's two aspects. The [k'ishkan ch'alish]{.name data-type="lore/custom"}, the rain-calling on the highest pyramid peaks, brings rain onto a city's fields within days, chanted in archaic Kì'ì'chek over poured water. The [Ts'umaq'tsuqalil]{.name data-type="lore/custom"}, the Binding of the Serpent, quiets the god's restless aspect, with its storms and shaking ground, for a season, by the recited names of the dead ages
 
 Position
-: The rain-calling is spoken in the dry months of the Ts'en count, on days the Reckoner opens to the storm, and escalates by fixed stages as the dry season lengthens. The Binding needs a day opened to the storm and the judgment of the Ch'alish Ts'umaq'ob that the god is restless, and the two rarely coincide by chance
+: The rain-calling is spoken in the dry months of the Ts'en count, and escalates by fixed stages as the dry season lengthens. The Binding is spoken only on a day when the storm is ascendant and only when the Ch'alish Ts'umaq'ob judge the god restless, and the two rarely coincide by chance
 
 Cost
-: Rising by stages, as [[mysticalability-itsgreatworkings|Great Workings]] sets out. A routine calling is paid from the water-priests' own account and with the water they pour. A second night on the peak, and then the Ch'alish Ne'tq'an's own ascent, spend from the city's account. The Binding spends from the whole city, with jade and maize besides
+: Rising by stages, as [[mysticalability-itsgreatworkings|Great Workings]] sets out. A routine calling is paid with the water-priests' catalysts and the water they pour. A second night on the peak, and then the Ch'alish Ne'tq'an's own ascent, spend from the city's account. The Binding spends from the whole city, with jade and maize besides
 
 Performed by
 : The ne'tq'an and the Master of the Rain-Calling for the rain; the Keeper of the Binding and the Reckoner of Ages for the Binding of the Serpent

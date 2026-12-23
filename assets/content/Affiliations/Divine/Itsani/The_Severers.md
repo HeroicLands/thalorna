@@ -3,7 +3,7 @@ shortcode: shaqalob
 name: {full: The Severers, kiichek: [Shaq'al'ob]}
 type: affiliation
 subType: order
-description: "The body of the Itsani priesthood that forbids: it pronounces the Blood-Denied sentence, witnesses the Sealed Chambers, and tries every working spoken on a day the tables closed."
+description: "The body of the Itsani priesthood that forbids: it pronounces the Blood-Denied sentence, witnesses the Sealed Chambers, and tries workings spoken on a closed day and every working by anyone who is not a priest."
 tags: [itsani, religion, arcane, law]
 data:
   culture: kiichchikclt
@@ -95,9 +95,11 @@ The **Severers**, _Shaq'al'ob_ in Kì'ì'chek, are the body of [[affiliation-its
 
 ## The Working
 
-The Severers speak almost no workings. Their task is the law that governs everyone else's, and it rests on one rule of [[lore-chumtsena|Ch'um Ts'ena]]: on a day closed to a god, the grammar has no sentence. A priest who speaks a working on such a day has, by orthodox teaching, said nothing. The Severers' law adds the second half. If something follows, it was not a working of the Ten, and whoever spoke it has worked outside the tables.
+The Severers speak almost no workings. Their task is the law that governs everyone else's, and it rests on two rules. The first is the law of the closed day ([[lore-chumtsena#favor|Favor and the Closed Day]]). A bad day is not their concern, because the heavens only make a working harder, and a priest who speaks on one answers to his own branch. A closed day is the law's. A priest who speaks a working on one has, by orthodox teaching, said nothing. The Severers' law adds the second half: if something follows, it was not a working of the Ten, and whoever spoke it has worked outside the tables.
 
-So the order tries the closed day. An **Inspector** establishes the day a disputed working was spoken, checks it against [[affiliation-ishilanshulum|the Star House]] table the city issued, and finds whether anything was worked. A working spoken on an opened day is no concern of the order's, however badly it went. A working spoken on a closed day that did nothing is a priest's error, and is sent back to his branch. A working spoken on a closed day that did something is a closed-day working, and is the Severers' to sentence.
+The second rule is the priesthood's dominion over magic. Only a priest may work. A non-priest who works commits blasphemy, and the law makes it cause for immediate execution ([[lore-bloodandfire#blasphemy|Magic Belongs to the Priests]]). Any priest or officer of the temple may carry out the sentence, and so may any Sun Lord's officer who witnesses the act. The Severers judge afterward.
+
+So the order tries the closed day and the unlicensed working. An unlicensed working is one by anyone who is not a priest, and the order tries it on any day. For a priest's working, an **Inspector** establishes the day it was spoken, checks it against [[affiliation-ishilanshulum|the Star House]] table the city issued, and finds whether the day was closed and whether anything was worked. A priest's working spoken on a day that was not closed is no concern of the order's, however badly it went. A priest's working spoken on a closed day that did nothing is his error, and is sent back to his branch. A priest's working spoken on a closed day that did something is a closed-day working, and is the Severers' to sentence.
 
 The sentence is the **Blood-Denied**, the lowest rung of the priesthood's ladder: barred from offering blood, from the calendar and from the funerary rites. The **Speaker of the Sentence** pronounces it before the temple, with the condemned's lineage present, and the Kì'ì'chek count it the one sentence that outlives the body. Death may follow it. Death never replaces it.
 
@@ -107,9 +109,9 @@ The Severers hold a reason for the law that the rest of the priesthood is not as
 
 **The Awakeners.** [[affiliation-tzumaqkalanil|The Serpent Awakeners]] (Ts'umaq K'alanil) work on no day the tables open, and something follows when they do. The serpent-keepers of [[affiliation-puqilchaqun|Faith of P'uqil Ch'akun]] hunt the cells; the Severers try what the serpent-keepers bring them, and pronounce.
 
-**The charm-sellers.** In every market there are people who sell a blessing, a cure or a curse on any day a buyer asks for one. The Severers hold that such a charm is either nothing, which is fraud and the city's business, or a closed-day working, which is theirs. Most are found to be nothing. The order keeps the few that are not.
+**The charm-sellers.** In every market there are people who sell a blessing, a cure or a curse on any day a buyer asks for one. The Severers hold that such a charm is either nothing, which is fraud and the city's business, or a true working by someone who is not a priest, which is blasphemy and theirs. Most are found to be nothing, and the priests often look the other way. The order keeps the few that are not. A corrupt priest can also bring an innocent seller before it, so a charm-seller's safety depends on his neighbors and on the priests who hold the ward.
 
-**Foreigners who work.** A mage from beyond the ocean knows nothing of the tables and works on whatever day he chooses. In the Severers' law such a working is speech without a day, which is the Awakeners' kind, and the **Examiner of Foreigners** questions any foreigner known to work. A foreigner who does nothing in sight of a shrine is left alone. One who works where the count is kept is tried like a priest.
+**Foreigners who work.** A mage from beyond the ocean is no priest and knows nothing of the tables, and he works on whatever day he chooses, closed or not. In the Severers' law such a working is outside the tables, which is the Awakeners' kind. The law holds that the soulless defile the working, so a foreign practitioner is killed on sight, and the Severers judge afterward. The **Examiner of Foreigners** questions a foreigner suspected of working, and any foreigner caught working who survives. A foreigner who does nothing in sight of a shrine is left alone.
 
 **Forbidden writings.** A codex that sets down a working outside the set forms is burned, and the **Keeper of the Burned** records that it was burned and why, and nothing of what it said.
 

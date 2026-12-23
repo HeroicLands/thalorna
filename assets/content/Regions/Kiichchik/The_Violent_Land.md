@@ -95,7 +95,7 @@ The priests read every quake, burning mountain, dark sky and great wave as the w
 
 **The storm-serpent.** The faith pictures [[lore-puqilchaqundty|P'uqil Ch'akun]] coiled in a thunderhead. His wings are the winds of the great storms, and his coils are the tremors of the ground. His waking is held to end the present age. After a quake or an unseasonable storm, the serpent-keepers of [[affiliation-puqilchaqun|Faith of P'uqil Ch'akun]] bring forward the Binding of the Serpent and recite the remembered ages and their ends.
 
-**What the priests claim.** In the priesthood's account, [[lore-chumtsena|Ch'um Ts'ena]], the Speaking of the Day, can quiet a season of storms and shaking ground at an opened day. The astronomers predict an eclipse to the day, and they do not claim to predict a quake.
+**What the priests claim.** In the priesthood's account, [[lore-chumtsena|Ch'um Ts'ena]], the Speaking of the Day, can quiet a season of storms and shaking ground on a favorable day. The astronomers predict an eclipse to the day, and they do not claim to predict a quake.
 
 **The doors.** The five days at the year's end are [[lore-itsaniclndr#doors|the Five Doors]], days of terrible power. The people hold a quake in the doors to be the gravest of signs, because a hearth thrown down in the doors opens a door.
 
@@ -133,7 +133,7 @@ A quake cracks the fitted paving and throws down the raised sides. A slide burie
 
 ### The Duty and Its Cost {#road-duty}
 
-The [[affiliation-chumishlan#white-roads|temple roads]] belong to the temples, and the temples mend them. The duty runs as follows:
+The [[affiliation-chumishlan#ember-roads|temple roads]] belong to the temples, and the temples mend them. The duty runs as follows:
 
 1. **The report.** The temple's warden who holds the stretch answers for it. The keepers of the way-stations on either side learn of the break from the first runner who cannot pass, and they send word by the next runner.
 2. **The builders.** Builder-priests of P'iqal Kul'qat survey the break and direct the work. The road priests of [[affiliation-xilanixlan|Faith of Shilan Ish'lan]] keep the stretch once it is mended.

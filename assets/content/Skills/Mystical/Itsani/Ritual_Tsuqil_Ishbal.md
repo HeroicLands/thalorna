@@ -24,7 +24,7 @@ Position
 : Death keeps no calendar, so the funerary codices hold a form of the recitation for each night of the Ts'uqal count, and the death-walkers learn all thirty. The night of the moon on which a person dies decides which is said. The Calling falls at the dark of the moon, when the count turns
 
 Cost
-: The family pays a fee, and the fee buys the length and accuracy of the recitation, not the god's favor: the priests sell memory, not mercy. The Ish'bal'ob pay a share from their own account at the third landing of the descent
+: The family pays a fee, and the fee buys the length and accuracy of the recitation, not the god's favor: the priests sell memory, not mercy. Each of the Ish'bal'ob gives his catalyst at the third landing of the descent
 
 Performed by
 : The Speaker of the Trials and the Ish'bal'ob; a road shrine keeper says the short form over a traveler who dies on the road

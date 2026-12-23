@@ -3,7 +3,7 @@ shortcode: ishilanshulum
 name: {full: The Star House, kiichek: [Ish'ilan Sh'ulum]}
 type: affiliation
 subType: order
-description: "The college of reckoners at K'ankul that computes the day-tables for every city the cords reach: the body that opens the days in which the Itsani priesthood can work at all."
+description: "The college of reckoners at K'ankul that computes the day-tables for every city the cords reach: the body that reads each day's favor for the Ten and the days closed to their workings."
 tags: [itsani, religion, arcane]
 data:
   culture: kiichchikclt
@@ -90,15 +90,15 @@ sohl: {system: {commonSkills: [ixilanchalix]}}
 
 "We do not open the days," the First of the Star House says to each year's new reckoners. "The goddess opened them at the creation. We are the only people who can find out which."
 
-The **Star House**, _Ish'ilan Sh'ulum_ in Kì'ì'chek, is the college of reckoners at [[place-kankul2|K'ankul]] that computes the day-tables of [[lore-chumtsena|Ch'um Ts'ena]]. Every city's **Reckoner of Conjunctions** issues the opened and closed days to his priests and his people. In every city the cords reach, the tables he issues them from were made here. The house belongs to the astronomers' branch of [[affiliation-ixilanchalix|Faith of Ish'ilan Ch'alish]], and its reckoners are her priests, but its work is the whole priesthood's: no working of any of the Ten is spoken on a day the Star House has not found open.
+The **Star House**, _Ish'ilan Sh'ulum_ in Kì'ì'chek, is the college of reckoners at [[place-kankul2|K'ankul]] that computes the day-tables of [[lore-chumtsena|Ch'um Ts'ena]]. Every city's **Reckoner of Conjunctions** issues each day's favors and closings to his priests and his people. In every city the cords reach, the tables he issues them from were made here. The house belongs to the astronomers' branch of [[affiliation-ixilanchalix|Faith of Ish'ilan Ch'alish]], and its reckoners are her priests, but its work is the whole priesthood's: no working of any of the Ten is spoken on a day the Star House has found closed.
 
 Its name joins _ish'ilan_, a star and the count of the fixed stars, with _sh'ulum_, a house. It is not one of the star-houses where each observatory keeps its codices. It is the house those star-houses answer to.
 
 ## The Working
 
-The Star House enables. It speaks one working, [[mysticalability-itsreckoning|The Reckoning]], a few drops of blood on the page at the instant of a conjunction, and it speaks that working more often than any other body speaks any working at all. Everything else it does is arithmetic.
+The Star House enables. It speaks one working, [[mysticalability-itsreckoning|The Reckoning]]. At the instant of a conjunction the Reckoner gives his blood to his focus and writes the reckoning on the page. The Star House speaks that working more often than any other body speaks any working at all. Everything else it does is arithmetic.
 
-A day-table is the four counts joined. The **Ts'obanal** of the house each carry one count forward: the sun's year, the 340 days, the moon, the fixed stars. A **Table-Maker** joins their figures into one table for one city, because a city's sighting lines and its sacred peak set its counts apart from its neighbors' by a small, fixed amount. The finished table names, for each day of the coming twenty-four-day months, which of the Ten it is opened to and which it is closed to. The First of the Star House signs it, the **Master of the Cords** has it knotted into _k'otsel_ cord, and the Swift Word carries it to the city, where the Reckoner checks it against his own stones and issues it.
+A day-table is the four counts joined. The **Ts'obanal** of the house each carry one count forward: the sun's year, the 340 days, the moon, the fixed stars. A **Table-Maker** joins their figures into one table for one city, because a city's sighting lines and its sacred peak set its counts apart from its neighbors' by a small, fixed amount. The finished table names, for each day of the coming twenty-four-day months, which of the Ten are ascendant and which diminished, and which workings the day is closed to. The First of the Star House signs it, the **Master of the Cords** has it knotted into _k'otsel_ cord, and the Swift Word carries it to the city, where the Reckoner checks it against his own stones and issues it.
 
 The tables travel as conclusions. A city receives its days and never the arithmetic behind them, and the Star House keeps that arithmetic in K'ankul. The rest of the priesthood calls this secrecy. The house calls it the only way to keep one error in one place, where it can be found.
 

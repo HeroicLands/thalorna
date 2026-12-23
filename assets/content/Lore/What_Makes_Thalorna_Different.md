@@ -44,11 +44,11 @@ The [[lore-khelathiclt|Khelathi]], the people of the river valley of [[place-auk
 
 ## Magic Has Many Grammars
 
-Each tradition of magic has its own rules, its grammar. The [[lore-kiichchikclt|Kì'ìch'chik]] live in pyramid cities on a continent west of Kalihara, and their priests teach that each day is open to one god, to several or to none. [[affiliation-ishilanshulum|The Star House]], a college of astronomers, computes the day-tables, which list the open and closed days for every city on the priesthood's roads.
+Each tradition of magic has its own rules, its grammar. The [[lore-kiichchikclt|Kì'ìch'chik]] live in pyramid cities on a continent west of Kalihara, and their priests teach that each day favors some of the ten gods and turns from others. [[affiliation-ishilanshulum|The Star House]], a college of astronomers, computes the day-tables, which give each day's favors and closings for every city on the priesthood's roads.
 
-The priests teach that a working succeeds only on a day open to its god, and [[lore-chumtsena|the priests' magic]] is paid for in blood. [[affiliation-shaqalob|The Severers]] are the priests who judge workings spoken on closed days. They hold that a working that succeeds on a closed day cannot come from the gods. A foreign mage knows nothing of the tables, so the Severers question any foreigner known to work magic.
+The priests teach that a working is easier on a day that favors its god and harder on a day that does not, and [[lore-chumtsena|the priests' magic]] is paid for in blood. Only a priest may work, and a few days are closed to workings by sacred law. [[affiliation-shaqalob|The Severers]] are the priests who judge workings spoken on closed days and by anyone who is not a priest. They hold that a working that succeeds on a closed day cannot come from the gods. A foreign mage is no priest, and the law has a foreigner caught working magic killed on sight.
 
-**Hook.** Get a foreign mage through a Kì'ìch'chik city while a Severer questions him. The Severers judge only where the tables are kept, and a working at sea, out of sight of a shrine, is outside their reach.
+**Hook.** Get a foreign mage through a Kì'ìch'chik city without anyone discovering that he works magic. The Severers judge only where the tables are kept, and a working at sea, out of sight of a shrine, is outside their reach.
 
 ## One Sky, Many Counts
 
