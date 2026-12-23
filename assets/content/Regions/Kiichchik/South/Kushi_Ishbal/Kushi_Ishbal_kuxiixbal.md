@@ -133,7 +133,7 @@ K'ushi Ish'bal holds the land of the [[place-kuxiixbalrgn|K'ushi Ish'bal Region]
 
 The [[affiliation-chumishlan|Ch'um Ish'lan]] thins here. Its way-stations stand farther apart, runners are harder to find for the cold southern stages, and a message from [[affiliation-ixilankul|Ish'ilankul]] that reaches [[affiliation-kankul|K'ankul]] in two days takes five or six to reach the plateau's outpost towns. Beyond K'ushi Ish'bal the Swift Word falls silent: the last _k'otsel_ cord to arrive is decoded at [[place-qptlulneok|Q'aptel'ul Ne'ok]], and what lies farther south depends on the courage of messengers who carry no priestly mandate.
 
-The plateau's people leave the deep swamp east of the rim to the [[affiliation-nclvlkvst|Enclave of Ilkaivesto]], the Senali conclave there, and the Ts'enmah send nobody to it.
+The plateau's people leave the deep swamp east of the rim to the abandoned grove of [[place-ilkaivesto|Ilkaivesto]], once the seat of the [[affiliation-nclvlkvst|Enclave of Ilkaivesto]], and the Ts'enmah send nobody to it.
 
 ## Cities and Towns
 
@@ -153,7 +153,7 @@ The passes and highland routes between the plateau's towns are disputed among th
 
 ## Current Situation {#present}
 
-The plateau's priests and its Ts'enmah disagree wherever their words differ, and the priests' word prevails. [[being-tsulishkul|Tsul Ishkul]] is Sh'ukelmah of [[place-qptlulneok|Q'aptel'ul Ne'ok]], the garrison town on the southern lip, and he counts the cloaks in each of its storehouses and the [[affiliation-wallsworn|Wall-Sworn]] who have crossed the flats as stores of the same kind. The lords of the passes dispute them from time to time, and the priesthood rules between them. The outpost towns learn the north's news days late, and the Ts'enmah sends nobody to the Senali of the [[affiliation-nclvlkvst|Enclave of Ilkaivesto]] in the swamp east of the rim.
+The plateau's priests and its Ts'enmah disagree wherever their words differ, and the priests' word prevails. [[being-tsulishkul|Tsul Ishkul]] is Sh'ukelmah of [[place-qptlulneok|Q'aptel'ul Ne'ok]], the garrison town on the southern lip, and he counts the cloaks in each of its storehouses and the [[affiliation-wallsworn|Wall-Sworn]] who have crossed the flats as stores of the same kind. The lords of the passes dispute them from time to time, and the priesthood rules between them. The outpost towns learn the north's news days late, and the Ts'enmah sends nobody to the abandoned grove of [[place-ilkaivesto|Ilkaivesto]] in the swamp east of the rim.
 
 ## History {#history}
 

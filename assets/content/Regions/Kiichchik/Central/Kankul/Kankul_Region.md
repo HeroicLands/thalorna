@@ -33,7 +33,7 @@ The visible landscape is dominated by dense tropical jungle, thorny scrubland in
 
 The jungle that blankets K'ankul was not always primary forest; centuries of deliberate landscape management have transformed it into a mosaic of productive and sacred zones. The greatest cities are surrounded by carefully maintained agricultural zones where slash-and-burn maize plots rotate in a 7-year cycle with regenerating forest. Beyond these zones lie wilderness areas reserved for hunting and the gathering of specialty woods, rubber, and medicinal plants. The K'ankul people have learned to read the jungle as the priests read the stars—as a complex, ordered system governed by sacred principles and celestial cycles.
 
-One stretch of high jungle in the interior of the platform, far from every city, has never been worked at all. It is [[place-lirnasto|Lirnasto]], the conclave of the [[lore-flksenali|Senali Folk]], and by an old understanding the realm keeps its people out of it.
+One stretch of high jungle in the interior of the platform, far from every city, has never been worked at all. It is [[place-lirnasto|Lirnasto]], the abandoned grove of the [[lore-flksenali|Senali Folk]], and by an old understanding the realm keeps its people out of it.
 
 ## City-States and Realms
 
@@ -47,7 +47,7 @@ K'ankul's control of sea routes and its monopoly on certain luxuries—particula
 
 Salt is a crucial K'ankul export—produced by evaporation in coastal salt pans, it is exchanged for the grain surpluses of Ish'ilankul and the highland luxury goods. Honey, harvested from stingless bees, flows northward and southward to distant markets. Most valuable of all are the astronomical texts and the services of trained astronomers and mathematicians, who travel to the great temples of Ish'ilankul and beyond to conduct observations and maintain the sacred calendar. A K'ankul scribe or mathematician can command extraordinary compensation, for their knowledge is literally worth its weight in jade.
 
-The system of sacred pools itself generates trade: the rare minerals and salts that precipitate in the water of a sacred pools, the cave pearls and stone formations that are believed to hold mystical power, and the underground waters themselves (which are traded in sealed containers as sacred offerings) flow into the hands of K'ankul merchant families who have inherited the right to harvest specific sacred pools. Pilgrims journey to K'ankul specifically to obtain these pool-touched materials, believing them to carry the sacred power of the pools.
+The system of sacred pools itself generates trade: the rare minerals and salts that precipitate in the water of a sacred pool, the cave pearls and stone formations that are believed to hold mystical power, and the underground waters themselves (which are traded in sealed containers as sacred offerings) flow into the hands of K'ankul merchant families who have inherited the right to harvest specific sacred pools. Pilgrims journey to K'ankul specifically to obtain these pool-touched materials, believing them to carry the sacred power of the pools.
 
 ## Current Situation {#present}
 
@@ -80,4 +80,4 @@ K'ankul quarrels with Ish'ilankul over whether it is a partner or a tributary, a
 : The Walled City on the sea-cliffs
 
 [[place-lirnasto|Lirnasto]]
-: The Senali conclave in the uncut jungle of the interior
+: The abandoned Senali grove in the uncut jungle of the interior

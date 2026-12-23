@@ -21,10 +21,10 @@ Lifespan
 : Long and finite. A dragon of a century is young and one of four centuries is old; the eldest known to be alive are past a thousand years.
 
 Population
-: Unknown, and small. Every dragon known to humans lives far from the west, apart from every other dragon, in country few people cross.
+: Unknown. The Kì'ìch'chik lands hold more dragons than any other country, and most of them go unnamed. Every dragon known to humans lives far from the west, apart from every other dragon, in country few people cross.
 
 Where They Live
-: Fire country and ice country: the wastes of [[place-xelemixbalrgn|Shelem Ish'bal]], the badlands of [[place-chakultzklrgn|Ch'akul Tsa'kul]], the open desert of the [[place-dunhardsrtrgn|Dunhara]], the glaciers of [[place-estrnreach|the Eastern Reach]], the high country behind [[place-nordheim|Nordheim]], and by expedition rumor the interior of [[place-isrncntnnt|Iseron]]
+: Fire country and ice country: the wastes of [[place-xelemixbalrgn|Shelem Ish'bal]] and the badlands of [[place-chakultzklrgn|Ch'akul Tsa'kul]] in [[place-kiichchik|Kì'ìch'chik]], the continent with the most dragons ([[lore-violentland#creatures|The Violent Land]]), the open desert of the [[place-dunhardsrtrgn|Dunhara]], the glaciers of [[place-estrnreach|the Eastern Reach]], the high country behind [[place-nordheim|Nordheim]], and by expedition rumor the interior of [[place-isrncntnnt|Iseron]]
 
 The **dragons** are a mortal people. They hatch, grow, age slowly and die, and what sets them apart from every other people is the size of their souls: so great that the magic of the world comes apart near them, so great that their dead are a power in the spirit realm, and so great that a dragon's soul is worth stealing at the moment it leaves the body. That last fact governs their lives. A dragon can be killed, and the danger that governs it is the loss of its soul at death, so by custom a dragon is guarded as it dies, and the whole folk is organized around a good death.
 
@@ -52,7 +52,7 @@ A young dragon is restless and quick to anger, ranges far and is seen often. A m
 
 ## The Unraveling {#the-unraveling}
 
-A dragon's channeling fills the currents of magic for a long way round it, and a framework built by a human mage does not hold there. The working starts, finds the power it was built on gone or moving, and comes apart in the caster's hands; the half-shaped power strikes the mage, the ward, or whatever stands nearest. This was the dragons' use to the Republic in the war: a legion with a dragon over it could not be touched by the great mages of Helionis, and a Helionite city with a dragon over it lost every working it held at once.
+A dragon's channeling fills the currents of magic for a long way round it, and a framework built by a human mage does not hold there. A priest's invocation of blood is a working like any other and comes apart in the same way ([[lore-bloodandfire|Blood and Fire]]). The working starts, finds the power it was built on gone or moving, and comes apart in the caster's hands; the half-shaped power strikes the mage, the ward, or whatever stands nearest. This was the dragons' use to the Republic in the war: a legion with a dragon over it could not be touched by the great mages of Helionis, and a Helionite city with a dragon over it lost every working it held at once.
 
 That is what makes a dragon's anger a disaster. When a dragon comes down on a city, every ward, every standing working and every mage in it fails together and violently, and a city that runs on its workings comes apart as if the ground had moved. Near a [[lore-flksenali|Senali]] grove a working never begins; near a dragon it begins and breaks. The Senali muffle magic and the dragons unravel it, and a mage fears the second more.
 
@@ -133,6 +133,8 @@ The expeditions that come back from Iseron say that an old ice dragon holds its 
 Most humans have never seen a dragon, and in the west most do not believe in them. The Helionite academies teach that there never were any; the [[lore-aelendnppl|Áelendan People]] hold that the Republic's mounts were great drakes that men called dragons; the Empire says nothing. Where dragons live, the people round them know them as neighbors of a dangerous kind: a power to be paid, avoided or petitioned through its seneschal, and a household to trade with.
 
 The [Thordimalon]{.name ref=affiliation-ordoarcanis lang="vyl"} has a reason to fear dragons that has nothing to do with the debt. Every dragon's ground is country where the Order's mages cannot work and its writ cannot be enforced, and every dragon treats every mage as a threat to its death. The Order hopes the dragons forget, and spends money on learning where they are.
+
+**Kì'ìch'chik.** Dragons are more common in [[place-kiichchik|Kì'ìch'chik]] than anywhere else, and their relations with the people there are largely antagonistic. The dragons know the Kì'ìch'chik fear and hate outsiders. The dragons themselves are hostile to humans. They are still vulnerable to human hunting parties, even though they are more common there. So they keep to themselves and defend themselves and their territory vigorously.
 
 **The Senali groves** are the other places where magic goes silent and the dead do not rise. A dragon and a grove are natural allies, or rivals for the same people fleeing the Order.
 

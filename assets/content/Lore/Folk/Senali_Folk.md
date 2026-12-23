@@ -144,7 +144,7 @@ By the time humanity began to build cities and keep records, the Senali were alr
 
 ## The Enclaves
 
-The Senali live in scattered enclaves on every continent but Iseron and Kalihara, so far as is known, and an enclave is a grove and its people. These are not cities in any human sense. Each is an old forest that is awake: trees far older than the land around them suggests, water kept clear by the roots, and a wood that attends to every step a visitor takes and does not let a stranger leave by the way he came.
+The Senali live in scattered enclaves on every continent but Iseron, Kalihara and Kì'ìch'chik, so far as is known, and an enclave is a grove and its people. These are not cities in any human sense. Each is an old forest that is awake: trees far older than the land around them suggests, water kept clear by the roots, and a wood that attends to every step a visitor takes and does not let a stranger leave by the way he came.
 
 The forest protects an enclave. A path that leads to one uninvited leads somewhere else, because the network closes it and opens another; a traveler who approaches without welcome walks in circles, loses track of time, or is turned back at the edge without seeing anyone. None of this is hostile. The Senali have no interest in harming lost travelers, and a grove they steer turns a stranger out unhurt.
 
@@ -230,9 +230,9 @@ Why the Senali have opened themselves to the Áelendan and the Élavendren royal
 
 The [[affiliation-tantsouempr|Empire of Tantsou]] has a different kind of relationship with them—one that the Senali appear to have entered not out of affinity but under some form of coercion or obligation. The details are obscure even by Senalian standards, and western scholars know almost nothing about it. What is clear is that the Senalian enclaves within Tantsou's borders maintain a degree of formal contact with the imperial court that exists nowhere else in the world—not even in Élavendre. Whether this was negotiated, compelled, or arose from circumstances that predate human memory is a question the Senali will not answer and the [Celestial Bureaucracy]{.name data-type="affiliation/governmental"} considers settled. A grove cannot move, and an empire that holds the fire and the roads around it holds the people in it. The arrangement is ancient, and it endures. The Senali grew the living focus of the empire's great wall, [[place-tantsouwall|the Palewall]], and with the Khazari they engraved the sigils of its northern stone; the wall stands beyond the northern enclaves, and the Senalian forests behind it are ground the dead of the north cannot cross. The Senali of Tantsou are a case of their own: the empire files them in its caste order, and nothing said of the Senali elsewhere settles how they stand there.
 
-### Kì'ìch'chik
+### Kì'ìch'chik {#kiichchik}
 
-The Senali keep three conclaves in [[place-kiichchik|Kì'ìch'chik]]: [[place-hersellonku|Hersellonku]] in a deep pine forest of the north, [[place-lirnasto|Lirnasto]] in the jungle of the central lowlands and [[place-ilkaivesto|Ilkaivesto]] in a swamp of the south, just north of the wastes. Their contact with the peoples there is the thinnest of any of these exceptions. The Senali of the conclaves have little to do with humans and give their attention to the country they live in. The one arrangement is an understanding with the realm of [[affiliation-kankul|K'ankul]], whose people stay out of Lirnasto's jungle and do not disturb those who live there. The peoples near the other two conclaves keep away from them without any arrangement at all.
+The Senali kept three conclaves in [[place-kiichchik|Kì'ìch'chik]]: [[place-hersellonku|Hersellonku]] in a deep pine forest of the north, [[place-lirnasto|Lirnasto]] in the jungle of the central lowlands and [[place-ilkaivesto|Ilkaivesto]] in a swamp of the south, just north of the wastes. All three are now abandoned groves, and no Senali are known on the continent. The peoples near them keep away from the groves. The realm of [[affiliation-kankul|K'ankul]] keeps its people out of Lirnasto's jungle by an old understanding with a people who are no longer there. The land of Kì'ìch'chik is violent, and what the Senali left is told under [[lore-violentland#elders|the Elders of the land]].
 
 ## See Also {#see-also}
 
@@ -249,7 +249,7 @@ The Senali keep three conclaves in [[place-kiichchik|Kì'ìch'chik]]: [[place-he
 : Formal contact, possibly coerced; see [[lore-elderraces|Elder Races]]
 
 [[place-kiichchik|Kì'ìch'chik]]
-: Three conclaves, a northern forest, a central jungle and a southern swamp
+: Three abandoned groves, a northern forest, a central jungle and a southern swamp
 
 [[place-vrystwald|Vristwald Region]]
 : Known to contain Senalian enclaves

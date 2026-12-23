@@ -25,7 +25,7 @@ The land changes with the realm. Ish'ilankul is volcanic highland with terraced 
 
 ## Peoples {#peoples}
 
-The heartland is [[lore-kiichchikclt|Kì'ìch'chik]] country from coast to coast: the pyramid cities, the farming towns of their valleys and the river villages of Shelem all keep the one calendar and the one priesthood, and speak Kì'ì'chek. The one other people of the center are the [[lore-flksenali|Senali]], whose conclave of [[place-lirnasto|Lirnasto]] stands in the uncut high jungle of the K'ankul lowlands, and whom the realm of K'ankul keeps its people away from by an old understanding.
+The heartland is [[lore-kiichchikclt|Kì'ìch'chik]] country from coast to coast: the pyramid cities, the farming towns of their valleys and the river villages of Shelem all keep the one calendar and the one priesthood, and speak Kì'ì'chek. The one other mark of the center is the abandoned grove of the [[lore-flksenali|Senali]] at [[place-lirnasto|Lirnasto]], in the uncut high jungle of the K'ankul lowlands, which the realm of K'ankul keeps its people away from by an old understanding.
 
 ## Realms {#realms}
 

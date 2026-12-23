@@ -3,7 +3,7 @@ shortcode: nclvhrsllnk
 name: {full: Enclave of Hersellonku, demonym: Hersellonkunu}
 type: affiliation
 subType: polity
-description: "The Senali of Hersellonku, the northern conclave of Kì'ìch'chik, who hold the far ridges of the Pine Country beyond the Pine People's last village and take no part in the Grove's affairs."
+description: "The former Senali conclave of Hersellonku in Kì'ìch'chik, now an abandoned grove with no people."
 tags: []
 data:
   lang: sina
@@ -13,7 +13,7 @@ data:
   governance:
     model: custom
     summary: >-
-      How the Senali of Hersellonku govern themselves is not known outside the far ridges. As among all the Senali, a lord is raised by every voice, for things done, and holds no land or hearth by it.
+      The Senali of Hersellonku governed themselves as the Senali do: a lord was raised by every voice, for things done, and held no land or hearth by it.
     ranks:
       - level: 0
         title: Vyerka
@@ -29,10 +29,10 @@ data:
           A Senalo of Hersellonku raised to the conclave's respect for things done and by every voice. The standing is a rank and not a holding: a lord holds no ground and governs nothing by it.
     offices:
       Mervunno: >-
-        The conclave's head office. Who holds it, and how, is not known outside the far ridges.
+        The conclave's head office, held while the conclave lasted.
   seat: hersellonku
-  population: {actual: 90, apparent: null}
-  territorial_population: {actual: 90, apparent: null}
+  population: {actual: 0}
+  territorial_population: {actual: 0}
   economy: []
   lore: [flksenali]
   parents: []
@@ -43,60 +43,37 @@ sohl: {system: {commonSkills: [senalilng]}}
 
 ## Overview {#overview}
 
-The **Enclave of Hersellonku** is the community of the [[lore-flksenali|Senali Folk]] at [[place-hersellonku|Hersellonku]], the northernmost of the three conclaves they keep in [[place-kiichchik|Kì'ìch'chik]]. It lies in the deep pine wood on the far ridges of the [[place-tsitarargn|Pine Country]], where the rock and the cold lakes run on into country with no villages at all. Nobody outside it has counted its people. The [[affiliation-osetakona|Osetakona]] of the Grove know it only as the far ridges that the hidden people hold, and it asks nothing of them.
+The **Enclave of Hersellonku** was the community of the [[lore-flksenali|Senali Folk]] at [[place-hersellonku|Hersellonku]], the northernmost of the three conclaves the Senali kept in [[place-kiichchik|Kì'ìch'chik]]. It lay in the deep pine wood on the far ridges of the [[place-tsitarargn|Pine Country]], where the rock and the cold lakes run on into country with no villages at all. No Senali live there now. The grove it kept stands abandoned, and nobody outside it counted its people while it lasted. The [[affiliation-osetakona|Osetakona]] of the Grove know the far ridges as the place the hidden people kept, and they still hunt elsewhere.
 
-## How It Is Ruled {#how-it-is-ruled}
+## How It Was Ruled {#how-it-is-ruled}
 
-A Senalo of Hersellonku belongs to a hearth the conclave keeps. The [[lore-senaliclt|Senali]] raise a lord for things done, by every voice, and a lord's standing is a rank and not a holding. One the conclave drives out is _vyerka_, an outlaw, given no standing or shelter.
+A Senalo of Hersellonku belonged to a hearth the conclave kept. The [[lore-senaliclt|Senali]] chose a lord by unanimous agreement, in recognition of deeds. A lord gained rank and no land. One the conclave drove out was _vyerka_, an outlaw, given no standing or shelter.
 
-Nothing the conclave decides is carried out of the pines. The Pine People hear of its decisions only by what the far ridges do.
+Nobody outside Hersellonku ever knew who spoke for it.
 
-:::secret {title="The ommenda and its Keeper"}
-About ninety Senali live at Hersellonku. The hearths decide in an _ommenda_, a council that speaks until it agrees. The Keeper of the Stillness, the _mervunno_, sits in it, keeps the silence in which it speaks and says aloud what it concludes. The Keeper is [[being-sorvelittakrsn|Sorvelitta Kersonto]], and it is the Keeper who drives out an outlaw when the ommenda asks it.
+:::secret {title="The Keeper"}
+The conclave raised from among its lords the Keeper of the Stillness, the _mervunno_. The last Keeper was [[being-sorvelittakrsn|Sorvelitta Kersonto]], who left with the rest of the conclave. The Keeper sat in the _ommenda_, the council that spoke until it agreed, kept the silence in which it spoke and said aloud what it concluded.
 :::
 
 ## Current Situation {#present}
 
-The hunting bands driven south from the far woods are crowding the Pine People's hills and turning toward the ridges the Pine People leave alone. They come back from the pines days late and say they were gone for one, and one has not come back.
+The enclave is gone. The hunting bands driven south from the far woods crowd the Pine People's hills and turn toward the far ridges. They come back from the pines days late and say they were gone for one, and nobody keeps them out.
 
-:::secret {title="What the council has not agreed"}
-The ommenda has met more often since the bands came. It has not agreed to turn them back by force and has not agreed to let them in, and until it agrees the pines do the turning: a hunter is walked in a circle, set down by a lake he has already passed, and sent home. The Mervunno holds the silence while the hearths argue, and the argument is older than the bands, because the hearths disagree on whether the Senali keep these ridges for themselves or for the wood.
-
-Hersellonku wants the hunting bands out of the ridges, and the council has not agreed how far it will go to turn them.
-:::
-
-## Defense {#arms}
-
-Walls and armies do not protect a Senali conclave. The land does. A path toward the far ridges bends back to a lake already passed, a party that sets out to cross a ridge comes down on the side it started from, and sound carries a long way where there is little of it. No dwelling, fire or trail has been found by anyone who has looked.
-
-## The Far Lakes {#holdings}
-
-The conclave's country is the deep pine wood beyond the Pine People's last village: white and red pine older than any the canoe makers cut, a floor of needles and moss, and lakes clear to the bottom.
-
-:::secret {title="The hearths on the far lakes"}
-The hearths stand on the islands and stony shores of the far lakes, in dwellings of living pine that the conclave's grower sings into the shape of a house. A canoe passes within a spear's cast of them without seeing one. Hersellonku has raised nothing in stone or timber, as no Senali enclave does.
+:::secret {title="Why the conclave is gone"}
+The Senali left after the destruction that ended the age before this one, when the violence of the land brought down their hearths. They went to a less violent part of Thalorna. What remains is the abandoned grove described under [[lore-flksenali#abandoned-groves|Abandoned Groves]]. The Game Master decides whether any Senalo returns for the dead who lie in its earth.
 :::
 
 ## History {#history}
 
-The Senali kept the far ridges before the Pine People came to the Grove, and the Pine People say only that the far ridges belong to the hidden people and that they hunt elsewhere. No gift has passed in either direction.
-
-## Relations {#relations}
-
-- **[[affiliation-osetakona|The Osetakona]]** leave the far ridges alone. The canoe makers of the Grove take their pines from the near ridges, and the Pine People's speaker at [[place-kenrisaten|Snow Place]] sends nobody into the wood.
-- **The hunting bands of the far woods** are the only people pressing on the ridges, and the conclave has not answered them.
-- **[[affiliation-nclvlrnst|Enclave of Lirnasto]]** and **[[affiliation-nclvlkvst|Enclave of Ilkaivesto]]**, the conclaves of the center and the south, keep their own counsel, and the three take no part in one another's affairs.
+The Senali kept the far ridges before the Pine People came to the Grove. The Pine People say only that the far ridges belonged to the hidden people.
 
 ## See Also {#see-also}
 
 [[place-hersellonku|Hersellonku]]
-: the conclave's seat
+: the abandoned grove
 
 [[place-tsitarargn|Pine Country]]
-: the Grove's northern edge, where the conclave lies
-
-[[affiliation-osetakona|Osetakona]]
-: the nation of the Grove that borders it
+: the country around it
 
 [[lore-senaliclt|The Senali]]
 : the culture

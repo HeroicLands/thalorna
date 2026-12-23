@@ -145,11 +145,11 @@ The pool-centered spirituality of K'ankul has produced a distinct tradition with
 
 ## The Understanding
 
-K'ankul keeps an understanding with the [[lore-flksenali|Senali Folk]] of [[place-lirnasto|Lirnasto]], the conclave in the high jungle of the platform's interior: the realm's people stay out of that jungle and do not disturb those who live there. Every Ts'enmah holds to it, and the Ha'nalmah of the towns along the forest's edge turn back hunters, rubber-tappers and gatherers where the old trees begin. The realm's books do not say when or how the understanding was made, and the Senali take no other part in the realm's affairs.
+K'ankul keeps an understanding with the [[lore-flksenali|Senali Folk]] of [[place-lirnasto|Lirnasto]], the abandoned grove in the high jungle of the platform's interior: the realm's people stay out of that jungle and do not disturb it. Every Ts'enmah holds to it, and the Ha'nalmah of the towns along the forest's edge turn back hunters, rubber-tappers and gatherers where the old trees begin. The realm's books do not say when or how the understanding was made, and no Senalo has taken any part in the realm's affairs.
 
 ## Current Situation {#present}
 
-K'ankul's cities compete in reckoning, and the contest is live. [[being-tsltlishkksh|Ts'ultel Ishkul K'ushi]], Ts'enmah of K'ankul, rose as a court reckoner and still checks his own reckoner's figures. [[being-neishqemul|Ne' Ish Q'emul]] is Ts'obanal of Ne' Ch'akalkul, and her count of the dawn star's cycle is the most exact on the continent, so a calculation announced at one court as the Ts'enmah's own is weighed against hers at every other. The priesthood treats the realm's Sun Lords as partners in the faith, not tributaries, and a city that gains prestige from a new table gains leverage at Ish'ilankul with it. The Ch'umbal stations carry the astronomers' observations to Kul'taq'an in two days, so the priesthood reads K'ankul's results as quickly as K'ankul does. The people of the realm stay out of the jungle of [[place-lirnasto|Lirnasto]] under the understanding with the [[lore-flksenali|Senali Folk]], and each Ha'nalmah on the forest's edge answers for the hunters, rubber-tappers and gatherers he turns back.
+K'ankul's cities compete in reckoning, and the contest is live. [[being-tsltlishkksh|Ts'ultel Ishkul K'ushi]], Ts'enmah of K'ankul, rose as a court reckoner and still checks his own reckoner's figures. [[being-neishqemul|Ne' Ish Q'emul]] is Ts'obanal of Ne' Ch'akalkul, and her count of the dawn star's cycle is the most exact on the continent, so a calculation announced at one court as the Ts'enmah's own is weighed against hers at every other. The priesthood treats the realm's Sun Lords as partners in the faith, not tributaries, and a city that gains prestige from a new table gains leverage at Ish'ilankul with it. The Ch'umbal stations carry the astronomers' observations to Kul'taq'an in two days, so the priesthood reads K'ankul's results as quickly as K'ankul does. The people of the realm stay out of the jungle of [[place-lirnasto|Lirnasto]] under the understanding with the [[lore-flksenali|Senali Folk]] of the grove, and each Ha'nalmah on the forest's edge answers for the hunters, rubber-tappers and gatherers he turns back.
 
 ## History {#history}
 
@@ -158,7 +158,7 @@ The understanding with the Senali Folk of Lirnasto is the one act of that people
 ## See Also {#see-also}
 
 [[affiliation-nclvlrnst|Enclave of Lirnasto]]
-: the Senali community the understanding keeps
+: the Senali community the understanding was made with
 
 [[affiliation-ixilankul|Ish'ilankul]]
 : the highland plateau realm, supreme in religious authority and military might
@@ -176,4 +176,4 @@ The understanding with the Senali Folk of Lirnasto is the one act of that people
 : the land K'ankul holds
 
 [[place-lirnasto|Lirnasto]]
-: the Senali conclave the realm's people stay away from
+: the abandoned Senali grove the realm's people stay away from

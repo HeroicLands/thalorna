@@ -43,7 +43,7 @@ data:
             knowledge: named
           - place: place-kiichchik
             how: >-
-              three conclaves stand in a northern forest, a central jungle and a southern swamp, and the peoples near them keep away
+              three conclaves stood in a northern forest, a central jungle and a southern swamp, and they are now abandoned groves that the peoples near them keep away from
             knowledge: unlinked
       who: [{ref: lore-flksenali, role: actor}]
       accounts:

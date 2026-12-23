@@ -93,7 +93,7 @@ The builder goddess is held to prefer work to blood. Her festivals are working d
 
 The priests read every quake, burning mountain, dark sky and great wave as the work of the gods. They treat a warning of disaster as a reading of the gods' will, and that reading belongs to the priesthood alone.
 
-**The storm-serpent.** The faith pictures [[lore-puqilchaqundty|P'uqil Ch'akun]] coiled in a thunderhead. His wings are the winds of the great storms, and his coils are the tremors of the ground. His waking is held to end the present age. After a quake or an unseasonable storm, the serpent-keepers of [[affiliation-puqilchaqun|Faith of P'uqil Ch'akun]] bring forward the Binding of the Serpent and recite the remembered ages and their ends.
+**The storm-serpent.** The faith pictures [[lore-puqilchaqundty|P'uqil Ch'akun]] coiled in a thunderhead. His wings are the winds of the great storms, and his coils are the tremors of the ground. His waking is held to end the present age. After a quake or an unseasonable storm, the serpent-keepers of [[affiliation-puqilchaqun|Faith of P'uqil Ch'akun]] bring forward the Binding of the Serpent and recite the ages that have ended.
 
 **What the priests claim.** In the priesthood's account, [[lore-chumtsena|Ch'um Ts'ena]], the Speaking of the Day, can quiet a season of storms and shaking ground on a favorable day. The astronomers predict an eclipse to the day, and they do not claim to predict a quake.
 
@@ -109,7 +109,7 @@ Each sign has a natural cause. A rain of fire comes from a burning mountain near
 
 ## The End of an Age {#age-end}
 
-The faith teaches that every age ends in a complete loss of order, for the gods and for the people. Cities and villages fall. Mountains become seas, seas become mountains, and the world is made again. The faith holds that countless ages came before this one. It remembers four of them, which ended drowned, burned, shaken and scattered ([[lore-fifthagecnt#teaching|The Count of the Ages]]). The serpent-keepers teach that the creator makes other people for each new age.
+The faith teaches that every age ends in a complete loss of order, for the gods and for the people. Cities and villages fall. Mountains become seas, seas become mountains, and the world is made again. The faith holds that countless ages came before this one. It knows some of the ways an age ends, such as fire, flood, quake and the scattering of peoples. It cannot say which way ended which age ([[lore-fifthagecnt#teaching|The Count of the Ages]]). The serpent-keepers teach that the creator makes other people for each new age.
 
 ### The Whole World {#world}
 
@@ -120,7 +120,7 @@ The end of an age is real, physical and local to the continent. Burning mountain
 
 A remnant of a remnant almost always survives. The survivors are small, ragged bands, and most of them starve or are killed in the disaster or in the time between ages. A few nomads come through. The survivors lose their language, their customs and their history, make new ones quickly, and forget the old ways as part of the renewal.
 
-Each of the four remembered ends can be run as such a disaster. The ages before this one may have held people with another culture and other gods, less narrow and less hostile to strangers, and perhaps with crafts beyond anything the present age knows. The rest of Thalorna goes on through every one of these ends.
+Each of these ways of ending can be run as such a disaster. The ages before this one may have held people with another culture and other gods, less narrow and less hostile to strangers, and perhaps with crafts beyond anything the present age knows. The rest of Thalorna goes on through every one of these ends.
 :::
 
 ## Mending the Roads {#roads}
@@ -166,7 +166,7 @@ Each settlement mends its own stretch of [[affiliation-chumishlan#common-roads|c
 
 ## Creatures of the Upheaval {#creatures}
 
-More dragons live in the Kì'ìch'chik lands than anywhere else on Thalorna. A fire dragon grows up among vents, ash and hot rock, and the land has plenty of all three ([[lore-flkdragon|Dragon Folk]]). Most of the land's dragons are known only by their signs: a hillside glazed into glass, a herd gone in a night, a cone that glows when no mountain is waking. The faith counts a dragon as a beast, and the priests prize its blood above all other blood ([[lore-bloodandfire#potency-table|Blood and Fire]]).
+More dragons live in the Kì'ìch'chik lands than anywhere else on Thalorna. A fire dragon grows up among vents, ash and hot rock, and the land has plenty of all three ([[lore-flkdragon|Dragon Folk]]). Most of the land's dragons are known only by their signs: a hillside glazed into glass, a herd gone in a night, a cone that glows when no mountain is waking. The faith counts a dragon as a beast, and the priests prize its blood above all other blood ([[lore-bloodandfire#potency-table|Blood and Fire]]). A priest's invocation comes apart near a dragon as any working does ([[lore-flkdragon#the-unraveling|The Unraveling]]), so the priesthood cannot call on blood near a lair.
 
 Other creatures thrive where the ground shakes and burns:
 
@@ -189,12 +189,20 @@ The Game Master may run the scarred and changed beasts of a burned country as po
 
 The [[lore-flkkhazar|Khazari]] are not human, and they look nothing like humans ([[lore-flkkhazar#body|Khazár Folk]]). The Kì'ìch'chik take them for monsters. The faith counts any being without human form as a beast, however intelligent ([[lore-bloodandfire#who-is-human|Blood and Fire]]). Nobody in the land talks to them.
 
-The Khazari keep hidden strongholds in the mountains. Each is more an outpost than a city. The Kì'ìch'chik know where some of them lie, though not all. Every known outpost is defended, and a band that goes near one has to deal with its defenses. The priesthood would likely back an adventuring company sent to destroy an outpost and bring back its treasures.
+The Khazari keep hidden strongholds in the mountains. Each is more an outpost than a city. A Khazari city elsewhere has human warden families who farm for it, but an outpost here has none. The Kì'ìch'chik know where some of them lie, though not all. Every known outpost is defended, and a band that goes near one has to deal with its defenses. The priesthood would likely back an adventuring company sent to destroy an outpost and bring back its treasures. The priests rank the blood of a Khazár with the blood of the Elder Folk, at potency V ([[lore-bloodandfire#potency-table|Blood and Fire]]).
+
+### Orelene {#orelene}
+
+The Khazari come to the mountains for one thing, a heavy gray ore that the Kì'ìch'chik call useless rock. The Kì'ìch'chik cannot make anything of it, and they keep the Khazari from it wherever they can. The struggle never ends. The Khazari keep their outposts hidden and defended at the places where the ore lies.
+
+The Kì'ìch'chik value the metal that the Khazari make of the ore, which is [[miscgear-mithral|Orelene]]. They get it by killing Khazari and raiding their settlements, or from traders and other peoples who have it. Orelene is sacred, and the priesthood controls it.
 
 :::secret
 The Khazari have no amity with the humans of the land, and they hold them in low regard. They keep to outposts because the land is hostile to them as well. They stay for the land's minerals, some of which are hard to find anywhere else, and they speak with their own kind outside the continent in their own way.
 
-The [[lore-flksenali|Senali]] very probably left the land after the destruction that ended the age before this one, for a less violent part of Thalorna.
+About nine tenths of the world's Orelene ore lies in the Kì'ìch'chik lands, and only the Khazari know how to smelt it into metal. They covet it above gold, silver and diamonds, and the Kì'ìch'chik keep them from it, so the outposts are mining and smelting sites and the struggle over the ore is the reason the Khazari are on the continent at all.
+
+The [[lore-flksenali|Senali]] left the land after the destruction that ended the age before this one, for a less violent part of Thalorna. Their three groves, [[place-lirnasto|Lirnasto]], [[place-hersellonku|Hersellonku]] and [[place-ilkaivesto|Ilkaivesto]], stand abandoned.
 
 The Elder peoples lived here before the present age. The destruction that ended the last age did not spare them, and their mountain holds and forests were destroyed as well. The Elder peoples remember the earlier ages. The Kì'ìch'chik never ask them, so they learn nothing of those ages from the Elders.
 :::
@@ -219,7 +227,7 @@ Far to the north, a mountain has blown itself apart, and its ash is the dark sky
 : the temple roads, the relay and the common roads
 
 [[lore-fifthagecnt|The Count of the Ages]]
-: the remembered ages and the count of the present one
+: the ages before this one and the count of the present one
 
 [[lore-itsaniclndr|The Itsani Calendar]]
 : the Five Doors and the round of the calendar

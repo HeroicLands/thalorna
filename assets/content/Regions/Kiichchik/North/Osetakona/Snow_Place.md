@@ -38,7 +38,7 @@ The village sends nobody into the far wood to the north and west, and asks nothi
 : the Pine People's land
 
 [[place-hersellonku|Hersellonku]]
-: the Senali conclave on the far ridges
+: the abandoned Senali grove on the far ridges
 
 [[affiliation-osetakona|Osetakona]]
 : the Maple People and their Grove

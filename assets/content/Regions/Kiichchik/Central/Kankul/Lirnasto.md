@@ -2,45 +2,41 @@
 shortcode: lirnasto
 name: {full: Lirnasto, demonym: Lirnastonu}
 type: place
-subType: settlement
-description: "The central conclave of the Senali in Kì'ìch'chik, in the uncut high jungle of the limestone lowlands, which the realm of K'ankul keeps its people out of by an old understanding."
-tags: [village, forest]
+subType: site
+description: "An abandoned Senali grove in the uncut high jungle of the limestone lowlands, which the realm of K'ankul still keeps its people out of by an old custom."
+tags: [ruin, forest]
 data:
   lore: [flksenali]
   parents: [kankulrgn]
-  population: {actual: 160, apparent: null}
-  type: village
-  market: subsistence
-  packFolder: kankul
+  population: {actual: 0}
   culture: senaliclt
-  government: nclvlrnst
-  notes: "The central conclave of the Senali in Kì'ìch'chik, in the uncut high jungle of the limestone lowlands, which the realm of K'ankul keeps its people out of by an old understanding."
+  packFolder: kankul
 ---
 
-**Lirnasto**, the place of vines in the [[skill-senalilng|Senali language]], is the conclave the [[lore-flksenali|Senali Folk]] keep in the middle of [[place-kiichchik|Kì'ìch'chik Continent]]. It lies in the [[place-kankulrgn|K'ankul Region]], in the high jungle of the interior of the limestone platform, a long way from the coast and from every city of the realm. It is the one place in Kì'ìch'chik where the Senali and a human realm hold to an understanding. Nobody outside it has counted the Senali there. They form the [[affiliation-nclvlrnst|Enclave of Lirnasto]].
+**Lirnasto**, the place of vines in the [[skill-senalilng|Senali language]], is an abandoned grove of the [[lore-flksenali|Senali Folk]] in the middle of [[place-kiichchik|Kì'ìch'chik Continent]]. It lies in the [[place-kankulrgn|K'ankul Region]], in the high jungle of the interior of the limestone platform, a long way from the coast and from every city of the realm. It was once the seat of the [[affiliation-nclvlrnst|Enclave of Lirnasto]]. No Senali live there now.
 
 ## What a Traveler Finds
 
 The jungle of K'ankul is a worked land of maize plots, regrowing forest and hunting grounds, and at the edge of Lirnasto's country the working stops. The trees beyond are older and taller than any the lords' foresters keep, hung with vines from crown to root, and no plot has ever been burned among them. Sacred pools open in the limestone there as they do everywhere on the platform, and no priest has poured an offering into them.
 
-Nobody in K'ankul goes in, so a traveler has only the edge to describe: the wall of old trees, birds in a number and a noise the worked forest does not hold, and the white causeways of the realm stopping short of it on every side.
+Nobody in K'ankul goes in, so the realm's people can describe only the edge: the wall of old trees, birds in a number and a noise the worked forest does not hold, and the white causeways of the realm stopping short of it on every side.
 
-## The Understanding
+A traveler who goes in finds that the old trees keep no fires and no people. Some of the great trunks carry dwellings grown from the living wood, high in the crowns and among the buttress roots, and the vines have long since closed over them. A path that leads on bends back to the trunk it started from.
 
-The realm of [[affiliation-kankul|K'ankul]] keeps an understanding with the Senali of Lirnasto: its people stay out of the old jungle and do not disturb those who live there. Every Ts'enmah of the realm holds to it, and the Ha'nalmah of the towns along the forest's edge enforce it on their people. Hunters, rubber-tappers and gatherers of medicinal plants turn back where the old trees begin, and a man who goes in is answerable to his Ha'nalmah when he comes out. No causeway is laid toward the forest and no plot is burned into it. The day-tables of [[affiliation-ishilanshulum|the Star House]] mark no rite to be held there.
+## The Old Custom
 
-When the understanding was made, and by whom, the realm's books do not say. The Senali have never come out of the forest to speak of it. They take no part in the realm's trade, its rites or its quarrel with [[affiliation-ixilankul|Ish'ilankul]], and the realm asks nothing of them beyond what the understanding already holds.
+The realm of [[affiliation-kankul|K'ankul]] keeps its people out of the old jungle and has done so since before its books begin. Every Ts'enmah holds to the custom, and the Ha'nalmah of the towns along the forest's edge enforce it. Hunters, rubber-tappers and gatherers of medicinal plants turn back where the old trees begin, and a man who goes in is answerable to his Ha'nalmah when he comes out. No causeway is laid toward the forest and no plot is burned into it. The day-tables of [[affiliation-ishilanshulum|the Star House]] mark no rite to be held there.
+
+The realm's books call the custom an understanding with the people of the forest. They do not say when it was made or by whom. No Senalo has come out of the forest to speak of it within any reckoning the realm keeps, and the realm has never asked for one.
 
 ## The Present {#present}
 
-The understanding holds, and the realm's hunger for maize land leans on it every dry year. The towns along the forest's edge press close, and the Ha'nalmah who keep the line have more households to turn back each season. A Kulmah's foresters mark a stand for burning, the Ts'enmah sends a man to stop them, and the old trees stand. Nobody in the realm has seen the other side of the understanding keep it, and nobody doubts that it is kept.
+The custom holds, and the realm's hunger for maize land leans on it every dry year. The towns along the forest's edge press close, and the Ha'nalmah who keep the line have more households to turn back each season. A Kulmah's foresters mark a stand for burning, the Ts'enmah sends a man to stop them, and the old trees stand. Nothing has answered the foresters, and the Ha'nalmah of the edge towns read that silence as a debt that the realm is slow to count.
 
-Lirnasto asks nothing of the realm. The Ts'enmah read that as patience, and the Ha'nalmah of the edge towns read it as a debt that the realm is slow to count.
+:::secret {title="The grove with no people"}
+The Senali left Lirnasto after the destruction that ended the age before this one, when the quakes and fire of the land brought down their hearths. The grove is abandoned in the sense described under [[lore-flksenali#abandoned-groves|Abandoned Groves]]. It still turns trespassers, it still holds the dead of the conclave in its web, and it shrinks a little each year. Its hearths stood around a cenote the realm's priests have never found.
 
-:::secret {title="The conclave behind the trees"}
-The Senali of Lirnasto keep their hearths in the crowns and among the buttress roots of the oldest trees, around a cenote the realm's priests have never found, and they do not build in stone. About a hundred and sixty live there under the Lirnanno, the Keeper of the Vines, who raises the conclave's word and holds the understanding on its behalf. The Keeper does not need the Ha'nalmah to enforce it. The paths at the forest's edge turn a trespasser back by themselves, and what the Ha'nalmah's patrols do is give the turning a human reason.
-
-The Keeper has watched the edge towns grow and has marked, in the long reckoning the Senali keep, which stands the Kulmah's foresters have measured for burning. A fire in the old trees is the one act the understanding does not forgive, and the conclave has not decided what it would do in answer. The Keeper has told no one.
+The custom is a keeping without its other party. The realm's people believe someone answers a breach, and nobody does. The Game Master decides what a fire in the old trees brings: nothing, a Senali envoy come back for the dead, or something else drawn to the old ground.
 :::
 
 ## Hooks {#hooks}
@@ -51,19 +47,19 @@ The Keeper has watched the edge towns grow and has marked, in the long reckoning
 ## See Also {#see-also}
 
 [[lore-flksenali|Senali Folk]]
-: the people of the conclave
+: the people who kept the grove
 
 [[affiliation-nclvlrnst|Enclave of Lirnasto]]
-: the community that keeps the conclave
+: the conclave that kept it
 
 [[place-kankulrgn|K'ankul Region]]
-: the limestone lowlands, where the conclave lies
+: the limestone lowlands, where the grove lies
 
 [[affiliation-kankul|K'ankul]]
-: the realm that keeps the understanding
+: the realm that keeps the old custom
 
 [[place-hersellonku|Hersellonku]]
-: the conclave in the pine forest of the north
+: the abandoned grove in the pine forest of the north
 
 [[place-ilkaivesto|Ilkaivesto]]
-: the conclave in the swamp of the south
+: the abandoned grove in the swamp of the south

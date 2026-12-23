@@ -24,7 +24,7 @@ K'ushi Ish'bal Region is the land of [[affiliation-kuxiixbal|K'ushi Ish'bal]], a
 
 K'ushi Ish'bal, the "Maize-Ear Jaguar," sits at a threshold—one foot planted firmly in the heights and civilization of the upper southern territories, the other pointing toward the harsh, forsaken wastes that lie beyond. The region is a frontier realm, vast and relatively thinly settled compared to the dense city-states of [[affiliation-ixbaltzaku|Ish'bal Tsa'ku]]. Here, the grasslands stretch in endless waves, broken by isolated highlands and the scattered outpost-cities of the [[affiliation-itsanpnthn|Itsani priesthood]].
 
-This is a land of transition and warning. The great ceremonial roads that bind Kì'ìch'chik together grow less certain here, their magnificent stones sometimes cracked by forces that priests attribute to the anger of [[lore-tzuqilixbaldty|Ts'uqil Ish'bal]], goddess of death, or the chaotic wrath of [[lore-puqilchaqundty|P'uqil Ch'akun]], master of storms.
+This is a land of transition and warning. The great ceremonial roads that bind Kì'ìch'chik together grow less certain here, their magnificent stones sometimes cracked by forces that priests attribute to the anger of [[lore-tzuqilixbaldty|Ts'uqil Ish'bal]], god of death, or the chaotic wrath of [[lore-puqilchaqundty|P'uqil Ch'akun]], master of storms.
 
 ## Geography
 
@@ -34,7 +34,7 @@ Great herds of llama and alpaca graze these grasslands, most of them the temples
 
 To the south and west, the plateau gradually descends, the grasses thicken into scrubland, and the temperature begins to rise. The transition is slow and uneasy—the land does not offer gentle gradations here, but rather abrupt drops, twisted rock formations, and signs of what the priests call the wound in the world: bitter springs, ground that will grow nothing, and stone stained ochre and green.
 
-East of the lake the plateau breaks off above a lowland of slow rivers, which spreads every wet season into a great swamp, the last green country north of the wastes. The hunters and fishers of the eastern rim go down to its edges in the dry season and leave its deep reaches alone, for those belong to [[place-ilkaivesto|Ilkaivesto]], a conclave of the [[lore-flksenali|Senali Folk]].
+East of the lake the plateau breaks off above a lowland of slow rivers, which spreads every wet season into a great swamp, the last green country north of the wastes. The hunters and fishers of the eastern rim go down to its edges in the dry season and leave its deep reaches alone, for those hold [[place-ilkaivesto|Ilkaivesto]], an abandoned grove of the [[lore-flksenali|Senali Folk]].
 
 ## The Lake and the Towns
 
@@ -76,4 +76,4 @@ K'ushi Ish'bal quarrels over what the temples keep. The priesthood's word prevai
 : The garrison town on the plateau's southern lip
 
 [[place-ilkaivesto|Ilkaivesto]]
-: The Senali conclave in the swamp below the plateau
+: The abandoned Senali grove in the swamp below the plateau

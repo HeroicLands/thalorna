@@ -78,14 +78,14 @@ The blood bank is the city's store of blood in the sacred vessel, filled by the 
 
 The Kì'ìch'chik rank blood by its source.
 
-| Potency     | Source                                                      |
-| ----------- | ----------------------------------------------------------- |
-| I           | Ordinary prey animals                                       |
-| II          | Predatory animals                                           |
-| III         | Humans                                                      |
-| IV          | Particularly powerful or extraordinary beasts               |
-| V           | The Elder Folk, the [[lore-flksenali\|Senali]]              |
-| Exceptional | [[lore-flkdragon\|Dragons]] and certain supernatural beings |
+| Potency     | Source                                                                             |
+| ----------- | ---------------------------------------------------------------------------------- |
+| I           | Ordinary prey animals                                                              |
+| II          | Predatory animals                                                                  |
+| III         | Humans                                                                             |
+| IV          | Particularly powerful or extraordinary beasts                                      |
+| V           | The Elder Folk, the [[lore-flksenali\|Senali]] and the [[lore-flkkhazar\|Khazari]] |
+| Exceptional | [[lore-flkdragon\|Dragons]] and certain supernatural beings                        |
 
 ### Potency and Quantity {#potency-rule}
 
