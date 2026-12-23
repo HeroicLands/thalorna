@@ -15,7 +15,7 @@ data:
 # terran_analog: "Gods of roads and travelers, and roadside cairns and shrines where travelers leave tokens. Departs: the god's journey is told as the first news ever carried, the token on departure is a record rather than an offering, and the custom ends in a keeper who holds the unanswered tokens of travelers who never came back."
 ---
 
-**The Bead That Waited** is the telling a road shrine keeper of the [[affiliation-xilanixlan|Faith of Shilan Ish'lan]] gives a traveler setting out for the first time, at the shrine stone where the white road leaves the city. A caravan assembling for the [Ish'lan Tsoqol]{.name data-type="lore/custom"}, the traveler's blessing, hears it with the water sources and the bandit reports, since the road priests hold that a blessing without the state of the road is incomplete and a road without its telling is a road nobody has explained.
+**The Bead That Waited** is the telling a road shrine keeper of the [[affiliation-xilanixlan|Faith of Shilan Ish'lan]] gives a traveler setting out for the first time, at the shrine stone where the road leaves the city. A caravan assembling for the [Ish'lan Tsoqol]{.name data-type="lore/custom"}, the traveler's blessing, hears it with the water sources and the bandit reports, since the road priests hold that a blessing without the state of the road is incomplete and a road without its telling is a road nobody has explained.
 
 The keepers tell it in a road priest's plain words. Each shrine adds the name of its own city where the tale has the first city.
 
@@ -64,4 +64,4 @@ The road shrine keeper clears the stone at the end of each season and keeps what
 : the road priests, the shrine keepers and the Keeper of the Traveler Rolls
 
 [[affiliation-chumishlan|The Speaking Road]]
-: the slow post and the fast net that run on the white roads
+: the slow post on the common roads and the fast net on the white roads

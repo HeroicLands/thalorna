@@ -35,6 +35,8 @@ Beside the palace lies a walled court of storehouses around a paved yard, and on
 
 The summit houses belong to the astronomers of [[affiliation-ixilanchalix|Faith of Ish'ilan Ch'alish]], who keep the city's own sightings of the sun, the moon and the fixed stars. The day-tables by which the city's priests open and close the days come from [[place-kankul2|K'ankul]], computed by [[affiliation-ishilanshulum|the Star House]], and the watchers check each new table against their own stones before the Presiding Ch'alish Tq'an of the city issues it. The realm of Ish'ilankul holds the seat of the priesthood, and every one of its cities works on days reckoned in K'ankul.
 
+The city's [[lore-bloodandfire#blood-flame|Blood Flame]] does not stand on a summit. It burns in a walled court of the temple of [[affiliation-kayikchalix|K'ayik Ch'alish]] beside the great plaza. The court's eastern wall is built low, so the rising sun reaches the hearth in every season.
+
 On the morning of each new year the summit stairs are crowded with parents. Each brings a child with a head for figures to the steps of a summit house, the watchers set the children a first examination, and the best of them go to K'ankul to begin as Children of the Steps.
 
 ## Who Governs

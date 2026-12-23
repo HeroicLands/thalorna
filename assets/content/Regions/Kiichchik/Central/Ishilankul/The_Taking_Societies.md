@@ -76,7 +76,7 @@ The captive-hunt, the _ch'utik'at_, is war fought for captives, and its law is t
 
 **Who may take.** Any free man under arms in a city's levy, from a ward member to a lord. A captive belongs to the man who first laid hands on him. When two men claim one captive, the Elders hear both and decide, and the man who loses the claim may not raise it again. A slave who takes a captive takes him for his lord.
 
-**Who may be taken.** Only a man under arms on the field. A farmer at his field, a woman, a child, a priest, a runner of the [[affiliation-chumishlan|Ch'um Ish'lan]] and a pilgrim on a white road may not be taken. A man who takes one of them is a Cut Cord, and the person he took goes home with a gift from his city.
+**Who may be taken.** Only a man under arms on the field. A farmer at his field, a woman, a child, a priest, a runner of the [[affiliation-chumishlan|Ch'um Ish'lan]] and a pilgrim wearing a road shrine's token may not be taken. The token protects a pilgrim on any road. A man who takes one of them is a Cut Cord, and the person he took goes home with a gift from his city.
 
 **What follows the taking.** The taker brings his captive to the Dedicator of Captives of his city, vows over him, and the Dedicator assigns the captive to a coming rite. Until the Dedicator has assigned him, the captive's own house may ransom him, at a price the taker names, and a taker who refuses a fair ransom is held to have shamed his city. Once the captive is assigned to a rite, no ransom is heard.
 

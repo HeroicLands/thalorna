@@ -44,7 +44,7 @@ Ish'bal Ts'alam Ne' is a 49-year-old man who stands 5'5" tall with a heavy build
 
 **Age 49. Ts'ultsik of the Faith of K'anish Ha'kan at Tsa'mash. Wants the beans to stay both sacred and sound.**
 
-Ish'bal Ts'alam Ne' is the Ts'ultsik, the cacao priest, of [[affiliation-kanixhakan|the Faith of K'anish Ha'kan]]. At [[place-tsamash|Tsa'mash]] he keeps the temple groves, the fermentation of the beans and the trade in them, and the beans are both an offering and a currency. The cacao trade runs on the road priests' causeways, and he is frequently kin to them.
+Ish'bal Ts'alam Ne' is the Ts'ultsik, the cacao priest, of [[affiliation-kanixhakan|the Faith of K'anish Ha'kan]]. At [[place-tsamash|Tsa'mash]] he keeps the temple groves, the fermentation of the beans and the trade in them, and the beans are both an offering and a currency. The cacao trade runs under the road priests' protection, and he is frequently kin to them.
 
 ## Background
 

@@ -88,5 +88,5 @@ He counts a road as a number first and a danger second, and he sends pilgrims in
 
 ## Plot Hooks
 
-1. **A stage re-measured.** A causeway's stage is a day longer than the tables say, and he asks the party to walk it with a cord and report the true length.
+1. **A stage re-measured.** A causeway's stage is a day longer than the tables say. He asks the party to walk it on his business with a cord and report the true length.
 2. **A failed causeway.** A causeway has begun to fail where two cities' labor-levies meet, and he wants the party to learn which city abandoned the work.

@@ -106,7 +106,7 @@ A warrior bound south by oath swears to reach a place, and the gate priests ask 
 4. **[[place-playinghouse|the Playing House]]**, where a challenger may play for a boon, a life or a name.
 5. **[[place-xelemixbal2|the Dead Jaguar]]**, the place the waste is named for, which almost no one claims to have stood on.
 
-Priests go under vows to see the south, treasure-seekers go for what they can carry, and men under a doom go because they have to. The Blood-Denied, whom [[affiliation-shaqalob|the Severers]] have barred from the calendar and the funerary rites, go out through the south gate on any morning they choose. Many of them hold that a death in the waste reaches the [Eternal Garden]{.name data-type="place/site"} of [[lore-piqalkulqatdty|P'iqal Kul'qat]] without any priest's help, and the dream of that death draws more of them south than any treasure.
+Priests go under vows to see the south, treasure-seekers go for what they can carry, and men under a doom go because they have to. The Blood-Denied, whom [[affiliation-shaqalob|the Severers]] have barred from the calendar and the funerary rites, go out through the south gate on any morning they choose. Many of them hold that a death in the waste reaches the [Eternal Garden]{.name data-type="place/site"} of [[lore-piqalkulqatdty|P'iqal Kul'qat]], their name for the realm beyond [[place-chaltzumaq|Ch'al Ts'umaq]], without any priest's help, and the dream of that death draws more of them south than any treasure.
 
 ## What Is Said of It
 

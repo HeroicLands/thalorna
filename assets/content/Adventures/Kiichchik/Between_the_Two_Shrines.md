@@ -3,7 +3,7 @@ shortcode: runnerbetween
 name: {full: Between the Two Shrines}
 type: scenario
 subType: adventure
-description: "A search for a missing Trial Runner on the white road, where a message must reach its shrine and a search party must choose whom to bring home first."
+description: "A search for a missing Trial Runner on the common road below the white road, where a message must reach its shrine and a search party must choose whom to bring home first."
 tags: [gm, draft]
 data:
   parents: [clsghtthrnd]
@@ -65,7 +65,7 @@ Give the party the next shrine's direction, Tsul's description and the purpose o
 
 ### Scene One: Departures
 
-Toshel shows the party the outgoing knot in his shrine record. He sees Tsul take the intact bundle and a water gourd onto the white road to Kul'taq'an shortly after dawn. He recalls a pilgrim asking whether the message touches the count. His record proves acceptance into the slow post, not arrival at the destination.
+Toshel shows the party the outgoing knot in his shrine record. He sees Tsul take the intact bundle and a water gourd onto the common road to Kul'taq'an shortly after dawn. He recalls a pilgrim asking whether the message touches the count. His record proves acceptance into the slow post, not arrival at the destination.
 
 Ne' can be found at her roll room in the market or met as she returns to the shrine. Independently of Toshel's record, she sees Tsul farther along the road sharing a maize cake with nobody and carrying his own load. Behind him are a woman in a pilgrim's mantle and a carrier with an empty back-frame. She notices a bright repair on the frame and directs the party to the descending grove path where they leave her sight. She can describe the woman's height and voice but cannot identify her face.
 
@@ -98,7 +98,7 @@ K'ushi hears an unguarded approach. She takes the original bundle and heads uphi
 
 **Pursuit.** Show the two exits and crossing before asking for actions. Blocking an exit, cutting across the grove or putting a rope across the channel changes the route without a roll. Use opposed movement or agility only for a contested dash. Losing that contest gives her the uphill road. At the first clock step, a dropped fresh wrapper, blank copying materials and footprints support pursuit but do not prove the seal is broken. From the second step onward, wet-copy impressions on the mat and scraps of the opened wrapping identify what she opens. A character can grab the bundle instead of pursuing her. A fall into the shallow channel hurts and costs time; its stones catch dropped cords downstream, where searching recovers them.
 
-**Setback and reroute.** If she escapes, she takes the original to Kul'taq'an. Tsul's testimony and whatever copying material she leaves give Puq'em grounds to seek its return. If she departs at the third clock step, wax trimmings, the first page of her copy weighted under the pot and footprints to the road provide the same destination. An escape during the first step leaves only blank materials, the fresh wrapper and her trail toward the white road to Kul'taq'an. Do not require catching her to complete the rescue. Evidence of an opened bundle exists only from the second clock step onward; an early escape leaves the seal intact and its later condition unproved.
+**Setback and reroute.** If she escapes, she takes the original to Kul'taq'an. Tsul's testimony and whatever copying material she leaves give Puq'em grounds to seek its return. If she departs at the third clock step, wax trimmings, the first page of her copy weighted under the pot and footprints to the road provide the same destination. An escape during the first step leaves only blank materials, the fresh wrapper and her trail toward the common road to Kul'taq'an. Do not require catching her to complete the rescue. Evidence of an opened bundle exists only from the second clock step onward; an early escape leaves the seal intact and its later condition unproved.
 
 ### Scene Four: The Receiver
 
@@ -123,12 +123,12 @@ Puq'em pays the searchers for the work agreed, including recovery of a body if T
 
 Start at the first step when the party accepts the search. Advance after a substantial delay: a return to town, an unsuccessful hurried descent, a long rest or an extended interrogation. Ordinary careful examination of one scene does not itself advance the clock. Explain a visible sign of each change. Splitting the party permits rescue and pursuit together, with fewer people at each danger.
 
-| Step   | Development                                                                       | What remains possible                                                   |
-| ------ | --------------------------------------------------------------------------------- | ----------------------------------------------------------------------- |
-| First  | K'ushi steams the wrapping at the shelter; smoke rises above the grove            | Interrupt before she opens the original; reach Tsul conscious           |
-| Second | She opens the bundle and finishes copying; footprints at the upper path are fresh | Intercept at the crossing or seize the copy while she flees             |
-| Third  | She departs uphill; a mantle shows briefly above the white stones                 | Cut across the grove to the road, or recover the shelter evidence       |
-| Fourth | She reaches the white road to Kul'taq'an among travelers; Tsul faints from thirst | Rescue with care; pursue through the receiver rather than a blind chase |
+| Step   | Development                                                                        | What remains possible                                                   |
+| ------ | ---------------------------------------------------------------------------------- | ----------------------------------------------------------------------- |
+| First  | K'ushi steams the wrapping at the shelter; smoke rises above the grove             | Interrupt before she opens the original; reach Tsul conscious           |
+| Second | She opens the bundle and finishes copying; footprints at the upper path are fresh  | Intercept at the crossing or seize the copy while she flees             |
+| Third  | She departs uphill; a mantle shows briefly against the white stones                | Cut across the grove to the road, or recover the shelter evidence       |
+| Fourth | She reaches the common road to Kul'taq'an among travelers; Tsul faints from thirst | Rescue with care; pursue through the receiver rather than a blind chase |
 
 The clock stops at the last step. It does not kill Tsul or erase every clue on a schedule. If the party does nothing at all, no search reaches the overhang: he dies of exposure, K'ushi returns an altered parcel and Toshel reports a lost runner.
 

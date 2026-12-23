@@ -14,7 +14,9 @@ Ch'al Ts'umaq ("beneath the night sky") is the underworld of the [[affiliation-i
 
 ## The Passage
 
-Ch'al Ts'umaq is a labyrinth of chambers, trials and deceptions through which the soul must navigate to reach the celestial realm beyond. A soul that reaches the other side emerges reborn; a soul that is lost becomes one of the _ts'uqilob_, trapped in shadow.
+Ch'al Ts'umaq is a labyrinth of chambers, trials and deceptions through which the soul must navigate to reach the celestial realm beyond. A soul that reaches the other side emerges reborn; a soul that is lost becomes one of the _ts'uqilob_, trapped in shadow. The Blood-Denied of the south call the celestial realm the [Eternal Garden]{.name data-type="place/site"} of [[lore-piqalkulqatdty|P'iqal Kul'qat]].
+
+Rebirth beyond the labyrinth happens within a soul's own age. Many Kì'ìch'chik also hold that some souls [[lore-kiichchikclt#come-again|come again]] in a later creation, which is a different belief from the passage.
 
 The Ish'bal'ob priesthood of the [[affiliation-tzuqilixbal|Faith of Ts'uqil Ish'bal]] memorizes the funerary codices, and a soul whose family has engaged the priests to perform the correct rites has a far better chance of navigating the underworld. A family that can afford a full recitation buys its dead a guided passage, and a family that cannot buys a shortened one: the priests sell memory, not mercy. The Speaker of the Trials attends the body through the night after death, naming each chamber in the order the soul will meet it and each deception in the order it will be offered, while the family listens and does not speak.
 

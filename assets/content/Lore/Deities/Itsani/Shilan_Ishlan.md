@@ -12,7 +12,7 @@ Shilan Ish'lan is the Walker of Paths in the [[affiliation-itsanpnthn|Itsani Pan
 
 ## God of the White Roads
 
-He is the god of travelers and the pathways they walk. The great causeway roads connecting the major city-states, the _ish'lan ch'upul_ (white roads), are understood as literal manifestations of his presence. They are raised above the landscape to prevent flooding, perfectly straight for hundreds of miles, with white stone surfaces that reflect moonlight for nighttime travel. To walk a white road is to walk in the god's own footsteps.
+He is the god of travelers and the pathways they walk. The great causeway roads connecting the major city-states, the _ish'lan ch'upul_ (white roads), are understood as literal manifestations of his presence. They are narrow roads of precisely fitted white limestone, about five feet across. They are raised above the landscape to prevent flooding, and they run straight for hundreds of miles wherever the land allows. Their white stone surfaces reflect moonlight for the runners who use them by night. To walk a white road is to walk in the god's own footsteps, and only those in the temples' service may walk one. Ordinary travelers use the common roads.
 
 ## Worship
 
@@ -20,12 +20,12 @@ The [Ish'lan Tsoqol]{.name data-type="lore/custom"} (traveler's blessing) is per
 
 In the trading season great traveling festivals bring merchants from dozens of city-states together for ceremonies, trade fairs and the ceremonial races that celebrate his association with swift movement. Young men competing to become professional relay runners undergo trials during these festivals, and those who excel are recruited for the priesthood's message networks.
 
-His priesthood is partially distributed and mobile. Road shrines dot the white roads, each with a resident priest who records travelers, provides refreshment and monitors the road for damage, and reports move from shrine to shrine by relay. Because the priests cross borders continually they are the tradition's habitual mediators.
+His priesthood is partially distributed and mobile. Road shrines stand along the common roads, often in sight of a white road. Each has a resident priest who records travelers, provides refreshment and monitors the road for damage, and reports move from shrine to shrine by relay. Because the priests cross borders continually they are the tradition's habitual mediators.
 
 ## Relations
 
 - [[lore-ixilanchalixdty|Ish'ilan Ch'alish]]: astronomers lay the lines that make a white road run straight, and the road priests carry the astronomers' corrections and observations between observatories.
-- [[lore-kanixhakandty|K'anish Ha'kan]]: the cacao trade moves on his causeways and under his protection.
+- [[lore-kanixhakandty|K'anish Ha'kan]]: the cacao trade moves under his protection.
 - [[lore-kayikchalixdty|K'ayik Ch'alish]]: the road priests supply the fire-temples with copal, ceiba and mahogany.
 - [[lore-piqalkulqatdty|P'iqal Kul'qat]]: the builder-priests raise and repair the causeways, and the allocation of masons between new work and road repair is a standing annual quarrel.
 - [[lore-tzuqilixbaldty|Ts'uqil Ish'bal]]: a traveler who dies on the road is the shrine keeper's charge until the death-walkers can be fetched.

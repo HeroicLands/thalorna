@@ -45,7 +45,7 @@ data:
         heldBy: 3
       Warden of the White Roads:
         description: >-
-          Holds a named stretch of causeway, its surface, its drainage and the shrines along it, and reports its condition each season. Held by a Ch'alishbal.
+          Holds a named stretch of white road, its surface, its drainage and the crossings where common roads meet it, and reports its condition each season. Held by a Ch'alishbal.
         heldBy: 3
       Road Shrine Keeper:
         description: >-
@@ -92,7 +92,7 @@ sohl: {system: {commonSkills: [xilanixlan]}}
 
 **Domain:** Travel, Trade, Journeys, Messengers, Commerce, Communication
 
-The Faith of Shilan Ish'lan serves travelers on the [[place-kiichchik|Kì'ìch'chik Continent]], which is not gentle land—impenetrable jungle, jagged mountains, unpredictable rivers—yet across this formidable geography the city-states maintain intricate networks of trade and communication. This feat is the domain of [[lore-xilanixlandty|Shilan Ish'lan]], god of travelers and the pathways they walk. The great causeway roads—the _ish'lan ch'upul_ (white roads), the sacred white stone paths—that connect major city-states are understood as literal manifestations of his presence. These engineering marvels are raised above the landscape to prevent flooding, perfectly straight for hundreds of miles, their white stone surfaces reflecting moonlight for nighttime travel. To walk a white road is to walk in the god's own footsteps.
+The Faith of Shilan Ish'lan serves travelers on the [[place-kiichchik|Kì'ìch'chik Continent]], which is not gentle land—impenetrable jungle, jagged mountains, unpredictable rivers—yet across this formidable geography the city-states maintain intricate networks of trade and communication. This feat is the domain of [[lore-xilanixlandty|Shilan Ish'lan]], god of travelers and the pathways they walk. The great causeway roads—the _ish'lan ch'upul_ (white roads), the sacred white stone paths—that connect major city-states are understood as literal manifestations of his presence. These engineering marvels are about five feet across, wide enough for two runners to pass, and built of precisely fitted white limestone. They are raised above the landscape to prevent flooding, and they run straight for hundreds of miles wherever the land allows. Their white stone reflects moonlight for the runners who use them by night. To walk a white road is to walk in the god's own footsteps, and only the temples' runners and priests, and people on the temples' sacred business, may walk one. Ordinary travelers use the common roads that settlements and rulers keep ([[affiliation-chumishlan#two-roads|the Speaking Road]]).
 
 ## Worship
 
@@ -106,9 +106,9 @@ Blood is given lightly and often—a thumb at a shrine, a few drops at a crossro
 
 ## Organization {#organization}
 
-The priesthood is unique in being partially distributed and mobile. Road shrines dot the white roads, each maintaining a resident priest who records travelers, provides refreshment, monitors the road for damage, and is a living node in the information network. A **Road Shrine Keeper** may go a season without seeing another priest of his own branch, and the office is given to men of settled temperament; conversely, the runners and caravan chaplains are almost never in one place, and the branch's internal life is conducted largely by message.
+The priesthood is unique in being partially distributed and mobile. Road shrines stand along the common roads, often in sight of a white road. Each maintains a resident priest who records travelers, provides refreshment, monitors the road for damage, and is a living node in the information network. A **Road Shrine Keeper** may go a season without seeing another priest of his own branch, and the office is given to men of settled temperament; conversely, the runners and caravan chaplains are almost never in one place, and the branch's internal life is conducted largely by message.
 
-That message network is the branch's real asset. Reports move from shrine to shrine by relay and are consolidated by the **Keeper of the Traveler Rolls**, so that the priesthood in any large city knows, within days, which roads are cut, which cities are mustering and what is moving on the causeways. Kings pay for portions of this and never for all of it. The branch's standing rule is that the roads belong to the god and the information belongs to the roads, which is understood on all sides to mean it sells to everyone.
+That message network is the branch's real asset. Reports move from shrine to shrine by relay and are consolidated by the **Keeper of the Traveler Rolls**, so that the priesthood in any large city knows, within days, which roads are cut, which cities are mustering and what is moving on the roads. Kings pay for portions of this and never for all of it. The branch's standing rule is that the roads belong to the god and the information belongs to the roads, which is understood on all sides to mean it sells to everyone.
 
 Because their priests cross borders continually, the road priests are the tradition's habitual mediators. A dispute between two city-states is commonly opened by a Ch'alish Ish'lan, since he can be received in both without either conceding precedence, and the branch has grown practiced at carrying terms it has no authority to set.
 
@@ -118,7 +118,7 @@ Recruitment is unlike any other branch's: it takes runners, porters, caravan gua
 
 With [[affiliation-ixilanchalix|Ish'ilan Ch'alish]] the branch has a working partnership of long standing: astronomers lay the lines that make a white road run straight, and the **Reckoner of Distances** works the stages with them. In return the road priests carry the astronomers' corrections and observations between observatories, which is the only reason a continent-wide calendar is possible at all.
 
-The branch is [[affiliation-kanixhakan|K'anish Ha'kan]]'s carrier: the cacao trade in particular moves on its causeways and under its protection, and the Ts'ultsik and the road priests are frequently the same families. It supplies [[affiliation-kayikchalix|K'ayik Ch'alish]] with copal, ceiba and mahogany from the far reaches of the continent, and a cut road is felt in the fire-temples within the month.
+The branch is [[affiliation-kanixhakan|K'anish Ha'kan]]'s carrier: the cacao trade in particular passes its shrines and moves under its protection, and the Ts'ultsik and the road priests are frequently the same families. It supplies [[affiliation-kayikchalix|K'ayik Ch'alish]] with copal, ceiba and mahogany from the far reaches of the continent, and a cut road is felt in the fire-temples within the month.
 
 With [[affiliation-piqalkulqat|P'iqal Kul'qat]] the relationship is one of dependence and complaint. The builder-priests raise and repair the causeways; the road priests must live with what is built and are forever reporting drainage that does not drain. Allocation of masons between new work and road repair is a standing annual quarrel in every city-state.
 
@@ -126,4 +126,4 @@ Toward [[affiliation-tzuqilixbal|Ts'uqil Ish'bal]] the branch has an unusual and
 
 ## The Present {#present}
 
-The road priests carry the slow post of [[affiliation-chumishlan|the Speaking Road]] from shrine to shrine for anyone who pays, and the sun's branch holds the fast net beside it. The two nets are one body with two masters, and the road priests guard their open post against every attempt to close it. Where a Ts'enmah of [[affiliation-neokbaate|Ne'ok Ba'ate]] tries to run messengers of his own, the road shrines are where the attempt is noticed first.
+The road priests carry the slow post of [[affiliation-chumishlan|the Speaking Road]] from shrine to shrine along the common roads for anyone who pays. The sun's branch holds the fast net on the white roads. The two nets are one body with two masters, and the road priests guard their open post against every attempt to close it. Where a Ts'enmah of [[affiliation-neokbaate|Ne'ok Ba'ate]] tries to run messengers of his own, the road shrines are where the attempt is noticed first.

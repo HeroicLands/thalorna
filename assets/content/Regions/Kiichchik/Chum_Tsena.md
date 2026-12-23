@@ -78,7 +78,7 @@ Each of the Ten has its kind of working, and each is a rite its faith already ke
 
 ### Where the Count Is Kept
 
-A day is not a fact of the sky alone. In the Reckoners' teaching a day has a position only where the priesthood keeps the count, and they keep it along the white roads. The reckonings travel as knotted _k'otsel_ cords on the [[affiliation-chumishlan|Ch'um Ish'lan]], the Speaking Road, and every road shrine speaks the day at dawn. The Reckoners compute their tables for the cities the cords reach, and for those cities only.
+A day is not a fact of the sky alone. In the Reckoners' teaching a day has a position only where the priesthood keeps the count, and they keep it at the road shrines. The reckonings travel as knotted _k'otsel_ cords on the [[affiliation-chumishlan|Ch'um Ish'lan]], the Speaking Road, and every road shrine speaks the day at dawn. The Reckoners compute their tables for the cities the cords reach, and for those cities only.
 
 So the Reckoners' account of the framework's reach is an account of their tables. North of the great desert, where there are no white roads, the tables give no answer. At sea, out of sight of any shrine, they give none. South of [[place-qptlulneok|Q'aptel'ul Ne'ok]], where the last cord from the civilized world is decoded, they give fewer answers with every day's march. Of [[place-xelemixbalrgn|Shelem Ish'bal Region]] beyond the threshold they give none at all. The Reckoners do not say that a working fails in such places, and they do not say why the tables are silent. They say that the tables give no answer there, and they hold that the difference matters. A priest who goes past the end of the tables carries his words and his blood with him and no day to speak them into.
 

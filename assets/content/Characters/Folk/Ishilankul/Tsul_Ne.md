@@ -85,7 +85,7 @@ He finished a road fair's race with a cramp and caught the attention of [[being-
 
 ### The shrine stages
 
-[[being-tshlishkpqm|Toshel Ishkul Puq'em]] gave him short journeys between shrines. Tsul practiced the spoken message before setting out and counted turns by the water stops. He knows the work paths below the white road as well as the road itself.
+[[being-tshlishkpqm|Toshel Ishkul Puq'em]] gave him short journeys between shrines. Tsul practiced the spoken message before setting out and counted turns by the water stops. He knows the work paths below the white road as well as the common road he walks.
 
 ## Psyche
 

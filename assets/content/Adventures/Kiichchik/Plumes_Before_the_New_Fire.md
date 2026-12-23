@@ -144,7 +144,7 @@ The great plaza of Kul'taq'an at midday, crowded with pilgrims, porters and the 
 
 **Clues and rewards.** Ishkul Ne'ok Ts'ultel reads K'ankul's letter and answers it the same day. Ish'bal Ne'ok K'ushi's canoes take the party where it asks, and she asks in return what it carries.
 
-**Consequences.** A party that carries letters between K'ankul and Ne'ok Ba'ate by sea has helped two realms agree on something no priest has read. The Speaking Road breaks every attempt it learns of.
+**Consequences.** A party that carries letters between K'ankul and Ne'ok Ba'ate by sea has helped two realms agree on something no priest has read. A single courier breaks no law, but the Speaking Road breaks every standing channel it learns of, and the island's gourds are one.
 
 **If bypassed.** The letters go by the household's own gourds, and the party never learns what they said.
 

@@ -73,7 +73,7 @@ He sells blessings to caravans the Keeper would turn back.
 
 ### Companions
 
-- [[being-ishklchpltsl|Ishkul Ch'upul Ts'ul]]: the Warden of the White Roads, whose causeway his caravans use.
+- [[being-ishklchpltsl|Ishkul Ch'upul Ts'ul]]: the Warden of the White Roads, whose fair his caravans attend.
 
 ### Patrons
 

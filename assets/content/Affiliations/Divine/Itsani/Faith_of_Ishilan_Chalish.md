@@ -128,7 +128,7 @@ The serpent-keepers of [[affiliation-puqilchaqun|P'uqil Ch'akun]] take the branc
 
 Toward [[affiliation-piqalkulqat|P'iqal Kul'qat]] the relationship is warm, since both branches advance by demonstrated competence and both are staffed largely by people of ordinary birth. Observatories are built to astronomer's specification by builder-priests, and the alignment of a new sighting-stone is a joint rite of the two branches.
 
-The road priests of [[affiliation-xilanixlan|Shilan Ish'lan]] carry the branch's corrections and observations between cities, and the branch in turn surveys their causeways; the white roads run straight for hundreds of miles because astronomers laid the lines. The dream-keepers of [[affiliation-naliktzuqal|Nal'ik Ts'uqal]] are the branch's one real intellectual rival, and the rivalry is amiable: both keep vast ordered archives of recorded phenomena, and they argue endlessly about whether a pattern found in dreams is knowledge of the same kind as a pattern found in the sky.
+The road priests of [[affiliation-xilanixlan|Shilan Ish'lan]] carry the branch's corrections and observations between cities, and the branch in turn surveys their causeways; the white roads run straight for hundreds of miles wherever the land allows, because astronomers laid the lines. The dream-keepers of [[affiliation-naliktzuqal|Nal'ik Ts'uqal]] are the branch's one real intellectual rival, and the rivalry is amiable: both keep vast ordered archives of recorded phenomena, and they argue endlessly about whether a pattern found in dreams is knowledge of the same kind as a pattern found in the sky.
 
 ## The Present {#present}
 

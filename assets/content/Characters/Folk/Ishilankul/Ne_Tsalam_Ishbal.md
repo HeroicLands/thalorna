@@ -64,7 +64,7 @@ She wants the rolls complete and the right buyers paying for them, because the r
 
 ### Strengths
 
-She knows who travels where on every white road of the plateau, and who has paid to know it.
+She knows who travels where on every road of the plateau, and who has paid to know it.
 
 ### Weaknesses
 

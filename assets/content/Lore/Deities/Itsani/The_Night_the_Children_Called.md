@@ -75,7 +75,7 @@ The silence ends at the [Taq'tsuqalil]{.name data-type="lore/custom"}, the Calli
 : the underworld of chambers, trials and deceptions
 
 [[lore-roadrecitation|The Road Recitation]]
-: the short form of the recitation, said by a road shrine keeper over a traveler who dies on the white road
+: the short form of the recitation, said by a road shrine keeper over a traveler who dies on the road
 
 [[lore-pikulcount|The Owl's Count at the Door]]
 : the heresy's telling of the lost, read with the roll of the lost

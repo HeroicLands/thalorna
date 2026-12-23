@@ -3,7 +3,7 @@ shortcode: tshlishkpqm
 name: {full: "Toshel Ishkul Puq'em"}
 type: being
 subType: npc
-description: "The road priest of a shrine on the white road outside Tsa'mash, who takes the slow post from anyone who pays and hands it to the next traveler bound for the next shrine."
+description: "The road priest of a shrine on the common road outside Tsa'mash, who takes the slow post from anyone who pays and hands it to the next traveler bound for the next shrine."
 tags: []
 data:
   icon: icon-person
@@ -46,7 +46,7 @@ Toshel Ishkul Puq'em is a 55-year-old man who stands 5'5" tall with a heavy buil
 
 **Age 55. Road Shrine Keeper outside Tsa'mash. Wants every message he is paid to carry to arrive.**
 
-Toshel Ishkul Puq'em is the road priest of a single shrine of [[affiliation-xilanixlan|the Faith of Shilan Ish'lan]] on the white road outside [[place-tsamash|Tsa'mash]], a day from [[place-kultaqan|Kul'taq'an]]. He takes the slow post of [[affiliation-chumishlan|the Ch'um Ish'lan]], the Carried Road, from anyone who pays a few beans of cacao for each shrine a message must pass. He knots it for a sender who cannot read the cords, which is nearly everyone, or learns it by heart, or ties a sealed bundle to it, and he hands it to the next traveler bound for the next shrine.
+Toshel Ishkul Puq'em is the road priest of a single shrine of [[affiliation-xilanixlan|the Faith of Shilan Ish'lan]] on the common road outside [[place-tsamash|Tsa'mash]], a day from [[place-kultaqan|Kul'taq'an]]. He takes the slow post of [[affiliation-chumishlan|the Ch'um Ish'lan]], the Carried Road, from anyone who pays a few beans of cacao for each shrine a message must pass. He knots it for a sender who cannot read the cords, which is nearly everyone, or learns it by heart, or ties a sealed bundle to it, and he hands it to the next traveler bound for the next shrine.
 
 ## Background
 

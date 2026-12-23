@@ -124,7 +124,7 @@ Across the branches stand three bodies that belong to the hierarchy as a whole, 
 | [[affiliation-shaqalob\|The Severers]]              | _Forbids_: tries every closed-day working and pronounces the Blood-Denied sentence           | Every city                                                                 | The Q'emul Tq'an, through the First Severer |
 | [[affiliation-tzumaqkalanil\|The Ts'umaq K'alanil]] | _Has broken_: works on no day the tables open, and something follows when it does            | None                                                                       | No one                                      |
 
-One order carries the hierarchy's word rather than its workings. The [[affiliation-chumishlan|Ch'um Ish'lan]], the Speaking Road, is the road priests' relay on the white roads: a fast closed net of the sun's ordained runners for the hierarchy's own letters, and a slow open post that carries anyone's messages from shrine to shrine for a fee.
+One order carries the hierarchy's word rather than its workings. The [[affiliation-chumishlan|Ch'um Ish'lan]], the Speaking Road, is the road priests' relay. A fast closed net of the sun's ordained runners carries the hierarchy's own letters on the white roads. A slow open post carries anyone's messages from shrine to shrine along the common roads, for a fee.
 
 ## Two Accounts of the South
 

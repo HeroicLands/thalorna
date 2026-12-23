@@ -4287,7 +4287,7 @@ Formal speech and the sacred texts keep older verb forms and syllable patterns t
 
 ## Regional Dialects
 
-The Kì'ìch'chik city-states share one language, with mutually intelligible local dialects. The temples and their shared religion hold the dialects together, and so does the traffic along the white roads between the city-states. The northern Indigenous nations are outside Kì'ìch'chik culture and this language community; their languages are distinct and are not Kì'ìch'chik dialects.
+The Kì'ìch'chik city-states share one language, with mutually intelligible local dialects. The temples and their shared religion hold the dialects together, and so does the traffic along the roads between the city-states. The northern Indigenous nations are outside Kì'ìch'chik culture and this language community; their languages are distinct and are not Kì'ìch'chik dialects.
 
 ## Sample Phrases
 

@@ -25,5 +25,5 @@ Everyday devotion is domestic. The first tortilla of a meal is broken and a frag
 - [[lore-xaqikhanaldty|Shaq'ik Ha'nal]]: the two are invoked together as the [Twin Givers]{.name data-type="lore/deity"}, the divine pair ensuring agricultural and biological fertility, and their branches share a festival calendar and charitable distributions.
 - [[affiliation-puqilchaqun|Faith of P'uqil Ch'akun]]: the seed is nothing without the rain, and the two branches bless the Chuqtik together in ordinary years.
 - [[affiliation-tzenultqan|Faith of Ts'en'ul Tq'an]]: the solar priests fix the day of the planting and the harvest, and the agricultural priests decide what is planted, where and by whom.
-- [[lore-xilanixlandty|Shilan Ish'lan]]: the road priests carry the branch's surplus, and the cacao trade runs on their causeways.
+- [[lore-xilanixlandty|Shilan Ish'lan]]: the road priests carry the branch's surplus, and the cacao trade runs under their protection.
 - [[lore-piqalkulqatdty|P'iqal Kul'qat]]: the branch shares terraces, irrigation channels and reservoirs with the builder-priests.

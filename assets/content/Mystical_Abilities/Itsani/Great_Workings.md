@@ -33,20 +33,20 @@ The Binding of the Return
 The Moon Water
 : the blessing of every well, spring, reservoir and sacred pool of a city in a single night, on the first full moon of the rains, by the Master of the Moon Water of [[affiliation-xaqikhanal|Faith of Shaq'ik Ha'nal]] and her procession, so that the water stays clean through the year. It is paid in water carried far and poured, and a working paid in that coin, or in the work [[lore-piqalkulqatdty|P'iqal Kul'qat]] takes or the words [[lore-naliktzuqaldty|Nal'ik Ts'uqal]] takes, cannot draw a city into deficit. Its lesser form, at one patient's scale, is [[mysticalability-itswaterheal|Water Healing]].
 
-Every great working's price reaches its god through the flame of [[affiliation-kayikchalix|Faith of K'ayik Ch'alish]]. In the priesthood's teaching an offering that is not burned has not been delivered, so the fire-keepers' feeding, [[mysticalability-itsfeedflame|The Feeding of the Flame]], is the act by which a city's payment arrives.
+Every great working's offerings reach their god through the flame of [[affiliation-kayikchalix|Faith of K'ayik Ch'alish]]. In the priesthood's teaching an offering that is not burned has not been delivered, so the fire-keepers' feeding, [[mysticalability-itsfeedflame|The Feeding of the Flame]], is the act by which the jade, the maize and the other gifts arrive. The blood a great working spends goes to no flame. The working [[lore-bloodandfire#consumption|consumes]] it as each stage resolves.
 
-## The City's Account
+## The City's Account {#account}
 
-The **Warden of the Debt**, of the solar branch, keeps the city's account in bark-paper registers, each gift entered against the celestial event it was meant to answer. At the close of each twenty-day month he announces where the city stands, and that figure is the ceiling on what the city's priests may attempt until the next announcement. The Game Master keeps the account in three plain states:
+The **Warden of the Debt**, of the solar branch, keeps the city's account in bark-paper registers. The account counts the living blood held in the temple vessels and the captives dedicated to coming rites, and its first charge is the [[lore-bloodandfire#blood-flame|Blood Flame]]'s daily measure ([[lore-bloodandfire#ledger|The Warden's Account]]). At the close of each twenty-day month he announces where the city stands, as one figure for the whole city, and that figure is the ceiling on what the city's priests may attempt until the next announcement. The Game Master keeps the account in three plain states:
 
 Surplus
-: the city has given more than it has spent. A great working may be attempted and carried through its stages.
+: the city holds more than its charges until the next announcement, the flame's measure first. A great working may be attempted and carried through its stages.
 
 Balanced
-: the city has given what it has spent. A great working may be begun, and every stage that spends from the city's account draws it toward deficit. The next announcement says where the working has left the city.
+: the city holds what its charges need. A great working may be begun, and every stage that spends from the city's account draws it toward deficit. The next announcement says where the working has left the city.
 
 Deficit
-: the city has spent more than it has given. No stage that spends from the city's account may be attempted until an announcement turns the figure, and the festivals lengthen, because in the priesthood's reckoning a city in deficit is buying back its voice.
+: the city holds less than its charges need. The flame's measure is still paid first, so a city deep in deficit fears for its flame. No stage that spends from the city's account may be attempted until an announcement turns the figure, and the festivals lengthen, because in the priesthood's reckoning a city in deficit is buying back its voice.
 
 The account moves between announcements without being announced. A great working is entered when it is spent. A band in the field spends against its home city, and its **Keeper of the Field Ledger** brings the spending to the Warden at the month's close, so a city learns what its army spent only after the army has spent it. The Game Master decides where the account stands from what the city has given and spent in play, and the Warden announces it every twenty days.
 

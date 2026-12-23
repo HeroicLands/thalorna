@@ -3,7 +3,7 @@ shortcode: fifthagecnt
 name: {full: The Count of the Ages}
 type: lore
 subType: history
-description: "The Itsani reckoning of the world's ages: four ages that left nothing to be dated, and a Fifth Age whose first sun the priesthood counts from the winter solstice of 3519 BF."
+description: "The Itsani reckoning of the world's ages: ages without number, four of them remembered and none of them dated, and a Fifth Age whose first sun the priesthood counts from the winter solstice of 3519 BF."
 tags: [history, kiichchik]
 data:
   culture: kiichchikclt
@@ -37,7 +37,7 @@ data:
       accounts:
         - by: affiliation-itsanpnthn
           says: >-
-            The creator has raised the world five times, and each earlier age ended when its structures crumbled back into chaos: drowned, burned, shaken and scattered. Nothing of those four survived to be dated, and the goddess of knowledge alone is held to know where in the count the Fifth Age will end.
+            The creator raises the world again after every destruction. The faith remembers four ages before this one, and each ended when its structures crumbled back into chaos: drowned, burned, shaken and scattered. Nothing of those four can be dated, and the goddess of knowledge alone is held to know where in the count the Fifth Age will end.
           agrees: partly
           withholds: when the Fifth Age ends, which the observatories have been ordered more than once to suppress
       unresolved:
@@ -49,7 +49,7 @@ The Itsani do not date the past by kings. The year is a year of the Fifth Age, a
 
 ## What the Priesthood Teaches {#teaching}
 
-[[lore-piqalkulqatdty|P'iqal Kul'qat]] raised the world from chaos five times. The first four ages ended in water, in fire, in earthquake and in scattering, and the faith holds that nothing built in them lasted to be dated. The Fifth Age belongs to [[lore-tzenultqandty|Ts'en'ul Tq'an]], whose sunrise is bought with blood each day, and the blood sacrifice of every city is the price of keeping chaos from returning.
+[[lore-piqalkulqatdty|P'iqal Kul'qat]] raises the world from chaos after every destruction, and the faith holds the ages to be without number. It remembers four before this one, which ended in water, in fire, in earthquake and in scattering. Ruins and landscapes are taken for their remnants, and none of them can be dated. The Fifth Age belongs to [[lore-tzenultqandty|Ts'en'ul Tq'an]], whose sunrise is bought with blood each day, and the blood sacrifice of every city is the price of keeping chaos from returning.
 
 The four dead ages are recited, not dated. The serpent-keepers read their names at the Binding of the Serpent, and the recitation ends on the count of the Fifth Age with the city answering.
 

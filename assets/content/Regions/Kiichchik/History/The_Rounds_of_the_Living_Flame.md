@@ -75,15 +75,15 @@ data:
       unresolved: [which Presiding Ch'alish Tq'an was chosen Q'emul Tq'an at the flame]
 ---
 
-The Living Flame is the one darkness the Itsani allow themselves, and it falls once in fifty-two years, when the Tq'an count and the Ts'en year come round to the same opening day. Each flame closes a round of the Fifth Age and opens the next ([[lore-itsaniclndr|The Itsani Calendar]]).
+The Living Flame is the one darkness the Itsani allow themselves, and it falls once in fifty-two years, when the Tq'an count and the Ts'en year come round to the same opening day. Each flame closes a round of the Fifth Age and opens the next ([[lore-itsaniclndr|The Itsani Calendar]]). In the darkness the priests end the working of every city's [[lore-bloodandfire#blood-flame|Blood Flame]], and every priest's vessel stays cold until the new flame is drawn.
 
 ## The Late Fire {#late-fire}
 
-The flame at the close of the fifty-ninth round, in 451 BF, is the one the cities remember for its lateness. The sun did not come to the mirrors at dawn on the solstice, cloud lay on the pyramid of the sun at [[place-netsumul|Ne' Ts'umul]], and a Reckoner of Ages declared the age ended while the high priest of the city would not hear it before sunset. The fire took in the afternoon. The builder-priests of [[affiliation-piqalkulqat|Faith of P'iqal Kul'qat]] cut the account on the stair of the fire temple, eighty-six days after, as [[lore-latefire|The Late Fire]]. The river quarter below the city tells it differently, and the temple and the quarter have never settled the account between them.
+The flame at the close of the fifty-ninth round, in 451 BF, is the one the cities remember for its lateness. The sun did not come to the mirrors at dawn on the solstice, cloud lay on the pyramid of the sun at [[place-netsumul|Ne' Ts'umul]], and a Reckoner of Ages declared the age ended while the high priest of the city would not hear it before sunset. The fire took in the afternoon, and until it did every vessel in the city was cold. The builder-priests of [[affiliation-piqalkulqat|Faith of P'iqal Kul'qat]] cut the account on the stair of the fire temple, eighty-six days after, as [[lore-latefire|The Late Fire]]. The river quarter below the city tells it differently, and the temple and the quarter have never settled the account between them.
 
 ## The Flame of 590 {#flame-590}
 
-The most recent flame was drawn at the winter solstice of 590 AF, at the close of the seventy-ninth round. The cities relit their hearths from the temple fire, and the Presiding Ch'alish Tq'an came to [[place-kultaqan|Kul'taq'an]] and chose the Q'emul Tq'an for the fifty-two years that followed. The next flame is due fifty-two years after it, at a winter solstice in the winters just ahead, and closes the eightieth round.
+The most recent flame was drawn at the winter solstice of 590 AF, at the close of the seventy-ninth round. The cities relit their hearths from the temple fire, and the Presiding Ch'alish Tq'an came to [[place-kultaqan|Kul'taq'an]] and chose the Q'emul Tq'an for the fifty-two years that followed. Each brought a coal of his city's new fire as a token, since a Blood Flame cannot be moved. The next flame is due fifty-two years after it, at a winter solstice in the winters just ahead, and closes the eightieth round.
 
 ## See Also {#see-also}
 

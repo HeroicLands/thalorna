@@ -49,7 +49,7 @@ Nelush Ne'ok Tsul is the Master of the Woods of [[affiliation-kayikchalix|the Fa
 
 ## Background
 
-He grew up on a timber road and learned grain before he learned glyphs. A war that cuts a causeway is felt in the temple as a shortage of the correct wood, and he keeps a store against it.
+He grew up on a timber road and learned grain before he learned glyphs. A war that cuts a road is felt in the temple as a shortage of the correct wood, and he keeps a store against it.
 
 ## Psyche
 
@@ -63,7 +63,7 @@ He wants the branch never forced to substitute.
 
 ### Strengths
 
-He knows every timber trader on the white roads.
+He knows every timber trader on the roads.
 
 ### Weaknesses
 

@@ -25,7 +25,7 @@ Sit. Before I write your captive's name, I will tell you about a man whose capti
 
 In a round of the Fifth Age whose number the ledger keeps, a warrior took a captive in the war month. The captive was a noble's son of a city across the river. The warrior brought him to this table, as you have brought yours, and the Warden of that day wrote the captive's name under the warrior's and wrote beside it the summer solstice of the next year, the day the debt would be paid. The warrior went home. He had a house, a wife, two sons and a field of maize on the terraces.
 
-In the cold months the captive's city sent jade. It came up the white road with a road priest to carry the terms, as such things come, and it was more jade than the warrior's house had seen in three generations. The vow forbids it. He knew the vow forbids it. He took the jade and let the noble's son go home by night, and in the morning he came to this table and said the captive had died of a fever, and asked that the name be struck. The Warden of that day struck it. A captive who dies of fever is a debt that cannot be paid, and that is entered too.
+In the cold months the captive's city sent jade. It came up the road with a road priest to carry the terms, as such things come, and it was more jade than the warrior's house had seen in three generations. The vow forbids it. He knew the vow forbids it. He took the jade and let the noble's son go home by night, and in the morning he came to this table and said the captive had died of a fever, and asked that the name be struck. The Warden of that day struck it. A captive who dies of fever is a debt that cannot be paid, and that is entered too.
 
 Here is what happened next. Nothing.
 
@@ -58,7 +58,7 @@ A warrior who has heard the telling at his dedication knows three things the led
 
 :::secret {title="Hooks"}
 
-- A captive's city asks the party to carry a ransom up the white road, by any hands but a road priest's. The warrior who takes it needs his captive's death entered as a fever before the solstice.
+- A captive's city asks the party to carry a ransom up the road, by any hands but a road priest's. The warrior who takes it needs his captive's death entered as a fever before the solstice.
 - A noble household's dedicated captives have died before the solstice two years running. It wants to know who is killing them before the Warden of the Debt reads its account aloud.
   :::
 

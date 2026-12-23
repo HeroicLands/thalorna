@@ -48,7 +48,7 @@ Ishkul wants an exchange before either band marches home. He points to where the
 
 Before the opening, P'enqal states the following aloud. Give these terms without a roll.
 
-- Only armed men on the marked field may be taken. Farmers, women, children, priests, runners and pilgrims on a white road are excluded.
+- Only armed men on the marked field may be taken. Farmers, women, children, priests, runners and pilgrims wearing a road shrine's token are excluded.
 - The first man to lay hands on a captive holds the claim; the Elders judge disputes. Arguing does not authorize a second taking of the same man.
 - Each side's limit is three. An excess captive returns unharmed the same day. At its limit, a side's Marshal closes the field for it and its hunters leave.
 - Nobody takes outside the stones or carries the hunt into fields or towns beyond them. Nobody lays hands on a Marshal.

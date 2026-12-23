@@ -12,7 +12,7 @@ Ts'en'ul Tq'an is the Sun at the World's Edge, the god of order, cosmic law and 
 
 ## Sovereign of the Fifth Age
 
-He is the greatest and most terrible of the Itsani gods: the sovereign of the [Fifth Age]{.name data-type="lore/cosmology"}, the maintainer of cosmic order and the celestial emperor whose constancy prevents the return of chaos. He is not worshipped with comfort or mercy. He demands absolute fidelity to the cosmic cycle, and his worship is one of rigid duty and sacred obligation. In this theology the sun does not rise by divine benevolence but because blood has been spilled and mortals have kept faith with their burden. His priests preach that there is no grace in the cosmos, only the reciprocal cycle of gift and obligation. The Fifth Age will endure only as long as the accumulated debt of blood owed to the gods does not exceed what mortals have given.
+He is the greatest and most terrible of the Itsani gods: the sovereign of the [Fifth Age]{.name data-type="lore/cosmology"}, the maintainer of cosmic order and the celestial emperor whose constancy prevents the return of chaos. He is not worshipped with comfort or mercy. He demands absolute fidelity to the cosmic cycle, and his worship is one of rigid duty and sacred obligation. In this theology the sun does not rise by divine benevolence but because blood has been spilled and mortals have kept faith with their burden. His priests preach that there is no grace in the cosmos, only the reciprocal cycle of gift and obligation. Each sunrise of the Fifth Age is bought with blood, and no payment can buy the age forever.
 
 ## Worship
 

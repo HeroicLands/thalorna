@@ -113,7 +113,7 @@ The Severers hold a reason for the law that the rest of the priesthood is not as
 
 **Forbidden writings.** A codex that sets down a working outside the set forms is burned, and the **Keeper of the Burned** records that it was burned and why, and nothing of what it said.
 
-The law reaches as far as the count is kept, and no farther. A shaman of the northern peoples, working in his own country where there are no white roads, speaks into no day the tables know, and the Severers hold that he is outside their law. The same shaman working on a white road is not.
+The law reaches as far as the count is kept, and no farther. No road shrine speaks the day in the country of the northern peoples. A shaman working there speaks into no day the tables know, and the Severers hold that he is outside their law. The same shaman working in sight of a road shrine is not.
 
 ## Recruitment
 
