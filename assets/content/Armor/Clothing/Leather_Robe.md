@@ -6,7 +6,7 @@ description: "Rugged outer garment of treated leather for adventurers and wander
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-robe
+  icon: sohl-none-icon-lorcrobe
   armorType: Robe
   detailMaterial: Leather
   material: Leather

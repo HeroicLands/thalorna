@@ -6,7 +6,7 @@ description: "Stout leather bands, rope, iron; yoke-fitted; moves stone, timber,
 tags: [tack]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: tack
   weight: 7
   value: 18

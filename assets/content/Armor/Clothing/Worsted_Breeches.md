@@ -6,7 +6,7 @@ description: "Tightly-spun wool breeches; durable, comfortable for regular wear.
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-trousers
+  icon: sohl-none-icon-lorctrousers
   armorType: Breeches
   detailMaterial: Worsted
   material: Cloth

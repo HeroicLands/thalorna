@@ -6,7 +6,7 @@ description: "Padded shirt for under-armor or standalone combat protection."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-shirt
+  icon: sohl-none-icon-lucasmsshirt
   armorType: Shirt
   detailMaterial: Gambeson
   material: Gambeson

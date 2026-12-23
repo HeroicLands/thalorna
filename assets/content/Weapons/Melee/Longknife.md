@@ -6,7 +6,7 @@ description: "Extended single-edged blade for close-quarters reach; soldier's se
 tags: []
 data:
   kind: weapon
-  icon: sohl-none-icon-broadsword
+  icon: sohl-none-icon-lorcbroadsword
   category: Sword
   weight: 2
   value: 100

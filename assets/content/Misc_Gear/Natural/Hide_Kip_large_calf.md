@@ -6,7 +6,7 @@ description: "Large calf hide between calf and steer; splits into shoe-sole and 
 tags: [natural]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: natural
   weight: 5
   value: 8

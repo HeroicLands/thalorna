@@ -6,7 +6,7 @@ description: "Durable twilled serge cloak; protective outer garment for all weat
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-cloak
+  icon: sohl-none-icon-lucasmscloak
   armorType: Cloak
   detailMaterial: Serge
   material: Cloth

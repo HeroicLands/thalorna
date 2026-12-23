@@ -6,7 +6,7 @@ description: "Compact iron cookpot for travelers or small household portions."
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   weight: 1.1
   value: 2
   quality: 0

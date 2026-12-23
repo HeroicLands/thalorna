@@ -6,7 +6,7 @@ description: "Pale yellow-green faceted gem; nobility and clergy set in rings."
 tags: [jewelry_cash]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: jewelry
   weight: 0.0004
   value: 500

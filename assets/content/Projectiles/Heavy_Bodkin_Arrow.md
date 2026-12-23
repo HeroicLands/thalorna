@@ -7,7 +7,7 @@ description: "Thick shaft, four-sided iron spike; pierces plate, mail, gambeson 
 tags: []
 data:
   kind: projectile
-  icon: sohl-none-icon-broadheadarrow
+  icon: sohl-none-icon-lorcbroadheadarrow
   weight: 0.125
   value: 1.5
   quality: 0

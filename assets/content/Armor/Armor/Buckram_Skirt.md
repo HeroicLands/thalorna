@@ -6,7 +6,7 @@ description: "Stiff buckram skirt offering durability and dependable rigid struc
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-skirt
+  icon: sohl-none-icon-delapouiteskirt
   armorType: Skirt
   detailMaterial: Buckram
   material: Cloth

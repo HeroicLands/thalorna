@@ -7,7 +7,7 @@ description: "Avoidance is a deep-rooted fear of rejection, criticism or disappr
 tags: []
 data:
   kind: disorder
-  icon: sohl-none-icon-battlegear
+  icon: sohl-none-icon-lorcbattlegear
   category: psybehavior
   templatePriority: 0
   packFolder: disorders

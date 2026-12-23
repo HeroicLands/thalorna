@@ -6,7 +6,7 @@ description: "Rugged leather outer garment protecting against wind and light rai
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-cloak
+  icon: sohl-none-icon-lucasmscloak
   armorType: Cloak
   detailMaterial: Leather
   material: Leather

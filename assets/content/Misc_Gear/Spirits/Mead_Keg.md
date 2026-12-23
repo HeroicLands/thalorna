@@ -6,7 +6,7 @@ description: "Honey-fermented mead; poor lord's luxury; warmed in winter, poured
 tags: [spirits]
 data:
   kind: miscgear
-  icon: sohl-none-icon-beerstein
+  icon: sohl-none-icon-lorcbeerstein
   category: spirits
   weight: 88
   value: 55

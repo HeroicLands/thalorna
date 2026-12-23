@@ -7,7 +7,7 @@ description: "Meticulous refers to an individual's attention to detail, precisio
 tags: []
 data:
   kind: quirk
-  icon: sohl-none-icon-battlegear
+  icon: sohl-none-icon-lorcbattlegear
   category: psybehavior
   templatePriority: 0
   packFolder: quirks

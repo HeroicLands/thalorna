@@ -6,7 +6,7 @@ description: "Padded vest providing protection under or worn standalone."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-leathervest
+  icon: sohl-none-icon-lorcleathervest
   armorType: Vest
   detailMaterial: Gambeson
   material: Gambeson

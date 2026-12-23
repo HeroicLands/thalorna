@@ -6,7 +6,7 @@ description: "Large leather sack closed by a drawstring."
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   weight: 1.3
   value: 4.5
   quality: 0

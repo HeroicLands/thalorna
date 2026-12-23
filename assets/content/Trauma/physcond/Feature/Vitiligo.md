@@ -7,7 +7,7 @@ description: "Vitiligo is a loss of color from the skin in patches, leaving unev
 tags: []
 data:
   kind: physcond
-  icon: sohl-none-icon-battlegear
+  icon: sohl-none-icon-lorcbattlegear
   category: physfeature
   templatePriority: 0
   packFolder: traumaphysical

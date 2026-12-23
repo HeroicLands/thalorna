@@ -6,7 +6,7 @@ description: "Treated leather knee guards with intricate patterns and decorative
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-kneepad
+  icon: sohl-none-icon-delapouitekneepad
   armorType: Kneecops
   detailMaterial: Kûrbúl
   material: Kûrbúl

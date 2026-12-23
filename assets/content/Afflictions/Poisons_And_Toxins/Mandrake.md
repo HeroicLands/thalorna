@@ -7,7 +7,7 @@ description: "Tropane alkaloid; hallucinations and confusion; large doses cause 
 tags: []
 data:
   kind: poisontoxin
-  icon: sohl-none-icon-poisonbottle
+  icon: sohl-none-icon-lorcpoisonbottle
   category: poisontoxin
   templatePriority: 0
   packFolder: poisonsandtoxins

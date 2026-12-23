@@ -7,7 +7,7 @@ description: "A four-foot desert reptile armored in jagged bony plates, its sand
 tags: [animal, creature]
 data:
   packFolder: animals
-  icon: sohl-none-icon-hornedreptile
+  icon: sohl-none-icon-delapouitehornedreptile
   category: animal
   templatePriority: 0
 sohl:

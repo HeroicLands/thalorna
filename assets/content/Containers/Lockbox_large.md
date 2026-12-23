@@ -6,7 +6,7 @@ description: "Iron-banded hardwood chest with wardlock; merchant's vault for val
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-chest
+  icon: sohl-none-icon-delapouitechest
   weight: 5
   value: 150
   quality: 0

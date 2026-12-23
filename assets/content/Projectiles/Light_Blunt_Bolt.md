@@ -7,7 +7,7 @@ description: "Light quarrel with padded knob; stuns small game; spares fur and f
 tags: []
 data:
   kind: projectile
-  icon: sohl-none-icon-broadheadarrow
+  icon: sohl-none-icon-lorcbroadheadarrow
   weight: 0.1
   value: 1.25
   quality: 0

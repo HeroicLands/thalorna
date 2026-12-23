@@ -6,7 +6,7 @@ description: "Single-wheel pulley; multiplies mechanical advantage for hauling c
 tags: [expedition]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: expedition
   weight: 2.5
   value: 5

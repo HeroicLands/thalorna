@@ -7,7 +7,7 @@ description: "Overconfidence is a settled habit of mind in which a person always
 tags: []
 data:
   kind: disorder
-  icon: sohl-none-icon-battlegear
+  icon: sohl-none-icon-lorcbattlegear
   category: psybehavior
   templatePriority: 0
   packFolder: disorders

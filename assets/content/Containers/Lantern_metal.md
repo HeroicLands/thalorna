@@ -6,7 +6,7 @@ description: "Tinned copper lantern with horn panels; protects flame from wind a
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   weight: 1
   value: 15
   quality: 0

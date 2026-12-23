@@ -6,7 +6,7 @@ description: "Sixty-pound compact horse-bow; mounted skirmisher's maneuvrable re
 tags: []
 data:
   kind: weapon
-  icon: sohl-none-icon-pocketbow
+  icon: sohl-none-icon-lorcpocketbow
   category: Bow
   weight: 2
   value: 420

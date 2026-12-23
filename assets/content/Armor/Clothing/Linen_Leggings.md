@@ -6,7 +6,7 @@ description: "Light breathable leg coverings for warm climates and outdoor activ
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-trousers
+  icon: sohl-none-icon-lorctrousers
   armorType: Leggings
   detailMaterial: Linen
   material: Cloth

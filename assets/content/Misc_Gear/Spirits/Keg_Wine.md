@@ -6,7 +6,7 @@ description: "Common wine keg; cheaper than aged; served at feasts and better ta
 tags: [spirits]
 data:
   kind: miscgear
-  icon: sohl-none-icon-winebottle
+  icon: sohl-none-icon-delapouitewinebottle
   category: spirits
   weight: 72
   value: 180

@@ -6,7 +6,7 @@ description: "Cushioned head covering providing warmth for wear under helmets."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-billedcap
+  icon: sohl-none-icon-delapouitebilledcap
   armorType: Cap
   detailMaterial: Padded
   material: Padded

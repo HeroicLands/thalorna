@@ -6,7 +6,7 @@ description: "Copper still-head for distillation, five gallons."
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-cookingpot
+  icon: sohl-none-icon-delapouitecookingpot
   weight: 10
   value: 180
   quality: 0

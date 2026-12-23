@@ -6,7 +6,7 @@ description: "Hollow bone-horn pipe stoppered with cork; reedy piercing voice ca
 tags: [music]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: music
   weight: 0.0625
   value: 1

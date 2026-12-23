@@ -6,7 +6,7 @@ description: "Light silk rope; strong, rot-resistant, preferred by wealthy climb
 tags: [expedition]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: expedition
   weight: 0.02
   value: 16

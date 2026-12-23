@@ -6,7 +6,7 @@ description: "Quilted and padded cloak; cheap protection that doubles as a warm 
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-cloak
+  icon: sohl-none-icon-lucasmscloak
   armorType: Cloak
   detailMaterial: Padded
   material: Padded

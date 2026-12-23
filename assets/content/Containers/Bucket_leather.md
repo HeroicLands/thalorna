@@ -6,7 +6,7 @@ description: "Fire-bucket of boiled cowhide with iron rim."
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   weight: 4
   value: 4
   quality: 0

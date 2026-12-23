@@ -7,7 +7,7 @@ description: "A long armored thing of the waste, neither snake nor lizard, that 
 tags: [mythic, image-needed]
 data:
   packFolder: mythic
-  icon: sohl-none-icon-sandsnake
+  icon: sohl-none-icon-delapouitesandsnake
   category: mythic
   templatePriority: null
   archetypes: []

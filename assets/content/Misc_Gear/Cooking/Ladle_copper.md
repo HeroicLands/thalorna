@@ -6,7 +6,7 @@ description: "Tinned copper ladle with long handle; serves hot liquids from caul
 tags: [cooking]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: cooking
   weight: 2
   value: 4

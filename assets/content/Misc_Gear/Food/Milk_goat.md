@@ -6,7 +6,7 @@ description: "Tangy dairy curdles quickly into sharp cheese, richer than sheep's
 tags: [food]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: food
   weight: 8
   value: 1

@@ -7,7 +7,7 @@ description: "An energetic person has a great natural store of vigor of body and
 tags: []
 data:
   kind: disorder
-  icon: sohl-none-icon-battlegear
+  icon: sohl-none-icon-lorcbattlegear
   category: psybehavior
   templatePriority: 0
   packFolder: disorders

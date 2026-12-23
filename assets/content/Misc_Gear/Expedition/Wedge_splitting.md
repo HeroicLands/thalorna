@@ -6,7 +6,7 @@ description: "Steel wedge for cleaving logs; lasts years and saves labor on camp
 tags: [expedition]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: expedition
   weight: 3
   value: 18

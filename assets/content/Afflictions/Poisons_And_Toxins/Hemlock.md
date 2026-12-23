@@ -7,7 +7,7 @@ description: "Toxic alkaloid plant; muscle paralysis progressing from extremitie
 tags: []
 data:
   kind: poisontoxin
-  icon: sohl-none-icon-poisonbottle
+  icon: sohl-none-icon-lorcpoisonbottle
   category: poisontoxin
   templatePriority: 0
   packFolder: poisonsandtoxins

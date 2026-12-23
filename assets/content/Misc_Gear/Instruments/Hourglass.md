@@ -6,7 +6,7 @@ description: "Paired glass bulbs and graded sand in a wooden frame; measures a f
 tags: [instruments]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: instruments
   weight: 0.3
   value: 150

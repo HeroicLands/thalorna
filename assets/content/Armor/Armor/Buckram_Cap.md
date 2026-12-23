@@ -6,7 +6,7 @@ description: "Stiff buckram cap holding shape well; durable and reliable headwea
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-billedcap
+  icon: sohl-none-icon-delapouitebilledcap
   armorType: Cap
   detailMaterial: Buckram
   material: Cloth

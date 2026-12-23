@@ -6,7 +6,7 @@ description: "Light ash-haft axe; foot-soldier's main arm or cavalry sidearm."
 tags: []
 data:
   kind: weapon
-  icon: sohl-none-icon-battleaxe
+  icon: sohl-none-icon-lorcbattleaxe
   category: Axe
   weight: 4
   value: 85

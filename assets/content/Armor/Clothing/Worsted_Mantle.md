@@ -6,7 +6,7 @@ description: "Tightly-spun wool mantle; durable, practical protective garment."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-cape
+  icon: sohl-none-icon-delapouitecape
   armorType: Mantle
   detailMaterial: Worsted
   material: Cloth

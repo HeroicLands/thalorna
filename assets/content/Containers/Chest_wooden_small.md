@@ -6,7 +6,7 @@ description: "Small joined wooden chest."
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-chest
+  icon: sohl-none-icon-delapouitechest
   weight: 10
   value: 30
   quality: 0

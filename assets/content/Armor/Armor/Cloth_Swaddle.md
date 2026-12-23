@@ -6,7 +6,7 @@ description: "Soft cloth infant swaddle offering comfort and basic warmth."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-trousers
+  icon: sohl-none-icon-lorctrousers
   armorType: Swaddle
   detailMaterial: Cloth
   material: Cloth

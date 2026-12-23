@@ -7,7 +7,7 @@ description: "Hypochondriasis, also called health anxiety, is a fixed belief tha
 tags: []
 data:
   kind: quirk
-  icon: sohl-none-icon-battlegear
+  icon: sohl-none-icon-lorcbattlegear
   category: psypsychosis
   templatePriority: 0
   packFolder: quirks

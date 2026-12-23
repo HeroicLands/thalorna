@@ -7,7 +7,7 @@ description: "A passive person avoids pressing their own way, avoids conflict, a
 tags: []
 data:
   kind: disorder
-  icon: sohl-none-icon-battlegear
+  icon: sohl-none-icon-lorcbattlegear
   category: psybehavior
   templatePriority: 0
   packFolder: disorders

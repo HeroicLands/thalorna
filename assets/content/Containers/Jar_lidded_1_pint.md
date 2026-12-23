@@ -6,7 +6,7 @@ description: "Compact stoneware jar with tight seal for spices and traveling sup
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   weight: 1.7
   value: 3
   quality: 0

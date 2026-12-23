@@ -6,7 +6,7 @@ description: "Hardest stone, brilliant-cut gem refracting light into rainbow fir
 tags: [jewelry_cash]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: jewelry
   weight: 0.0004
   value: 800

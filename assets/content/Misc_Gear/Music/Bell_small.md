@@ -6,7 +6,7 @@ description: "Modest bronze-iron bell with handle; lighter, sharper than hand be
 tags: [music]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: music
   weight: 1
   value: 4

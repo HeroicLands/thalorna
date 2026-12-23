@@ -7,7 +7,7 @@ description: "An impulsive person acts on the urge, wish or feeling of the momen
 tags: []
 data:
   kind: disorder
-  icon: sohl-none-icon-battlegear
+  icon: sohl-none-icon-lorcbattlegear
   category: psybehavior
   templatePriority: 0
   packFolder: disorders

@@ -6,7 +6,7 @@ description: "Steel blade beveled for stone and wood, driven by hammer."
 tags: [instruments]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: instruments
   weight: 0.75
   value: 6

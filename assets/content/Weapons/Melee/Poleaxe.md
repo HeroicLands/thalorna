@@ -6,7 +6,7 @@ description: "Axe-head, hammer, and spike combination; armored melee knight's ve
 tags: []
 data:
   kind: weapon
-  icon: sohl-none-icon-halberd
+  icon: sohl-none-icon-lorchalberd
   category: Polearm
   weight: 7
   value: 100

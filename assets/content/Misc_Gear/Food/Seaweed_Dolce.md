@@ -6,7 +6,7 @@ description: "Dried coastal fronds rehydrating in broth, iodine-rich food and um
 tags: [food]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: food
   weight: 6
   value: 1

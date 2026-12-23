@@ -6,7 +6,7 @@ description: "Dense pale head; sweet fresh, soured pickled for winter larder."
 tags: [food]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: food
   weight: 1
   value: 0.5

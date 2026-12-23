@@ -6,7 +6,7 @@ description: "Simple cloth cowl offering comfort and everyday warmth."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-hood
+  icon: sohl-none-icon-lorchood
   armorType: Cowl
   detailMaterial: Cloth
   material: Cloth

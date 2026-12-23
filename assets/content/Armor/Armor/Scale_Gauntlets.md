@@ -6,7 +6,7 @@ description: "Reinforced gloves with sewn metal scales; hand-and-wrist protectio
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-gauntlet
+  icon: sohl-none-icon-delapouitegauntlet
   armorType: Gauntlets
   detailMaterial: Scale
   material: Scale

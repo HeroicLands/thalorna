@@ -6,7 +6,7 @@ description: "Brass-bound case with compass, astrolabe, cross-staff, dividers, r
 tags: [instruments]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: instruments
   weight: 4
   value: 180

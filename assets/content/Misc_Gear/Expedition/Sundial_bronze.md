@@ -6,7 +6,7 @@ description: "Brass-mounted bronze dial; marks hours on clear days when set true
 tags: [expedition]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: expedition
   weight: 50
   value: 225

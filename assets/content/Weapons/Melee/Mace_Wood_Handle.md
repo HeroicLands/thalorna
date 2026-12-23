@@ -6,7 +6,7 @@ description: "Flanged iron head on wooden shaft; footman and guard's bone-cracke
 tags: []
 data:
   kind: weapon
-  icon: sohl-none-icon-flangedmace
+  icon: sohl-none-icon-delapouiteflangedmace
   category: Club
   weight: 3
   value: 85

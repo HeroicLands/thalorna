@@ -6,7 +6,7 @@ description: "Metal ring thigh protection offering flexibility and defense for s
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-chainmail
+  icon: sohl-none-icon-willdabeastchainmail
   armorType: Cuisse
   detailMaterial: Mail
   material: Mail

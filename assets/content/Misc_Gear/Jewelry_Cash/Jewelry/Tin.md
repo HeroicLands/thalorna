@@ -6,7 +6,7 @@ description: "Soft white metal; alloyed with copper for bronze and with lead for
 tags: [jewelry_cash]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: jewelry
   weight: 1
   value: 3.5

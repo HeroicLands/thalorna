@@ -6,7 +6,7 @@ description: "Lightweight decorated leather shoulder guards, ideal for agile com
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-dorsalscales
+  icon: sohl-none-icon-lorcdorsalscales
   armorType: Ailettes
   detailMaterial: Kûrbúl
   material: Kûrbúl

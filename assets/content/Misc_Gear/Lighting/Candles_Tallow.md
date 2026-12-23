@@ -6,7 +6,7 @@ description: "Rendered mutton-beef fat candles; smoky, acrid, cheap; light of so
 tags: [lighting]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: lighting
   weight: 1
   value: 8

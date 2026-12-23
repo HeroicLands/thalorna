@@ -6,7 +6,7 @@ description: "Stiff buckram cowl providing durability and rigid head-shoulder co
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-hood
+  icon: sohl-none-icon-lorchood
   armorType: Cowl
   detailMaterial: Buckram
   material: Cloth

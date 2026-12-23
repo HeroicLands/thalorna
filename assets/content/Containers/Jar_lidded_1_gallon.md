@@ -6,7 +6,7 @@ description: "Stoneware jar with fitted lid for dried goods and seasonal preserv
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   weight: 6
   value: 8
   quality: 0

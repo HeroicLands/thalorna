@@ -7,7 +7,7 @@ description: "Vibrio bacterium; sudden profuse watery diarrhea; rapid dehydratio
 tags: []
 data:
   kind: disease
-  icon: sohl-none-icon-virus
+  icon: sohl-none-icon-lorcvirus
   category: diseases
   templatePriority: 0
   packFolder: diseases

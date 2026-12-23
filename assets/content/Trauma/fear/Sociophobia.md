@@ -7,7 +7,7 @@ description: "Sociophobia, also known as social phobia or social anxiety disorde
 tags: []
 data:
   kind: fear
-  icon: sohl-none-icon-dread
+  icon: sohl-none-icon-cathelineaudread
   category: phobias
   templatePriority: 0
   packFolder: phobias

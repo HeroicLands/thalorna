@@ -6,7 +6,7 @@ description: "Cushioned hand coverings providing warmth for cold weather conditi
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-gauntlet
+  icon: sohl-none-icon-delapouitegauntlet
   armorType: Mittens
   detailMaterial: Padded
   material: Padded

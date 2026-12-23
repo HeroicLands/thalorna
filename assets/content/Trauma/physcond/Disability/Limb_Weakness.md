@@ -7,7 +7,7 @@ description: "Limb Weakness is a partial loss of strength or control in one or m
 tags: []
 data:
   kind: physcond
-  icon: sohl-none-icon-battlegear
+  icon: sohl-none-icon-lorcbattlegear
   category: physdisability
   templatePriority: 0
   packFolder: traumaphysical

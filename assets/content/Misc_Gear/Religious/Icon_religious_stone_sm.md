@@ -6,7 +6,7 @@ description: "Palm-sized devotional figure cut from soapstone or limestone; heav
 tags: [religious]
 data:
   kind: miscgear
-  icon: sohl-none-icon-prayer
+  icon: sohl-none-icon-lorcprayer
   category: religious
   weight: 1.5
   value: 6

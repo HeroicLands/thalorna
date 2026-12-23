@@ -6,7 +6,7 @@ description: "Simple cloth vest offering comfort and warmth for casual wear."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-leathervest
+  icon: sohl-none-icon-lorcleathervest
   armorType: Vest
   detailMaterial: Cloth
   material: Cloth

@@ -6,7 +6,7 @@ description: "Beaver fur tunic blending function and status for cold weather."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-shirt
+  icon: sohl-none-icon-lucasmsshirt
   armorType: Tunic
   detailMaterial: Beaver
   material: Leather

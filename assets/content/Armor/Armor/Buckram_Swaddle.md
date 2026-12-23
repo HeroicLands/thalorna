@@ -6,7 +6,7 @@ description: "Stiff buckram swaddle offering sturdy rigid infant wrapping."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-trousers
+  icon: sohl-none-icon-lorctrousers
   armorType: Swaddle
   detailMaterial: Buckram
   material: Cloth

@@ -7,7 +7,7 @@ description: "Self-sufficiency is the capacity and inclination to provide for on
 tags: []
 data:
   kind: quirk
-  icon: sohl-none-icon-battlegear
+  icon: sohl-none-icon-lorcbattlegear
   category: psybehavior
   templatePriority: 0
   packFolder: quirks

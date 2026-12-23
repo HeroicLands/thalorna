@@ -6,7 +6,7 @@ description: "Canvas roll with cold chisels, files, hammers, drifts, scribe; smi
 tags: [instruments]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: instruments
   weight: 10
   value: 100

@@ -7,7 +7,7 @@ description: "Castor bean toxin; organ failure over days; lethal in tiny amounts
 tags: []
 data:
   kind: poisontoxin
-  icon: sohl-none-icon-poisonbottle
+  icon: sohl-none-icon-lorcpoisonbottle
   category: poisontoxin
   templatePriority: 0
   packFolder: poisonsandtoxins

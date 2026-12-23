@@ -6,7 +6,7 @@ description: "Dried crocus stigmas; brilliant golden yellow for noble silk garme
 tags: [clothing]
 data:
   kind: miscgear
-  icon: sohl-none-icon-roundpotion
+  icon: sohl-none-icon-caroasercionroundpotion
   category: dye
   weight: 0.0625
   value: 160

@@ -6,7 +6,7 @@ description: "Refined iron lock for chamber doors and cabinet shutters; finely w
 tags: [expedition]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: expedition
   weight: 0.75
   value: 45

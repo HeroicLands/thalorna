@@ -6,7 +6,7 @@ description: "Polished tooth of great beasts; creamy white, carved into combs, b
 tags: [jewelry_cash]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: jewelry
   weight: 0.0625
   value: 16

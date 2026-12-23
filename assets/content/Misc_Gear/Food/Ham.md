@@ -6,7 +6,7 @@ description: "Salt-cured smoked hog hind leg; sliced thin or diced, keeps months
 tags: [food]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: food
   weight: 1
   value: 1

@@ -7,7 +7,7 @@ description: "Numbness is the dulling or loss of the sense of touch, from a fain
 tags: []
 data:
   kind: physcond
-  icon: sohl-none-icon-battlegear
+  icon: sohl-none-icon-lorcbattlegear
   category: physdisability
   templatePriority: 0
   packFolder: traumaphysical

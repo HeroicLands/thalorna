@@ -6,7 +6,7 @@ description: "Pole-mounted sling multiplying range and power for peasant levy."
 tags: []
 data:
   kind: weapon
-  icon: sohl-none-icon-sling
+  icon: sohl-none-icon-delapouitesling
   category: Sling
   weight: 0.1
   value: 6

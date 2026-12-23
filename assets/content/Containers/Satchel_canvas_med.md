@@ -6,7 +6,7 @@ description: "Moderate canvas shoulder bag with a folding flap."
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-knapsack
+  icon: sohl-none-icon-lorcknapsack
   weight: 0.7
   value: 1.5
   quality: 0

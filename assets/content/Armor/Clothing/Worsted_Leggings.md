@@ -6,7 +6,7 @@ description: "Tightly-spun wool leggings; warm, durable leg coverage."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-trousers
+  icon: sohl-none-icon-lorctrousers
   armorType: Leggings
   detailMaterial: Worsted
   material: Cloth

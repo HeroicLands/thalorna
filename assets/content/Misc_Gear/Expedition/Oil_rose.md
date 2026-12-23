@@ -6,7 +6,7 @@ description: "Rose oil pressed from petals in vast quantity; the standard fine s
 tags: [expedition]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: expedition
   weight: 0.0625
   value: 20

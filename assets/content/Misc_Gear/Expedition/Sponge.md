@@ -6,7 +6,7 @@ description: "Dried sea sponge; light, absorbent, for bathing, cooking, and heal
 tags: [expedition]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: expedition
   weight: 0.1
   value: 45

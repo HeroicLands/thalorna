@@ -6,7 +6,7 @@ description: "Light breathable torso covering for warmer weather comfort."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-shirt
+  icon: sohl-none-icon-lucasmsshirt
   armorType: Coat
   detailMaterial: Linen
   material: Cloth

@@ -7,7 +7,7 @@ description: "Suspicion is a wariness toward others' intentions and a tendency t
 tags: []
 data:
   kind: quirk
-  icon: sohl-none-icon-battlegear
+  icon: sohl-none-icon-lorcbattlegear
   category: psybehavior
   templatePriority: 0
   packFolder: quirks

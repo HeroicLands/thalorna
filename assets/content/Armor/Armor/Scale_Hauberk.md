@@ -6,7 +6,7 @@ description: "Full-sleeved scale coat; comprehensive scale-armor coverage."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-scalemail
+  icon: sohl-none-icon-lorcscalemail
   armorType: Hauberk
   detailMaterial: Scale
   material: Scale

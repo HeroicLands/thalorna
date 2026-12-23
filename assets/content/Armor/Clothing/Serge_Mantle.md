@@ -6,7 +6,7 @@ description: "Durable twilled serge mantle; versatile protective outer garment."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-cape
+  icon: sohl-none-icon-delapouitecape
   armorType: Mantle
   detailMaterial: Serge
   material: Cloth

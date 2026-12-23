@@ -6,7 +6,7 @@ description: "Small thin-walled ceramic crucible."
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-cookingpot
+  icon: sohl-none-icon-delapouitecookingpot
   weight: 0.5
   value: 12
   quality: 0

@@ -6,7 +6,7 @@ description: "Broad steel shoulder-guards; display heraldic pride and shield upp
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-dorsalscales
+  icon: sohl-none-icon-lorcdorsalscales
   armorType: Ailettes
   detailMaterial: Plate
   material: Plate

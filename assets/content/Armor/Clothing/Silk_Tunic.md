@@ -6,7 +6,7 @@ description: "Elegant silk tunic; luxurious, refined garment for formal occasion
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-shirt
+  icon: sohl-none-icon-lucasmsshirt
   armorType: Tunic
   detailMaterial: Silk
   material: Cloth

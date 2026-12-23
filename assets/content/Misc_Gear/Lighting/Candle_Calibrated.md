@@ -6,7 +6,7 @@ description: "Marked candle burned to measure hours; favored by scribes, scholar
 tags: [lighting]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: lighting
   weight: 0.5
   value: 10

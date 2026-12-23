@@ -5,7 +5,11 @@ type: being
 subType: creature
 description: "A pink-gray, long-beaked freshwater dolphin of the southern rivers, curious and intelligent, hard to see in brown water, and followed by canoes through dangerous channels."
 tags: [animal, creature, image-needed]
-data: {packFolder: animals, icon: sohl-none-icon-spermwhale, category: animal, templatePriority: 0}
+data:
+  packFolder: animals
+  icon: sohl-none-icon-delapouitespermwhale
+  category: animal
+  templatePriority: 0
 sohl:
   attrRollFormula:
     str: 1d6+10

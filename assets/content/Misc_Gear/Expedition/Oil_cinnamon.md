@@ -6,7 +6,7 @@ description: "Distilled cinnamon oil; a costly perfumery base and a medicine."
 tags: [expedition]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: expedition
   weight: 0.0625
   value: 60

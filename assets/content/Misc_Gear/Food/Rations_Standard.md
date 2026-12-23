@@ -6,7 +6,7 @@ description: "Bread, dried meat, cheese, fruit bundle for traveler's day of mode
 tags: [food]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: food
   weight: 3
   value: 2

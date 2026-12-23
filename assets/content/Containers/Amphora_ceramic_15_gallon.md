@@ -6,7 +6,7 @@ description: "Two-handled earthenware jar for bulk oil, wine, or grain (15 gallo
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   weight: 28
   value: 24
   quality: 0

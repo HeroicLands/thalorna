@@ -7,7 +7,7 @@ description: "A cautious person weighs the risks and likely outcomes before they
 tags: []
 data:
   kind: quirk
-  icon: sohl-none-icon-battlegear
+  icon: sohl-none-icon-lorcbattlegear
   category: psybehavior
   templatePriority: 0
   packFolder: quirks

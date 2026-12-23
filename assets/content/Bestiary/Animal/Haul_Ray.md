@@ -7,7 +7,7 @@ description: "A broad, flat ray of the sand and mud bottoms that ocean bands of 
 tags: [animal]
 data:
   packFolder: animals
-  icon: sohl-none-icon-pawprint
+  icon: sohl-none-icon-lorcpawprint
   category: talimari-animal
   templatePriority: null
   archetypes: []

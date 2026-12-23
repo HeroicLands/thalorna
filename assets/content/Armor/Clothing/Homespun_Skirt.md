@@ -6,7 +6,7 @@ description: "Simple homemade skirt offering coverage and practical comfort."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-skirt
+  icon: sohl-none-icon-delapouiteskirt
   armorType: Skirt
   detailMaterial: Homespun
   material: Cloth

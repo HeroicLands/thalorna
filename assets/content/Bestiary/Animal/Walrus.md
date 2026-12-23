@@ -5,7 +5,11 @@ type: being
 subType: creature
 description: "An immense, tusked pinniped weighing up to three thousand pounds, hauling out in aggressive colonies on northern rocky shores and ice floes."
 tags: [animal, creature, image-needed]
-data: {packFolder: animals, icon: sohl-none-icon-pawprint, category: animal, templatePriority: 0}
+data:
+  packFolder: animals
+  icon: sohl-none-icon-lorcpawprint
+  category: animal
+  templatePriority: 0
 sohl:
   attrRollFormula:
     str: 1d6+17

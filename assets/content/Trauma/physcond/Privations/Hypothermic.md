@@ -7,7 +7,7 @@ description: "Core body temperature drops; shivering, slurred speech, stupor, de
 tags: []
 data:
   kind: privation
-  icon: sohl-none-icon-stomach
+  icon: sohl-none-icon-delapouitestomach
   category: physprivations
   templatePriority: 0
   packFolder: privations

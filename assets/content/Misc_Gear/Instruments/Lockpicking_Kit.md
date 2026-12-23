@@ -6,7 +6,7 @@ description: "Concealable wallet of picks, rakes, and tension wrenches; thieves'
 tags: [instruments]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: instruments
   weight: 0.3
   value: 45

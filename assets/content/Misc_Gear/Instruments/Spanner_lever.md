@@ -6,7 +6,7 @@ description: "Hinged iron lever for spanning a heavy crossbow; multiplies draw f
 tags: [instruments]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: instruments
   weight: 2
   value: 36

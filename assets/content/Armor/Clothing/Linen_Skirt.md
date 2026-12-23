@@ -6,7 +6,7 @@ description: "Light breathable leg covering for warm weather casual outings."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-skirt
+  icon: sohl-none-icon-delapouiteskirt
   armorType: Skirt
   detailMaterial: Linen
   material: Cloth

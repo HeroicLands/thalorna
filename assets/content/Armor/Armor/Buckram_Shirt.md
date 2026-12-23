@@ -6,7 +6,7 @@ description: "Stiff buckram shirt providing durability and reliable rigid fit."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-shirt
+  icon: sohl-none-icon-lucasmsshirt
   armorType: Shirt
   detailMaterial: Buckram
   material: Cloth

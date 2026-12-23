@@ -6,7 +6,7 @@ description: "Soft plush velvet vest; symbol of opulence for formal occasions."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-leathervest
+  icon: sohl-none-icon-lorcleathervest
   armorType: Vest
   detailMaterial: Velvet
   material: Cloth

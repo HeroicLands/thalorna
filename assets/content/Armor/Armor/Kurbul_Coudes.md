@@ -6,7 +6,7 @@ description: "Treated leather elbow protection with intricate patterns for funct
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-elbowpad
+  icon: sohl-none-icon-delapouiteelbowpad
   armorType: Coudes
   detailMaterial: Kûrbúl
   material: Kûrbúl

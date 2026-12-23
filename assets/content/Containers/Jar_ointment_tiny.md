@@ -6,7 +6,7 @@ description: "Thumb-sized ceramic vessel for precious unguent or poison antidote
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   weight: 0.9
   value: 0.5
   quality: 0

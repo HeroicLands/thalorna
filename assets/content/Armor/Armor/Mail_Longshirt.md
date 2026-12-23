@@ -6,7 +6,7 @@ description: "Metal ring torso and upper arm garment providing substantial prote
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-chainmail
+  icon: sohl-none-icon-willdabeastchainmail
   armorType: Longshirt
   detailMaterial: Mail
   material: Mail

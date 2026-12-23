@@ -5,7 +5,7 @@ type: being
 subType: creature
 description: "The heaviest snake of the southern rivers, a thick-bodied, olive-green water constrictor that waits in shallows and swamp to seize and drown large prey."
 tags: [animal, creature, image-needed]
-data: {packFolder: animals, icon: sohl-none-icon-snake, category: animal, templatePriority: 0}
+data: {packFolder: animals, icon: sohl-none-icon-lorcsnake, category: animal, templatePriority: 0}
 sohl:
   attrRollFormula:
     str: 1d6+18

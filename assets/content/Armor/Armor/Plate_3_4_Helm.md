@@ -6,7 +6,7 @@ description: "Steel helm covering crown and face; knight-favored with narrow sig
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-crestedhelmet
+  icon: sohl-none-icon-lorccrestedhelmet
   armorType: 3/4-Helm
   detailMaterial: Plate
   material: Plate

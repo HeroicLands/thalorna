@@ -6,7 +6,7 @@ description: "Four ounces of worked gold at the throat; noble regalia, and porta
 tags: [jewelry_cash]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: jewelry
   weight: 0.25
   value: 1224

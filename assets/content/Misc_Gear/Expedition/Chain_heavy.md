@@ -6,7 +6,7 @@ description: "Forged iron link chain; secures large goods, hobbles beasts, binds
 tags: [expedition]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: expedition
   weight: 4
   value: 5

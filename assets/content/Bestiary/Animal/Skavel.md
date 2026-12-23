@@ -5,7 +5,11 @@ type: being
 subType: creature
 description: "The blind, six-limbed glider of Velanthia's oak groves and wooded ravines, a hunter by ear that the farmers call a night-rat, and the animal of which four to eight make one Charvad person."
 tags: [animal, creature]
-data: {packFolder: animals, icon: sohl-none-icon-pawprint, category: animal, templatePriority: 0}
+data:
+  packFolder: animals
+  icon: sohl-none-icon-lorcpawprint
+  category: animal
+  templatePriority: 0
 sohl:
   attrRollFormula:
     str: 1d4+3

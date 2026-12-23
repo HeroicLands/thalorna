@@ -6,7 +6,7 @@ description: "Single-edged curved blade favors overhead chop; sailor and soldier
 tags: []
 data:
   kind: weapon
-  icon: sohl-none-icon-broadsword
+  icon: sohl-none-icon-lorcbroadsword
   category: Sword
   weight: 3
   value: 120

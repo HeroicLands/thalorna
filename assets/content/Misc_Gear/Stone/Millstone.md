@@ -6,7 +6,7 @@ description: "Large granite or basalt disc with dressed furrows; grinds grain fo
 tags: [stone]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: stone
   weight: 50
   value: 250

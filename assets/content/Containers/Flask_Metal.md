@@ -6,7 +6,7 @@ description: "Hammered tinned copper flask for carrying liquids at belt."
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   weight: 0
   value: 3
   quality: 0

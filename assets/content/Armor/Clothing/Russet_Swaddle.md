@@ -6,7 +6,7 @@ description: "Reddish-brown wool wrap; infant comfort in cold."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-trousers
+  icon: sohl-none-icon-lorctrousers
   armorType: Swaddle
   detailMaterial: Russet
   material: Cloth

@@ -6,7 +6,7 @@ description: "Long curved blade on a bent haft for mowing hay and standing grain
 tags: [instruments]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: instruments
   weight: 5
   value: 36

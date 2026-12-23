@@ -6,7 +6,7 @@ description: "Basic homemade coat providing warmth and simple protection."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-shirt
+  icon: sohl-none-icon-lucasmsshirt
   armorType: Coat
   detailMaterial: Homespun
   material: Cloth

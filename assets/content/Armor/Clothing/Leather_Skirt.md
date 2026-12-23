@@ -6,7 +6,7 @@ description: "Lightweight styled leather leg garment adding edge with minimal pr
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-skirt
+  icon: sohl-none-icon-delapouiteskirt
   armorType: Skirt
   detailMaterial: Leather
   material: Leather

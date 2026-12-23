@@ -7,7 +7,7 @@ description: "Spontaneity is the tendency to act on impulse, without lengthy del
 tags: []
 data:
   kind: quirk
-  icon: sohl-none-icon-battlegear
+  icon: sohl-none-icon-lorcbattlegear
   category: psybehavior
   templatePriority: 0
   packFolder: quirks

@@ -7,7 +7,7 @@ description: "Loyal refers to an individual's steadfast commitment and dedicatio
 tags: []
 data:
   kind: quirk
-  icon: sohl-none-icon-battlegear
+  icon: sohl-none-icon-lorcbattlegear
   category: psybehavior
   templatePriority: 0
   packFolder: quirks

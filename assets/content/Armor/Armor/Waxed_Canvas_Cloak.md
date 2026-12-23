@@ -6,7 +6,7 @@ description: "Wax-impregnated canvas cloak turning rain and spray."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-cloak
+  icon: sohl-none-icon-lucasmscloak
   armorType: Cloak
   detailMaterial: Waxed Canvas
   material: Cloth

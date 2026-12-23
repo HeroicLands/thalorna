@@ -6,7 +6,7 @@ description: "Thick hide apron; guards against forge-spark and heat."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-cook
+  icon: sohl-none-icon-delapouitecook
   armorType: Blacksmith Apron
   detailMaterial: Rawhide
   material: Leather

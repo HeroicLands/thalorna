@@ -6,7 +6,7 @@ description: "Fine fulled wool in strong colours; urban guild work only."
 tags: [clothing]
 data:
   kind: miscgear
-  icon: sohl-none-icon-rolledcloth
+  icon: sohl-none-icon-delapouiterolledcloth
   category: cloth
   weight: 1
   value: 24

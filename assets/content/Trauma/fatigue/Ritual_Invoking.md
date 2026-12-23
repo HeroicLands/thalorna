@@ -7,7 +7,7 @@ description: "Acute windedness from channeling power through ritual invocation."
 tags: []
 data:
   kind: physcond
-  icon: sohl-none-icon-sleepy
+  icon: sohl-none-icon-lorcsleepy
   category: fatigue
   templatePriority: 0
   packFolder: fatigue

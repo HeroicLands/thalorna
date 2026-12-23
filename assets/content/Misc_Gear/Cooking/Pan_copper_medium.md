@@ -6,7 +6,7 @@ description: "Medium copper pan; even heat distribution for sauces and sautéing
 tags: [cooking]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: cooking
   weight: 2
   value: 8

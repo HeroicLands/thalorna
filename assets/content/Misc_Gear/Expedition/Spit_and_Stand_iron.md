@@ -6,7 +6,7 @@ description: "Iron roasting spit on adjustable stand for campfire or hearth cook
 tags: [expedition]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: expedition
   weight: 12
   value: 15

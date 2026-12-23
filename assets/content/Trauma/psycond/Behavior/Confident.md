@@ -7,7 +7,7 @@ description: "Confidence is a person's belief in their own abilities, decisions 
 tags: []
 data:
   kind: quirk
-  icon: sohl-none-icon-battlegear
+  icon: sohl-none-icon-lorcbattlegear
   category: psybehavior
   templatePriority: 0
   packFolder: quirks

@@ -6,7 +6,7 @@ description: "Treated leather helm with reinforced ridges and embossing for prot
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-crestedhelmet
+  icon: sohl-none-icon-lorccrestedhelmet
   armorType: 3/4-Helm
   detailMaterial: Kûrbúl
   material: Kûrbúl

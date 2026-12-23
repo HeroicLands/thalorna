@@ -6,7 +6,7 @@ description: "Full-length beaver fur robe; heavy warmth and quiet status."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-robe
+  icon: sohl-none-icon-lorcrobe
   armorType: Robe
   detailMaterial: Beaver
   material: Leather

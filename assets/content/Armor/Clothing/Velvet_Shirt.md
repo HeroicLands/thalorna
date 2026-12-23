@@ -6,7 +6,7 @@ description: "Soft plush velvet shirt; luxurious garment for formal occasions an
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-shirt
+  icon: sohl-none-icon-lucasmsshirt
   armorType: Shirt
   detailMaterial: Velvet
   material: Cloth

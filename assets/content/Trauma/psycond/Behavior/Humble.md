@@ -7,7 +7,7 @@ description: "A humble person is modest, unassuming and respectful of others."
 tags: []
 data:
   kind: quirk
-  icon: sohl-none-icon-battlegear
+  icon: sohl-none-icon-lorcbattlegear
   category: psybehavior
   templatePriority: 0
   packFolder: quirks

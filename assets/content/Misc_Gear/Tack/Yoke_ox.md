@@ -6,7 +6,7 @@ description: "Shaped wooden beam coupling a pair of oxen to a plough or cart."
 tags: [tack]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: tack
   weight: 2
   value: 3

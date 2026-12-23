@@ -6,7 +6,7 @@ description: "A band for the finger, plain or chased, in carved ivory."
 tags: [jewelry_cash]
 data:
   kind: miscgear
-  icon: sohl-none-icon-gempendant
+  icon: sohl-none-icon-lorcgempendant
   category: jewelry
   weight: 0.03
   value: 14

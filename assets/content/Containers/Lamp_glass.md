@@ -6,7 +6,7 @@ description: "Hand-blown glass lamp with open reservoir; shows fuel level clearl
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   weight: 2
   value: 8
   quality: 0

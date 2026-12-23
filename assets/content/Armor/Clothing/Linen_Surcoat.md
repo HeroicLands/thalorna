@@ -6,7 +6,7 @@ description: "Light breathable outer layer suitable for warm weather casual wear
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-shirt
+  icon: sohl-none-icon-lucasmsshirt
   armorType: Surcoat
   detailMaterial: Linen
   material: Cloth

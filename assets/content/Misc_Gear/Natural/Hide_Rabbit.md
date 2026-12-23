@@ -6,7 +6,7 @@ description: "Tiny soft fur pelt; lined winter hoods and muffs by furriers. Pric
 tags: [natural]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: natural
   weight: 0.5
   value: 1

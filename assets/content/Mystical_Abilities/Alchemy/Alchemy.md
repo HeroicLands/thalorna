@@ -7,7 +7,7 @@ description: "Preparing elixirs and worked substances that carry mystical potenc
 tags: []
 data:
   kind: arcaneability
-  icon: sohl-none-icon-bubblingflask
+  icon: sohl-none-icon-lorcbubblingflask
   templatePriority: 0
   packFolder: mysticalabilities
 sohl: {system: {assocSkillCode: "", masteryLevelBase: 0, levelBase: 0}}

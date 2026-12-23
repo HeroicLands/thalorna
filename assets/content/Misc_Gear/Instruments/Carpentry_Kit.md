@@ -6,7 +6,7 @@ description: "Journeyman's leather roll holding chisels, plane, saw, auger, rule
 tags: [instruments]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: instruments
   weight: 8
   value: 60

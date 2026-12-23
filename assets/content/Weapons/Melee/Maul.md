@@ -6,7 +6,7 @@ description: "Two-handed wooden hammer for siege breach; assault engineer's door
 tags: []
 data:
   kind: weapon
-  icon: sohl-none-icon-clawhammer
+  icon: sohl-none-icon-lorcclawhammer
   category: Club
   weight: 7
   value: 14

@@ -6,7 +6,7 @@ subType: combat
 description: "The Bethuan open-hand and kicking art, built on speed, that lets a trained woman best a larger, stronger opponent."
 tags: [bethua, unarmed]
 data:
-  icon: sohl-none-icon-fist
+  icon: sohl-none-icon-lorcfist
   category: combat
   templatePriority: null
   parent: sohl-note-skill-melee

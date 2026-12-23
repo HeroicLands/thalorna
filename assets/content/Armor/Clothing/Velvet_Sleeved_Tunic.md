@@ -6,7 +6,7 @@ description: "Soft plush velvet sleeved tunic; luxurious garment for formal occa
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-shirt
+  icon: sohl-none-icon-lucasmsshirt
   armorType: Sleeved Tunic
   detailMaterial: Velvet
   material: Cloth

@@ -6,7 +6,7 @@ description: "Iron-shod digging spade for earth, peat, and drainage work."
 tags: [instruments]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: instruments
   weight: 4
   value: 18

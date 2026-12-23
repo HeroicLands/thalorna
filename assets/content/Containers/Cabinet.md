@@ -6,7 +6,7 @@ description: "Standing carved cabinet with doors and shelves; a decorative woodw
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   weight: 60
   value: 144
   quality: 0

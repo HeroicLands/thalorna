@@ -6,7 +6,7 @@ description: "Stylish and practical leather garment offering minimal protection.
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-shirt
+  icon: sohl-none-icon-lucasmsshirt
   armorType: Shirt
   detailMaterial: Leather
   material: Leather

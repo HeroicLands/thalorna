@@ -6,7 +6,7 @@ description: "Dozen fired clay beads, glazed in colour; cheap ornament and small
 tags: [expedition]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: expedition
   weight: 2
   value: 6

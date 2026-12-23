@@ -6,7 +6,7 @@ description: "Wooden or bronze spigot for controlling flow from barrel or large 
 tags: [cooking]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: cooking
   weight: 0
   value: 9

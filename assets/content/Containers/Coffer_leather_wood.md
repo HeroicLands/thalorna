@@ -6,7 +6,7 @@ description: "Leather-covered wooden coffer with a key lock."
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-chest
+  icon: sohl-none-icon-delapouitechest
   weight: 5
   value: 45
   quality: 0

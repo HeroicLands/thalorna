@@ -6,7 +6,7 @@ description: "Black fossilized-wood gem; silver or gold setting; favored for mou
 tags: [jewelry_cash]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: jewelry
   weight: 0.0004
   value: 1

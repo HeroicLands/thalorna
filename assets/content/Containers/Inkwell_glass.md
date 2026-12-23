@@ -6,7 +6,7 @@ description: "Fine blown glass inkwell for wealthy scholar or scribe."
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   weight: 1
   value: 24
   quality: 0

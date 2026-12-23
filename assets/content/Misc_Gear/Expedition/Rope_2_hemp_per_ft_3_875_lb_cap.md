@@ -6,7 +6,7 @@ description: "Heavy three-strand hemp cable for oxen hauling and ship mainmast r
 tags: [expedition]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: expedition
   weight: 1.08
   value: 4

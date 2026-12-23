@@ -7,7 +7,7 @@ description: "Dysphonia is a failing of the voice: it turns hoarse or weak, or t
 tags: []
 data:
   kind: physcond
-  icon: sohl-none-icon-battlegear
+  icon: sohl-none-icon-lorcbattlegear
   category: physdisability
   templatePriority: 0
   packFolder: traumaphysical

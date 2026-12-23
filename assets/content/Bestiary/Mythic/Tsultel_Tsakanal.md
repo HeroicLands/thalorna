@@ -7,7 +7,7 @@ description: "A white thing of the Long Winter as large as a hill, felt far more
 tags: [mythic, image-needed]
 data:
   packFolder: mythic
-  icon: sohl-none-icon-mountains
+  icon: sohl-none-icon-lorcmountains
   category: mythic
   templatePriority: null
   archetypes: []

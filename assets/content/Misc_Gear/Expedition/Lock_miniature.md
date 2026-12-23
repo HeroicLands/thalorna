@@ -6,7 +6,7 @@ description: "Finger-length iron lock for jewelry boxes and caskets; master lock
 tags: [expedition]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: expedition
   weight: 0.25
   value: 90

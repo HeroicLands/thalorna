@@ -6,7 +6,7 @@ description: "Single-arm torsion stone-thrower; kicks like the wild ass it is na
 tags: []
 data:
   kind: weapon
-  icon: sohl-none-icon-fallingboulder
+  icon: sohl-none-icon-lorcfallingboulder
   category: Siege
   weight: 2000
   value: 2000

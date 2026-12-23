@@ -6,7 +6,7 @@ description: "Sharpened point on wood; universal polearm for thrust and formatio
 tags: []
 data:
   kind: weapon
-  icon: sohl-none-icon-spears
+  icon: sohl-none-icon-lorcspears
   category: Polearm
   weight: 4
   value: 60

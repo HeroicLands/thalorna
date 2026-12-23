@@ -6,7 +6,7 @@ description: "Heavy canvas roll with mallets, pitching tool, chisels, plumb, lev
 tags: [instruments]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: instruments
   weight: 15
   value: 55

@@ -6,7 +6,7 @@ description: "Waterproof seal-fur shirt; basic upper-body weather protection."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-shirt
+  icon: sohl-none-icon-lucasmsshirt
   armorType: Shirt
   detailMaterial: Sealskin
   material: Leather

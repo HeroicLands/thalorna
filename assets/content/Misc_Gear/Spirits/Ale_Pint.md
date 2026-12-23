@@ -6,7 +6,7 @@ description: "Pale ale in cup or horn; staple wage for laborers and soldiers."
 tags: [spirits]
 data:
   kind: miscgear
-  icon: sohl-none-icon-beerstein
+  icon: sohl-none-icon-lorcbeerstein
   category: spirits
   weight: 1
   value: 0.25

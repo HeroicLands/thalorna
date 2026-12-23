@@ -7,7 +7,7 @@ description: "Photophobia is a condition characterized by an intense sensitivity
 tags: []
 data:
   kind: physcond
-  icon: sohl-none-icon-dread
+  icon: sohl-none-icon-cathelineaudread
   category: physfeature
   templatePriority: 0
   packFolder: traumaphysical

@@ -6,7 +6,7 @@ description: "Ground chalk powder in sealed pot; scribes erase, masons whitewash
 tags: [stone]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: stone
   weight: 1
   value: 4

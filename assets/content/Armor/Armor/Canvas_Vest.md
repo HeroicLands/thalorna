@@ -6,7 +6,7 @@ description: "Sleeveless canvas vest offering tough, unfussy body cover."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-leathervest
+  icon: sohl-none-icon-lorcleathervest
   armorType: Vest
   detailMaterial: Canvas
   material: Cloth

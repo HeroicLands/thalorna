@@ -6,7 +6,7 @@ description: "Pear-shaped body, pegged neck, gut strings; warm voice for intrica
 tags: [music]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: music
   weight: 3
   value: 200

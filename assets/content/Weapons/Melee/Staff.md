@@ -6,7 +6,7 @@ description: "Six-foot ashwood pole; reach and parry for peasant and veteran."
 tags: []
 data:
   kind: weapon
-  icon: sohl-none-icon-bo
+  icon: sohl-none-icon-delapouitebo
   category: Polearm
   weight: 4
   value: 25

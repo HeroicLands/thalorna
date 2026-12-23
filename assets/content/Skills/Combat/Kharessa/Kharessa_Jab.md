@@ -6,7 +6,7 @@ subType: combattechnique
 description: "The fast, precise open-hand strike of the Kharessa, aimed with the fingertips or the heel of the hand."
 tags: [bethua, unarmed]
 data:
-  icon: sohl-none-icon-fist
+  icon: sohl-none-icon-lorcfist
   category: unarmed
   templatePriority: null
   parent: charissa

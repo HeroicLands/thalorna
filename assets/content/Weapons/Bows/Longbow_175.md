@@ -6,7 +6,7 @@ description: "Hundred-seventy-five pound champion's warbow; childhood-trained te
 tags: []
 data:
   kind: weapon
-  icon: sohl-none-icon-pocketbow
+  icon: sohl-none-icon-lorcpocketbow
   category: Bow
   weight: 4
   value: 85

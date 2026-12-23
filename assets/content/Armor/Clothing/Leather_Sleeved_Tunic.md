@@ -6,7 +6,7 @@ description: "Rugged leather sleeved garment with stylish look and minimal defen
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-shirt
+  icon: sohl-none-icon-lucasmsshirt
   armorType: Sleeved Tunic
   detailMaterial: Leather
   material: Leather

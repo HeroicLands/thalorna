@@ -6,7 +6,7 @@ description: "Flat pewter plate for daily household or tavern meals and service.
 tags: [cooking]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: cooking
   weight: 1
   value: 5

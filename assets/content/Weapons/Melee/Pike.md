@@ -6,7 +6,7 @@ description: "Nine-foot slender thrusting spear; pike-rank cavalry-breaking wall
 tags: []
 data:
   kind: weapon
-  icon: sohl-none-icon-spears
+  icon: sohl-none-icon-lorcspears
   category: Polearm
   weight: 10
   value: 100

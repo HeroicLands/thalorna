@@ -6,7 +6,7 @@ description: "Heavy canvas sack sized for a porter's load (50 lb)."
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   weight: 1.2
   value: 1.5
   quality: 0

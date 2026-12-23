@@ -6,7 +6,7 @@ description: "Lightweight breathable straw hat; excellent sun protection for lab
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-pointyhat
+  icon: sohl-none-icon-lorcpointyhat
   armorType: Hat
   detailMaterial: Straw
   material: Cloth

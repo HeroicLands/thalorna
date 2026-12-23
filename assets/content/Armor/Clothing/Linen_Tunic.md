@@ -6,7 +6,7 @@ description: "Light breathable torso garment perfect for warm weather casual wea
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-shirt
+  icon: sohl-none-icon-lucasmsshirt
   armorType: Tunic
   detailMaterial: Linen
   material: Cloth

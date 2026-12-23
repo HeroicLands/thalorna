@@ -6,7 +6,7 @@ description: "Earthenware sublimation vessel, pear-shaped."
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-cookingpot
+  icon: sohl-none-icon-delapouitecookingpot
   weight: 1.5
   value: 9
   quality: 0

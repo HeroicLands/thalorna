@@ -7,7 +7,7 @@ description: "Vanity is too great a pride in one's looks, achievements or qualit
 tags: []
 data:
   kind: quirk
-  icon: sohl-none-icon-battlegear
+  icon: sohl-none-icon-lorcbattlegear
   category: psybehavior
   templatePriority: 0
   packFolder: quirks

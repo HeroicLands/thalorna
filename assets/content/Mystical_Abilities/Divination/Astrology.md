@@ -7,7 +7,7 @@ description: "Charting the heavens to read the influences bearing on a life or a
 tags: []
 data:
   kind: divination
-  icon: sohl-none-icon-starswirl
+  icon: sohl-none-icon-lorcstarswirl
   templatePriority: 0
   packFolder: mysticalabilities
 sohl: {system: {assocSkillCode: "", masteryLevelBase: 0, levelBase: 0}}

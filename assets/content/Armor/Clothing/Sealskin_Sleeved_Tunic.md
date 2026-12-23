@@ -6,7 +6,7 @@ description: "Water-resistant seal-fur tunic; full arm-and-torso coverage."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-shirt
+  icon: sohl-none-icon-lucasmsshirt
   armorType: Sleeved Tunic
   detailMaterial: Sealskin
   material: Leather

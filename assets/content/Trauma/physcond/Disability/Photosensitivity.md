@@ -7,7 +7,7 @@ description: "Photosensitivity is an unnatural sensitivity to light, usually sun
 tags: []
 data:
   kind: physcond
-  icon: sohl-none-icon-battlegear
+  icon: sohl-none-icon-lorcbattlegear
   category: physdisability
   templatePriority: 0
   packFolder: traumaphysical

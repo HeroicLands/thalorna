@@ -5,7 +5,11 @@ type: being
 subType: creature
 description: "A heavily muscled, stocky ungulate of temperate forests, ferociously territorial and dangerous when cornered or defending its ground."
 tags: [animal, creature]
-data: {packFolder: animals, icon: sohl-none-icon-boar, category: animal, templatePriority: 0}
+data:
+  packFolder: animals
+  icon: sohl-none-icon-caroasercionboar
+  category: animal
+  templatePriority: 0
 sohl:
   attrRollFormula:
     str: 1d6+16

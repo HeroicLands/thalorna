@@ -6,7 +6,7 @@ description: "Compact stringed frame harp; gut-silk strings in diatonic scale; b
 tags: [music]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: music
   weight: 6
   value: 42

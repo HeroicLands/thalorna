@@ -6,7 +6,7 @@ description: "Hempen fishing net with lead weights for casting and sinking."
 tags: [expedition]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: expedition
   weight: 4.5
   value: 48

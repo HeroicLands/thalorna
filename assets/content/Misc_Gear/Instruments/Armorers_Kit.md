@@ -6,7 +6,7 @@ description: "Heavy canvas roll with mail pliers, dollies, planishing hammers, r
 tags: [instruments]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: instruments
   weight: 18
   value: 140

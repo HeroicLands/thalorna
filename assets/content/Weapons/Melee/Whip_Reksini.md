@@ -6,7 +6,7 @@ description: "Sinew-and-leather tribal lash; barbed, heavy, breaking mounted for
 tags: []
 data:
   kind: weapon
-  icon: sohl-none-icon-whip
+  icon: sohl-none-icon-lorcwhip
   category: Whip
   weight: 3
   value: 25

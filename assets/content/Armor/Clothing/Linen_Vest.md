@@ -6,7 +6,7 @@ description: "Light breathable sleeveless garment perfect for warm weather activ
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-leathervest
+  icon: sohl-none-icon-lorcleathervest
   armorType: Vest
   detailMaterial: Linen
   material: Cloth

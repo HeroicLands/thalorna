@@ -6,7 +6,7 @@ description: "Beeswax or tallow stick; melted, impressed with seal ring to authe
 tags: [scribe]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: scribe
   weight: 1
   value: 4

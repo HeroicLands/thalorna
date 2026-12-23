@@ -6,7 +6,7 @@ description: "Breathable linen apron ideal for daily chores and cooking."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-cook
+  icon: sohl-none-icon-delapouitecook
   armorType: Apron
   detailMaterial: Linen
   material: Cloth

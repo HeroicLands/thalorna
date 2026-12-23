@@ -6,7 +6,7 @@ description: "Soft quarried chalk block; masons' plaster, scribes' pouncing, she
 tags: [stone]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: stone
   weight: 1
   value: 1

@@ -6,7 +6,7 @@ description: "Fresh-drawn well water, sustains traveler for light day, precious 
 tags: [food]
 data:
   kind: miscgear
-  icon: sohl-none-icon-roundpotion
+  icon: sohl-none-icon-caroasercionroundpotion
   category: food
   weight: 1
   value: 0

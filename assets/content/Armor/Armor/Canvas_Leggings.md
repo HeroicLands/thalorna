@@ -6,7 +6,7 @@ description: "Tough canvas leg-wear built for labour and long marches."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-trousers
+  icon: sohl-none-icon-lorctrousers
   armorType: Leggings
   detailMaterial: Canvas
   material: Cloth

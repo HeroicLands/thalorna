@@ -5,7 +5,11 @@ type: being
 subType: creature
 description: "A small, sure-footed equine prized for endurance and long life, hauling loads through rough terrain that would defeat a horse."
 tags: [animal, creature]
-data: {packFolder: animals, icon: sohl-none-icon-donkey, category: animal, templatePriority: 0}
+data:
+  packFolder: animals
+  icon: sohl-none-icon-skolldonkey
+  category: animal
+  templatePriority: 0
 sohl:
   attrRollFormula:
     str: 1d6+21

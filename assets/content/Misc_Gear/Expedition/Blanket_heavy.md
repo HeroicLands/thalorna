@@ -6,7 +6,7 @@ description: "Thick felted wool blanket; provides substantial winter warmth for 
 tags: [expedition]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: expedition
   weight: 8
   value: 20

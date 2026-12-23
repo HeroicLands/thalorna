@@ -6,7 +6,7 @@ description: "Three-hundred pound windlass-spanned arbalest; wall-breach devasta
 tags: []
 data:
   kind: weapon
-  icon: sohl-none-icon-crossbow
+  icon: sohl-none-icon-carlolsencrossbow
   category: Crossbow
   weight: 9
   value: 205

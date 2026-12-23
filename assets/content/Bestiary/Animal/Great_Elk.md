@@ -5,7 +5,11 @@ type: being
 subType: creature
 description: "A migratory megafauna elk of northern forests and plains, a mature bull standing eight feet at the shoulder and weighing near a ton."
 tags: [animal, creature]
-data: {packFolder: animals, icon: sohl-none-icon-staghead, category: animal, templatePriority: 0}
+data:
+  packFolder: animals
+  icon: sohl-none-icon-lorcstaghead
+  category: animal
+  templatePriority: 0
 sohl:
   attrRollFormula:
     str: 1d6+11

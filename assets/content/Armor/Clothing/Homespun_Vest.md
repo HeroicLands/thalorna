@@ -6,7 +6,7 @@ description: "Simple homemade vest offering comfort and practical warmth."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-leathervest
+  icon: sohl-none-icon-lorcleathervest
   armorType: Vest
   detailMaterial: Homespun
   material: Cloth

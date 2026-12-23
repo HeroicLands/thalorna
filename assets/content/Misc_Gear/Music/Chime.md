@@ -6,7 +6,7 @@ description: "Bronze tubes on frame, struck with mallet; marks prayer hours in t
 tags: [music]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: music
   weight: 1
   value: 20

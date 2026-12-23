@@ -6,7 +6,7 @@ description: "Leather sheath with wooden core; protects blade and user from rust
 tags: [expedition]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: expedition
   weight: 1
   value: 48

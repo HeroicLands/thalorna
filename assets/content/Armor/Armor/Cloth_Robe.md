@@ -6,7 +6,7 @@ description: "Simple cloth robe providing comfort and warmth for practical wear.
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-robe
+  icon: sohl-none-icon-lorcrobe
   armorType: Robe
   detailMaterial: Cloth
   material: Cloth

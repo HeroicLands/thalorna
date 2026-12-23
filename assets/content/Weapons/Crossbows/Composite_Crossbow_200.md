@@ -6,7 +6,7 @@ description: "Two-hundred pound horn-and-sinew crossbow; siege crew wall-assault
 tags: []
 data:
   kind: weapon
-  icon: sohl-none-icon-crossbow
+  icon: sohl-none-icon-carlolsencrossbow
   category: Crossbow
   weight: 7
   value: 145

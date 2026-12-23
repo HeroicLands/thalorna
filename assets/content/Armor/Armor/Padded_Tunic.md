@@ -6,7 +6,7 @@ description: "Cushioned garment providing warmth and protection for various acti
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-shirt
+  icon: sohl-none-icon-lucasmsshirt
   armorType: Tunic
   detailMaterial: Padded
   material: Padded

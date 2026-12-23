@@ -6,7 +6,7 @@ description: "Fitted case with an ivory comb, silver hand-mirror, fine perfume a
 tags: [instruments]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: instruments
   weight: 2
   value: 240

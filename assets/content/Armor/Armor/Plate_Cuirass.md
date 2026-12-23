@@ -6,7 +6,7 @@ description: "Shaped steel plates protecting torso and ribs."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-breastplate
+  icon: sohl-none-icon-lorcbreastplate
   armorType: Cuirass
   detailMaterial: Plate
   material: Plate

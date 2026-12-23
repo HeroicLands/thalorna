@@ -6,7 +6,7 @@ description: "Unfulled cloth of finer thread and better wool; town work, good co
 tags: [clothing]
 data:
   kind: miscgear
-  icon: sohl-none-icon-rolledcloth
+  icon: sohl-none-icon-delapouiterolledcloth
   category: cloth
   weight: 0.75
   value: 12

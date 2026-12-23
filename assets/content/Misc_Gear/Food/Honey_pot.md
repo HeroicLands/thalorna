@@ -6,7 +6,7 @@ description: "Gallon pot of honey; winter household supply or merchant trade goo
 tags: [food]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: food
   weight: 12
   value: 12

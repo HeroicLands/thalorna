@@ -6,7 +6,7 @@ description: "Brass balance calibrated for carats and ounces; gem-merchants weig
 tags: [instruments]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: instruments
   weight: 3
   value: 72

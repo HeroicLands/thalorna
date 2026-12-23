@@ -6,7 +6,7 @@ description: "Scale-sewn hood; overlapping metal scales for head protection."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-hood
+  icon: sohl-none-icon-lorchood
   armorType: Cowl
   detailMaterial: Scale
   material: Scale

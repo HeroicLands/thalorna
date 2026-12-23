@@ -6,7 +6,7 @@ description: "Large open glass beaker."
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   weight: 0.7
   value: 3
   quality: 0

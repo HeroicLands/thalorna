@@ -6,7 +6,7 @@ description: "Layered shoulder-wrap; insulates without restriction."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-cape
+  icon: sohl-none-icon-delapouitecape
   armorType: Mantle
   detailMaterial: Quilted
   material: Quilted

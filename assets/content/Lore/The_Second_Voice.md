@@ -6,7 +6,7 @@ description: "The relic that severs Grukar from their Ahks and commands them dir
 tags: [artifact]
 data:
   kind: miscgear
-  icon: sohl-none-icon-soundwaves
+  icon: sohl-none-icon-skollsoundwaves
   weight: 2
   value: 0
   durability: 20

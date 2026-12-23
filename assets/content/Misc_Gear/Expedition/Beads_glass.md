@@ -6,7 +6,7 @@ description: "Colored glass beads with swirls; prized for beadwork and fine clot
 tags: [expedition]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: expedition
   weight: 0.1
   value: 10

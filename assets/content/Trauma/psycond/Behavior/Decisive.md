@@ -7,7 +7,7 @@ description: "A decisive person makes clear, quick, confident decisions without 
 tags: []
 data:
   kind: quirk
-  icon: sohl-none-icon-battlegear
+  icon: sohl-none-icon-lorcbattlegear
   category: psybehavior
   templatePriority: 0
   packFolder: quirks

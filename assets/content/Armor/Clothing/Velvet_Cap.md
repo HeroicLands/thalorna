@@ -6,7 +6,7 @@ description: "Soft plush velvet cap; luxury status symbol for formal settings."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-billedcap
+  icon: sohl-none-icon-delapouitebilledcap
   armorType: Cap
   detailMaterial: Velvet
   material: Cloth

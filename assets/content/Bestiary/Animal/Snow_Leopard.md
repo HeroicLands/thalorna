@@ -5,7 +5,11 @@ type: being
 subType: creature
 description: "A solitary, thick-coated mountain predator and peerless climber, hunting goats and sheep in high peaks where no rivals compete."
 tags: [animal, creature]
-data: {packFolder: animals, icon: sohl-none-icon-feline, category: animal, templatePriority: 0}
+data:
+  packFolder: animals
+  icon: sohl-none-icon-delapouitefeline
+  category: animal
+  templatePriority: 0
 sohl:
   attrRollFormula:
     str: 1d4+12

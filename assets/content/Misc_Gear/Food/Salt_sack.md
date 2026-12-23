@@ -6,7 +6,7 @@ description: "Bulk coarse crystals, preserves a dozen fish or full ham."
 tags: [food]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: food
   weight: 51
   value: 10

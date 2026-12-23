@@ -7,7 +7,7 @@ description: "Apathy is a deep, spreading want of interest, eagerness or care fo
 tags: []
 data:
   kind: disorder
-  icon: sohl-none-icon-battlegear
+  icon: sohl-none-icon-lorcbattlegear
   category: psybehavior
   templatePriority: 0
   packFolder: disorders

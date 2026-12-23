@@ -6,7 +6,7 @@ description: "Fine pale flour; light breads and pastries, reserved for wealthier
 tags: [food]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: food
   weight: 1
   value: 0.5

@@ -6,7 +6,7 @@ description: "Twilled serge sleeved tunic; practical, versatile everyday garment
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-shirt
+  icon: sohl-none-icon-lucasmsshirt
   armorType: Sleeved Tunic
   detailMaterial: Serge
   material: Cloth

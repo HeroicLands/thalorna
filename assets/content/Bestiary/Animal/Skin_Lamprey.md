@@ -7,7 +7,7 @@ description: "A round-mouthed, sucker-bodied fish of rivers and lakes that cling
 tags: [animal]
 data:
   packFolder: animals
-  icon: sohl-none-icon-pawprint
+  icon: sohl-none-icon-lorcpawprint
   category: talimari-animal
   templatePriority: null
   archetypes: []

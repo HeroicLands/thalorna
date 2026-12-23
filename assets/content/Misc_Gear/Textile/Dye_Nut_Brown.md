@@ -6,7 +6,7 @@ description: "Walnut hulls and iron salts; warm earthy brown for everyday workin
 tags: [clothing]
 data:
   kind: miscgear
-  icon: sohl-none-icon-roundpotion
+  icon: sohl-none-icon-caroasercionroundpotion
   category: dye
   weight: 0.0625
   value: 18

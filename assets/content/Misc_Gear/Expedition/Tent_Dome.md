@@ -6,7 +6,7 @@ description: "Low hemispherical shelter; resists wind and sheds rain from all an
 tags: [expedition]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: expedition
   weight: 25
   value: 216

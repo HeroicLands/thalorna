@@ -6,7 +6,7 @@ description: "Thick untanned hide leg-wear for rough labor and harsh climates."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-trousers
+  icon: sohl-none-icon-lorctrousers
   armorType: Trousers
   detailMaterial: Rawhide
   material: Leather

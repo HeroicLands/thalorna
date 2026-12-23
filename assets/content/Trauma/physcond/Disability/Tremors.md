@@ -7,7 +7,7 @@ description: "Tremors are a rhythmic shaking of the hands, arms or legs that the
 tags: []
 data:
   kind: physcond
-  icon: sohl-none-icon-battlegear
+  icon: sohl-none-icon-lorcbattlegear
   category: physdisability
   templatePriority: 0
   packFolder: traumaphysical

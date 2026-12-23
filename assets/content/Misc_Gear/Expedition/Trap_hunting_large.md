@@ -6,7 +6,7 @@ description: "Heavy iron jaw-trap for deer and boar; set along game trails."
 tags: [expedition]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: expedition
   weight: 8
   value: 40

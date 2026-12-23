@@ -6,7 +6,7 @@ description: "Fruitwood or ash charred tip; cheap disposable; suits paper, cloth
 tags: [scribe]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: scribe
   weight: 0.1
   value: 1

@@ -6,7 +6,7 @@ description: "Fully enclosed steel helm; maximum head-and-face coverage for warr
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-visoredhelm
+  icon: sohl-none-icon-lorcvisoredhelm
   armorType: Great Helm
   detailMaterial: Plate
   material: Plate

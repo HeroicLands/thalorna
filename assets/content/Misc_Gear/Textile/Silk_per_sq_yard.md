@@ -6,7 +6,7 @@ description: "Imported woven silk, light and lustrous; the dearest cloth in any 
 tags: [clothing]
 data:
   kind: miscgear
-  icon: sohl-none-icon-rolledcloth
+  icon: sohl-none-icon-delapouiterolledcloth
   category: cloth
   weight: 0.75
   value: 90

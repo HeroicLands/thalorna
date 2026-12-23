@@ -6,7 +6,7 @@ description: "Clear fiery distilled spirit; warms chest on winter roads, steadie
 tags: [spirits]
 data:
   kind: miscgear
-  icon: sohl-none-icon-brandybottle
+  icon: sohl-none-icon-lorcbrandybottle
   category: spirits
   weight: 0.1
   value: 0.5

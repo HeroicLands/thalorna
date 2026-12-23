@@ -7,7 +7,7 @@ description: "Impaired Hearing is a dulling of the ears that makes talk and the 
 tags: []
 data:
   kind: physcond
-  icon: sohl-none-icon-battlegear
+  icon: sohl-none-icon-lorcbattlegear
   category: physdisability
   templatePriority: 0
   packFolder: traumaphysical

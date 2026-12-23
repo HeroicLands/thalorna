@@ -6,7 +6,7 @@ description: "Murex shellfish or Tazach lichen; rare purple marking rank and aut
 tags: [clothing]
 data:
   kind: miscgear
-  icon: sohl-none-icon-roundpotion
+  icon: sohl-none-icon-caroasercionroundpotion
   category: dye
   weight: 0.0625
   value: 200

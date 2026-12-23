@@ -6,7 +6,7 @@ description: "Broad heavy blade for mounted sweeping cuts; pitched-field workhor
 tags: []
 data:
   kind: weapon
-  icon: sohl-none-icon-broadsword
+  icon: sohl-none-icon-lorcbroadsword
   category: Sword
   weight: 7
   value: 240

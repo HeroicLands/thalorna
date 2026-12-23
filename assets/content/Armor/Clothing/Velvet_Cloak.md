@@ -6,7 +6,7 @@ description: "Soft plush velvet cloak; opulent garment for nobility and grandeur
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-cloak
+  icon: sohl-none-icon-lucasmscloak
   armorType: Cloak
   detailMaterial: Velvet
   material: Cloth

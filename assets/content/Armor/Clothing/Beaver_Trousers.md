@@ -6,7 +6,7 @@ description: "Beaver fur leg-wear for hard winters."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-trousers
+  icon: sohl-none-icon-lorctrousers
   armorType: Trousers
   detailMaterial: Beaver
   material: Leather

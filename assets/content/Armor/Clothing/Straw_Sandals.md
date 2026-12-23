@@ -6,7 +6,7 @@ description: "Light breathable straw sandals; minimal protection, maximum airflo
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-flipflops
+  icon: sohl-none-icon-delapouiteflipflops
   armorType: Sandals
   detailMaterial: Straw
   material: Cloth

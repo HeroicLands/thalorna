@@ -6,7 +6,7 @@ description: "Soft plush velvet mantle; opulent garment for nobility and grandeu
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-cape
+  icon: sohl-none-icon-delapouitecape
   armorType: Mantle
   detailMaterial: Velvet
   material: Cloth

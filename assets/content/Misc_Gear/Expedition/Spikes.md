@@ -6,7 +6,7 @@ description: "Foot-long iron spikes for climbing, breaking charges, and lashing 
 tags: [expedition]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: expedition
   weight: 1
   value: 1.25

@@ -6,7 +6,7 @@ description: "Forged rod with heraldic stamp, heated and pressed into cattle hid
 tags: [instruments]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: instruments
   weight: 3
   value: 18

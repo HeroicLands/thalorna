@@ -7,7 +7,7 @@ description: "Sensitivity is an openness to feeling—one's own emotions and tho
 tags: []
 data:
   kind: quirk
-  icon: sohl-none-icon-battlegear
+  icon: sohl-none-icon-lorcbattlegear
   category: psybehavior
   templatePriority: 0
   packFolder: quirks

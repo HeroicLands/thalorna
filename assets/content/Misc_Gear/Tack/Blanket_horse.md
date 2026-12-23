@@ -6,7 +6,7 @@ description: "Coarse woven blanket for a horse, under saddle or against the cold
 tags: [tack]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: tack
   weight: 4
   value: 144

@@ -6,7 +6,7 @@ description: "The Ashlord Hazarak Bloodhand's spiked mace of blackened steel, ma
 tags: [artifact, provenzia]
 data:
   kind: weapon
-  icon: sohl-none-icon-spikedmace
+  icon: sohl-none-icon-lorcspikedmace
   category: Club
   weight: 4
   value: 0

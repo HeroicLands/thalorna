@@ -5,7 +5,11 @@ type: being
 subType: creature
 description: "A refined, smooth-gaited riding horse bred by nobility for comfort over long distances, favored by ladies, couriers, and wealthy merchants."
 tags: [animal, creature]
-data: {packFolder: animals, icon: sohl-none-icon-horsehead, category: animal, templatePriority: 0}
+data:
+  packFolder: animals
+  icon: sohl-none-icon-delapouitehorsehead
+  category: animal
+  templatePriority: 0
 sohl:
   attrRollFormula:
     str: 1d6+23

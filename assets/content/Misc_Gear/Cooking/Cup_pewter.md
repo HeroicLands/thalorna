@@ -6,7 +6,7 @@ description: "Cast pewter cup for ale-houses and tavern daily use and casual dam
 tags: [cooking]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: cooking
   weight: 0
   value: 2

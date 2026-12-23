@@ -7,7 +7,7 @@ description: "Shortness of Breath is labored breathing: every breath is work, an
 tags: []
 data:
   kind: physcond
-  icon: sohl-none-icon-battlegear
+  icon: sohl-none-icon-lorcbattlegear
   category: physdisability
   templatePriority: 0
   packFolder: traumaphysical

@@ -6,7 +6,7 @@ description: "Precious metal in ingots or coins; does not tarnish; accepts engra
 tags: [jewelry_cash]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: jewelry
   weight: 1
   value: 400

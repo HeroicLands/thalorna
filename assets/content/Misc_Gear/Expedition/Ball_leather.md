@@ -6,7 +6,7 @@ description: "Cloth-core leather sphere; suits children's games and camp recreat
 tags: [expedition]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: expedition
   weight: 1
   value: 4

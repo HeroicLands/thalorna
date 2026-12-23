@@ -6,7 +6,7 @@ description: "Wide-mouthed storage urn for grain, flour, or salt (5 gallons)."
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   weight: 9
   value: 12
   quality: 0

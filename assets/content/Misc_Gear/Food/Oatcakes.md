@@ -6,7 +6,7 @@ description: "Thin griddle rounds, traveler's bread keeping months bundled and d
 tags: [food]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: food
   weight: 4
   value: 0.25

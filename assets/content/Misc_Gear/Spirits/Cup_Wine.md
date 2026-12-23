@@ -6,7 +6,7 @@ description: "Common wine in cup; less refined than aged vintages; for modest me
 tags: [spirits]
 data:
   kind: miscgear
-  icon: sohl-none-icon-jeweledchalice
+  icon: sohl-none-icon-lorcjeweledchalice
   category: spirits
   weight: 0.5
   value: 1.25

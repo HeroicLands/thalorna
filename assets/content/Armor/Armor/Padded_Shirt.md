@@ -6,7 +6,7 @@ description: "Cushioned torso covering for warmth and cold weather protection."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-shirt
+  icon: sohl-none-icon-lucasmsshirt
   armorType: Shirt
   detailMaterial: Padded
   material: Padded

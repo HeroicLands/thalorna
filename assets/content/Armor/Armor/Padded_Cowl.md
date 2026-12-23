@@ -6,7 +6,7 @@ description: "Cushioned head and shoulder covering providing warmth and helmet c
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-hood
+  icon: sohl-none-icon-lorchood
   armorType: Cowl
   detailMaterial: Padded
   material: Padded

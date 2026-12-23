@@ -6,7 +6,7 @@ description: "Leather case with picks, files, hammer, key blanks; locksmith's to
 tags: [instruments]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: instruments
   weight: 4
   value: 65

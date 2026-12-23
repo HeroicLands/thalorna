@@ -7,7 +7,7 @@ description: "Silliness is a bent toward frivolity and play, an inability or unw
 tags: []
 data:
   kind: quirk
-  icon: sohl-none-icon-battlegear
+  icon: sohl-none-icon-lorcbattlegear
   category: psybehavior
   templatePriority: 0
   packFolder: quirks

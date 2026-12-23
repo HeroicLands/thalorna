@@ -6,7 +6,7 @@ description: "Blunted tournament pole breaks cleanly; knight's horsemanship-test
 tags: []
 data:
   kind: weapon
-  icon: sohl-none-icon-cavalry
+  icon: sohl-none-icon-delapouitecavalry
   category: Polearm
   weight: 6
   value: 40

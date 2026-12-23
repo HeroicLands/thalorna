@@ -6,7 +6,7 @@ description: "Tightly-spun wool hat; durable, stylish head covering."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-pointyhat
+  icon: sohl-none-icon-lorcpointyhat
   armorType: Hat
   detailMaterial: Worsted
   material: Cloth

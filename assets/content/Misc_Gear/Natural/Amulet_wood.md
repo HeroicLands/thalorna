@@ -6,7 +6,7 @@ description: "Carved wooden charm on a thong; often cut by the wearer or a house
 tags: [jewelry_cash]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: natural
   weight: 0.06
   value: 4

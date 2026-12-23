@@ -6,7 +6,7 @@ description: "Stiff, structured buckram tunic offering durable and reliable fit.
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-shirt
+  icon: sohl-none-icon-lucasmsshirt
   armorType: Sleeved Tunic
   detailMaterial: Buckram
   material: Cloth

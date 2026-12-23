@@ -5,7 +5,11 @@ type: being
 subType: creature
 description: "A sturdy donkey-horse hybrid combining a donkey's compact toughness with a horse's muscular agility, a hardy pack and draft animal of surefooted temperament."
 tags: [animal, creature]
-data: {packFolder: animals, icon: sohl-none-icon-donkey, category: animal, templatePriority: 0}
+data:
+  packFolder: animals
+  icon: sohl-none-icon-skolldonkey
+  category: animal
+  templatePriority: 0
 sohl:
   attrRollFormula:
     str: 1d6+22

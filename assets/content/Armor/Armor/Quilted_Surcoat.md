@@ -6,7 +6,7 @@ description: "Stitched outer garment; layered insulation over other dress."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-shirt
+  icon: sohl-none-icon-lucasmsshirt
   armorType: Surcoat
   detailMaterial: Quilted
   material: Quilted

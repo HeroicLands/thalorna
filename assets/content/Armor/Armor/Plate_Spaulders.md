@@ -6,7 +6,7 @@ description: "Broad steel shoulder-plates; guards vulnerable arm-sockets."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-dorsalscales
+  icon: sohl-none-icon-lorcdorsalscales
   armorType: Spaulders
   detailMaterial: Plate
   material: Plate

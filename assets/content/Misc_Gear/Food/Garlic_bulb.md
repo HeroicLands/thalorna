@@ -6,7 +6,7 @@ description: "Papery-skinned bulb of cloves; sharp pungent seasoning, keeps for 
 tags: [food]
 data:
   kind: miscgear
-  icon: sohl-none-icon-herbsbundle
+  icon: sohl-none-icon-delapouiteherbsbundle
   category: food
   weight: 0.1
   value: 9

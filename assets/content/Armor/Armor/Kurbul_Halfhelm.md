@@ -6,7 +6,7 @@ description: "Leather helm covering head and jawline with styled design and redu
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-barbute
+  icon: sohl-none-icon-lorcbarbute
   armorType: Halfhelm
   detailMaterial: Kûrbúl
   material: Kûrbúl

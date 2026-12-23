@@ -6,7 +6,7 @@ description: "Carved bone blades hinged or strung; rhythmic snap for folk dances
 tags: [music]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: music
   weight: 1.25
   value: 1

@@ -6,7 +6,7 @@ description: "Golden grain for fine bread and pastries, stores years when sealed
 tags: [food]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: food
   weight: 60
   value: 8

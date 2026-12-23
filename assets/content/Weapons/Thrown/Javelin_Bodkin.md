@@ -6,7 +6,7 @@ description: "Bodkin-pointed throw-spear penetrates mail; cavalry-disruptor."
 tags: []
 data:
   kind: weapon
-  icon: sohl-none-icon-spears
+  icon: sohl-none-icon-lorcspears
   category: Thrown
   weight: 3
   value: 40

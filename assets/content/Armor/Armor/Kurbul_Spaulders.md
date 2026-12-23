@@ -6,7 +6,7 @@ description: "Treated leather shoulder guards combining functionality with elabo
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-dorsalscales
+  icon: sohl-none-icon-lorcdorsalscales
   armorType: Spaulders
   detailMaterial: Kûrbúl
   material: Kûrbúl

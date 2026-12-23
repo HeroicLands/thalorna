@@ -6,7 +6,7 @@ description: "Light forty-pound scout's composite; training bow or child's reach
 tags: []
 data:
   kind: weapon
-  icon: sohl-none-icon-pocketbow
+  icon: sohl-none-icon-lorcpocketbow
   category: Bow
   weight: 2
   value: 360

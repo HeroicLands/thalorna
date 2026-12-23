@@ -6,7 +6,7 @@ description: "Elegant flowing silk sleeved tunic; perfect for formal occasions."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-shirt
+  icon: sohl-none-icon-lucasmsshirt
   armorType: Sleeved Tunic
   detailMaterial: Silk
   material: Cloth

@@ -5,7 +5,7 @@ type: being
 subType: creature
 description: "A tawny, black-spotted cheetah rests in the grass with its head raised."
 tags: [animal, creature, image-needed]
-data: {packFolder: animals, icon: sohl-none-icon-lion, category: animal, templatePriority: 0}
+data: {packFolder: animals, icon: sohl-none-icon-lorclion, category: animal, templatePriority: 0}
 sohl:
   attrRollFormula:
     str: 1d6+10

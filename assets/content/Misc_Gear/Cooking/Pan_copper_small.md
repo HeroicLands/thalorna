@@ -6,7 +6,7 @@ description: "Small tinned copper pan for warming sauces or cooking for one."
 tags: [cooking]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: cooking
   weight: 2
   value: 5

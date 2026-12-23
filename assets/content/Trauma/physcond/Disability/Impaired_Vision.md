@@ -7,7 +7,7 @@ description: "Impaired Vision is a condition where one's ability to see clearly 
 tags: []
 data:
   kind: physcond
-  icon: sohl-none-icon-battlegear
+  icon: sohl-none-icon-lorcbattlegear
   category: physdisability
   templatePriority: 0
   packFolder: traumaphysical

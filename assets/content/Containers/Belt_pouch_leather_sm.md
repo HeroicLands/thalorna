@@ -6,7 +6,7 @@ description: "Small leather belt pouch barely larger than a fist."
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-knapsack
+  icon: sohl-none-icon-lorcknapsack
   weight: 0.25
   value: 2
   quality: 0

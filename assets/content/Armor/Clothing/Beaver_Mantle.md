@@ -6,7 +6,7 @@ description: "Beaver fur mantle blending function and status; warm and luxurious
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-cape
+  icon: sohl-none-icon-delapouitecape
   armorType: Mantle
   detailMaterial: Beaver
   material: Leather

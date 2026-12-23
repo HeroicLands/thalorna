@@ -7,7 +7,7 @@ description: "A hand-long, silver-banded fish of rivers, lakes and river mouths 
 tags: [animal]
 data:
   packFolder: animals
-  icon: sohl-none-icon-pawprint
+  icon: sohl-none-icon-lorcpawprint
   category: talimari-animal
   templatePriority: null
   archetypes: []

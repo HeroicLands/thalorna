@@ -6,7 +6,7 @@ description: "Layered quilted leg covering; warmth and light padding."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-trousers
+  icon: sohl-none-icon-lorctrousers
   armorType: Trousers
   detailMaterial: Quilted
   material: Quilted

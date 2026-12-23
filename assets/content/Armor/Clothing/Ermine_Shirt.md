@@ -6,7 +6,7 @@ description: "White ermine fur shirt signifying high status and elite prestige."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-shirt
+  icon: sohl-none-icon-lucasmsshirt
   armorType: Shirt
   detailMaterial: Ermine
   material: Leather

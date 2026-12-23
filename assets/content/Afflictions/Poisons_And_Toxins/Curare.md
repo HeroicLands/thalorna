@@ -7,7 +7,7 @@ description: "Plant toxin; neuromuscular paralysis progressing from extremities 
 tags: []
 data:
   kind: poisontoxin
-  icon: sohl-none-icon-poisonbottle
+  icon: sohl-none-icon-lorcpoisonbottle
   category: poisontoxin
   templatePriority: 0
   packFolder: poisonsandtoxins

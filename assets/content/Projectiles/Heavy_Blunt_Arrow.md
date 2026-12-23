@@ -7,7 +7,7 @@ description: "Stout ash shaft, wood or bronze knob; breaks bone, stuns boar."
 tags: []
 data:
   kind: projectile
-  icon: sohl-none-icon-broadheadarrow
+  icon: sohl-none-icon-lorcbroadheadarrow
   weight: 0.125
   value: 1.5
   quality: 0

@@ -6,7 +6,7 @@ description: "Narrow-necked earthenware jug with a loop handle for pouring (1 ga
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   weight: 5
   value: 8
   quality: 0

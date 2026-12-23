@@ -6,7 +6,7 @@ description: "Glass sublimation vessel, pear-shaped."
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   weight: 1
   value: 36
   quality: 0

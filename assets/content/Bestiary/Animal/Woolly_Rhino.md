@@ -7,7 +7,7 @@ description: "A massive shaggy grazer of frozen tundra and cold steppe, peaceful
 tags: [animal, creature]
 data:
   packFolder: animals
-  icon: sohl-none-icon-rhinoceroshorn
+  icon: sohl-none-icon-delapouiterhinoceroshorn
   category: animal
   templatePriority: 0
 sohl:

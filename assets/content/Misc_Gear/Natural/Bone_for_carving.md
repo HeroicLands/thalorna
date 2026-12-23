@@ -6,7 +6,7 @@ description: "Scraped bone scraps; used by carvers and flute-makers for chess, c
 tags: [natural]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: natural
   weight: 1
   value: 0.25

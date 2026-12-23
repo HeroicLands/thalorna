@@ -6,7 +6,7 @@ description: "Small glass flask for carrying wine, ink, or drafts."
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   weight: 1
   value: 12
   quality: 0

@@ -7,7 +7,7 @@ description: "War-arrow with wide flanged barbs; mortal wounds, hooks bone in sk
 tags: []
 data:
   kind: projectile
-  icon: sohl-none-icon-broadheadarrow
+  icon: sohl-none-icon-lorcbroadheadarrow
   weight: 0.125
   value: 1.5
   quality: 0

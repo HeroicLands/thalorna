@@ -6,7 +6,7 @@ description: "Soft plush velvet dress; symbol of luxury and high status."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-dress
+  icon: sohl-none-icon-skolldress
   armorType: Dress
   detailMaterial: Velvet
   material: Cloth

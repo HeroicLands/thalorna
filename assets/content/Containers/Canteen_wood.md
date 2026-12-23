@@ -6,7 +6,7 @@ description: "Turned wooden canteen with a stopper."
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   weight: 0.6
   value: 0.4
   quality: 0

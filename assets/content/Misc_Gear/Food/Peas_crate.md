@@ -6,7 +6,7 @@ description: "Dried legume bushel, stretches meat into thick nourishing pottage 
 tags: [food]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: food
   weight: 41.25
   value: 6.5

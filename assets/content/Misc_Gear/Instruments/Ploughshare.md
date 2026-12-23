@@ -6,7 +6,7 @@ description: "Iron cutting share for a plough; the costliest iron on most farms.
 tags: [instruments]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: instruments
   weight: 12
   value: 90

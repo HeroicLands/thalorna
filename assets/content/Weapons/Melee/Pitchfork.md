@@ -6,7 +6,7 @@ description: "Farm prong-fork for thrusting and binding; levy's accessible polea
 tags: []
 data:
   kind: weapon
-  icon: sohl-none-icon-pitchfork
+  icon: sohl-none-icon-delapouitepitchfork
   category: Polearm
   weight: 4
   value: 9

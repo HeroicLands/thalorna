@@ -6,7 +6,7 @@ description: "Woven wicker or willow basket for produce or storage."
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-basket
+  icon: sohl-none-icon-delapouitebasket
   weight: 3.5
   value: 4
   quality: 0

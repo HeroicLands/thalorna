@@ -6,7 +6,7 @@ description: "Steel nib in bone or wood handle; steady line, favored by professi
 tags: [scribe]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: scribe
   weight: 0.1
   value: 4

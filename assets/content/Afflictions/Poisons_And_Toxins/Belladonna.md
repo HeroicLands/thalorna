@@ -7,7 +7,7 @@ description: "Tropane alkaloids; visual disturbances and delirium; often ingeste
 tags: []
 data:
   kind: poisontoxin
-  icon: sohl-none-icon-poisonbottle
+  icon: sohl-none-icon-lorcpoisonbottle
   category: poisontoxin
   templatePriority: 0
   packFolder: poisonsandtoxins

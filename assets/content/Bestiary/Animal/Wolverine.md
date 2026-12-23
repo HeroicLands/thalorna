@@ -5,7 +5,11 @@ type: being
 subType: creature
 description: "A stocky, densely muscled northern predator infamous for fearlessly confronting beasts many times its size and refusing to retreat."
 tags: [animal, creature]
-data: {packFolder: animals, icon: sohl-none-icon-badger, category: animal, templatePriority: 0}
+data:
+  packFolder: animals
+  icon: sohl-none-icon-caroasercionbadger
+  category: animal
+  templatePriority: 0
 sohl:
   attrRollFormula:
     str: 1d6+13

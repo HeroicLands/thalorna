@@ -6,7 +6,7 @@ description: "Stout hide footwear; durable and protective."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-leatherboot
+  icon: sohl-none-icon-lorcleatherboot
   armorType: Shoes
   detailMaterial: Rawhide
   material: Leather

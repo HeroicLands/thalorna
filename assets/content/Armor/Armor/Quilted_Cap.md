@@ -6,7 +6,7 @@ description: "Layered-fabric head-cover; light insulation for mild cold."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-billedcap
+  icon: sohl-none-icon-delapouitebilledcap
   armorType: Cap
   detailMaterial: Quilted
   material: Quilted

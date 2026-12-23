@@ -7,7 +7,7 @@ description: "A focused person can bend their whole mind on a task, a thought or
 tags: []
 data:
   kind: quirk
-  icon: sohl-none-icon-battlegear
+  icon: sohl-none-icon-lorcbattlegear
   category: psybehavior
   templatePriority: 0
   packFolder: quirks

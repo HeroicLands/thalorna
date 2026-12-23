@@ -6,7 +6,7 @@ description: "Dark rich meat with fat layer; roasted whole, fat renders for cook
 tags: [food]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: food
   weight: 1
   value: 2

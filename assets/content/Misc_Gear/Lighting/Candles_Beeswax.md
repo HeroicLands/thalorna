@@ -6,7 +6,7 @@ description: "Pure beeswax candles; bright, sweet-scented; favored by churches a
 tags: [lighting]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: lighting
   weight: 1
   value: 24

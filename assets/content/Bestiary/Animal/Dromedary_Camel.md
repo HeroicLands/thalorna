@@ -5,7 +5,11 @@ type: being
 subType: creature
 description: "A one-humped desert transport animal engineered for the harshest arid wastes, faster than its two-humped cousin but far more nervous and aggressive."
 tags: [animal, creature]
-data: {packFolder: animals, icon: sohl-none-icon-camelhead, category: animal, templatePriority: 0}
+data:
+  packFolder: animals
+  icon: sohl-none-icon-delapouitecamelhead
+  category: animal
+  templatePriority: 0
 sohl:
   attrRollFormula:
     str: 1d6+25

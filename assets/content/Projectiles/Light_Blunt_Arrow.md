@@ -7,7 +7,7 @@ description: "Light shaft with wooden knob or leather pad; squirrel, hare, bird 
 tags: []
 data:
   kind: projectile
-  icon: sohl-none-icon-broadheadarrow
+  icon: sohl-none-icon-lorcbroadheadarrow
   weight: 0.1
   value: 1
   quality: 0

@@ -6,7 +6,7 @@ description: "Lidded earthenware box for dry goods kept away from damp and vermi
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   weight: 2
   value: 4
   quality: 0

@@ -6,7 +6,7 @@ description: "Oiled-leather satchel holding iron pans, spoons, knife, grater, la
 tags: [instruments]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: instruments
   weight: 6
   value: 40

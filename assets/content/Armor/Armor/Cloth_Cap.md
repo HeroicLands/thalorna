@@ -6,7 +6,7 @@ description: "Simple cloth cap offering basic comfort and everyday protection."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-billedcap
+  icon: sohl-none-icon-delapouitebilledcap
   armorType: Cap
   detailMaterial: Cloth
   material: Cloth

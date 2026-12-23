@@ -6,7 +6,7 @@ description: "Luxurious silk cloak for high-status occasions and formal events."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-cloak
+  icon: sohl-none-icon-lucasmscloak
   armorType: Cloak
   detailMaterial: Silk
   material: Cloth

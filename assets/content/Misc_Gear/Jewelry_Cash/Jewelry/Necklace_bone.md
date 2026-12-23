@@ -6,7 +6,7 @@ description: "A chain or strung band worn at the throat, in carved bone."
 tags: [jewelry_cash]
 data:
   kind: miscgear
-  icon: sohl-none-icon-gempendant
+  icon: sohl-none-icon-lorcgempendant
   category: jewelry
   weight: 0.25
   value: 28

@@ -6,7 +6,7 @@ description: "Waxed canvas tunic proofed against rain and sea spray."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-shirt
+  icon: sohl-none-icon-lucasmsshirt
   armorType: Tunic
   detailMaterial: Waxed Canvas
   material: Cloth

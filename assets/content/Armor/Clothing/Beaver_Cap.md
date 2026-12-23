@@ -6,7 +6,7 @@ description: "Beaver fur cap offering warmth and luxury for high-status individu
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-billedcap
+  icon: sohl-none-icon-delapouitebilledcap
   armorType: Cap
   detailMaterial: Beaver
   material: Leather

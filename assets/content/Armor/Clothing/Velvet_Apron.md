@@ -6,7 +6,7 @@ description: "Plush velvet apron; opulent status symbol for formal settings."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-cook
+  icon: sohl-none-icon-delapouitecook
   armorType: Apron
   detailMaterial: Velvet
   material: Cloth

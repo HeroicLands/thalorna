@@ -6,7 +6,7 @@ description: "Precious metal beaten into ingots, coins by royal mints; foundatio
 tags: [jewelry_cash]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: jewelry
   weight: 1
   value: 4800

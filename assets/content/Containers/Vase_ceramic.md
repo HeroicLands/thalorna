@@ -6,7 +6,7 @@ description: "Decorative footed earthenware vase for cut flowers or branches."
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   weight: 2
   value: 4
   quality: 0

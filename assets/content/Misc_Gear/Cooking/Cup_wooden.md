@@ -6,7 +6,7 @@ description: "Turned wooden cup; the everyday drinking vessel."
 tags: [cooking]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: cooking
   weight: 1
   value: 3

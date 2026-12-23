@@ -6,7 +6,7 @@ description: "Twilled serge vest; practical, durable garment for various activit
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-leathervest
+  icon: sohl-none-icon-lorcleathervest
   armorType: Vest
   detailMaterial: Serge
   material: Cloth

@@ -6,7 +6,7 @@ description: "Large banded travelling trunk with a domed lid (1.5 x 2 x 3.5 feet
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   weight: 40
   value: 90
   quality: 0

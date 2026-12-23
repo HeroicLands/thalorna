@@ -6,7 +6,7 @@ description: "Clear fiery bottle; noble digestif or soldier's wound-cleaner; cos
 tags: [spirits]
 data:
   kind: miscgear
-  icon: sohl-none-icon-brandybottle
+  icon: sohl-none-icon-lorcbrandybottle
   category: spirits
   weight: 1
   value: 5

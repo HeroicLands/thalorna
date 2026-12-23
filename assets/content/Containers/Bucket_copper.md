@@ -6,7 +6,7 @@ description: "Tinned-copper bucket for heating and cooking without iron."
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   weight: 2
   value: 12
   quality: 0

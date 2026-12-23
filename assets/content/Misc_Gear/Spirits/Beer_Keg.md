@@ -6,7 +6,7 @@ description: "Small-beer in bulk; thin, sour, cheap for troops and workforces."
 tags: [spirits]
 data:
   kind: miscgear
-  icon: sohl-none-icon-beerstein
+  icon: sohl-none-icon-lorcbeerstein
   category: spirits
   weight: 72
   value: 25

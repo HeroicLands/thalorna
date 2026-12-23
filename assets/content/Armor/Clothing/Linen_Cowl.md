@@ -6,7 +6,7 @@ description: "Breathable head and shoulder covering providing sun protection wit
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-hood
+  icon: sohl-none-icon-lorchood
   armorType: Cowl
   detailMaterial: Linen
   material: Cloth

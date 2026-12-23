@@ -6,7 +6,7 @@ description: "Beaten copper disc-charm; cheap, and reckoned good against aches a
 tags: [jewelry_cash]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: jewelry
   weight: 0.1
   value: 12

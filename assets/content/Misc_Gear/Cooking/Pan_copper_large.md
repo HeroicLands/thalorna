@@ -6,7 +6,7 @@ description: "Wide tinned copper pan with iron handle; fries and sautés multipl
 tags: [cooking]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: cooking
   weight: 3
   value: 12

@@ -6,7 +6,7 @@ description: "Lengthy metal ring torso armor for extended leg protection."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-chainmail
+  icon: sohl-none-icon-willdabeastchainmail
   armorType: Long Hauberk
   detailMaterial: Mail
   material: Mail

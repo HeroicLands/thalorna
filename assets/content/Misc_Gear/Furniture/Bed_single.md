@@ -6,7 +6,7 @@ description: "Wooden bedstead with a roped frame to carry a mattress."
 tags: [furniture]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: furniture
   weight: 85
   value: 48

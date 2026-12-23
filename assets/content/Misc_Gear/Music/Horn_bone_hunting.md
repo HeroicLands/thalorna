@@ -6,7 +6,7 @@ description: "Deer-antler or boar-tusk tapered tube; shrill note; low-cost, port
 tags: [music]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: music
   weight: 1
   value: 9

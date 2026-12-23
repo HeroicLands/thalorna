@@ -6,7 +6,7 @@ description: "Curved single-edged blade favors mounted slash; southern cavalry's
 tags: []
 data:
   kind: weapon
-  icon: sohl-none-icon-broadsword
+  icon: sohl-none-icon-lorcbroadsword
   category: Sword
   weight: 3
   value: 185

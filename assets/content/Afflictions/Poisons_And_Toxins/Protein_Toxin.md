@@ -7,7 +7,7 @@ description: "Marine spine venom; intense pain and tissue necrosis; cardiovascul
 tags: []
 data:
   kind: poisontoxin
-  icon: sohl-none-icon-poisonbottle
+  icon: sohl-none-icon-lorcpoisonbottle
   category: poisontoxin
   templatePriority: 0
   packFolder: poisonsandtoxins

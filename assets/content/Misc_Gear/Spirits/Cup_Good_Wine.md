@@ -6,7 +6,7 @@ description: "Oak-aged fine wine; fuller-bodied, less sour; marks deals and occa
 tags: [spirits]
 data:
   kind: miscgear
-  icon: sohl-none-icon-jeweledchalice
+  icon: sohl-none-icon-lorcjeweledchalice
   category: spirits
   weight: 0.5
   value: 2.5

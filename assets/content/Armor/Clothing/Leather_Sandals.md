@@ -6,7 +6,7 @@ description: "Lightweight leather foot covering combining comfort with rugged ch
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-flipflops
+  icon: sohl-none-icon-delapouiteflipflops
   armorType: Sandals
   detailMaterial: Leather
   material: Leather

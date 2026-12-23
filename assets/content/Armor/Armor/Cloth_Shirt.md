@@ -6,7 +6,7 @@ description: "Simple cloth shirt offering basic comfort and everyday coverage."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-shirt
+  icon: sohl-none-icon-lucasmsshirt
   armorType: Shirt
   detailMaterial: Cloth
   material: Cloth

@@ -7,7 +7,7 @@ description: "Cacophobia is an intense, irrational fear of ugliness, whether in 
 tags: []
 data:
   kind: fear
-  icon: sohl-none-icon-dread
+  icon: sohl-none-icon-cathelineaudread
   category: phobias
   templatePriority: 0
   packFolder: phobias

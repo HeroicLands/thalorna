@@ -6,7 +6,7 @@ description: "Waxed canvas leg-wear shedding wet on foul-weather journeys."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-trousers
+  icon: sohl-none-icon-lorctrousers
   armorType: Leggings
   detailMaterial: Waxed Canvas
   material: Cloth

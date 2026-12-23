@@ -6,7 +6,7 @@ description: "Light breathable leg covering perfect for warm climates or strenuo
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-trousers
+  icon: sohl-none-icon-lorctrousers
   armorType: Breeches
   detailMaterial: Linen
   material: Cloth

@@ -6,7 +6,7 @@ description: "Light supple deer hide; used for chamois, fine gloves, soft lining
 tags: [natural]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: natural
   weight: 1.5
   value: 6

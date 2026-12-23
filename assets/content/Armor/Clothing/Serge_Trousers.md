@@ -6,7 +6,7 @@ description: "Twilled serge trousers; practical, versatile everyday leg wear."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-trousers
+  icon: sohl-none-icon-lorctrousers
   armorType: Trousers
   detailMaterial: Serge
   material: Cloth

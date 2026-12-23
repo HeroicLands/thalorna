@@ -6,7 +6,7 @@ description: "Fresh freshwater fish; rich fat, distinctive flavor, preserves wel
 tags: [food]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: food
   weight: 0.75
   value: 1

@@ -7,7 +7,7 @@ description: "A small bipedal predator that overwhelms prey through stealth, pat
 tags: [animal, creature]
 data:
   packFolder: animals
-  icon: sohl-none-icon-dinosaurrex
+  icon: sohl-none-icon-lorcdinosaurrex
   category: animal
   templatePriority: 0
 sohl:

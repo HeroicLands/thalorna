@@ -6,7 +6,7 @@ description: "Tough green stone, pale celadon to deep forest; carved into amulet
 tags: [jewelry_cash]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: jewelry
   weight: 0.0625
   value: 500

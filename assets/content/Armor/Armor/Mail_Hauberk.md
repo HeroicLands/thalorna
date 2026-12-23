@@ -6,7 +6,7 @@ description: "Long metal ring shirt providing substantial protection for mounted
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-chainmail
+  icon: sohl-none-icon-willdabeastchainmail
   armorType: Hauberk
   detailMaterial: Mail
   material: Mail

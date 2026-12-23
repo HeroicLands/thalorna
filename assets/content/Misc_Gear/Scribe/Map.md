@@ -6,7 +6,7 @@ description: "Territory sketch on linen or parchment; guarded treasure for merch
 tags: [scribe]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: scribe
   weight: 0.1
   value: 12

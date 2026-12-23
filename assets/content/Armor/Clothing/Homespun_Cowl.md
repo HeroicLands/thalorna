@@ -6,7 +6,7 @@ description: "Simple homemade cowl offering warmth and basic protection."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-hood
+  icon: sohl-none-icon-lorchood
   armorType: Cowl
   detailMaterial: Homespun
   material: Cloth

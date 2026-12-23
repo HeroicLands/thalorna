@@ -6,7 +6,7 @@ description: "Metal ring torso and upper arm protection with excellent defense."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-mailshirt
+  icon: sohl-none-icon-lorcmailshirt
   armorType: Shirt
   detailMaterial: Mail
   material: Mail

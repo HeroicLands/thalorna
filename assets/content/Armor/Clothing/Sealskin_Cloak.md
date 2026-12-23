@@ -6,7 +6,7 @@ description: "Waterproof seal-fur cloak; harsh-weather outer garment for seafare
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-cloak
+  icon: sohl-none-icon-lucasmscloak
   armorType: Cloak
   detailMaterial: Sealskin
   material: Leather

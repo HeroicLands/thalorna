@@ -7,7 +7,7 @@ description: "Moderate heat injury; pale, clammy skin, weak pulse, nausea, faint
 tags: []
 data:
   kind: privation
-  icon: sohl-none-icon-stomach
+  icon: sohl-none-icon-delapouitestomach
   category: physprivations
   templatePriority: 0
   packFolder: privations

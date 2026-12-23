@@ -6,7 +6,7 @@ description: "Half an ounce of soft gold, sized to a finger; a purse that cannot
 tags: [jewelry_cash]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: jewelry
   weight: 0.03
   value: 150

@@ -6,7 +6,7 @@ description: "Pressed apple cider, fermented; gentler than ale, spoils in warm w
 tags: [spirits]
 data:
   kind: miscgear
-  icon: sohl-none-icon-beerstein
+  icon: sohl-none-icon-lorcbeerstein
   category: spirits
   weight: 72
   value: 16

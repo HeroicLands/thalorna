@@ -6,7 +6,7 @@ description: "Straight-sided pewter tankard for taverns and barracks serving ale
 tags: [cooking]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: cooking
   weight: 1
   value: 4

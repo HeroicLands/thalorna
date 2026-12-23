@@ -7,7 +7,7 @@ description: "Chronic Fatigue Syndrome (CFS) is a crushing weariness that rest d
 tags: []
 data:
   kind: physcond
-  icon: sohl-none-icon-battlegear
+  icon: sohl-none-icon-lorcbattlegear
   category: physdisability
   templatePriority: 0
   packFolder: traumaphysical

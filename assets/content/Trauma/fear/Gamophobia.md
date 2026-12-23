@@ -7,7 +7,7 @@ description: "Gamophobia is an intense, irrational fear of marriage or commitmen
 tags: []
 data:
   kind: fear
-  icon: sohl-none-icon-dread
+  icon: sohl-none-icon-cathelineaudread
   category: phobias
   templatePriority: 0
   packFolder: phobias

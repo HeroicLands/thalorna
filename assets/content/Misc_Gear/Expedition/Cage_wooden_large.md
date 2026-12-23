@@ -6,7 +6,7 @@ description: "Large slatted wooden cage for livestock or hounds (roughly 27 cubi
 tags: [expedition]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: expedition
   weight: 40
   value: 15

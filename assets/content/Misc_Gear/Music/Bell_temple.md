@@ -6,7 +6,7 @@ description: "Substantial bronze bell on frame; deep tone carries far beyond san
 tags: [music]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: music
   weight: 50
   value: 200

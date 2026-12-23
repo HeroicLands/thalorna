@@ -6,7 +6,7 @@ description: "Common wine in large cask; merchant households, feeds season of fe
 tags: [spirits]
 data:
   kind: miscgear
-  icon: sohl-none-icon-winebottle
+  icon: sohl-none-icon-delapouitewinebottle
   category: spirits
   weight: 500
   value: 1200

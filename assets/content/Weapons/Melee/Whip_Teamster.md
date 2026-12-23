@@ -6,7 +6,7 @@ description: "Short cord lash stinging rather than cutting; driver's incidental 
 tags: []
 data:
   kind: weapon
-  icon: sohl-none-icon-whip
+  icon: sohl-none-icon-lorcwhip
   category: Whip
   weight: 1
   value: 6

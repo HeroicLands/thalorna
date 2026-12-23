@@ -7,7 +7,7 @@ description: "Wet cough, fever, chest pain; inflames airways for weeks."
 tags: []
 data:
   kind: disease
-  icon: sohl-none-icon-virus
+  icon: sohl-none-icon-lorcvirus
   category: diseases
   templatePriority: 0
   packFolder: diseases

@@ -6,7 +6,7 @@ description: "Strung wooden beads, turned and polished; counted by the devout an
 tags: [jewelry_cash]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: natural
   weight: 0.15
   value: 8

@@ -6,7 +6,7 @@ description: "Rectangular pavilion for squads or command posts; requires wagon t
 tags: [expedition]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: expedition
   weight: 90
   value: 312

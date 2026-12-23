@@ -6,7 +6,7 @@ description: "Rugged styled leather garment providing minimal protection and sty
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-shirt
+  icon: sohl-none-icon-lucasmsshirt
   armorType: Tunic
   detailMaterial: Leather
   material: Leather

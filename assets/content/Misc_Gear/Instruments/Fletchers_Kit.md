@@ -6,7 +6,7 @@ description: "Wooden case with feather shears, binding silk, glue pot, nocking j
 tags: [instruments]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: instruments
   weight: 2
   value: 30

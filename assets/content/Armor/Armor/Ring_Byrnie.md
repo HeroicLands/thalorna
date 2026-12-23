@@ -6,7 +6,7 @@ description: "Leather tunic reinforced with overlapping metal rings; upper-body 
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-chainmail
+  icon: sohl-none-icon-willdabeastchainmail
   armorType: Byrnie
   detailMaterial: Ring
   material: Ring

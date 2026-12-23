@@ -6,7 +6,7 @@ description: "Stiff buckram surcoat providing durability and reliable structured
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-shirt
+  icon: sohl-none-icon-lucasmsshirt
   armorType: Surcoat
   detailMaterial: Buckram
   material: Cloth

@@ -6,7 +6,7 @@ description: "Salt-packed small fish; intense savory depth, travels well in seal
 tags: [food]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: food
   weight: 0.25
   value: 1

@@ -6,7 +6,7 @@ description: "Horn-and-sinew composite at one-hundred pound draw; cavalry archer
 tags: []
 data:
   kind: weapon
-  icon: sohl-none-icon-pocketbow
+  icon: sohl-none-icon-lorcpocketbow
   category: Bow
   weight: 3
   value: 540

@@ -7,7 +7,7 @@ description: "Herpetophobia is an intense, irrational fear of reptiles, particul
 tags: []
 data:
   kind: fear
-  icon: sohl-none-icon-dread
+  icon: sohl-none-icon-cathelineaudread
   category: phobias
   templatePriority: 0
   packFolder: phobias

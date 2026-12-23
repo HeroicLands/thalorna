@@ -6,7 +6,7 @@ description: "Tough hide leg-wear; harsh-climate work or rough labor."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-trousers
+  icon: sohl-none-icon-lorctrousers
   armorType: Breeches
   detailMaterial: Rawhide
   material: Leather

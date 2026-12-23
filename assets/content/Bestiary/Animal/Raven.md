@@ -5,7 +5,7 @@ type: being
 subType: creature
 description: "A large, very intelligent black bird thriving everywhere from deep wilderness to crowded cities, hovering between wild scavenger and civilized companion."
 tags: [animal, creature]
-data: {packFolder: animals, icon: sohl-none-icon-raven, category: animal, templatePriority: 0}
+data: {packFolder: animals, icon: sohl-none-icon-lorcraven, category: animal, templatePriority: 0}
 sohl:
   attrRollFormula:
     str: 1d4+2

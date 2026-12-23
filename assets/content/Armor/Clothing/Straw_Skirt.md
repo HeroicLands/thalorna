@@ -6,7 +6,7 @@ description: "Lightweight breathable straw skirt; airy garment for hot climates.
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-skirt
+  icon: sohl-none-icon-delapouiteskirt
   armorType: Skirt
   detailMaterial: Straw
   material: Cloth

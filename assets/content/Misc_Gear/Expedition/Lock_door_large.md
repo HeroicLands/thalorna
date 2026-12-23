@@ -6,7 +6,7 @@ description: "Standard iron deadbolt with careful wards; main doors of halls and
 tags: [expedition]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: expedition
   weight: 1
   value: 20

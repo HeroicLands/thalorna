@@ -6,7 +6,7 @@ description: "Tarred stave-built keg; pale malty ale for tavern supply, military
 tags: [spirits]
 data:
   kind: miscgear
-  icon: sohl-none-icon-beerstein
+  icon: sohl-none-icon-lorcbeerstein
   category: spirits
   weight: 72
   value: 16

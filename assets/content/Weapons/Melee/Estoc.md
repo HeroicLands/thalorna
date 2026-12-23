@@ -6,7 +6,7 @@ description: "Narrow rigid blade for plate seams; knight's piercing thrust."
 tags: []
 data:
   kind: weapon
-  icon: sohl-none-icon-broadsword
+  icon: sohl-none-icon-lorcbroadsword
   category: Sword
   weight: 3
   value: 170

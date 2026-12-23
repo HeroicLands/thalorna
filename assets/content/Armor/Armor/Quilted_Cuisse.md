@@ -6,7 +6,7 @@ description: "Stitched thigh-guard; adds padding beneath heavier armor."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-trousers
+  icon: sohl-none-icon-lorctrousers
   armorType: Cuisse
   detailMaterial: Quilted
   material: Quilted

@@ -6,7 +6,7 @@ description: "Large coopered tun for brewing, salting, or shipping in bulk (50 g
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   weight: 90
   value: 30
   quality: 0

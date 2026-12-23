@@ -6,7 +6,7 @@ description: "Small iron cage for birds and small animals; lashable to saddle."
 tags: [expedition]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: expedition
   weight: 3
   value: 48

@@ -6,7 +6,7 @@ description: "Soft cloth breeches offering everyday comfort for all wearers."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-trousers
+  icon: sohl-none-icon-lorctrousers
   armorType: Breeches
   detailMaterial: Cloth
   material: Cloth

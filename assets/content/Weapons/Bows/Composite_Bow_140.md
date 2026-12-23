@@ -6,7 +6,7 @@ description: "One-hundred-forty pound master-archer's bow; punches plate at dist
 tags: []
 data:
   kind: weapon
-  icon: sohl-none-icon-pocketbow
+  icon: sohl-none-icon-lorcpocketbow
   category: Bow
   weight: 4
   value: 660

@@ -7,7 +7,7 @@ description: "A headless heap of warm gray plates on many legs that stands in th
 tags: [mythic, image-needed]
 data:
   packFolder: mythic
-  icon: sohl-none-icon-scorpiontail
+  icon: sohl-none-icon-lorcscorpiontail
   category: mythic
   templatePriority: null
   archetypes: []

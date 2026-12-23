@@ -6,7 +6,7 @@ description: "Deep green stone streaked with red; favored for signet rings of so
 tags: [jewelry_cash]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: jewelry
   weight: 0.0004
   value: 15

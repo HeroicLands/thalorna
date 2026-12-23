@@ -6,7 +6,7 @@ description: "Elegant silk vest; luxurious, refined garment for formal occasions
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-leathervest
+  icon: sohl-none-icon-lorcleathervest
   armorType: Vest
   detailMaterial: Silk
   material: Cloth

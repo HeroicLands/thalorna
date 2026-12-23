@@ -6,7 +6,7 @@ description: "Reddish-brown wool hat; hardy and practical."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-pointyhat
+  icon: sohl-none-icon-lorcpointyhat
   armorType: Hat
   detailMaterial: Russet
   material: Cloth

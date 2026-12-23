@@ -6,7 +6,7 @@ description: "Tightly-spun wool cap; durable, versatile head covering."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-billedcap
+  icon: sohl-none-icon-delapouitebilledcap
   armorType: Cap
   detailMaterial: Worsted
   material: Cloth

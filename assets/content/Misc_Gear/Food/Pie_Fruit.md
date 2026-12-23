@@ -6,7 +6,7 @@ description: "Hand-sized pastry with sweet apple or berry filling from baker."
 tags: [food]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: food
   weight: 0.5
   value: 0.75

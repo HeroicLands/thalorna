@@ -6,7 +6,7 @@ description: "Ermine-furred tunic; conspicuous wealth worn close."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-shirt
+  icon: sohl-none-icon-lucasmsshirt
   armorType: Tunic
   detailMaterial: Ermine
   material: Leather

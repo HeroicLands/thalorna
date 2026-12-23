@@ -6,7 +6,7 @@ description: "Soft plush velvet trousers; luxurious garment for high-status form
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-trousers
+  icon: sohl-none-icon-lorctrousers
   armorType: Trousers
   detailMaterial: Velvet
   material: Cloth

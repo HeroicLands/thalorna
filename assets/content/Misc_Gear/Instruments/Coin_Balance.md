@@ -6,7 +6,7 @@ description: "Bronze hand-scale with shallow pans; merchants detect shaved or de
 tags: [instruments]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: instruments
   weight: 0.5
   value: 30

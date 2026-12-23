@@ -6,7 +6,7 @@ description: "Specially treated leather torso armor for those prioritizing agili
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-breastplate
+  icon: sohl-none-icon-lorcbreastplate
   armorType: Cuirass
   detailMaterial: Kûrbúl
   material: Kûrbúl

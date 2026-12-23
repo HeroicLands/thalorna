@@ -6,7 +6,7 @@ description: "Iron or bronze rowels on heel straps; urges horse; marks cavalry r
 tags: [tack]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: tack
   weight: 0.25
   value: 18

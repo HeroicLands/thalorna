@@ -7,7 +7,7 @@ description: "Iron-headed shaft the length of a leg; loosed by engine, not by ar
 tags: []
 data:
   kind: projectile
-  icon: sohl-none-icon-barbedspear
+  icon: sohl-none-icon-lorcbarbedspear
   weight: 8
   value: 2
   quality: 0

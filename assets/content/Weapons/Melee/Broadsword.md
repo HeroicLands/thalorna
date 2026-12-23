@@ -6,7 +6,7 @@ description: "Wide flat double-edged blade excels at choppy cuts; footman's reli
 tags: []
 data:
   kind: weapon
-  icon: sohl-none-icon-broadsword
+  icon: sohl-none-icon-lorcbroadsword
   category: Sword
   weight: 3
   value: 160

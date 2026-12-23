@@ -6,7 +6,7 @@ description: "Brass balance with calibrated weights; merchants weigh goods and s
 tags: [instruments]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: instruments
   weight: 7.5
   value: 144

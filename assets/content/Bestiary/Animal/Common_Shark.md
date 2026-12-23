@@ -5,7 +5,11 @@ type: being
 subType: creature
 description: "A sleek oceanic predator honed for efficient killing, cruising warm and temperate seas and tracking prey through acute senses."
 tags: [animal, creature]
-data: {packFolder: animals, icon: sohl-none-icon-sharkjaws, category: animal, templatePriority: 0}
+data:
+  packFolder: animals
+  icon: sohl-none-icon-lorcsharkjaws
+  category: animal
+  templatePriority: 0
 sohl:
   attrRollFormula:
     str: 1d6+11

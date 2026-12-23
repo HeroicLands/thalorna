@@ -6,7 +6,7 @@ description: "Heavy coarse linen, loosely woven; cloth armour, sailcloth and sac
 tags: [clothing]
 data:
   kind: miscgear
-  icon: sohl-none-icon-rolledcloth
+  icon: sohl-none-icon-delapouiterolledcloth
   category: cloth
   weight: 1.5
   value: 10

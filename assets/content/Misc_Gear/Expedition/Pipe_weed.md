@@ -6,7 +6,7 @@ description: "Dried tobacco leaf for smoking; eases fatigue and steadies nerves.
 tags: [expedition]
 data:
   kind: miscgear
-  icon: sohl-none-icon-herbsbundle
+  icon: sohl-none-icon-delapouiteherbsbundle
   category: expedition
   weight: 0.0625
   value: 2

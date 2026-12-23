@@ -7,7 +7,7 @@ description: "A made thing in the shape of a calm, saddled horse that waits at t
 tags: [dreadspawn, image-needed]
 data:
   packFolder: dreadspawn
-  icon: sohl-none-icon-horsehead
+  icon: sohl-none-icon-delapouitehorsehead
   category: dreadspawn
   templatePriority: null
   archetypes: []

@@ -5,7 +5,7 @@ type: being
 subType: creature
 description: "A white-coated mountain goat, heavier than an ibex, with long back-swept horns, that lives on the cliff faces of the Ring at and above the cloud line."
 tags: [animal, creature, image-needed]
-data: {packFolder: animals, icon: sohl-none-icon-goat, category: animal, templatePriority: 0}
+data: {packFolder: animals, icon: sohl-none-icon-skollgoat, category: animal, templatePriority: 0}
 sohl:
   attrRollFormula:
     str: 1d6+10

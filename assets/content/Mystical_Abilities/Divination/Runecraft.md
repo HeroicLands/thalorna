@@ -7,7 +7,7 @@ description: "Casting inscribed lots and reading a terse answer from how they fa
 tags: []
 data:
   kind: divination
-  icon: sohl-none-icon-runestone
+  icon: sohl-none-icon-lorcrunestone
   templatePriority: 0
   packFolder: mysticalabilities
 sohl: {system: {assocSkillCode: "", masteryLevelBase: 0, levelBase: 0}}

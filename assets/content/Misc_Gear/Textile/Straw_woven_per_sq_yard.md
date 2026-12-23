@@ -6,7 +6,7 @@ description: "Plaited straw worked into sheet; hats, light summer wear and coars
 tags: [clothing]
 data:
   kind: miscgear
-  icon: sohl-none-icon-rolledcloth
+  icon: sohl-none-icon-delapouiterolledcloth
   category: cloth
   weight: 0.375
   value: 3

@@ -6,7 +6,7 @@ description: "Twilled serge skirt; practical, durable garment for various activi
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-skirt
+  icon: sohl-none-icon-delapouiteskirt
   armorType: Skirt
   detailMaterial: Serge
   material: Cloth

@@ -6,7 +6,7 @@ description: "Scale-armored torso and arms; sleeves add shoulder and arm coverag
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-scalemail
+  icon: sohl-none-icon-lorcscalemail
   armorType: Sleeved Byrnie
   detailMaterial: Scale
   material: Scale

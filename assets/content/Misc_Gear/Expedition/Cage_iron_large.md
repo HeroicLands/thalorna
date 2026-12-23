@@ -6,7 +6,7 @@ description: "Heavy forged iron cage with riveted bars; confines man or dangerou
 tags: [expedition]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: expedition
   weight: 160
   value: 1260

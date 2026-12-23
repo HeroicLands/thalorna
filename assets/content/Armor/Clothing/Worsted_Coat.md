@@ -6,7 +6,7 @@ description: "Tightly-spun wool coat; warm, durable garment for protection."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-shirt
+  icon: sohl-none-icon-lucasmsshirt
   armorType: Coat
   detailMaterial: Worsted
   material: Cloth

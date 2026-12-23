@@ -7,7 +7,7 @@ description: "An antisocial person avoids others or draws away from them, and wo
 tags: []
 data:
   kind: disorder
-  icon: sohl-none-icon-battlegear
+  icon: sohl-none-icon-lorcbattlegear
   category: psybehavior
   templatePriority: 0
   packFolder: disorders

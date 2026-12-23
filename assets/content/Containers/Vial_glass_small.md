@@ -6,7 +6,7 @@ description: "Thumb-sized vial for single dose of poison, antidote, or rare oil.
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   weight: 0.5
   value: 4
   quality: 0

@@ -5,7 +5,7 @@ type: being
 subType: creature
 description: "A small, wiry hunting dog bred for relentless efficiency against rodents, guarding farms, mills, and grain stores throughout settled lands."
 tags: [animal, creature]
-data: {packFolder: animals, icon: sohl-none-icon-hound, category: animal, templatePriority: 0}
+data: {packFolder: animals, icon: sohl-none-icon-lorchound, category: animal, templatePriority: 0}
 sohl:
   attrRollFormula:
     str: 1d4+2

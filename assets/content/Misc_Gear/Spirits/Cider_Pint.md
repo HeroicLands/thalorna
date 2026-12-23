@@ -6,7 +6,7 @@ description: "Fermented apple cider; mellow lightly sour; autumn harvest-market 
 tags: [spirits]
 data:
   kind: miscgear
-  icon: sohl-none-icon-beerstein
+  icon: sohl-none-icon-lorcbeerstein
   category: spirits
   weight: 1
   value: 0.25

@@ -5,7 +5,11 @@ type: being
 subType: creature
 description: "A broad-shouldered gorilla with a brown crown looks out from under a heavy brow."
 tags: [animal, creature]
-data: {packFolder: animals, icon: sohl-none-icon-gorilla, category: animal, templatePriority: 0}
+data:
+  packFolder: animals
+  icon: sohl-none-icon-delapouitegorilla
+  category: animal
+  templatePriority: 0
 sohl:
   attrRollFormula:
     str: 1d6+21

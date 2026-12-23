@@ -6,7 +6,7 @@ description: "Stiff, glue-stiffened cloth breeches offering structured fit and d
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-trousers
+  icon: sohl-none-icon-lorctrousers
   armorType: Breeches
   detailMaterial: Buckram
   material: Cloth

@@ -7,7 +7,7 @@ description: "Right Dominance is the natural favoring of the right side of the b
 tags: []
 data:
   kind: physcond
-  icon: sohl-none-icon-hand
+  icon: sohl-none-icon-lorchand
   category: physfeature
   templatePriority: 0
   packFolder: traumaphysical

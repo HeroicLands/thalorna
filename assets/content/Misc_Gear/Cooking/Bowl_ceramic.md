@@ -6,7 +6,7 @@ description: "Glazed earthenware bowl for pottage, milk, or dough."
 tags: [cooking]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: cooking
   weight: 3
   value: 6

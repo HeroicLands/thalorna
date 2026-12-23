@@ -6,7 +6,7 @@ description: "Stiff buckram robe offering durability and reliable rigid coverage
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-robe
+  icon: sohl-none-icon-lorcrobe
   armorType: Robe
   detailMaterial: Buckram
   material: Cloth

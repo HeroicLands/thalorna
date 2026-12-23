@@ -6,7 +6,7 @@ description: "Simple homemade trousers offering comfort for laborers and folk."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-trousers
+  icon: sohl-none-icon-lorctrousers
   armorType: Trousers
   detailMaterial: Homespun
   material: Cloth

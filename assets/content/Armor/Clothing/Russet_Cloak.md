@@ -6,7 +6,7 @@ description: "Reddish-brown wool cloak; durable cold-weather outer garment."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-cloak
+  icon: sohl-none-icon-lucasmscloak
   armorType: Cloak
   detailMaterial: Russet
   material: Cloth

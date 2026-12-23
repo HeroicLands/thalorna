@@ -6,7 +6,7 @@ description: "Beeswax-faced hinged boards; erasable notes for merchants' quick r
 tags: [scribe]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: scribe
   weight: 1
   value: 6

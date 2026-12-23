@@ -6,7 +6,7 @@ description: "Waxed leather shoulder case; shields travelling book and scribe's 
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   weight: 2.5
   value: 180
   quality: 0

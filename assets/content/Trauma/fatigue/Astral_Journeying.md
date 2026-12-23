@@ -7,7 +7,7 @@ description: "Sustained weariness from astral travel, paid on reembodiment."
 tags: []
 data:
   kind: physcond
-  icon: sohl-none-icon-sleepy
+  icon: sohl-none-icon-lorcsleepy
   category: fatigue
   templatePriority: 0
   packFolder: fatigue

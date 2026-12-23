@@ -6,7 +6,7 @@ description: "Padded coat worn under armor or standalone, offering cushioning pr
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-shirt
+  icon: sohl-none-icon-lucasmsshirt
   armorType: Coat
   detailMaterial: Gambeson
   material: Gambeson

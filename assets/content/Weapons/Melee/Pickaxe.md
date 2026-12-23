@@ -6,7 +6,7 @@ description: "Mining tool with point and adze; siege and armor-cracking weapon."
 tags: []
 data:
   kind: weapon
-  icon: sohl-none-icon-mining
+  icon: sohl-none-icon-lorcmining
   category: Axe
   weight: 7
   value: 18

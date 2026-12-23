@@ -6,7 +6,7 @@ description: "Hand-blown glass vessel with cork stopper; stores oils and inks sa
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   weight: 0.5
   value: 8
   quality: 0

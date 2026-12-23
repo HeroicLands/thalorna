@@ -7,7 +7,7 @@ description: "Anxiety is worry, fear or nervousness out of all measure, enough t
 tags: []
 data:
   kind: disorder
-  icon: sohl-none-icon-battlegear
+  icon: sohl-none-icon-lorcbattlegear
   category: psypsychosis
   templatePriority: 0
   packFolder: disorders

@@ -6,7 +6,7 @@ description: "Oiled-leather case with lancets, bone saw, forceps, scalpels, prob
 tags: [instruments]
 data:
   kind: miscgear
-  icon: sohl-none-icon-scalpel
+  icon: sohl-none-icon-lorcscalpel
   category: instruments
   weight: 6
   value: 120

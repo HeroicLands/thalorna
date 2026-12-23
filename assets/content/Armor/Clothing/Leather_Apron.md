@@ -6,7 +6,7 @@ description: "Leather apron for craftsmen and artisans, more style than protecti
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-cook
+  icon: sohl-none-icon-delapouitecook
   armorType: Apron
   detailMaterial: Leather
   material: Leather

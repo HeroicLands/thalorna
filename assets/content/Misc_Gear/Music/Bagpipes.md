@@ -6,7 +6,7 @@ description: "Sheepskin-covered wooden stock with drones and chanter; penetratin
 tags: [music]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: music
   weight: 8
   value: 120

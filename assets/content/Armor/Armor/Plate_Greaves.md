@@ -6,7 +6,7 @@ description: "Steel plates protecting lower legs and shins."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-greaves
+  icon: sohl-none-icon-delapouitegreaves
   armorType: Greaves
   detailMaterial: Plate
   material: Plate

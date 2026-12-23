@@ -6,7 +6,7 @@ description: "Stout canvas tunic cut for work and hard travel."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-shirt
+  icon: sohl-none-icon-lucasmsshirt
   armorType: Tunic
   detailMaterial: Canvas
   material: Cloth

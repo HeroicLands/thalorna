@@ -6,7 +6,7 @@ description: "Freshly sheared fleece, carded clean, traded by weight for spinnin
 tags: [food]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: food
   weight: 1
   value: 4

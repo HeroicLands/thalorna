@@ -6,7 +6,7 @@ description: "White ermine fur vest signifying high status and elite prestige."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-leathervest
+  icon: sohl-none-icon-lorcleathervest
   armorType: Vest
   detailMaterial: Ermine
   material: Leather

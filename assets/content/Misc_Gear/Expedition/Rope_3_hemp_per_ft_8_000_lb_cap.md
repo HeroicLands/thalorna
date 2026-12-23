@@ -6,7 +6,7 @@ description: "Massive cable for anchoring vessels and hoisting siege equipment."
 tags: [expedition]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: expedition
   weight: 2.42
   value: 8

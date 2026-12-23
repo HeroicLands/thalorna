@@ -6,7 +6,7 @@ description: "Cushioned outer layer providing warmth for cold weather conditions
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-shirt
+  icon: sohl-none-icon-lucasmsshirt
   armorType: Coat
   detailMaterial: Padded
   material: Padded

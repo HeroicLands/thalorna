@@ -6,7 +6,7 @@ description: "Tinned copper cup; holds warmth well and suits mulled wine or mead
 tags: [cooking]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: cooking
   weight: 0
   value: 3

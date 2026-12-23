@@ -7,7 +7,7 @@ description: "An imaginative person thinks inventively, pictures things vividly 
 tags: []
 data:
   kind: quirk
-  icon: sohl-none-icon-battlegear
+  icon: sohl-none-icon-lorcbattlegear
   category: psybehavior
   templatePriority: 0
   packFolder: quirks

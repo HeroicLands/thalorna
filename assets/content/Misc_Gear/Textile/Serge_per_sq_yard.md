@@ -6,7 +6,7 @@ description: "Cheap unfulled wool, coarse thread, rural work; brown and grey onl
 tags: [clothing]
 data:
   kind: miscgear
-  icon: sohl-none-icon-rolledcloth
+  icon: sohl-none-icon-delapouiterolledcloth
   category: cloth
   weight: 0.75
   value: 6

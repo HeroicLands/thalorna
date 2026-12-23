@@ -6,7 +6,7 @@ description: "Master-crafted frame harp; thirty-plus strings; rich sonorous voic
 tags: [music]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: music
   weight: 25
   value: 300

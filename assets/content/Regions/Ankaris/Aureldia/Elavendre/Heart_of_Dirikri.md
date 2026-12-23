@@ -6,7 +6,7 @@ description: "A crystalline artifact holding the essence of the elemental spirit
 tags: []
 data:
   kind: miscgear
-  icon: sohl-none-icon-crystalgrowth
+  icon: sohl-none-icon-lorccrystalgrowth
   weight: 1
   value: 0
   durability: 10

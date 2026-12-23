@@ -7,7 +7,7 @@ description: "An introverted person turns inward and finds comfort in solitude o
 tags: []
 data:
   kind: quirk
-  icon: sohl-none-icon-battlegear
+  icon: sohl-none-icon-lorcbattlegear
   category: psybehavior
   templatePriority: 0
   packFolder: quirks

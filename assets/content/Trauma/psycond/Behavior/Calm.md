@@ -7,7 +7,7 @@ description: "A calm person stays composed, steady and at peace through strain, 
 tags: []
 data:
   kind: quirk
-  icon: sohl-none-icon-battlegear
+  icon: sohl-none-icon-lorcbattlegear
   category: psybehavior
   templatePriority: 0
   packFolder: quirks

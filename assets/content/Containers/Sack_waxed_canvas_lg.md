@@ -6,7 +6,7 @@ description: "Large waxed canvas sack; keeps the wet out."
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   weight: 1
   value: 2
   quality: 0

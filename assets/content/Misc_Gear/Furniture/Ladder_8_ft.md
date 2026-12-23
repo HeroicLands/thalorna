@@ -6,7 +6,7 @@ description: "Eight-foot wooden ladder with pegged rungs."
 tags: [furniture]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: furniture
   weight: 19
   value: 6

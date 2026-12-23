@@ -6,7 +6,7 @@ description: "Twilled serge cowl; provides warmth and protection for everyday we
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-hood
+  icon: sohl-none-icon-lorchood
   armorType: Cowl
   detailMaterial: Serge
   material: Cloth

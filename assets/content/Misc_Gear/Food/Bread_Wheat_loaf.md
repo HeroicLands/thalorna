@@ -6,7 +6,7 @@ description: "Light golden loaf; finer crumb than rye, keeps shorter than peasan
 tags: [food]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: food
   weight: 1.5
   value: 0.5

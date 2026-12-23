@@ -6,7 +6,7 @@ description: "Steel forearm-guards; protects wrists and inner arms."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-bracer
+  icon: sohl-none-icon-delapouitebracer
   armorType: Vambraces
   detailMaterial: Plate
   material: Plate

@@ -6,7 +6,7 @@ description: "Man-tall standing shield providing total cover against arrow storm
 tags: []
 data:
   kind: weapon
-  icon: sohl-none-icon-shieldbdg
+  icon: sohl-none-icon-badgesshield
   category: Shield
   weight: 8
   value: 100

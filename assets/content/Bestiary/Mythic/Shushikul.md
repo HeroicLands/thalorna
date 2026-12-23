@@ -7,7 +7,7 @@ description: "Hairless, eyeless dog-shaped things of the waste that follow a par
 tags: [mythic, image-needed]
 data:
   packFolder: mythic
-  icon: sohl-none-icon-hound
+  icon: sohl-none-icon-lorchound
   category: mythic
   templatePriority: null
   archetypes: []

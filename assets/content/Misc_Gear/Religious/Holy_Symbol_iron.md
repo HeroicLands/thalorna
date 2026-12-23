@@ -6,7 +6,7 @@ description: "Forged iron token of a god, plain and heavy; a smith's or soldier'
 tags: [religious]
 data:
   kind: miscgear
-  icon: sohl-none-icon-prayer
+  icon: sohl-none-icon-lorcprayer
   category: religious
   weight: 0.1
   value: 12

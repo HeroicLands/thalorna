@@ -6,7 +6,7 @@ description: "Distant leaf brew stretched across days, sharpens mind and warms."
 tags: [food]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: food
   weight: 0.0625
   value: 35

@@ -6,7 +6,7 @@ description: "Fine sand scattered over wet ink; absorbs moisture, prevents smudg
 tags: [scribe]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: scribe
   weight: 0.5
   value: 5

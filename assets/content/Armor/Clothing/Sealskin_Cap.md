@@ -6,7 +6,7 @@ description: "Water-resistant seal-fur cap; cold and wet climate protection."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-billedcap
+  icon: sohl-none-icon-delapouitebilledcap
   armorType: Cap
   detailMaterial: Sealskin
   material: Leather

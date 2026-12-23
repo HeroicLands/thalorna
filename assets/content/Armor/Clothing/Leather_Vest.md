@@ -6,7 +6,7 @@ description: "Lightweight styled leather sleeveless garment offering minimal pro
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-leathervest
+  icon: sohl-none-icon-lorcleathervest
   armorType: Vest
   detailMaterial: Leather
   material: Leather

@@ -6,7 +6,7 @@ description: "Leather or iron cage over snout; prevents biting; kennel and hunt 
 tags: [tack]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: tack
   weight: 1.5
   value: 6

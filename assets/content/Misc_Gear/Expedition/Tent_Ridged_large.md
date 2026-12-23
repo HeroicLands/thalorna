@@ -6,7 +6,7 @@ description: "Ridge-pole tent for two or three; pitched roof sheds water well."
 tags: [expedition]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: expedition
   weight: 31
   value: 144

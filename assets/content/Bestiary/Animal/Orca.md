@@ -5,7 +5,11 @@ type: being
 subType: creature
 description: "A massive, intelligent pack-hunting marine mammal and apex predator of every ocean, the most dangerous animal encounter possible on open water."
 tags: [animal, creature, image-needed]
-data: {packFolder: animals, icon: sohl-none-icon-spermwhale, category: animal, templatePriority: 0}
+data:
+  packFolder: animals
+  icon: sohl-none-icon-delapouitespermwhale
+  category: animal
+  templatePriority: 0
 sohl:
   attrRollFormula:
     str: 1d6+19

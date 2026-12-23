@@ -5,7 +5,7 @@ type: skill
 subType: mystical
 description: "The practiced filing of the Tantsou standard petitions."
 tags: [tantsou]
-data: {icon: sohl-none-icon-starswirl, templatePriority: null, packFolder: mysticalskills}
+data: {icon: sohl-none-icon-lorcstarswirl, templatePriority: null, packFolder: mysticalskills}
 sohl:
   system:
     skillBaseFormula: "sb(attr.aur, attr.rea)"

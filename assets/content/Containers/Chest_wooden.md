@@ -6,7 +6,7 @@ description: "Carved storage chest with a flat hinged lid (1 x 2 x 2 feet)."
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   weight: 24
   value: 54
   quality: 0

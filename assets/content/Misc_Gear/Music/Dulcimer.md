@@ -6,7 +6,7 @@ description: "Trapezoidal frame with gut strings struck by hammers; sweet, haunt
 tags: [music]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: music
   weight: 15
   value: 240

@@ -6,7 +6,7 @@ description: "Practical homemade cloak providing basic weather protection."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-cloak
+  icon: sohl-none-icon-lucasmscloak
   armorType: Cloak
   detailMaterial: Homespun
   material: Cloth

@@ -6,7 +6,7 @@ description: "Portable palm-sized icon for pilgrims and soldiers; kept at chest 
 tags: [religious]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: religious
   weight: 0.9
   value: 2

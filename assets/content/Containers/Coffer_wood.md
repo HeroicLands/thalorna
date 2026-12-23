@@ -6,7 +6,7 @@ description: "Small lidded wooden coffer with a key lock."
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-chest
+  icon: sohl-none-icon-delapouitechest
   weight: 5
   value: 72
   quality: 0

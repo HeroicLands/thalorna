@@ -6,7 +6,7 @@ description: "Silver charm-pendant, engraved with a protective sign; the common 
 tags: [jewelry_cash]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: jewelry
   weight: 0.1
   value: 52

@@ -6,7 +6,7 @@ description: "Light breathable sleeved garment perfect for warm weather activiti
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-shirt
+  icon: sohl-none-icon-lucasmsshirt
   armorType: Sleeved Tunic
   detailMaterial: Linen
   material: Cloth

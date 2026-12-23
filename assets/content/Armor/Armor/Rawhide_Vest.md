@@ -6,7 +6,7 @@ description: "Thick hide sleeveless vest; torso-only durability."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-leathervest
+  icon: sohl-none-icon-lorcleathervest
   armorType: Vest
   detailMaterial: Rawhide
   material: Leather

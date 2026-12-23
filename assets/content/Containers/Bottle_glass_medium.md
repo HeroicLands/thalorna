@@ -6,7 +6,7 @@ description: "Hand-blown glass bottle for apothecary use and merchants."
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   weight: 3
   value: 30
   quality: 0

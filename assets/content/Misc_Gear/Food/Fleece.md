@@ -6,7 +6,7 @@ description: "Raw wool sheared or combed; fine yields soft yarn, coarse felts."
 tags: [food]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: food
   weight: 3
   value: 12

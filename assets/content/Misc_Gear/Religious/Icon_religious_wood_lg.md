@@ -6,7 +6,7 @@ description: "Hand-painted oak or pine panel depicting saint or patron god in te
 tags: [religious]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: religious
   weight: 1.8
   value: 4

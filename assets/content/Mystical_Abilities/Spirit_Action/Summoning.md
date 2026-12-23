@@ -7,7 +7,7 @@ description: "Calling a spirit or other entity, and binding or bargaining it int
 tags: []
 data:
   kind: psychicgift
-  icon: sohl-none-icon-enrage
+  icon: sohl-none-icon-delapouiteenrage
   templatePriority: 0
   packFolder: mysticalabilities
 sohl: {system: {assocSkillCode: "", masteryLevelBase: 0, levelBase: 0}}

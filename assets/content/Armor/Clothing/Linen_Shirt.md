@@ -6,7 +6,7 @@ description: "Light breathable torso covering for warm weather and everyday acti
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-shirt
+  icon: sohl-none-icon-lucasmsshirt
   armorType: Shirt
   detailMaterial: Linen
   material: Cloth

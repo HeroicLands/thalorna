@@ -6,7 +6,7 @@ description: "Elegant silk shirt; luxurious, refined garment for formal occasion
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-shirt
+  icon: sohl-none-icon-lucasmsshirt
   armorType: Shirt
   detailMaterial: Silk
   material: Cloth

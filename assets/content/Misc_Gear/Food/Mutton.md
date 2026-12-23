@@ -6,7 +6,7 @@ description: "Dark meat of aging sheep, stronger than lamb, suits hearty dishes.
 tags: [food]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: food
   weight: 1
   value: 2

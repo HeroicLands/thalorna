@@ -6,7 +6,7 @@ description: "Leather-wrapped wooden tube worn across back; keeps arrows accessi
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   weight: 4
   value: 12
   quality: 0

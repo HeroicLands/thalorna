@@ -6,7 +6,7 @@ description: "Stiff buckram knee boots offering durability and structured leg pr
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-leatherboot
+  icon: sohl-none-icon-lorcleatherboot
   armorType: Knee Boots
   detailMaterial: Buckram
   material: Cloth

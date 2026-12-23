@@ -6,7 +6,7 @@ description: "Soft plush velvet tunic; symbol of opulence for formal occasions."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-shirt
+  icon: sohl-none-icon-lucasmsshirt
   armorType: Tunic
   detailMaterial: Velvet
   material: Cloth

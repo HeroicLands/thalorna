@@ -6,7 +6,7 @@ description: "Wide leather strap with brass rings worn diagonally across chest a
 tags: [expedition]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: expedition
   weight: 1.75
   value: 10

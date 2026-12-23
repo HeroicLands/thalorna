@@ -6,7 +6,7 @@ description: "Stylish leather long-sleeved garment with modest coverage for ligh
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-shirt
+  icon: sohl-none-icon-lucasmsshirt
   armorType: Longshirt
   detailMaterial: Leather
   material: Leather

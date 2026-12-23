@@ -6,7 +6,7 @@ description: "Iron socket with weighted base; holds candle upright for table or 
 tags: [lighting]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: lighting
   weight: 1
   value: 7

@@ -6,7 +6,7 @@ description: "Orange root vegetables; sweet cooked, dried for long-simmering pot
 tags: [food]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: food
   weight: 1
   value: 0.5

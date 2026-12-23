@@ -6,7 +6,7 @@ description: "White caustic powder; mortar, whitewash, soil acidity; kept sealed
 tags: [stone]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: stone
   weight: 1
   value: 3

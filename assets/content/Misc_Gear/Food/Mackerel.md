@@ -6,7 +6,7 @@ description: "Oily fish gutted fresh or salt-packed; substantial meal, keeps ind
 tags: [food]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: food
   weight: 0.25
   value: 1

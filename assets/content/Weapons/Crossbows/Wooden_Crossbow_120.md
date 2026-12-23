@@ -6,7 +6,7 @@ description: "Town-watch crossbow; balanced draw for long patrols and garrison d
 tags: []
 data:
   kind: weapon
-  icon: sohl-none-icon-crossbow
+  icon: sohl-none-icon-carlolsencrossbow
   category: Crossbow
   weight: 4
   value: 85

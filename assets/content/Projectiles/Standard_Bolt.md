@@ -7,7 +7,7 @@ description: "Stout hardwood quarrel, simple iron head; cheap volley fire agains
 tags: []
 data:
   kind: projectile
-  icon: sohl-none-icon-broadheadarrow
+  icon: sohl-none-icon-lorcbroadheadarrow
   weight: 0.125
   value: 1.25
   quality: 0

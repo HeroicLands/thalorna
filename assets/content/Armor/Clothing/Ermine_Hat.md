@@ -6,7 +6,7 @@ description: "White ermine fur hat signifying high status and elite prestige."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-pointyhat
+  icon: sohl-none-icon-lorcpointyhat
   armorType: Hat
   detailMaterial: Ermine
   material: Leather

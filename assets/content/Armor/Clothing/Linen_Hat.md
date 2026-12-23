@@ -6,7 +6,7 @@ description: "Light breathable head covering for warm climates with sun protecti
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-pointyhat
+  icon: sohl-none-icon-lorcpointyhat
   armorType: Hat
   detailMaterial: Linen
   material: Cloth

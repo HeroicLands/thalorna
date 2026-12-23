@@ -6,7 +6,7 @@ description: "Cushioned leg coverings providing warmth for armor wear."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-trousers
+  icon: sohl-none-icon-lorctrousers
   armorType: Leggings
   detailMaterial: Padded
   material: Padded

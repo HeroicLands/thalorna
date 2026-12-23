@@ -5,7 +5,11 @@ type: being
 subType: creature
 description: "A shaggy, two-humped camel stands in profile with a lead rope hanging from its muzzle."
 tags: [animal, creature]
-data: {packFolder: animals, icon: sohl-none-icon-camelhead, category: animal, templatePriority: 0}
+data:
+  packFolder: animals
+  icon: sohl-none-icon-delapouitecamelhead
+  category: animal
+  templatePriority: 0
 sohl:
   attrRollFormula:
     str: 1d6+12

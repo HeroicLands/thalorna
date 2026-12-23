@@ -6,7 +6,7 @@ description: "Waxed leather tube for carrying folded documents and parchment saf
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   weight: 0.9
   value: 12
   quality: 0

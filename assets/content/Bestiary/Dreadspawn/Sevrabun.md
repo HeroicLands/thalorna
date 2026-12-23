@@ -7,7 +7,7 @@ description: "A made guardian of the Dunhara Desert with a lion's body and a hum
 tags: [dreadspawn, image-needed]
 data:
   packFolder: dreadspawn
-  icon: sohl-none-icon-lion
+  icon: sohl-none-icon-lorclion
   category: dreadspawn
   templatePriority: null
   archetypes: []

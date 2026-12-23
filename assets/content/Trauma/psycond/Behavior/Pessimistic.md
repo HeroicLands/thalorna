@@ -7,7 +7,7 @@ description: "A pessimist expects things to go badly and dwells on the worst tha
 tags: []
 data:
   kind: quirk
-  icon: sohl-none-icon-battlegear
+  icon: sohl-none-icon-lorcbattlegear
   category: psybehavior
   templatePriority: 0
   packFolder: quirks

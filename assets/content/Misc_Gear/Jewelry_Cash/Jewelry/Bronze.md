@@ -6,7 +6,7 @@ description: "Copper-and-tin alloy, harder than copper; cast into tools, vessels
 tags: [jewelry_cash]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: jewelry
   weight: 1
   value: 2.5

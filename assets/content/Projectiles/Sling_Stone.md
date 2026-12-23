@@ -7,7 +7,7 @@ description: "Smooth river pebble or kiln-fired clay; cracks skulls, breaks houn
 tags: []
 data:
   kind: projectile
-  icon: sohl-none-icon-stonepile
+  icon: sohl-none-icon-delapouitestonepile
   weight: 1
   value: 0.16
   quality: 0

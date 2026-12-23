@@ -6,7 +6,7 @@ description: "Cushioned sleeved garment for cold weather or under-armor protecti
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-shirt
+  icon: sohl-none-icon-lucasmsshirt
   armorType: Sleeved Tunic
   detailMaterial: Padded
   material: Padded

@@ -7,7 +7,7 @@ description: "A massive semi-aquatic bovine of tropical floodplains, valued as a
 tags: [animal, creature, image-needed]
 data:
   packFolder: animals
-  icon: sohl-none-icon-buffalohead
+  icon: sohl-none-icon-delapouitebuffalohead
   category: animal
   templatePriority: 0
 sohl:

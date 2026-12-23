@@ -6,7 +6,7 @@ description: "Tough hide garment; leg coverage for hard labor."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-skirt
+  icon: sohl-none-icon-delapouiteskirt
   armorType: Skirt
   detailMaterial: Rawhide
   material: Leather

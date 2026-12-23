@@ -6,7 +6,7 @@ description: "Silky dairy yielding fine cheese treasured in southern markets and
 tags: [food]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: food
   weight: 8
   value: 2

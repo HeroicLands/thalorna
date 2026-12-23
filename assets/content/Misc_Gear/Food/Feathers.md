@@ -6,7 +6,7 @@ description: "Down and flight feathers; stuff quilts and padding, used for arrow
 tags: [food]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: food
   weight: 1
   value: 6

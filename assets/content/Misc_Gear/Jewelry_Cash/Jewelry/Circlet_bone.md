@@ -6,7 +6,7 @@ description: "A plain band for the brow, worn by those with rank enough to show 
 tags: [jewelry_cash]
 data:
   kind: miscgear
-  icon: sohl-none-icon-gempendant
+  icon: sohl-none-icon-lorcgempendant
   category: jewelry
   weight: 0.15
   value: 20

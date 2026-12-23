@@ -6,7 +6,7 @@ description: "Breathable outer layer providing sun protection without causing ov
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-cape
+  icon: sohl-none-icon-delapouitecape
   armorType: Mantle
   detailMaterial: Linen
   material: Cloth

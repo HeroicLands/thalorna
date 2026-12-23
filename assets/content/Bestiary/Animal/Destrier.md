@@ -5,7 +5,11 @@ type: being
 subType: creature
 description: "A colossal armored warhorse bred as a living fortress, carrying rider and full plate into the most violent battles without faltering."
 tags: [animal, creature]
-data: {packFolder: animals, icon: sohl-none-icon-horsehead, category: animal, templatePriority: 0}
+data:
+  packFolder: animals
+  icon: sohl-none-icon-delapouitehorsehead
+  category: animal
+  templatePriority: 0
 sohl:
   attrRollFormula:
     str: 1d6+27

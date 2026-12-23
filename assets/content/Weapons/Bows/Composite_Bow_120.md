@@ -6,7 +6,7 @@ description: "One-hundred-twenty pound horse-bow; only veteran cavalry can draw.
 tags: []
 data:
   kind: weapon
-  icon: sohl-none-icon-pocketbow
+  icon: sohl-none-icon-lorcpocketbow
   category: Bow
   weight: 4
   value: 600

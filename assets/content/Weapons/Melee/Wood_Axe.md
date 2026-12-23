@@ -6,7 +6,7 @@ description: "Heavy felling tool; slow-swinging militia arm pressed into service
 tags: []
 data:
   kind: weapon
-  icon: sohl-none-icon-battleaxe
+  icon: sohl-none-icon-lorcbattleaxe
   category: Axe
   weight: 5
   value: 12

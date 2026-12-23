@@ -6,7 +6,7 @@ description: "Sealed double-dose glass ampoule."
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   weight: 0.15
   value: 3.25
   quality: 0

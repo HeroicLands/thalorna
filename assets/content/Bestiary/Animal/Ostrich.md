@@ -7,7 +7,7 @@ description: "The largest living bird of the desert, a flightless seven-to-nine-
 tags: [animal, creature, image-needed]
 data:
   packFolder: animals
-  icon: sohl-none-icon-cassowaryhead
+  icon: sohl-none-icon-delapouitecassowaryhead
   category: animal
   templatePriority: 0
 sohl:

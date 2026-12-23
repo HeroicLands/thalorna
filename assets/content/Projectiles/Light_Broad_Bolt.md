@@ -7,7 +7,7 @@ description: "Light quarrel, leaf-bladed iron head; opens bleeding wound; hunter
 tags: []
 data:
   kind: projectile
-  icon: sohl-none-icon-broadheadarrow
+  icon: sohl-none-icon-lorcbroadheadarrow
   weight: 0.1
   value: 1.25
   quality: 0

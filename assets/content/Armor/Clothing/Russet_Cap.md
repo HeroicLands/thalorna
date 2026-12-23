@@ -6,7 +6,7 @@ description: "Reddish-brown wool head-cover; practical and warm."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-billedcap
+  icon: sohl-none-icon-delapouitebilledcap
   armorType: Cap
   detailMaterial: Russet
   material: Cloth

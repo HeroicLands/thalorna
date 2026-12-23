@@ -6,7 +6,7 @@ description: "Jute or hemp twine for bundling firewood and securing pack animals
 tags: [expedition]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: expedition
   weight: 0.2
   value: 4

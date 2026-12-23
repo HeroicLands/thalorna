@@ -6,7 +6,7 @@ description: "Extended metal ring head and neck armor for combat scenarios."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-hood
+  icon: sohl-none-icon-lorchood
   armorType: Long Cowl
   detailMaterial: Mail
   material: Mail

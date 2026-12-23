@@ -6,7 +6,7 @@ description: "Six bone or wooden dice; used in taverns and camps for gaming."
 tags: [expedition]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: expedition
   weight: 0.25
   value: 5

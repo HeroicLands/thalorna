@@ -6,7 +6,7 @@ description: "Plain woven canvas sack for storage of goods or supplies."
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-knapsack
+  icon: sohl-none-icon-lorcknapsack
   weight: 1
   value: 1
   quality: 0

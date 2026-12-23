@@ -6,7 +6,7 @@ description: "Thick durable elk hide; heavy leather for armor backing and saddle
 tags: [natural]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: natural
   weight: 5
   value: 10

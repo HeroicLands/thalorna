@@ -6,7 +6,7 @@ description: "Steel plate protecting torso; cornerstone of knightly armor."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-breastplate
+  icon: sohl-none-icon-lorcbreastplate
   armorType: Breastplate
   detailMaterial: Plate
   material: Plate

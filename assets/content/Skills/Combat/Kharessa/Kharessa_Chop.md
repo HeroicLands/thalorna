@@ -6,7 +6,7 @@ subType: combattechnique
 description: "The hard edge-of-hand blow of the Kharessa, struck with the hand held open and rigid."
 tags: [bethua, unarmed]
 data:
-  icon: sohl-none-icon-punchblast
+  icon: sohl-none-icon-lorcpunchblast
   category: unarmed
   templatePriority: null
   parent: charissa

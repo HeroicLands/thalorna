@@ -6,7 +6,7 @@ description: "Plush velvet leggings; opulent garment for high-status formal occa
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-trousers
+  icon: sohl-none-icon-lorctrousers
   armorType: Leggings
   detailMaterial: Velvet
   material: Cloth

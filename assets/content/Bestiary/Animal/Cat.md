@@ -5,7 +5,7 @@ type: being
 subType: creature
 description: "A small solitary predator living between wild and tame, hunting vermin with lethal efficiency while tolerating the humans it shares hearths with."
 tags: [animal, creature]
-data: {packFolder: animals, icon: sohl-none-icon-cat, category: animal, templatePriority: 0}
+data: {packFolder: animals, icon: sohl-none-icon-lorccat, category: animal, templatePriority: 0}
 sohl:
   attrRollFormula:
     str: 1d4+1

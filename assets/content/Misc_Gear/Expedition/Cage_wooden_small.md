@@ -6,7 +6,7 @@ description: "Small wicker-and-batten cage for birds or small game (about a cubi
 tags: [expedition]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: expedition
   weight: 4
   value: 7

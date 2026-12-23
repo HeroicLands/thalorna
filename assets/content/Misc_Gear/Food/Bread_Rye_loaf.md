@@ -6,7 +6,7 @@ description: "Dense dark loaf; stays fresh for days, fills belly, peasant staple
 tags: [food]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: food
   weight: 1.5
   value: 0.25

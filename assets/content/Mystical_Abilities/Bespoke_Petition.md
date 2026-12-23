@@ -7,7 +7,7 @@ description: "Files a petition drafted for one particular request: slower, deare
 tags: [tantsou]
 data:
   kind: spell
-  icon: sohl-none-icon-starswirl
+  icon: sohl-none-icon-lorcstarswirl
   assocSkill: skill-petition
   templatePriority: null
   packFolder: mysticalabilities

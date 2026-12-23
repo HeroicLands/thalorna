@@ -6,7 +6,7 @@ description: "Harness, climbing hammer, chalk, padded gloves, knee & elbow pads;
 tags: [instruments]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: instruments
   weight: 5
   value: 15

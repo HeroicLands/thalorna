@@ -6,7 +6,7 @@ description: "Unregulated flax cloth of linen weight, woven at the manor and sol
 tags: [clothing]
 data:
   kind: miscgear
-  icon: sohl-none-icon-rolledcloth
+  icon: sohl-none-icon-delapouiterolledcloth
   category: cloth
   weight: 0.375
   value: 2.67

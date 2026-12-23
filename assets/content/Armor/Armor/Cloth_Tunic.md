@@ -6,7 +6,7 @@ description: "Simple cloth tunic offering comfort and warmth for daily wear."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-shirt
+  icon: sohl-none-icon-lucasmsshirt
   armorType: Tunic
   detailMaterial: Cloth
   material: Cloth

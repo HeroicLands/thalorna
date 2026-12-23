@@ -6,7 +6,7 @@ description: "Glass still-head for distillation, one gallon."
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   weight: 10
   value: 120
   quality: 0

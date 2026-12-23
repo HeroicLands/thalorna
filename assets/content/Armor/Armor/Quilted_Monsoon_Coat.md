@@ -6,7 +6,7 @@ description: "Waxed quilted cotton coat worn on coastal patrol duty; light prote
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-cloak
+  icon: sohl-none-icon-lucasmscloak
   armorType: Coat
   detailMaterial: Waxed Monsoon-Cotton
   material: Waxed Monsoon-Cotton

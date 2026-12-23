@@ -6,7 +6,7 @@ description: "Melted, cast ingots or sheets; resists weathering, worked into ves
 tags: [jewelry_cash]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: jewelry
   weight: 1
   value: 2.25

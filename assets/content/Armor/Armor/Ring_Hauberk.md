@@ -6,7 +6,7 @@ description: "Long leather coat with metal-ring overlay; full-torso and arm-cove
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-chainmail
+  icon: sohl-none-icon-willdabeastchainmail
   armorType: Hauberk
   detailMaterial: Ring
   material: Ring

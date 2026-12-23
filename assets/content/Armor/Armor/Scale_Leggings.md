@@ -6,7 +6,7 @@ description: "Leggings with sewn metal scales; leg-and-thigh armor."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-trousers
+  icon: sohl-none-icon-lorctrousers
   armorType: Leggings
   detailMaterial: Scale
   material: Scale

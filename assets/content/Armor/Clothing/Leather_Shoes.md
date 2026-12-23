@@ -6,7 +6,7 @@ description: "Comfortable lightweight leather foot covering for everyday wear or
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-leatherboot
+  icon: sohl-none-icon-lorcleatherboot
   armorType: Shoes
   detailMaterial: Leather
   material: Leather

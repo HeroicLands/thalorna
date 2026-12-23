@@ -7,7 +7,7 @@ description: "Monstraphobia is a deep, unreasoning fear of strange creatures, th
 tags: []
 data:
   kind: fear
-  icon: sohl-none-icon-dread
+  icon: sohl-none-icon-cathelineaudread
   category: phobias
   templatePriority: 0
   packFolder: phobias

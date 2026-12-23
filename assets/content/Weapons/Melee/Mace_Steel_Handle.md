@@ -6,7 +6,7 @@ description: "Flanged iron head on steel haft; armored knight's shock-weapon."
 tags: []
 data:
   kind: weapon
-  icon: sohl-none-icon-flangedmace
+  icon: sohl-none-icon-delapouiteflangedmace
   category: Club
   weight: 4
   value: 110

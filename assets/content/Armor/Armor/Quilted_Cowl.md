@@ -6,7 +6,7 @@ description: "Padded head-and-shoulder cover; light-duty warmth."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-hood
+  icon: sohl-none-icon-lorchood
   armorType: Cowl
   detailMaterial: Quilted
   material: Quilted

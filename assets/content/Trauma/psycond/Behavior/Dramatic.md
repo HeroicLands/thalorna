@@ -7,7 +7,7 @@ description: "A dramatic person shows their feelings and meets events in an exag
 tags: []
 data:
   kind: disorder
-  icon: sohl-none-icon-battlegear
+  icon: sohl-none-icon-lorcbattlegear
   category: psybehavior
   templatePriority: 0
   packFolder: disorders

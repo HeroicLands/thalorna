@@ -6,7 +6,7 @@ description: "Rich pale cream; enriches sauces and custards, highly perishable, 
 tags: [food]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: food
   weight: 8
   value: 6

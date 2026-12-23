@@ -7,7 +7,7 @@ description: "Ash or birch shaft, goose-feather fletching; workaday deer or skir
 tags: []
 data:
   kind: projectile
-  icon: sohl-none-icon-broadheadarrow
+  icon: sohl-none-icon-lorcbroadheadarrow
   weight: 0.125
   value: 1
   quality: 0

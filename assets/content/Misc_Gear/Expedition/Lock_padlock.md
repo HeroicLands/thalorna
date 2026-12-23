@@ -6,7 +6,7 @@ description: "Small iron padlock with U-shackle for securing cargo and tent flap
 tags: [expedition]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: expedition
   weight: 0.5
   value: 35

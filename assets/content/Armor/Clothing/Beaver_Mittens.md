@@ -6,7 +6,7 @@ description: "Beaver fur mittens offering comfort and warmth for cold climates."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-gloves
+  icon: sohl-none-icon-delapouitegloves
   armorType: Mittens
   detailMaterial: Beaver
   material: Leather

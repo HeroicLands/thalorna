@@ -6,7 +6,7 @@ description: "Stiff buckram trousers providing durability and dependable rigid f
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-trousers
+  icon: sohl-none-icon-lorctrousers
   armorType: Trousers
   detailMaterial: Buckram
   material: Cloth

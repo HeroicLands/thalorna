@@ -6,7 +6,7 @@ description: "Sun-dried grasses bundled; feeds horses and livestock through wint
 tags: [food]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: food
   weight: 60
   value: 6

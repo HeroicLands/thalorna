@@ -7,7 +7,7 @@ description: "Dwarfism is a medical condition characterized by significantly sho
 tags: []
 data:
   kind: physcond
-  icon: sohl-none-icon-battlegear
+  icon: sohl-none-icon-lorcbattlegear
   category: physfeature
   templatePriority: 0
   packFolder: traumaphysical

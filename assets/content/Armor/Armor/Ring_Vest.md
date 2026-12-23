@@ -6,7 +6,7 @@ description: "Sleeveless ring-reinforced leather vest; light-duty torso armor."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-leathervest
+  icon: sohl-none-icon-lorcleathervest
   armorType: Vest
   detailMaterial: Ring
   material: Ring

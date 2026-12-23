@@ -6,7 +6,7 @@ description: "Soft plush velvet robe; opulent garment for formal settings and gr
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-robe
+  icon: sohl-none-icon-lorcrobe
   armorType: Robe
   detailMaterial: Velvet
   material: Cloth

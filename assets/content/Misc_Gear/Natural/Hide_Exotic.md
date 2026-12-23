@@ -6,7 +6,7 @@ description: "Rare distant pelts: crocodile, ostrich, tiger, python; premium pri
 tags: [natural]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: natural
   weight: 22
   value: 120

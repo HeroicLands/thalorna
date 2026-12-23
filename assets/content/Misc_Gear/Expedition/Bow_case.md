@@ -6,7 +6,7 @@ description: "Ash-staved leather case on shoulder strap; protects finished bow d
 tags: [expedition]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: expedition
   weight: 4.75
   value: 18

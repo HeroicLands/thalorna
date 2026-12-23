@@ -6,7 +6,7 @@ description: "Reddish-brown wool tunic; full-arm coverage for warmth."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-shirt
+  icon: sohl-none-icon-lucasmsshirt
   armorType: Sleeved Tunic
   detailMaterial: Russet
   material: Cloth

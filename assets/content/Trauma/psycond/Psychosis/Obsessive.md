@@ -7,7 +7,7 @@ description: "An obsessive person fixes hard on particular thoughts, tasks or id
 tags: []
 data:
   kind: disorder
-  icon: sohl-none-icon-battlegear
+  icon: sohl-none-icon-lorcbattlegear
   category: psypsychosis
   templatePriority: 0
   packFolder: disorders

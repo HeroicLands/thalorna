@@ -5,7 +5,11 @@ type: being
 subType: creature
 description: "An enormous pack-hunting canine of deep wilderness, twice the size of a gray wolf yet retaining its cousins' tactical intelligence."
 tags: [animal, creature]
-data: {packFolder: animals, icon: sohl-none-icon-wolfhead, category: animal, templatePriority: 0}
+data:
+  packFolder: animals
+  icon: sohl-none-icon-lorcwolfhead
+  category: animal
+  templatePriority: 0
 sohl:
   attrRollFormula:
     str: 1d6+16

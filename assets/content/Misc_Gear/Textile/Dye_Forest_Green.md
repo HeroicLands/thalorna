@@ -6,7 +6,7 @@ description: "Woad and madder blend; dark sage green favored by hunters and fore
 tags: [clothing]
 data:
   kind: miscgear
-  icon: sohl-none-icon-roundpotion
+  icon: sohl-none-icon-caroasercionroundpotion
   category: dye
   weight: 0.0625
   value: 24

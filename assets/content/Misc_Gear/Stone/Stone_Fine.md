@@ -6,7 +6,7 @@ description: "Squared dressed stone blocks; smooth facing, precise joints; churc
 tags: [stone]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: stone
   weight: 400
   value: 1

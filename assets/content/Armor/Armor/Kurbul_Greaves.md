@@ -6,7 +6,7 @@ description: "Treated leather leg armor combining protection and flexibility wit
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-greaves
+  icon: sohl-none-icon-delapouitegreaves
   armorType: Greaves
   detailMaterial: Kûrbúl
   material: Kûrbúl

@@ -6,7 +6,7 @@ description: "Narrow-necked glass vial for alchemists storing potent liquids and
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   weight: 1.25
   value: 8
   quality: 0

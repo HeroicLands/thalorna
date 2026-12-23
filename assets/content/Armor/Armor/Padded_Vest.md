@@ -6,7 +6,7 @@ description: "Quilted linen vest; inner padding offers warmth and under-armor cu
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-leathervest
+  icon: sohl-none-icon-lorcleathervest
   armorType: Vest
   detailMaterial: Padded
   material: Padded

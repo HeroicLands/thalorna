@@ -6,7 +6,7 @@ description: "Tightly-spun wool dress; durable, versatile garment for activities
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-dress
+  icon: sohl-none-icon-skolldress
   armorType: Dress
   detailMaterial: Worsted
   material: Cloth

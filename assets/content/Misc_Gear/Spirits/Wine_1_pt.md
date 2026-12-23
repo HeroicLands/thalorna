@@ -6,7 +6,7 @@ description: "Tart thin grape wine in bottle; preferable to ale; merchant-class 
 tags: [spirits]
 data:
   kind: miscgear
-  icon: sohl-none-icon-winebottle
+  icon: sohl-none-icon-delapouitewinebottle
   category: spirits
   weight: 1
   value: 2.5

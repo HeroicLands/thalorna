@@ -6,7 +6,7 @@ description: "Steel helm covering crown and sides; exposes face for visibility."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-barbute
+  icon: sohl-none-icon-lorcbarbute
   armorType: Halfhelm
   detailMaterial: Plate
   material: Plate

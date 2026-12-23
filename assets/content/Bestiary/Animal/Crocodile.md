@@ -5,7 +5,11 @@ type: being
 subType: creature
 description: "A semi-aquatic ambush predator of warm waters, lying motionless for days before erupting into explosive violence to seize its prey."
 tags: [animal, creature]
-data: {packFolder: animals, icon: sohl-none-icon-crocjaws, category: animal, templatePriority: 0}
+data:
+  packFolder: animals
+  icon: sohl-none-icon-lorccrocjaws
+  category: animal
+  templatePriority: 0
 sohl:
   attrRollFormula:
     str: 1d6+17

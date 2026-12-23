@@ -6,7 +6,7 @@ description: "Extended hide vest; tough torso protection without sleeves."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-leatherarmor
+  icon: sohl-none-icon-delapouiteleatherarmor
   armorType: Long Vest
   detailMaterial: Rawhide
   material: Leather

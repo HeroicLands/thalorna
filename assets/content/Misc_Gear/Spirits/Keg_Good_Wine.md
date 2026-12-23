@@ -6,7 +6,7 @@ description: "Aged fine wine in keg; lord's cellar treasure, craftsman's yearly 
 tags: [spirits]
 data:
   kind: miscgear
-  icon: sohl-none-icon-winebottle
+  icon: sohl-none-icon-delapouitewinebottle
   category: spirits
   weight: 72
   value: 360

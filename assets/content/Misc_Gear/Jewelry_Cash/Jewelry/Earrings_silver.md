@@ -6,7 +6,7 @@ description: "A pair of silver hoops or drops; the ordinary festival gift among 
 tags: [jewelry_cash]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: jewelry
   weight: 0.02
   value: 14

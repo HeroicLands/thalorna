@@ -6,7 +6,7 @@ description: "Simple homemade tunic offering warmth and practical comfort."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-shirt
+  icon: sohl-none-icon-lucasmsshirt
   armorType: Tunic
   detailMaterial: Homespun
   material: Cloth

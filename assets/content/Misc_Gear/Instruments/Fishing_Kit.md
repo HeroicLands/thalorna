@@ -6,7 +6,7 @@ description: "Cloth pouch with hooks, sinker, horsehair line, bone needle for ri
 tags: [instruments]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: instruments
   weight: 0.2
   value: 6

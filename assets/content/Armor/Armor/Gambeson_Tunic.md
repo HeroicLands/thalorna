@@ -6,7 +6,7 @@ description: "Padded tunic offering protection worn under or over armor."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-shirt
+  icon: sohl-none-icon-lucasmsshirt
   armorType: Tunic
   detailMaterial: Gambeson
   material: Gambeson

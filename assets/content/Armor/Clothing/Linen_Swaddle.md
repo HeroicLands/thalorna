@@ -6,7 +6,7 @@ description: "Light breathable infant wrapping perfect for warm climates."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-trousers
+  icon: sohl-none-icon-lorctrousers
   armorType: Swaddle
   detailMaterial: Linen
   material: Cloth

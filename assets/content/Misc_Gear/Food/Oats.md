@@ -6,7 +6,7 @@ description: "Northern staple grain feeding both livestock and humans, years of 
 tags: [food]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: food
   weight: 32
   value: 4

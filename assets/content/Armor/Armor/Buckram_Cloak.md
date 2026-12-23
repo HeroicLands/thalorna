@@ -6,7 +6,7 @@ description: "Stiff, glue-stiffened cloth cloak providing structure and reliable
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-cloak
+  icon: sohl-none-icon-lucasmscloak
   armorType: Cloak
   detailMaterial: Buckram
   material: Cloth

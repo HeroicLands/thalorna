@@ -6,7 +6,7 @@ description: "Durable twilled serge dress for everyday activities and general we
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-dress
+  icon: sohl-none-icon-skolldress
   armorType: Dress
   detailMaterial: Serge
   material: Cloth

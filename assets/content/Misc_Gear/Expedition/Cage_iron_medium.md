@@ -6,7 +6,7 @@ description: "Forged iron cage; holds child, large dog, or wounded beast securel
 tags: [expedition]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: expedition
   weight: 22
   value: 342

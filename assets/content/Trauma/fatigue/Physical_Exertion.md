@@ -7,7 +7,7 @@ description: "Acute windedness from sustained physical exertion."
 tags: []
 data:
   kind: physcond
-  icon: sohl-none-icon-sleepy
+  icon: sohl-none-icon-lorcsleepy
   category: fatigue
   templatePriority: 0
   packFolder: fatigue

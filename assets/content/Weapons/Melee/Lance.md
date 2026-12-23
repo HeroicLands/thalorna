@@ -6,7 +6,7 @@ description: "Long thrusting pole for couched cavalry charge; shield-breaker."
 tags: []
 data:
   kind: weapon
-  icon: sohl-none-icon-cavalry
+  icon: sohl-none-icon-delapouitecavalry
   category: Polearm
   weight: 7
   value: 120

@@ -6,7 +6,7 @@ description: "Thick hide hand-guards; resists abrasion and impact."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-gauntlet
+  icon: sohl-none-icon-delapouitegauntlet
   armorType: Gauntlets
   detailMaterial: Rawhide
   material: Leather

@@ -6,7 +6,7 @@ description: "Light breathable torso garment perfect for warm weather activities
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-dress
+  icon: sohl-none-icon-skolldress
   armorType: Dress
   detailMaterial: Linen
   material: Cloth

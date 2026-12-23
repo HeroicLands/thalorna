@@ -6,7 +6,7 @@ description: "Padded sleeved tunic; cold-weather garment with full-arm coverage.
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-shirt
+  icon: sohl-none-icon-lucasmsshirt
   armorType: Sleeved Tunic
   detailMaterial: Quilted
   material: Quilted

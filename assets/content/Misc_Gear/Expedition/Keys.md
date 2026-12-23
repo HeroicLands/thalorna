@@ -6,7 +6,7 @@ description: "Iron keys on leather thong or ring; merchants and stewards carry d
 tags: [expedition]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: expedition
   weight: 0.1
   value: 2

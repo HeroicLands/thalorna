@@ -6,7 +6,7 @@ description: "Durable twilled serge breeches for everyday wear and reliable atti
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-trousers
+  icon: sohl-none-icon-lorctrousers
   armorType: Breeches
   detailMaterial: Serge
   material: Cloth

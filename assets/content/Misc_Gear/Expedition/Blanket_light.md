@@ -6,7 +6,7 @@ description: "Thin linen or light wool blanket; pocketable and quick-drying for 
 tags: [expedition]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: expedition
   weight: 3
   value: 10

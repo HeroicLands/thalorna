@@ -6,7 +6,7 @@ description: "Logwood or iron-tannate powder for deep, fast-set black cloth dye.
 tags: [clothing]
 data:
   kind: miscgear
-  icon: sohl-none-icon-roundpotion
+  icon: sohl-none-icon-caroasercionroundpotion
   category: dye
   weight: 0.0625
   value: 36

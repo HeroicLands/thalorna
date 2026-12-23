@@ -6,7 +6,7 @@ description: "Quilted wool and linen roll with oiled canvas cover; durable field
 tags: [expedition]
 data:
   kind: miscgear
-  icon: sohl-none-icon-sleepingbag
+  icon: sohl-none-icon-delapouitesleepingbag
   category: expedition
   weight: 10
   value: 100

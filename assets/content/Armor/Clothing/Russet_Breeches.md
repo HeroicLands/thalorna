@@ -6,7 +6,7 @@ description: "Reddish-brown wool breeches; warm and hardy leg-wear."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-trousers
+  icon: sohl-none-icon-lorctrousers
   armorType: Breeches
   detailMaterial: Russet
   material: Cloth

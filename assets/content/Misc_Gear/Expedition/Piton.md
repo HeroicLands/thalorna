@@ -6,7 +6,7 @@ description: "Iron spike with looped eye; ~1 per 10 ft of vertical climb. Consum
 tags: [expedition]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: expedition
   weight: 0.5
   value: 1

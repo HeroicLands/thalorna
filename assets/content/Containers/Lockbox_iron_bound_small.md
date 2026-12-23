@@ -6,7 +6,7 @@ description: "Small iron-bound strongbox with a key lock."
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-chest
+  icon: sohl-none-icon-delapouitechest
   weight: 15
   value: 150
   quality: 0

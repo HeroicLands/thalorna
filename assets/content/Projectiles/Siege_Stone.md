@@ -7,7 +7,7 @@ description: "Dressed round shot for an engine; a stone the weight of a man."
 tags: []
 data:
   kind: projectile
-  icon: sohl-none-icon-stoneblock
+  icon: sohl-none-icon-lorcstoneblock
   weight: 60
   value: 0.5
   quality: 0

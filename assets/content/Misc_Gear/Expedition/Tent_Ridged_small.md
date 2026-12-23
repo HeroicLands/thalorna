@@ -6,7 +6,7 @@ description: "One-person ridge-pole tent; tight profile resists wind, packs read
 tags: [expedition]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: expedition
   weight: 22
   value: 102

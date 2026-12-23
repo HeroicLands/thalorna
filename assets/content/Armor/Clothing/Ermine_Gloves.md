@@ -6,7 +6,7 @@ description: "Soft white ermine gloves; mark of high status and wealth."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-gloves
+  icon: sohl-none-icon-delapouitegloves
   armorType: Gloves
   detailMaterial: Ermine
   material: Leather

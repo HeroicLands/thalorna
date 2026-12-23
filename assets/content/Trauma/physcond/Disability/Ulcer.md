@@ -7,7 +7,7 @@ description: "An ulcer is an open sore on the skin or inside the body, most ofte
 tags: []
 data:
   kind: physcond
-  icon: sohl-none-icon-battlegear
+  icon: sohl-none-icon-lorcbattlegear
   category: physdisability
   templatePriority: 0
   packFolder: traumaphysical

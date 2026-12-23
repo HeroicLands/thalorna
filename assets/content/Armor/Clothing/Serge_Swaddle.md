@@ -6,7 +6,7 @@ description: "Durable twilled serge swaddle for infants; warm, secure, reliable.
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-trousers
+  icon: sohl-none-icon-lorctrousers
   armorType: Swaddle
   detailMaterial: Serge
   material: Cloth

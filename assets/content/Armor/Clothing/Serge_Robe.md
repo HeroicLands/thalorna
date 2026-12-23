@@ -6,7 +6,7 @@ description: "Twilled serge robe; practical, versatile everyday garment."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-robe
+  icon: sohl-none-icon-lorcrobe
   armorType: Robe
   detailMaterial: Serge
   material: Cloth

@@ -6,7 +6,7 @@ description: "Light wooden-prod crossbow; hunter's arm for unarmoured targets."
 tags: []
 data:
   kind: weapon
-  icon: sohl-none-icon-crossbow
+  icon: sohl-none-icon-carlolsencrossbow
   category: Crossbow
   weight: 3
   value: 60

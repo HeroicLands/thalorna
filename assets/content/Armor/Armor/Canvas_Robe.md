@@ -6,7 +6,7 @@ description: "Full-length canvas robe favouring durability over comfort."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-robe
+  icon: sohl-none-icon-lorcrobe
   armorType: Robe
   detailMaterial: Canvas
   material: Cloth

@@ -6,7 +6,7 @@ description: "Tightly-spun wool vest; durable, practical protective garment."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-leathervest
+  icon: sohl-none-icon-lorcleathervest
   armorType: Vest
   detailMaterial: Worsted
   material: Cloth

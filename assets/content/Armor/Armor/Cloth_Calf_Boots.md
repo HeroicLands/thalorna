@@ -6,7 +6,7 @@ description: "Light, breathable cloth boots for casual wear and comfort."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-leatherboot
+  icon: sohl-none-icon-lorcleatherboot
   armorType: Calf Boots
   detailMaterial: Cloth
   material: Cloth

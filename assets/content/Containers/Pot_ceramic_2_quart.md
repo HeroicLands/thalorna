@@ -6,7 +6,7 @@ description: "Round earthenware cooking pot that sits in the embers (2 quarts)."
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   weight: 3
   value: 4
   quality: 0

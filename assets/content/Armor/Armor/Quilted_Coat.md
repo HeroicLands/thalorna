@@ -6,7 +6,7 @@ description: "Stitched-layer coat; warms without heavy weight or bulk."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-shirt
+  icon: sohl-none-icon-lucasmsshirt
   armorType: Coat
   detailMaterial: Quilted
   material: Quilted

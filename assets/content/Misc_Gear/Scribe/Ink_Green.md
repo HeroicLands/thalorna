@@ -6,7 +6,7 @@ description: "Verdigris or woad-iron pigment; marks heraldic and legal ornament,
 tags: [scribe]
 data:
   kind: miscgear
-  icon: sohl-none-icon-inkswirl
+  icon: sohl-none-icon-lorcinkswirl
   category: scribe
   weight: 2
   value: 8

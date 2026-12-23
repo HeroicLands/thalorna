@@ -6,7 +6,7 @@ description: "Cushioned thigh protection ideal for wear under heavier armor."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-trousers
+  icon: sohl-none-icon-lorctrousers
   armorType: Cuisse
   detailMaterial: Padded
   material: Padded

@@ -7,7 +7,7 @@ description: "A goal-oriented person fixes on reaching particular aims and ends.
 tags: []
 data:
   kind: quirk
-  icon: sohl-none-icon-battlegear
+  icon: sohl-none-icon-lorcbattlegear
   category: psybehavior
   templatePriority: 0
   packFolder: quirks

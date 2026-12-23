@@ -7,7 +7,7 @@ description: "Laying cards in a spread and reading the human situation they desc
 tags: []
 data:
   kind: divination
-  icon: sohl-none-icon-cardrandom
+  icon: sohl-none-icon-faithtokencardrandom
   templatePriority: 0
   packFolder: mysticalabilities
 sohl: {system: {assocSkillCode: "", masteryLevelBase: 0, levelBase: 0}}

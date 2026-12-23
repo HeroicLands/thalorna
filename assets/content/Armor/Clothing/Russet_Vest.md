@@ -6,7 +6,7 @@ description: "Reddish-brown wool vest; sleeveless torso warmth."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-leathervest
+  icon: sohl-none-icon-lorcleathervest
   armorType: Vest
   detailMaterial: Russet
   material: Cloth

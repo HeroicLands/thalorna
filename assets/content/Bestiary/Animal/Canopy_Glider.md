@@ -5,7 +5,7 @@ type: being
 subType: creature
 description: "A cat-sized, long-limbed night feeder of the unbroken canopy that crosses a hundred yards of forest between trees on a fold of skin without touching the ground."
 tags: [animal, creature, image-needed]
-data: {packFolder: animals, icon: sohl-none-icon-monkey, category: animal, templatePriority: 0}
+data: {packFolder: animals, icon: sohl-none-icon-lorcmonkey, category: animal, templatePriority: 0}
 sohl:
   attrRollFormula:
     str: 1d4+2

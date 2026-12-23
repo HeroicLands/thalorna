@@ -6,7 +6,7 @@ description: "Tightly-spun wool shirt; durable, practical garment for activities
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-shirt
+  icon: sohl-none-icon-lucasmsshirt
   armorType: Shirt
   detailMaterial: Worsted
   material: Cloth

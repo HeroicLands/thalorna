@@ -6,7 +6,7 @@ description: "Simple homemade cloth breeches; practical for laborers and farmers
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-trousers
+  icon: sohl-none-icon-lorctrousers
   armorType: Breeches
   detailMaterial: Homespun
   material: Cloth

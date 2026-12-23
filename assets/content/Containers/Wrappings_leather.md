@@ -6,7 +6,7 @@ description: "Leather sheet for wrapping and waterproofing."
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   weight: 0.5
   value: 0.5
   quality: 0

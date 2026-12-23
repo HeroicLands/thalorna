@@ -6,7 +6,7 @@ description: "Drawstring silk purse, often embroidered; conspicuously fine."
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   weight: 0.2
   value: 24
   quality: 0

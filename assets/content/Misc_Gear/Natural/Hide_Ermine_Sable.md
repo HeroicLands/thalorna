@@ -6,7 +6,7 @@ description: "Small pelt of stoat or marten; snow-white or dark fur for cloak-tr
 tags: [natural]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: natural
   weight: 0.1
   value: 45

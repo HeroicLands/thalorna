@@ -6,7 +6,7 @@ description: "Beaver fur vest combining comfort and status for the elite wearer.
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-leathervest
+  icon: sohl-none-icon-lorcleathervest
   armorType: Vest
   detailMaterial: Beaver
   material: Leather

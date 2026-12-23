@@ -6,7 +6,7 @@ description: "Tightly-spun wool cloak with a hood; durable, practical garment fo
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-cloak
+  icon: sohl-none-icon-lucasmscloak
   armorType: Cloak
   detailMaterial: Worsted
   material: Cloth

@@ -6,7 +6,7 @@ description: "Three-pronged fork binding and piercing; favored by pit-fighters."
 tags: []
 data:
   kind: weapon
-  icon: sohl-none-icon-trident
+  icon: sohl-none-icon-lorctrident
   category: Polearm
   weight: 6
   value: 75

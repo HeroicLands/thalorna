@@ -6,7 +6,7 @@ description: "Metal ring hand protection offering excellent defense in combat."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-mailedfist
+  icon: sohl-none-icon-lorcmailedfist
   armorType: Mittens
   detailMaterial: Mail
   material: Mail

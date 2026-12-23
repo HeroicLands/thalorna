@@ -6,7 +6,7 @@ description: "Single wooden seat with a back; a mark of standing in the househol
 tags: [furniture]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: furniture
   weight: 7
   value: 12

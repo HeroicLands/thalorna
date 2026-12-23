@@ -6,7 +6,7 @@ description: "Tinned copper bowl; conducts heat evenly and suits kitchen and tab
 tags: [cooking]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: cooking
   weight: 1
   value: 6

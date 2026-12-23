@@ -7,7 +7,7 @@ description: "A slow, pale thing of the Sick Forest, part beast and part fungus,
 tags: [mythic, image-needed]
 data:
   packFolder: mythic
-  icon: sohl-none-icon-mushroomgills
+  icon: sohl-none-icon-lorcmushroomgills
   category: mythic
   templatePriority: null
   archetypes: []

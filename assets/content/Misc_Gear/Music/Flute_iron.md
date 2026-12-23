@@ -6,7 +6,7 @@ description: "Iron pipe with fipple and finger holes; bright piercing voice; dur
 tags: [music]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: music
   weight: 1
   value: 18

@@ -6,7 +6,7 @@ description: "Young bovine hide, soft and thin; fine leather for gloves, saddle 
 tags: [natural]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: natural
   weight: 9.5
   value: 16

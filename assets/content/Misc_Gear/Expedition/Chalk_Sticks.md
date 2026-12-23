@@ -6,7 +6,7 @@ description: "Soft mineral sticks; marks stone, parchment, and leather for mason
 tags: [expedition]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: expedition
   weight: 1
   value: 10

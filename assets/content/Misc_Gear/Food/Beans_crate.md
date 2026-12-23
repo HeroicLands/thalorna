@@ -6,7 +6,7 @@ description: "Dried beans in bushel crate; reliable protein, keep for years dry.
 tags: [food]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: food
   weight: 41.25
   value: 6.5

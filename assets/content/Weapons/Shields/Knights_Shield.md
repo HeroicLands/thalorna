@@ -6,7 +6,7 @@ description: "Heater-shield painted with heraldic coat; nobleman's marked defens
 tags: []
 data:
   kind: weapon
-  icon: sohl-none-icon-shieldbdg
+  icon: sohl-none-icon-badgesshield
   category: Shield
   weight: 5
   value: 60

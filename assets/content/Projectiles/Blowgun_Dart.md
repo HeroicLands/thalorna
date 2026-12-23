@@ -7,7 +7,7 @@ description: "Slender splinter tipped and fletched with fluff wadding; carried o
 tags: []
 data:
   kind: projectile
-  icon: sohl-none-icon-dart
+  icon: sohl-none-icon-delapouitedart
   weight: 0.01
   value: 0.05
   quality: 0

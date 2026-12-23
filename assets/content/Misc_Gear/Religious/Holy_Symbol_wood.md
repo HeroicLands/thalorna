@@ -6,7 +6,7 @@ description: "Carved wooden sign of a god, worn on a thong or carried in the pac
 tags: [religious]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: religious
   weight: 0.1
   value: 4

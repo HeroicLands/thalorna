@@ -6,7 +6,7 @@ description: "Steel upper-arm guards; covers triceps and rear shoulder."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-dorsalscales
+  icon: sohl-none-icon-lorcdorsalscales
   armorType: Rerebraces
   detailMaterial: Plate
   material: Plate

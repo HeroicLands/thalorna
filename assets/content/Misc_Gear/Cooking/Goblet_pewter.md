@@ -6,7 +6,7 @@ description: "Stemmed pewter goblet for merchants and minor lords' formal tables
 tags: [cooking]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: cooking
   weight: 1
   value: 3

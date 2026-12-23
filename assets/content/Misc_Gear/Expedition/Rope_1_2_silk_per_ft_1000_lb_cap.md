@@ -6,7 +6,7 @@ description: "Supple silk rope; strong, light, and prized by climbers and thieve
 tags: [expedition]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: expedition
   weight: 0.08
   value: 32

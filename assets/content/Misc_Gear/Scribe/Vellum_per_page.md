@@ -6,7 +6,7 @@ description: "Calf skin; finest white durable surface for royal charters, illumi
 tags: [scribe]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: scribe
   weight: 0.2
   value: 1

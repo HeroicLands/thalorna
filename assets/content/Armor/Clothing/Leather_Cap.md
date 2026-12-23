@@ -6,7 +6,7 @@ description: "Simple lightweight leather cap offering basic elemental protection
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-billedcap
+  icon: sohl-none-icon-delapouitebilledcap
   armorType: Cap
   detailMaterial: Leather
   material: Leather

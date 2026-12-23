@@ -6,7 +6,7 @@ description: "Plush velvet breeches; luxurious garment for high-status formal ev
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-trousers
+  icon: sohl-none-icon-lorctrousers
   armorType: Breeches
   detailMaterial: Velvet
   material: Cloth

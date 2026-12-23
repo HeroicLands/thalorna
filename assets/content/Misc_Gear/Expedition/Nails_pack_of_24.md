@@ -6,7 +6,7 @@ description: "Mixed iron nails for quick repairs and affixing tent frames."
 tags: [expedition]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: expedition
   weight: 1
   value: 2

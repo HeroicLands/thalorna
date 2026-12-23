@@ -6,7 +6,7 @@ description: "Heavy torsion bolt-thrower; four-crew engine that spits a shaft th
 tags: []
 data:
   kind: weapon
-  icon: sohl-none-icon-aerodynamicharpoon
+  icon: sohl-none-icon-lorcaerodynamicharpoon
   category: Siege
   weight: 800
   value: 1400

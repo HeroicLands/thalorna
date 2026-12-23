@@ -6,7 +6,7 @@ description: "Heavy canvas roll with forging hammers, tongs, hardies, fullers, s
 tags: [instruments]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: instruments
   weight: 20
   value: 80

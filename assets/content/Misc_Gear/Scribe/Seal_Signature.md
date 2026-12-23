@@ -6,7 +6,7 @@ description: "Brass or iron seal carved with owner's mark; authenticates charter
 tags: [scribe]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: scribe
   weight: 0.25
   value: 36

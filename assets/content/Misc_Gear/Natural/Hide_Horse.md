@@ -6,7 +6,7 @@ description: "Supple durable horsehide; favored for saddles and armor linings by
 tags: [natural]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: natural
   weight: 10
   value: 10

@@ -6,7 +6,7 @@ description: "Carved wooden drops on a wire or thong; light enough to be worn al
 tags: [jewelry_cash]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: natural
   weight: 0.01
   value: 2

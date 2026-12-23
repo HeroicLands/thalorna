@@ -7,7 +7,7 @@ description: "Reticence is the virtue of restraint in speech—the habit of meas
 tags: []
 data:
   kind: quirk
-  icon: sohl-none-icon-battlegear
+  icon: sohl-none-icon-lorcbattlegear
   category: psybehavior
   templatePriority: 0
   packFolder: quirks

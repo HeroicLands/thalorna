@@ -7,7 +7,7 @@ description: "Duergarphobia is a deep, unreasoning fear of dwarves, above all th
 tags: []
 data:
   kind: fear
-  icon: sohl-none-icon-dread
+  icon: sohl-none-icon-cathelineaudread
   category: phobias
   templatePriority: 0
   packFolder: phobias

@@ -7,7 +7,7 @@ description: "An inquisitive person is curious by nature and eager to seek out k
 tags: []
 data:
   kind: quirk
-  icon: sohl-none-icon-battlegear
+  icon: sohl-none-icon-lorcbattlegear
   category: psybehavior
   templatePriority: 0
   packFolder: quirks

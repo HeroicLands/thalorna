@@ -6,7 +6,7 @@ description: "Hundred-twenty-five pound warbow; recognized veteran archer's plat
 tags: []
 data:
   kind: weapon
-  icon: sohl-none-icon-pocketbow
+  icon: sohl-none-icon-lorcpocketbow
   category: Bow
   weight: 3
   value: 65

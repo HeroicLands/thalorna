@@ -7,7 +7,7 @@ description: "Misanthropy is a deep-rooted distrust or dislike of people in gene
 tags: []
 data:
   kind: disorder
-  icon: sohl-none-icon-battlegear
+  icon: sohl-none-icon-lorcbattlegear
   category: psybehavior
   templatePriority: 0
   packFolder: disorders

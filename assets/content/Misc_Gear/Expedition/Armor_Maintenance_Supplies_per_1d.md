@@ -6,7 +6,7 @@ description: "Rings, rivets, straps, buckles, waxed thread, patches, polish; one
 tags: [expedition]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: expedition
   weight: 0.05
   value: 1

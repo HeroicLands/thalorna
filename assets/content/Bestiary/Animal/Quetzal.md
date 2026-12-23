@@ -5,7 +5,11 @@ type: being
 subType: creature
 description: "A small, brilliantly iridescent jungle trogon whose trailing green tail feathers are prized above gold across the highland civilizations."
 tags: [animal, creature, image-needed]
-data: {packFolder: animals, icon: sohl-none-icon-pawprint, category: animal, templatePriority: 0}
+data:
+  packFolder: animals
+  icon: sohl-none-icon-lorcpawprint
+  category: animal
+  templatePriority: 0
 sohl:
   attrRollFormula:
     str: 1d4+1

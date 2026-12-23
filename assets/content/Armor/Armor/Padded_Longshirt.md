@@ -6,7 +6,7 @@ description: "Cushioned long-sleeved garment for under-armor padding or standalo
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-shirt
+  icon: sohl-none-icon-lucasmsshirt
   armorType: Longshirt
   detailMaterial: Padded
   material: Padded

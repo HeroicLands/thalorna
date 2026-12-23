@@ -6,7 +6,7 @@ description: "Dozen polished glass spheres for play, ballast, and crude observat
 tags: [expedition]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: expedition
   weight: 1
   value: 10

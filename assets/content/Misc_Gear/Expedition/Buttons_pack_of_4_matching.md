@@ -6,7 +6,7 @@ description: "Four identical bone, horn, or metal buttons; for garment fastening
 tags: [expedition]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: expedition
   weight: 0
   value: 0.75

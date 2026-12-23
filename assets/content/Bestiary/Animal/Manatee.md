@@ -5,7 +5,11 @@ type: being
 subType: creature
 description: "A slow, gentle, round-bodied sea cow of the warm southern rivers, lagoons and coasts that grazes the weed beds all day and is harmless unless a boat strikes it."
 tags: [animal, creature, image-needed]
-data: {packFolder: animals, icon: sohl-none-icon-pawprint, category: animal, templatePriority: 0}
+data:
+  packFolder: animals
+  icon: sohl-none-icon-lorcpawprint
+  category: animal
+  templatePriority: 0
 sohl:
   attrRollFormula:
     str: 1d6+16

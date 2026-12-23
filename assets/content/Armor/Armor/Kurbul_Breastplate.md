@@ -6,7 +6,7 @@ description: "Treated leather chest armor offering agility without sacrificing d
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-breastplate
+  icon: sohl-none-icon-lorcbreastplate
   armorType: Breastplate
   detailMaterial: Kûrbúl
   material: Kûrbúl

@@ -6,7 +6,7 @@ description: "Capacious blown glass jar for preserves and dried herbs (1/2 gallo
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   weight: 2
   value: 20
   quality: 0

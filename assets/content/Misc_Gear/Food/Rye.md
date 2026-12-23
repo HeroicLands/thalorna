@@ -6,7 +6,7 @@ description: "Hardy grain thriving in poor soil, grinds to dark bread flour."
 tags: [food]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: food
   weight: 56
   value: 6

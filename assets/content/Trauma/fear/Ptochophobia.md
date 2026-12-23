@@ -7,7 +7,7 @@ description: "Ptochophobia is an intense, irrational fear of poverty or becoming
 tags: []
 data:
   kind: fear
-  icon: sohl-none-icon-dread
+  icon: sohl-none-icon-cathelineaudread
   category: phobias
   templatePriority: 0
   packFolder: phobias

@@ -7,7 +7,7 @@ description: "A lean, banded, pack-hunting fish of the coasts that ocean bands o
 tags: [animal]
 data:
   packFolder: animals
-  icon: sohl-none-icon-pawprint
+  icon: sohl-none-icon-lorcpawprint
   category: talimari-animal
   templatePriority: null
   archetypes: []

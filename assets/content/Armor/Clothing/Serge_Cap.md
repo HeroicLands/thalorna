@@ -6,7 +6,7 @@ description: "Twilled serge cap; comfortable, durable head covering for daily us
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-billedcap
+  icon: sohl-none-icon-delapouitebilledcap
   armorType: Cap
   detailMaterial: Serge
   material: Cloth

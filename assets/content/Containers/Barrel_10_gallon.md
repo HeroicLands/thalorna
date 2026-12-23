@@ -6,7 +6,7 @@ description: "Coopered oak barrel bound with iron hoops (10 gallons)."
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   weight: 30
   value: 8
   quality: 0

@@ -7,7 +7,7 @@ description: "Obesity is a great excess of body fat, heavy enough to endanger he
 tags: []
 data:
   kind: physcond
-  icon: sohl-none-icon-battlegear
+  icon: sohl-none-icon-lorcbattlegear
   category: physfeature
   templatePriority: 0
   packFolder: traumaphysical

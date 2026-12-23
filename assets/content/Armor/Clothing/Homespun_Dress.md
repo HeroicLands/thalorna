@@ -6,7 +6,7 @@ description: "Simple homemade dress providing coverage and comfort."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-dress
+  icon: sohl-none-icon-skolldress
   armorType: Dress
   detailMaterial: Homespun
   material: Cloth

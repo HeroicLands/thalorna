@@ -7,7 +7,7 @@ description: "Tinnitus is a ringing, buzzing or whistling in the ears that no ou
 tags: []
 data:
   kind: physcond
-  icon: sohl-none-icon-battlegear
+  icon: sohl-none-icon-lorcbattlegear
   category: physdisability
   templatePriority: 0
   packFolder: traumaphysical

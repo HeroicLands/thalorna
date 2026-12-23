@@ -6,7 +6,7 @@ description: "Small glass still-head for fine distillation."
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   weight: 4
   value: 42
   quality: 0

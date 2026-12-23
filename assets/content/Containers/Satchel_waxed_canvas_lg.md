@@ -6,7 +6,7 @@ description: "Large waxed canvas shoulder bag; sheds rain."
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-knapsack
+  icon: sohl-none-icon-lorcknapsack
   weight: 1.1
   value: 4
   quality: 0

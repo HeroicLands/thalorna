@@ -6,7 +6,7 @@ description: "Tightly-spun wool skirt; durable, practical versatile garment."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-skirt
+  icon: sohl-none-icon-delapouiteskirt
   armorType: Skirt
   detailMaterial: Worsted
   material: Cloth

@@ -6,7 +6,7 @@ description: "Glass vial with stopper for traveling medicine kits and apothecary
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   weight: 0.75
   value: 6
   quality: 0

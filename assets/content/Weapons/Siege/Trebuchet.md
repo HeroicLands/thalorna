@@ -6,7 +6,7 @@ description: "Counterweight stone-thrower; the heaviest engine there is, and the
 tags: []
 data:
   kind: weapon
-  icon: sohl-none-icon-stonesphere
+  icon: sohl-none-icon-lorcstonesphere
   category: Siege
   weight: 12000
   value: 5000

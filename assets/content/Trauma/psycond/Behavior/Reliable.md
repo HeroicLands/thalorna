@@ -7,7 +7,7 @@ description: "A reliable person does their duty, keeps their promises and meets 
 tags: []
 data:
   kind: quirk
-  icon: sohl-none-icon-battlegear
+  icon: sohl-none-icon-lorcbattlegear
   category: psybehavior
   templatePriority: 0
   packFolder: quirks

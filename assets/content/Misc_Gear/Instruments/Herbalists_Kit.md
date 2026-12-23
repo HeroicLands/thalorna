@@ -6,7 +6,7 @@ description: "Leather satchel with mortar and pestle, pruning knife, vials, filt
 tags: [instruments]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: instruments
   weight: 3
   value: 35

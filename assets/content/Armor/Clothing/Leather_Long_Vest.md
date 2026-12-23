@@ -6,7 +6,7 @@ description: "Stylish leather outer layer providing minimal protection for every
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-leatherarmor
+  icon: sohl-none-icon-delapouiteleatherarmor
   armorType: Long Vest
   detailMaterial: Leather
   material: Leather

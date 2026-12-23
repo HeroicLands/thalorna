@@ -6,7 +6,7 @@ description: "Small aerodynamic dart thrown in volleys; skirmisher's ranged hara
 tags: []
 data:
   kind: weapon
-  icon: sohl-none-icon-dart
+  icon: sohl-none-icon-delapouitedart
   category: Thrown
   weight: 0.25
   value: 3

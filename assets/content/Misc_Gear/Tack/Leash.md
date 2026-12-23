@@ -6,7 +6,7 @@ description: "Rope or leather cord with snap and loop; leads dogs, goats, beasts
 tags: [tack]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: tack
   weight: 0.5
   value: 2

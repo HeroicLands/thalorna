@@ -7,7 +7,7 @@ description: "Syndactyly is a condition of the flesh wherein two or more digits 
 tags: []
 data:
   kind: physcond
-  icon: sohl-none-icon-battlegear
+  icon: sohl-none-icon-lorcbattlegear
   category: physfeature
   templatePriority: 0
   packFolder: traumaphysical

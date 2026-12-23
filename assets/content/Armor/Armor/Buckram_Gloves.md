@@ -6,7 +6,7 @@ description: "Stiff buckram gloves offering rigid hand covering for structured t
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-gloves
+  icon: sohl-none-icon-delapouitegloves
   armorType: Gloves
   detailMaterial: Buckram
   material: Cloth

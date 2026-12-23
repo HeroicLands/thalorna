@@ -7,7 +7,7 @@ description: "Chromophobia is an intense, irrational fear of colors or a specifi
 tags: []
 data:
   kind: fear
-  icon: sohl-none-icon-dread
+  icon: sohl-none-icon-cathelineaudread
   category: phobias
   templatePriority: 0
   packFolder: phobias

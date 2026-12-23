@@ -6,7 +6,7 @@ description: "Light flax cloth, somewhat coarse, cheap colours; the common shift
 tags: [clothing]
 data:
   kind: miscgear
-  icon: sohl-none-icon-rolledcloth
+  icon: sohl-none-icon-delapouiterolledcloth
   category: cloth
   weight: 0.375
   value: 4

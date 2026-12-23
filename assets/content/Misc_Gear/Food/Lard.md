@@ -6,7 +6,7 @@ description: "Rendered hog fat for cooking and food preservation, a kitchen stap
 tags: [food]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: food
   weight: 1
   value: 1

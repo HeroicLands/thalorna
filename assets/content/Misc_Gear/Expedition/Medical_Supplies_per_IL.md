@@ -6,7 +6,7 @@ description: "Bandages, splints, sutures, poultices, salves; one unit treats one
 tags: [medical]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: expedition
   weight: 0.1
   value: 3

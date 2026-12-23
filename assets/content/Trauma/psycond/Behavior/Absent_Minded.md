@@ -7,7 +7,7 @@ description: "An absent-minded person is forgetful, easily distracted, and often
 tags: []
 data:
   kind: quirk
-  icon: sohl-none-icon-battlegear
+  icon: sohl-none-icon-lorcbattlegear
   category: psybehavior
   templatePriority: 0
   packFolder: quirks

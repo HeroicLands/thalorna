@@ -6,7 +6,7 @@ description: "Heavy reinforced padlock with triple-warded body for valuable carg
 tags: [expedition]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: expedition
   weight: 1.5
   value: 50

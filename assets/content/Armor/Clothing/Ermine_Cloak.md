@@ -6,7 +6,7 @@ description: "White ermine cloak; status symbol of nobility and high prestige."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-cloak
+  icon: sohl-none-icon-lucasmscloak
   armorType: Cloak
   detailMaterial: Ermine
   material: Leather

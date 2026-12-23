@@ -6,7 +6,7 @@ description: "Silver sign of a god, chased by a jeweller; a cleric's badge of of
 tags: [religious]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: religious
   weight: 0.1
   value: 150

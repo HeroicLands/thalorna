@@ -6,7 +6,7 @@ description: "Simple cloth gloves offering comfort and protection for everyday t
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-gloves
+  icon: sohl-none-icon-delapouitegloves
   armorType: Gloves
   detailMaterial: Cloth
   material: Cloth

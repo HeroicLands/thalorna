@@ -6,7 +6,7 @@ description: "Unsquared fieldstone blocks; cheap practical; barn walls, boundary
 tags: [stone]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: stone
   weight: 400
   value: 0.5

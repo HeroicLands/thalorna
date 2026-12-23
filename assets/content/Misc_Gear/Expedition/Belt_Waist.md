@@ -6,7 +6,7 @@ description: "Leather waist belt with buckle; universal for suspending pouches, 
 tags: [expedition]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: expedition
   weight: 1
   value: 8

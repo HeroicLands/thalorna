@@ -6,7 +6,7 @@ description: "Shoulder pole for carrying slung loads."
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-knapsack
+  icon: sohl-none-icon-lorcknapsack
   weight: 2
   value: 0.25
   quality: 0

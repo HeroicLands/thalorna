@@ -6,7 +6,7 @@ description: "Polished steer horn with wooden or horn base; durable for soldiers
 tags: [expedition]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: expedition
   weight: 12
   value: 24

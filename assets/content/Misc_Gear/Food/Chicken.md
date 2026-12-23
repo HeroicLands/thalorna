@@ -6,7 +6,7 @@ description: "Dressed poultry; delicate white meat, spoils quickly unless preser
 tags: [food]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: food
   weight: 1
   value: 1.25

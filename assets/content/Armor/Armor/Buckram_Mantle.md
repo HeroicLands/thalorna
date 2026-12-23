@@ -6,7 +6,7 @@ description: "Stiff buckram mantle providing durability and reliable rigid cloak
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-cape
+  icon: sohl-none-icon-delapouitecape
   armorType: Mantle
   detailMaterial: Buckram
   material: Cloth

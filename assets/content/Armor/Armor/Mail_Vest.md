@@ -6,7 +6,7 @@ description: "Metal ring torso armor offering substantial protection and flexibi
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-leathervest
+  icon: sohl-none-icon-lorcleathervest
   armorType: Vest
   detailMaterial: Mail
   material: Mail

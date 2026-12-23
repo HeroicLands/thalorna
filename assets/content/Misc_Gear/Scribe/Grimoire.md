@@ -6,7 +6,7 @@ description: "Leather-bound vellum tome for spells, catalogs, heraldry, scriptur
 tags: [scribe]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: scribe
   weight: 18
   value: 300

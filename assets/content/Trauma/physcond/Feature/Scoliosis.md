@@ -7,7 +7,7 @@ description: 'Scoliosis is a sideways bend of the spine, often into an "S" or "C
 tags: []
 data:
   kind: physcond
-  icon: sohl-none-icon-battlegear
+  icon: sohl-none-icon-lorcbattlegear
   category: physfeature
   templatePriority: 0
   packFolder: traumaphysical

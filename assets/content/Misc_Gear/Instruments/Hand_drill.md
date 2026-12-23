@@ -6,7 +6,7 @@ description: "Spring-driven iron spindle with rocking crank; carpenters bore cle
 tags: [instruments]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: instruments
   weight: 3.5
   value: 40

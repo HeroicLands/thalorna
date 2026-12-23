@@ -6,7 +6,7 @@ description: "Portable iron-banded lockbox for coin, documents, or letters of cr
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-chest
+  icon: sohl-none-icon-delapouitechest
   weight: 3
   value: 72
   quality: 0

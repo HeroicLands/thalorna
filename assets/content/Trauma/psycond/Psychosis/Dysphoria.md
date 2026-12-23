@@ -7,7 +7,7 @@ description: "Dysphoria is a deep unease or discontent, a restless, anxious disc
 tags: []
 data:
   kind: quirk
-  icon: sohl-none-icon-battlegear
+  icon: sohl-none-icon-lorcbattlegear
   category: psypsychosis
   templatePriority: 0
   packFolder: quirks

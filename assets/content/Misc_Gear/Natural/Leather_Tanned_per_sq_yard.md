@@ -6,7 +6,7 @@ description: "Finished vegetable-tanned stock sold by the yard for cordwainers a
 tags: [natural]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: natural
   weight: 1.2
   value: 20

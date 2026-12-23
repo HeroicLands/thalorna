@@ -7,7 +7,7 @@ description: "A Machiavellian person manipulates, deceives and uses others for t
 tags: []
 data:
   kind: disorder
-  icon: sohl-none-icon-battlegear
+  icon: sohl-none-icon-lorcbattlegear
   category: psybehavior
   templatePriority: 0
   packFolder: disorders

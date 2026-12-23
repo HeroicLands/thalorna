@@ -6,7 +6,7 @@ description: "Clean astringent myrtle oil for perfumery and wound washes."
 tags: [expedition]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: expedition
   weight: 0.0625
   value: 25

@@ -6,7 +6,7 @@ description: "Stiff hide tunic; durable core protection."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-shirt
+  icon: sohl-none-icon-lucasmsshirt
   armorType: Tunic
   detailMaterial: Rawhide
   material: Leather

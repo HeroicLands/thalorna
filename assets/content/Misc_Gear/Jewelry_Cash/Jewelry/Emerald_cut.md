@@ -6,7 +6,7 @@ description: "Deep green beryl gem; set into crowns, brooches, and formal rings.
 tags: [jewelry_cash]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: jewelry
   weight: 0.0004
   value: 700

@@ -6,7 +6,7 @@ description: "Briny shellfish fresh at harbor or preserved in salt and smoke."
 tags: [food]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: food
   weight: 0.5
   value: 1

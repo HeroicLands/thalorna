@@ -6,7 +6,7 @@ description: "Rugged hide boots; leg protection in harsh terrain."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-leatherboot
+  icon: sohl-none-icon-lorcleatherboot
   armorType: Knee Boots
   detailMaterial: Rawhide
   material: Leather

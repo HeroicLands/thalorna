@@ -6,7 +6,7 @@ description: "Cloth roll with a wooden comb, bristle brush, soap and a linen han
 tags: [instruments]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: instruments
   weight: 0.5
   value: 12

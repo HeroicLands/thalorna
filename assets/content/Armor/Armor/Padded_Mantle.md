@@ -6,7 +6,7 @@ description: "Well-insulated outer garment providing warmth and protection in co
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-cape
+  icon: sohl-none-icon-delapouitecape
   armorType: Mantle
   detailMaterial: Padded
   material: Padded

@@ -6,7 +6,7 @@ description: "Curved brass-bronze flared bell; triumphant blare for court herald
 tags: [music]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: music
   weight: 4
   value: 120

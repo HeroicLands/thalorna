@@ -6,7 +6,7 @@ description: "Weighted mesh entangles limbs; gladiatorial disarm-and-strike with
 tags: []
 data:
   kind: weapon
-  icon: sohl-none-icon-fishingnet
+  icon: sohl-none-icon-lorcfishingnet
   category: Net
   weight: 4
   value: 50

@@ -6,7 +6,7 @@ description: "Simple cloth leg-wear offering comfort and warmth for everyday wea
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-trousers
+  icon: sohl-none-icon-lorctrousers
   armorType: Leggings
   detailMaterial: Cloth
   material: Cloth

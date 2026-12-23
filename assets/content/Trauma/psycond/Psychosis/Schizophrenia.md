@@ -7,7 +7,7 @@ description: "Schizophrenia is a grave sickness of the mind that changes how a p
 tags: []
 data:
   kind: disorder
-  icon: sohl-none-icon-battlegear
+  icon: sohl-none-icon-lorcbattlegear
   category: psypsychosis
   templatePriority: 0
   packFolder: disorders

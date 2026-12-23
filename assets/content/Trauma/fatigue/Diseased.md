@@ -7,7 +7,7 @@ description: "Long-term weakness from carrying an active disease."
 tags: []
 data:
   kind: physcond
-  icon: sohl-none-icon-sleepy
+  icon: sohl-none-icon-lorcsleepy
   category: fatigue
   templatePriority: 0
   packFolder: fatigue

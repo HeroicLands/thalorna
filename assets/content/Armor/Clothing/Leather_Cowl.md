@@ -6,7 +6,7 @@ description: "Lightweight leather head and shoulder covering offering rugged sim
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-hood
+  icon: sohl-none-icon-lorchood
   armorType: Cowl
   detailMaterial: Leather
   material: Leather

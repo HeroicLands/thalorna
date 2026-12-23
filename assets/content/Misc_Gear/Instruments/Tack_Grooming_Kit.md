@@ -6,7 +6,7 @@ description: "Leather satchel with currycomb, brushes, hoof pick, bridle awl, st
 tags: [instruments]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: instruments
   weight: 5
   value: 20

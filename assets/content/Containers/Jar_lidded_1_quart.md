@@ -6,7 +6,7 @@ description: "Stoneware jar for household storage of honey, jam, oil, or salt (1
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   weight: 2.8
   value: 4
   quality: 0

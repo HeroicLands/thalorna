@@ -6,7 +6,7 @@ description: "Heavy iron paychest with multiple locks."
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-chest
+  icon: sohl-none-icon-delapouitechest
   weight: 50
   value: 960
   quality: 0

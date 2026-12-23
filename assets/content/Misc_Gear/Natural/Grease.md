@@ -6,7 +6,7 @@ description: "Rendered mutton-beef-hog fat; cooking, waterproofing leather, axle
 tags: [natural]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: natural
   weight: 1
   value: 2

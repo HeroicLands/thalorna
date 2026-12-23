@@ -6,7 +6,7 @@ description: "Frameless waxed canvas pack; sheds rain."
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-knapsack
+  icon: sohl-none-icon-lorcknapsack
   weight: 1.4
   value: 4
   quality: 0

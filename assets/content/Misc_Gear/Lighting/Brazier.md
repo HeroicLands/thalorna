@@ -6,7 +6,7 @@ description: "Cast-iron or bronze basin on tripod; holds coals for warmth and li
 tags: [lighting]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: lighting
   weight: 25
   value: 100

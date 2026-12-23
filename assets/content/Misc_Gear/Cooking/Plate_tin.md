@@ -6,7 +6,7 @@ description: "Thin stamped tin plate for military camps and common inns; cheap."
 tags: [cooking]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: cooking
   weight: 1
   value: 2

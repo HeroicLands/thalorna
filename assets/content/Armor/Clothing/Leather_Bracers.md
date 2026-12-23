@@ -6,7 +6,7 @@ description: "Lightweight leather arm guards allowing full flexibility and movem
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-bracer
+  icon: sohl-none-icon-delapouitebracer
   armorType: Bracers
   detailMaterial: Leather
   material: Leather

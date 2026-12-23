@@ -6,7 +6,7 @@ description: "Cheap copper wire hoops; a child's first pair, easily replaced whe
 tags: [jewelry_cash]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: jewelry
   weight: 0.02
   value: 6

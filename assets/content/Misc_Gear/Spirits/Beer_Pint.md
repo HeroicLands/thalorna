@@ -6,7 +6,7 @@ description: "Weak cheap small-beer; laborer's drink; safe, ever-present in garr
 tags: [spirits]
 data:
   kind: miscgear
-  icon: sohl-none-icon-beerstein
+  icon: sohl-none-icon-lorcbeerstein
   category: spirits
   weight: 1
   value: 0.5

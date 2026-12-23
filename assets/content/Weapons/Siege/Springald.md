@@ -6,7 +6,7 @@ description: "Light torsion bolt-thrower; two-crew wall-top engine for picking m
 tags: []
 data:
   kind: weapon
-  icon: sohl-none-icon-spearhook
+  icon: sohl-none-icon-lorcspearhook
   category: Siege
   weight: 300
   value: 600

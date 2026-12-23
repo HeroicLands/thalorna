@@ -6,7 +6,7 @@ description: "Bound bone-and-reed tubes; reedy pastoral voice for dances and lov
 tags: [music]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: music
   weight: 2
   value: 60

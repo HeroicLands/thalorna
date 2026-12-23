@@ -6,7 +6,7 @@ description: "Wooden-bound parchment workbook; scribes, sages, herbalists carry 
 tags: [scribe]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: scribe
   weight: 4
   value: 80

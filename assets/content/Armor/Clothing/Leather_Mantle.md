@@ -6,7 +6,7 @@ description: "Rugged leather outer garment protecting against elements for trave
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-cape
+  icon: sohl-none-icon-delapouitecape
   armorType: Mantle
   detailMaterial: Leather
   material: Leather

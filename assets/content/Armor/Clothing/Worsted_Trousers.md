@@ -6,7 +6,7 @@ description: "Tightly-spun wool trousers; warm, durable leg wear."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-trousers
+  icon: sohl-none-icon-lorctrousers
   armorType: Trousers
   detailMaterial: Worsted
   material: Cloth

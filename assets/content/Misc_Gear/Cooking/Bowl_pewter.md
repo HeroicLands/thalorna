@@ -6,7 +6,7 @@ description: "Cast pewter bowl; durable, soft-sheen, and safe for food and drink
 tags: [cooking]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: cooking
   weight: 1
   value: 4

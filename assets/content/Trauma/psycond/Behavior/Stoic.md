@@ -7,7 +7,7 @@ description: "A stoic person bears pain, hardship and inner turmoil without show
 tags: []
 data:
   kind: disorder
-  icon: sohl-none-icon-battlegear
+  icon: sohl-none-icon-lorcbattlegear
   category: psybehavior
   templatePriority: 0
   packFolder: disorders

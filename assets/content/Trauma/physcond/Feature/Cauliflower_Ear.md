@@ -7,7 +7,7 @@ description: "Cauliflower ear is a deformity born of repeated trauma to the cart
 tags: []
 data:
   kind: physcond
-  icon: sohl-none-icon-battlegear
+  icon: sohl-none-icon-lorcbattlegear
   category: physfeature
   templatePriority: 0
   packFolder: traumaphysical

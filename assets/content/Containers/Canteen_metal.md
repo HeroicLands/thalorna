@@ -6,7 +6,7 @@ description: "Metal drinking canteen with a stopper."
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   weight: 0.8
   value: 2.5
   quality: 0

@@ -6,7 +6,7 @@ description: "Oak-aged fine wine in bottle; body and sweetness beyond common vin
 tags: [spirits]
 data:
   kind: miscgear
-  icon: sohl-none-icon-winebottle
+  icon: sohl-none-icon-delapouitewinebottle
   category: spirits
   weight: 1
   value: 5

@@ -6,7 +6,7 @@ description: "Simple cloth coat providing comfort and warmth for everyday use."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-shirt
+  icon: sohl-none-icon-lucasmsshirt
   armorType: Coat
   detailMaterial: Cloth
   material: Cloth

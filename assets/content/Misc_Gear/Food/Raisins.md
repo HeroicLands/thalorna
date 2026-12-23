@@ -6,7 +6,7 @@ description: "Dried grapes, chewy and portable, quick energy for soldiers and tr
 tags: [food]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: food
   weight: 1
   value: 1.5

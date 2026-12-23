@@ -6,7 +6,7 @@ description: "Iron-shod wagon axle; the part that fails first and strands the lo
 tags: [tack]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: tack
   weight: 15
   value: 36

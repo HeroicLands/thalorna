@@ -6,7 +6,7 @@ description: "Small fired-clay devotional figure for a household shrine or a tra
 tags: [religious]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: religious
   weight: 1
   value: 2

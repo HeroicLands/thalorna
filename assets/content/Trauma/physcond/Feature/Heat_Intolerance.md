@@ -7,7 +7,7 @@ description: "Heat intolerance is an unusual sensitivity to heat: a person with 
 tags: []
 data:
   kind: physcond
-  icon: sohl-none-icon-battlegear
+  icon: sohl-none-icon-lorcbattlegear
   category: physfeature
   templatePriority: 0
   packFolder: traumaphysical

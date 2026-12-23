@@ -6,7 +6,7 @@ description: "Competently blended scent that lasts an evening."
 tags: [expedition]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: expedition
   weight: 0.0625
   value: 48

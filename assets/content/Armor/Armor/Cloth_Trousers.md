@@ -6,7 +6,7 @@ description: "Simple cloth trousers offering comfort and warmth for everyday wea
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-trousers
+  icon: sohl-none-icon-lorctrousers
   armorType: Trousers
   detailMaterial: Cloth
   material: Cloth

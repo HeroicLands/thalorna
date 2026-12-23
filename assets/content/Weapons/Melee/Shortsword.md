@@ -6,7 +6,7 @@ description: "Short double-edged blade for stabbing thrust; footman's close-quar
 tags: []
 data:
   kind: weapon
-  icon: sohl-none-icon-broadsword
+  icon: sohl-none-icon-lorcbroadsword
   category: Sword
   weight: 2
   value: 100

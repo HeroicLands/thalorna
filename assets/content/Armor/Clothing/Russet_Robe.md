@@ -6,7 +6,7 @@ description: "Reddish-brown wool robe; everyday garment for cooler weather."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-robe
+  icon: sohl-none-icon-lorcrobe
   armorType: Robe
   detailMaterial: Russet
   material: Cloth

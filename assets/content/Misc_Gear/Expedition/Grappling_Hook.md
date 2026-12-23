@@ -6,7 +6,7 @@ description: "Four-pronged iron hook for throwing over walls and ledges. Reusabl
 tags: [expedition]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: expedition
   weight: 4
   value: 20

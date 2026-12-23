@@ -6,7 +6,7 @@ description: "Simple cloth mantle offering comfort and warmth for everyday wear.
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-cape
+  icon: sohl-none-icon-delapouitecape
   armorType: Mantle
   detailMaterial: Cloth
   material: Cloth

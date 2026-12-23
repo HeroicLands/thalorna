@@ -6,7 +6,7 @@ description: "Shallow frame drum played with palms; quick bright voice; favored 
 tags: [music]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: music
   weight: 4
   value: 36

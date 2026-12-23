@@ -6,7 +6,7 @@ description: "Overlapping plates of bone and ivory laced on a hide backing; the 
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-cloak
+  icon: sohl-none-icon-lucasmscloak
   armorType: Plate
   detailMaterial: Bone and Ivory
   material: Bone and Ivory

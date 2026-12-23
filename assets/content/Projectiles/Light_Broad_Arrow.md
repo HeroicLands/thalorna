@@ -7,7 +7,7 @@ description: "Light hunting shaft, leaf-shaped iron edge; bleeds prey, deer, fox
 tags: []
 data:
   kind: projectile
-  icon: sohl-none-icon-broadheadarrow
+  icon: sohl-none-icon-lorcbroadheadarrow
   weight: 0.1
   value: 1
   quality: 0

@@ -6,7 +6,7 @@ description: "Luxurious silk surcoat; elegant garment for formal high-status eve
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-shirt
+  icon: sohl-none-icon-lucasmsshirt
   armorType: Surcoat
   detailMaterial: Silk
   material: Cloth

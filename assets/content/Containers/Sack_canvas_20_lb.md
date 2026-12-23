@@ -6,7 +6,7 @@ description: "Plain canvas sack for grain, flour, or produce (20 lb)."
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   weight: 0.6
   value: 0.75
   quality: 0

@@ -6,7 +6,7 @@ description: "Long sleeved metal ring shirt providing substantial torso and arm 
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-chainmail
+  icon: sohl-none-icon-willdabeastchainmail
   armorType: Sleeved Byrnie
   detailMaterial: Mail
   material: Mail

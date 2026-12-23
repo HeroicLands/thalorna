@@ -6,7 +6,7 @@ description: "Long backless wooden seat for a table, hall, or workshop."
 tags: [furniture]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: furniture
   weight: 22
   value: 18

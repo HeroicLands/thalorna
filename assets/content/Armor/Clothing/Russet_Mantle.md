@@ -6,7 +6,7 @@ description: "Reddish-brown wool shoulder-wrap; practical outer layer."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-cape
+  icon: sohl-none-icon-delapouitecape
   armorType: Mantle
   detailMaterial: Russet
   material: Cloth

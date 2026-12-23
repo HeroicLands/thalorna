@@ -6,7 +6,7 @@ description: "Reddish-brown wool hood; practical head and neck covering."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-hood
+  icon: sohl-none-icon-lorchood
   armorType: Cowl
   detailMaterial: Russet
   material: Cloth

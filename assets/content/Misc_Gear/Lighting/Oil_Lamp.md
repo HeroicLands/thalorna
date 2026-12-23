@@ -6,7 +6,7 @@ description: "Animal fat or oil in clay-bronze reservoir; steady flame with twis
 tags: [lighting]
 data:
   kind: miscgear
-  icon: sohl-none-icon-roundpotion
+  icon: sohl-none-icon-caroasercionroundpotion
   category: lighting
   weight: 12
   value: 12

@@ -6,7 +6,7 @@ description: "A band worn at the ankle, closed or hinged, and often hung with sm
 tags: [jewelry_cash]
 data:
   kind: miscgear
-  icon: sohl-none-icon-gempendant
+  icon: sohl-none-icon-lorcgempendant
   category: jewelry
   weight: 0.08
   value: 44

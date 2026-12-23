@@ -6,7 +6,7 @@ description: "Carburised iron, twice the price; takes and holds an edge where ir
 tags: [jewelry_cash]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: jewelry
   weight: 1
   value: 3.5

@@ -6,7 +6,7 @@ description: "Pitch-wrapped oakwood torch; bright, hot flame; common guard light
 tags: [lighting]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: lighting
   weight: 1
   value: 1

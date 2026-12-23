@@ -6,7 +6,7 @@ description: "Barbed leaf-shaped throw-spear; wounds and disrupt before close-qu
 tags: []
 data:
   kind: weapon
-  icon: sohl-none-icon-spears
+  icon: sohl-none-icon-lorcspears
   category: Thrown
   weight: 3
   value: 40

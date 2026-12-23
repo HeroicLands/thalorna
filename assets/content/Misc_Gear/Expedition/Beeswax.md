@@ -6,7 +6,7 @@ description: "Pale honey-colored cake; waterproofs leather, caulks wood, and mak
 tags: [expedition]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: expedition
   weight: 1
   value: 1

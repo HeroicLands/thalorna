@@ -6,7 +6,7 @@ description: "Stiff buckram vest offering durable and reliable rigid fit."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-leathervest
+  icon: sohl-none-icon-lorcleathervest
   armorType: Vest
   detailMaterial: Buckram
   material: Cloth

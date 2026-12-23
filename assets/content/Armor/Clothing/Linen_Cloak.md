@@ -6,7 +6,7 @@ description: "Breathable outer garment protecting from sun without causing overh
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-cloak
+  icon: sohl-none-icon-lucasmscloak
   armorType: Cloak
   detailMaterial: Linen
   material: Cloth

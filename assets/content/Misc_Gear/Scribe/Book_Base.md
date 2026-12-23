@@ -6,7 +6,7 @@ description: "Unbound quires with oak boards and bronze clasps; ready for bindin
 tags: [scribe]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: scribe
   weight: 1
   value: 10

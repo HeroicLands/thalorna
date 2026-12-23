@@ -6,7 +6,7 @@ description: "Soft silk gloves; luxury touch for formal occasions and high-statu
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-gloves
+  icon: sohl-none-icon-delapouitegloves
   armorType: Gloves
   detailMaterial: Silk
   material: Cloth

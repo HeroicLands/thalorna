@@ -7,7 +7,7 @@ description: "Hyperacusis is a sharpened hearing that turns everyday sounds unbe
 tags: []
 data:
   kind: physcond
-  icon: sohl-none-icon-battlegear
+  icon: sohl-none-icon-lorcbattlegear
   category: physfeature
   templatePriority: 0
   packFolder: traumaphysical

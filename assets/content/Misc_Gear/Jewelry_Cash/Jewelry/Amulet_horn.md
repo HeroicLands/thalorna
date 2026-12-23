@@ -6,7 +6,7 @@ description: "A charm hung at the neck on a cord or chain, in carved horn."
 tags: [jewelry_cash]
 data:
   kind: miscgear
-  icon: sohl-none-icon-gempendant
+  icon: sohl-none-icon-lorcgempendant
   category: jewelry
   weight: 0.1
   value: 15

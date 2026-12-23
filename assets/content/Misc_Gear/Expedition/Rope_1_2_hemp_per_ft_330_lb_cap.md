@@ -6,7 +6,7 @@ description: "Tarred hemp rope for shipboard, hoisting, and tethering pack anima
 tags: [expedition]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: expedition
   weight: 0.08
   value: 1

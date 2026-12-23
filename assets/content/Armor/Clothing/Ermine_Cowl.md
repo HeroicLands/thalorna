@@ -6,7 +6,7 @@ description: "Soft white ermine cowl signifying nobility and wealth."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-hood
+  icon: sohl-none-icon-lorchood
   armorType: Cowl
   detailMaterial: Ermine
   material: Leather

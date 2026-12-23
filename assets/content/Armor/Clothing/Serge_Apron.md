@@ -6,7 +6,7 @@ description: "Diagonal-twill apron; durable and functional for heavy labor."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-cook
+  icon: sohl-none-icon-delapouitecook
   armorType: Apron
   detailMaterial: Serge
   material: Cloth

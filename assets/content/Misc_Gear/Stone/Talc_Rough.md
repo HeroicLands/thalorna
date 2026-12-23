@@ -6,7 +6,7 @@ description: "Soft slippery stone chunks; reduces friction, absorbs moisture; fu
 tags: [stone]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: stone
   weight: 0.06
   value: 1

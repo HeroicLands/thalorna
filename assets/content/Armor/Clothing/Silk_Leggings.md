@@ -6,7 +6,7 @@ description: "Luxurious silk leggings; soft, elegant for formal occasions."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-trousers
+  icon: sohl-none-icon-lorctrousers
   armorType: Leggings
   detailMaterial: Silk
   material: Cloth

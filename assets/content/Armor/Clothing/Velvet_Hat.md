@@ -6,7 +6,7 @@ description: "Soft plush velvet hat; luxury status symbol for formal occasions."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-pointyhat
+  icon: sohl-none-icon-lorcpointyhat
   armorType: Hat
   detailMaterial: Velvet
   material: Cloth

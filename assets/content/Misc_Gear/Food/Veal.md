@@ -6,7 +6,7 @@ description: "Pale tender young calf meat, fine-grained, favored by wealthy hous
 tags: [food]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: food
   weight: 1
   value: 2

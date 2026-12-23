@@ -6,7 +6,7 @@ description: "Tarred canvas sheet for covering loads and shedding rain."
 tags: [expedition]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: expedition
   weight: 12
   value: 504

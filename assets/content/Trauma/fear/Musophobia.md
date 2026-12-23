@@ -7,7 +7,7 @@ description: "Musophobia is an intense, irrational fear of mice or rats."
 tags: []
 data:
   kind: fear
-  icon: sohl-none-icon-dread
+  icon: sohl-none-icon-cathelineaudread
   category: phobias
   templatePriority: 0
   packFolder: phobias

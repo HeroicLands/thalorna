@@ -6,7 +6,7 @@ description: "Scaled sleeveless jerkin; overlapping metal scales without sleeves
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-scalemail
+  icon: sohl-none-icon-lorcscalemail
   armorType: Habergeon
   detailMaterial: Scale
   material: Scale

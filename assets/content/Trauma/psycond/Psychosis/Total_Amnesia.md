@@ -7,7 +7,7 @@ description: "Total Amnesia is the loss of every memory of one's own life: who o
 tags: []
 data:
   kind: disorder
-  icon: sohl-none-icon-battlegear
+  icon: sohl-none-icon-lorcbattlegear
   category: psypsychosis
   templatePriority: 0
   packFolder: disorders

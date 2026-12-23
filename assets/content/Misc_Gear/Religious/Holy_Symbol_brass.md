@@ -6,7 +6,7 @@ description: "Cast brass token of a god, hung at the neck; the commonest metal s
 tags: [religious]
 data:
   kind: miscgear
-  icon: sohl-none-icon-prayer
+  icon: sohl-none-icon-lorcprayer
   category: religious
   weight: 0.1
   value: 15

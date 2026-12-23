@@ -6,7 +6,7 @@ description: "Leather roll with comb, brush, folding razor, hand mirror, soap, p
 tags: [instruments]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: instruments
   weight: 1.5
   value: 20

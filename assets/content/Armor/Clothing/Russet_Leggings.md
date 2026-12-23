@@ -6,7 +6,7 @@ description: "Reddish-brown wool leg-covers; warmth for the lower body."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-trousers
+  icon: sohl-none-icon-lorctrousers
   armorType: Leggings
   detailMaterial: Russet
   material: Cloth

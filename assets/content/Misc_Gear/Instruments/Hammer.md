@@ -6,7 +6,7 @@ description: "Ordinary iron-headed hammer for nails, joinery, and repair."
 tags: [instruments]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: instruments
   weight: 2
   value: 12

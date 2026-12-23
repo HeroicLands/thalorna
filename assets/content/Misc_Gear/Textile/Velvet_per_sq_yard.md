@@ -6,7 +6,7 @@ description: "Piled silk-faced cloth of great price; court dress and hangings."
 tags: [clothing]
 data:
   kind: miscgear
-  icon: sohl-none-icon-rolledcloth
+  icon: sohl-none-icon-delapouiterolledcloth
   category: cloth
   weight: 1.5
   value: 35

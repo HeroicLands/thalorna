@@ -6,7 +6,7 @@ description: "Brilliant deep-blue corundum; reserved for the highest nobility an
 tags: [jewelry_cash]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: jewelry
   weight: 0.0004
   value: 900

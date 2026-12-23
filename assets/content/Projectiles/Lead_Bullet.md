@@ -7,7 +7,7 @@ description: "Cast lead almond-shaped ball; farther-flying, harder-striking than
 tags: []
 data:
   kind: projectile
-  icon: sohl-none-icon-stonepile
+  icon: sohl-none-icon-delapouitestonepile
   weight: 0.17
   value: 1
   quality: 0

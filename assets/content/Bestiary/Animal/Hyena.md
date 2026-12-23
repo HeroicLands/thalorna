@@ -5,7 +5,11 @@ type: being
 subType: creature
 description: "A muscular, endurance-built carnivore with a distinctive sloping back, weighing up to a hundred and sixty pounds and marked by a unique mottled coat."
 tags: [animal, creature]
-data: {packFolder: animals, icon: sohl-none-icon-pawprint, category: animal, templatePriority: 0}
+data:
+  packFolder: animals
+  icon: sohl-none-icon-lorcpawprint
+  category: animal
+  templatePriority: 0
 sohl:
   attrRollFormula:
     str: 1d6+11

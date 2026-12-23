@@ -7,7 +7,7 @@ description: "Cold intolerance is an unusual sensitivity to cold."
 tags: []
 data:
   kind: physcond
-  icon: sohl-none-icon-battlegear
+  icon: sohl-none-icon-lorcbattlegear
   category: physfeature
   templatePriority: 0
   packFolder: traumaphysical

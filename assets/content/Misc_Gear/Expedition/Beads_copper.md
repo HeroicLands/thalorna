@@ -6,7 +6,7 @@ description: "Cast copper beads; common trade items and clothing decorations for
 tags: [expedition]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: expedition
   weight: 0
   value: 7

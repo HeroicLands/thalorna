@@ -6,7 +6,7 @@ description: "Stiff, structured buckram leg-wear offering durability and reliabi
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-trousers
+  icon: sohl-none-icon-lorctrousers
   armorType: Leggings
   detailMaterial: Buckram
   material: Cloth

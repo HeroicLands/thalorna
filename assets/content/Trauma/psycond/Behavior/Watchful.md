@@ -7,7 +7,7 @@ description: "Watchfulness is the habit of attending closely to one's surroundin
 tags: []
 data:
   kind: quirk
-  icon: sohl-none-icon-battlegear
+  icon: sohl-none-icon-lorcbattlegear
   category: psybehavior
   templatePriority: 0
   packFolder: quirks

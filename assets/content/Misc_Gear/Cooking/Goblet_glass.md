@@ -6,7 +6,7 @@ description: "Stemmed glass goblet; rare and costly for formal feasts and displa
 tags: [cooking]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: cooking
   weight: 0.5
   value: 48

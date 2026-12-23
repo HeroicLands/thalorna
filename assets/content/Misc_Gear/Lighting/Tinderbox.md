@@ -6,7 +6,7 @@ description: "Iron box with charred linen, steel striker, flint; kindles fire an
 tags: [lighting]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: lighting
   weight: 2
   value: 6

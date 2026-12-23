@@ -6,7 +6,7 @@ description: "Iron leg-shackles joined by short chain with locks; restrains pris
 tags: [expedition]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: expedition
   weight: 5
   value: 30

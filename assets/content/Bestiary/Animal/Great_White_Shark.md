@@ -5,7 +5,11 @@ type: being
 subType: creature
 description: "An apex ocean predator exceeding twenty feet and several tons, a solitary killing machine that patrols deep and shallow waters unchanged for millions of years."
 tags: [animal, creature]
-data: {packFolder: animals, icon: sohl-none-icon-sharkjaws, category: animal, templatePriority: 0}
+data:
+  packFolder: animals
+  icon: sohl-none-icon-lorcsharkjaws
+  category: animal
+  templatePriority: 0
 sohl:
   attrRollFormula:
     str: 1d6+15

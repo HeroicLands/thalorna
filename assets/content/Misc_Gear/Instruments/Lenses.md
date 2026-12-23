@@ -6,7 +6,7 @@ description: "Ground and polished glass lenses for magnification; costly and fra
 tags: [instruments]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: instruments
   weight: 0.1
   value: 120

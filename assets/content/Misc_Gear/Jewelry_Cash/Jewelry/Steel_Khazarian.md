@@ -6,7 +6,7 @@ description: "Crucible steel of Khazárian make; far dearer than common steel, a
 tags: [jewelry_cash]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: jewelry
   weight: 1
   value: 20

@@ -6,7 +6,7 @@ description: "Leather gloves with ring-reinforced back and fingers."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-mailedfist
+  icon: sohl-none-icon-lorcmailedfist
   armorType: Gauntlets
   detailMaterial: Ring
   material: Ring

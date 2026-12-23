@@ -7,7 +7,7 @@ description: "Jellyfish nematocyst toxin; excruciating pain and welts; cardiotox
 tags: []
 data:
   kind: poisontoxin
-  icon: sohl-none-icon-poisonbottle
+  icon: sohl-none-icon-lorcpoisonbottle
   category: poisontoxin
   templatePriority: 0
   packFolder: poisonsandtoxins

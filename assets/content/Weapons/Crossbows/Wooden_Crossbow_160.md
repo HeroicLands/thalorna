@@ -6,7 +6,7 @@ description: "Heavy prod spanning by cranequin; castle-wall and convoy suppressi
 tags: []
 data:
   kind: weapon
-  icon: sohl-none-icon-crossbow
+  icon: sohl-none-icon-carlolsencrossbow
   category: Crossbow
   weight: 5
   value: 100

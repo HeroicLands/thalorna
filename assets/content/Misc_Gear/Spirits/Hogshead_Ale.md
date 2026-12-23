@@ -6,7 +6,7 @@ description: "Fifty gallons pale ale; garrison staple; drains in weeks of daily 
 tags: [spirits]
 data:
   kind: miscgear
-  icon: sohl-none-icon-beerstein
+  icon: sohl-none-icon-lorcbeerstein
   category: spirits
   weight: 440
   value: 95

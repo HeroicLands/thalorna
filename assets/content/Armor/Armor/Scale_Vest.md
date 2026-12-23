@@ -6,7 +6,7 @@ description: "Sleeveless scale-armor; overlapping metal scales cover torso only.
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-scalemail
+  icon: sohl-none-icon-lorcscalemail
   armorType: Vest
   detailMaterial: Scale
   material: Scale

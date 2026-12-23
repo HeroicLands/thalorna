@@ -7,7 +7,7 @@ description: "The Conformist has a strong wish to fit in with the customs of the
 tags: []
 data:
   kind: disorder
-  icon: sohl-none-icon-battlegear
+  icon: sohl-none-icon-lorcbattlegear
   category: psybehavior
   templatePriority: 0
   packFolder: disorders

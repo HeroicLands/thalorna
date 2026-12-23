@@ -6,7 +6,7 @@ description: "Knotted wool carpet, three feet square; wall-hanging as often as f
 tags: [expedition]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: expedition
   weight: 6
   value: 216

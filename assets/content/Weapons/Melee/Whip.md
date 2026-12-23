@@ -6,7 +6,7 @@ description: "Leather lash reaching beyond guard; reaches, entangles, intimidate
 tags: []
 data:
   kind: weapon
-  icon: sohl-none-icon-whip
+  icon: sohl-none-icon-lorcwhip
   category: Whip
   weight: 2
   value: 12

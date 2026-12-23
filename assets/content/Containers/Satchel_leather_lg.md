@@ -6,7 +6,7 @@ description: "Large leather shoulder bag with a buckled flap."
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-knapsack
+  icon: sohl-none-icon-lorcknapsack
   weight: 1.4
   value: 6
   quality: 0

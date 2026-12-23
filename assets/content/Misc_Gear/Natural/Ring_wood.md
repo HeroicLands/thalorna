@@ -6,7 +6,7 @@ description: "Ring turned or whittled from close-grained wood; a token, not a va
 tags: [jewelry_cash]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: natural
   weight: 0.02
   value: 2

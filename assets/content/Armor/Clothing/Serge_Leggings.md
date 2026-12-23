@@ -6,7 +6,7 @@ description: "Twilled serge leggings; warm, durable leg covering for daily activ
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-trousers
+  icon: sohl-none-icon-lorctrousers
   armorType: Leggings
   detailMaterial: Serge
   material: Cloth

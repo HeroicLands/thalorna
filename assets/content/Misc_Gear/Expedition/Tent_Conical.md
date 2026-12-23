@@ -6,7 +6,7 @@ description: "Linen cone over single pole; peaked roof sheds rain, allows campfi
 tags: [expedition]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: expedition
   weight: 38
   value: 66

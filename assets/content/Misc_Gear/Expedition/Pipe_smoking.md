@@ -6,7 +6,7 @@ description: "Fruitwood or horn pipe for tobacco; carved for nobles, plain for s
 tags: [expedition]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: expedition
   weight: 0.25
   value: 3

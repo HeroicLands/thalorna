@@ -7,7 +7,7 @@ description: "Eczema (also known as atopic dermatitis) is a lasting sickness of 
 tags: []
 data:
   kind: physcond
-  icon: sohl-none-icon-battlegear
+  icon: sohl-none-icon-lorcbattlegear
   category: physfeature
   templatePriority: 0
   packFolder: traumaphysical

@@ -6,7 +6,7 @@ description: "Compact quilted linen bedroll with fleece; portable for mild seaso
 tags: [expedition]
 data:
   kind: miscgear
-  icon: sohl-none-icon-sleepingbag
+  icon: sohl-none-icon-delapouitesleepingbag
   category: expedition
   weight: 4
   value: 30

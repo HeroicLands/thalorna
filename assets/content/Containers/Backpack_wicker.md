@@ -6,7 +6,7 @@ description: "Woven wicker pack, inherently framed."
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-basket
+  icon: sohl-none-icon-delapouitebasket
   weight: 2
   value: 0.5
   quality: 0

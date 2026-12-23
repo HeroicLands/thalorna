@@ -6,7 +6,7 @@ subType: combat
 description: "The Vilérian sword discipline that unites physical technique with spiritual discipline; its masters number three."
 tags: [vylaria, sword]
 data:
-  icon: sohl-none-icon-crossedswords
+  icon: sohl-none-icon-lorccrossedswords
   category: combat
   templatePriority: null
   parent: sohl-note-skill-melee

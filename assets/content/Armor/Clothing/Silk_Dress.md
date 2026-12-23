@@ -6,7 +6,7 @@ description: "Elegant flowing silk dress; perfect for formal events and occasion
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-dress
+  icon: sohl-none-icon-skolldress
   armorType: Dress
   detailMaterial: Silk
   material: Cloth

@@ -6,7 +6,7 @@ description: "Tinned-copper pot with lid for simmering without metallic taste."
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-cookingpot
+  icon: sohl-none-icon-delapouitecookingpot
   weight: 3
   value: 10
   quality: 0

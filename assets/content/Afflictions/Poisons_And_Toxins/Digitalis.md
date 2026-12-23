@@ -7,7 +7,7 @@ description: "Foxglove cardiac glycoside; nausea, visual disturbances, severe ca
 tags: []
 data:
   kind: poisontoxin
-  icon: sohl-none-icon-poisonbottle
+  icon: sohl-none-icon-lorcpoisonbottle
   category: poisontoxin
   templatePriority: 0
   packFolder: poisonsandtoxins

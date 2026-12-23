@@ -6,7 +6,7 @@ description: "Goose or swan feather; soft flowing strokes, dulls quickly, needs 
 tags: [scribe]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: scribe
   weight: 0.05
   value: 1

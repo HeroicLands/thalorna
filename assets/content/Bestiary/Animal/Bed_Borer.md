@@ -7,7 +7,7 @@ description: "A hand-long whelk of the coasts that bores through the shells of t
 tags: [animal]
 data:
   packFolder: animals
-  icon: sohl-none-icon-pawprint
+  icon: sohl-none-icon-lorcpawprint
   category: talimari-animal
   templatePriority: null
   archetypes: []

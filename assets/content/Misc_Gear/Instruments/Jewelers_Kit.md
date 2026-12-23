@@ -6,7 +6,7 @@ description: "Fine leather roll with graduated files, pin hammer, pliers, loupe,
 tags: [instruments]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: instruments
   weight: 4
   value: 55

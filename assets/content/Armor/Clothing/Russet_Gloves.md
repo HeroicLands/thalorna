@@ -6,7 +6,7 @@ description: "Reddish-brown wool hand-covers; cold-weather protection."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-gloves
+  icon: sohl-none-icon-delapouitegloves
   armorType: Gloves
   detailMaterial: Russet
   material: Cloth

@@ -6,7 +6,7 @@ description: "Reddish-brown wool shirt; basic cold-weather core."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-shirt
+  icon: sohl-none-icon-lucasmsshirt
   armorType: Shirt
   detailMaterial: Russet
   material: Cloth

@@ -7,7 +7,7 @@ description: "A long, plated freshwater fish of the great rivers and lakes that 
 tags: [animal]
 data:
   packFolder: animals
-  icon: sohl-none-icon-pawprint
+  icon: sohl-none-icon-lorcpawprint
   category: talimari-animal
   templatePriority: null
   archetypes: []

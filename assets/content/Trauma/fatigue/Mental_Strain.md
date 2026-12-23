@@ -7,7 +7,7 @@ description: "Sustained weariness from prolonged mental effort — reading, scri
 tags: []
 data:
   kind: physcond
-  icon: sohl-none-icon-sleepy
+  icon: sohl-none-icon-lorcsleepy
   category: fatigue
   templatePriority: 0
   packFolder: fatigue

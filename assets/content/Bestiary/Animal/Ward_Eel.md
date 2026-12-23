@@ -7,7 +7,7 @@ description: "A thick, dark eel of eight feet that Talimari bands keep in stone-
 tags: [animal]
 data:
   packFolder: animals
-  icon: sohl-none-icon-pawprint
+  icon: sohl-none-icon-lorcpawprint
   category: talimari-animal
   templatePriority: null
   archetypes: []

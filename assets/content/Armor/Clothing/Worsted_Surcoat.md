@@ -6,7 +6,7 @@ description: "Tightly-spun wool surcoat; durable, practical protective garment."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-shirt
+  icon: sohl-none-icon-lucasmsshirt
   armorType: Surcoat
   detailMaterial: Worsted
   material: Cloth

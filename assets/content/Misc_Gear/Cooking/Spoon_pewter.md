@@ -6,7 +6,7 @@ description: "Cast pewter spoon with deepened bowl for eating and stirring cooki
 tags: [cooking]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: cooking
   weight: 0
   value: 4

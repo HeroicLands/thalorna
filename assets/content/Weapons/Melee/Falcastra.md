@@ -6,7 +6,7 @@ description: "Curved-blade polearm for shield-wall sweeping; foot soldier's reac
 tags: []
 data:
   kind: weapon
-  icon: sohl-none-icon-halberd
+  icon: sohl-none-icon-lorchalberd
   category: Polearm
   weight: 7
   value: 45

@@ -6,7 +6,7 @@ description: "Heavy iron triple-warded deadbolt; secures vault doors and fortifi
 tags: [expedition]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: expedition
   weight: 2
   value: 30

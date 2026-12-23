@@ -6,7 +6,7 @@ description: "Reddish-brown wool tunic; everyday wear for rough labor."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-shirt
+  icon: sohl-none-icon-lucasmsshirt
   armorType: Tunic
   detailMaterial: Russet
   material: Cloth

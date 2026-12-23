@@ -6,7 +6,7 @@ description: "Small pale glass bottle for tinctures and oils."
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   weight: 2
   value: 12
   quality: 0

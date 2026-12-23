@@ -7,7 +7,7 @@ description: "Prolonged absence of food; wasting, weakness, organ failure."
 tags: []
 data:
   kind: privation
-  icon: sohl-none-icon-stomach
+  icon: sohl-none-icon-delapouitestomach
   category: physprivations
   templatePriority: 0
   packFolder: privations

@@ -7,7 +7,7 @@ description: "Catastrophic heat injury; dry hot skin, confusion, seizure, death.
 tags: []
 data:
   kind: privation
-  icon: sohl-none-icon-stomach
+  icon: sohl-none-icon-delapouitestomach
   category: physprivations
   templatePriority: 0
   packFolder: privations

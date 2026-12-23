@@ -6,7 +6,7 @@ description: "Long stitched tunic; warmth and light padding for cold seasons."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-shirt
+  icon: sohl-none-icon-lucasmsshirt
   armorType: Longshirt
   detailMaterial: Quilted
   material: Quilted

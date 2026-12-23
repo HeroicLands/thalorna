@@ -5,7 +5,11 @@ type: being
 subType: creature
 description: "A highly social pack predator of temperate and cold wilds, using numbers and tactical cunning to bring down prey far larger than itself."
 tags: [animal, creature]
-data: {packFolder: animals, icon: sohl-none-icon-wolfhead, category: animal, templatePriority: 0}
+data:
+  packFolder: animals
+  icon: sohl-none-icon-lorcwolfhead
+  category: animal
+  templatePriority: 0
 sohl:
   attrRollFormula:
     str: 1d6+7

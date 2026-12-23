@@ -7,7 +7,7 @@ description: "A long, lean, silver-backed fish of the open sea that ocean bands 
 tags: [animal]
 data:
   packFolder: animals
-  icon: sohl-none-icon-pawprint
+  icon: sohl-none-icon-lorcpawprint
   category: talimari-animal
   templatePriority: null
   archetypes: []

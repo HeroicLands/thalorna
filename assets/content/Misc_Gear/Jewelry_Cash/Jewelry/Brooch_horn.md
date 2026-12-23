@@ -6,7 +6,7 @@ description: "A pin and catch worked into a plate, worn to fasten a cloak at the
 tags: [jewelry_cash]
 data:
   kind: miscgear
-  icon: sohl-none-icon-gempendant
+  icon: sohl-none-icon-lorcgempendant
   category: jewelry
   weight: 0.05
   value: 8

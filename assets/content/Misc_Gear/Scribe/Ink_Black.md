@@ -6,7 +6,7 @@ description: "Oak-gall ink; indelible black for clerks, scribes, chroniclers' wo
 tags: [scribe]
 data:
   kind: miscgear
-  icon: sohl-none-icon-inkswirl
+  icon: sohl-none-icon-lorcinkswirl
   category: scribe
   weight: 2
   value: 9

@@ -6,7 +6,7 @@ description: "Steel elbow-caps; joint-guard for armed combat or labor."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-elbowpad
+  icon: sohl-none-icon-delapouiteelbowpad
   armorType: Coudes
   detailMaterial: Plate
   material: Plate

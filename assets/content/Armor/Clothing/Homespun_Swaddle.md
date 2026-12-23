@@ -6,7 +6,7 @@ description: "Simple homemade infant swaddle offering comfort and warmth."
 tags: []
 data:
   kind: clothing
-  icon: sohl-none-icon-trousers
+  icon: sohl-none-icon-lorctrousers
   armorType: Swaddle
   detailMaterial: Homespun
   material: Cloth

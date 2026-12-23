@@ -6,7 +6,7 @@ description: "Simple cloth hood covering head and neck."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-hood
+  icon: sohl-none-icon-lorchood
   armorType: Hood
   detailMaterial: Cloth
   material: Cloth

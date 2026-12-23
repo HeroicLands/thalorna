@@ -6,7 +6,7 @@ description: "Fine oak-aged wine in barrel; noble cellar treasure, aged years be
 tags: [spirits]
 data:
   kind: miscgear
-  icon: sohl-none-icon-winebottle
+  icon: sohl-none-icon-delapouitewinebottle
   category: spirits
   weight: 500
   value: 2400

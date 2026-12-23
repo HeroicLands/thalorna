@@ -6,7 +6,7 @@ description: "Large oak-ash cylinder with ox-hide heads; deep boom signals maneu
 tags: [music]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: music
   weight: 8
   value: 50

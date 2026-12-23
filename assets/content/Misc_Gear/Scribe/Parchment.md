@@ -6,7 +6,7 @@ description: "Sheepskin stretched, chalked, pumiced; durable centuries, preferre
 tags: [scribe]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: scribe
   weight: 0.1
   value: 2

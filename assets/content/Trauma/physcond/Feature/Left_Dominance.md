@@ -7,7 +7,7 @@ description: "Left Dominance is the natural favoring of the left side of the bod
 tags: []
 data:
   kind: physcond
-  icon: sohl-none-icon-hand
+  icon: sohl-none-icon-lorchand
   category: physfeature
   templatePriority: 0
   packFolder: traumaphysical

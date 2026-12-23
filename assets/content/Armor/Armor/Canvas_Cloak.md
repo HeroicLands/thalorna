@@ -6,7 +6,7 @@ description: "Heavy hemp-weave cloak shedding wind and wear on the road."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-cloak
+  icon: sohl-none-icon-lucasmscloak
   armorType: Cloak
   detailMaterial: Canvas
   material: Cloth

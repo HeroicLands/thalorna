@@ -7,7 +7,7 @@ description: "Polydactyly is a condition wherein a person is born with extra dig
 tags: []
 data:
   kind: physcond
-  icon: sohl-none-icon-battlegear
+  icon: sohl-none-icon-lorcbattlegear
   category: physfeature
   templatePriority: 0
   packFolder: traumaphysical

@@ -6,7 +6,7 @@ description: "Curved harvest-tool-blade for slash and entangle; peasant levy's a
 tags: []
 data:
   kind: weapon
-  icon: sohl-none-icon-sickle
+  icon: sohl-none-icon-delapouitesickle
   category: Axe
   weight: 1
   value: 10

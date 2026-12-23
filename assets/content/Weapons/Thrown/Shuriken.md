@@ -6,7 +6,7 @@ description: "Iron star-spikes thrown for distraction and wound; assassin's surp
 tags: []
 data:
   kind: weapon
-  icon: sohl-none-icon-shurikendrkz
+  icon: sohl-none-icon-darkzaitzevshuriken
   category: Thrown
   weight: 0.3
   value: 5

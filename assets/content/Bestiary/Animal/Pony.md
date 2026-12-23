@@ -5,7 +5,11 @@ type: being
 subType: creature
 description: "A stocky, strong equine under fourteen hands, bred for endurance and labor as a draft animal and reliable mount for smaller riders and dwarves."
 tags: [animal, creature]
-data: {packFolder: animals, icon: sohl-none-icon-horsehead, category: animal, templatePriority: 0}
+data:
+  packFolder: animals
+  icon: sohl-none-icon-delapouitehorsehead
+  category: animal
+  templatePriority: 0
 sohl:
   attrRollFormula:
     str: 1d6+21

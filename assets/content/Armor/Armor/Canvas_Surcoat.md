@@ -6,7 +6,7 @@ description: "Hard-wearing canvas surcoat worn over gear on the march."
 tags: []
 data:
   kind: armor
-  icon: sohl-none-icon-shirt
+  icon: sohl-none-icon-lucasmsshirt
   armorType: Surcoat
   detailMaterial: Canvas
   material: Cloth

@@ -6,7 +6,7 @@ description: "Nine-foot hardwood pole; sweeping reach for pike-levies holding gr
 tags: []
 data:
   kind: weapon
-  icon: sohl-none-icon-halberd
+  icon: sohl-none-icon-lorchalberd
   category: Polearm
   weight: 5
   value: 30

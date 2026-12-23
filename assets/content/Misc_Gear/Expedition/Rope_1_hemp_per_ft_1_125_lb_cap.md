@@ -6,7 +6,7 @@ description: "Stiff hemp rope for wagons and builders; tarred against weather da
 tags: [expedition]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: expedition
   weight: 0.27
   value: 2

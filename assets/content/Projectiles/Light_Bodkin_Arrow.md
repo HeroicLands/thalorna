@@ -7,7 +7,7 @@ description: "Slender shaft, square-sectioned spike; splits light mail at distan
 tags: []
 data:
   kind: projectile
-  icon: sohl-none-icon-broadheadarrow
+  icon: sohl-none-icon-lorcbroadheadarrow
   weight: 0.1
   value: 1
   quality: 0

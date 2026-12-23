@@ -6,7 +6,7 @@ description: "Glazed earthenware canteen with a stopper."
 tags: []
 data:
   kind: container
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   weight: 1
   value: 0.75
   quality: 0

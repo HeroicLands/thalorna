@@ -6,7 +6,7 @@ description: "Turned fruitwood pipe with fipple; warm sweet voice, apt for folk 
 tags: [music]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: music
   weight: 0.5
   value: 3

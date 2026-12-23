@@ -6,7 +6,7 @@ description: "Hide glue from bone and sinew; rejoin wood, leather, and bone."
 tags: [expedition]
 data:
   kind: miscgear
-  icon: sohl-none-icon-swapbag
+  icon: sohl-none-icon-lorcswapbag
   category: expedition
   weight: 1
   value: 3
