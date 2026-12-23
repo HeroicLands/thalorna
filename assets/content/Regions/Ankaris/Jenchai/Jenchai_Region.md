@@ -54,7 +54,7 @@ Each summit shrine is kept by the domain's Tanchei, who hold the mountain record
 
 ## Politics and Power
 
-Real authority lies with the eight **Dauzhwo**, the Great Lords, who rule their provinces as effectively independent fiefdoms, each with its own army, justice, taxes, and foreign policy. Below them sit the **Shwizhwo**, lesser lords who pledge personal allegiance in exchange for land. The **Rongleng Tengzhei** ("Son of Heaven of Ten Thousand Dawns") sits at the ceremonial apex, distributing honor but commanding nothing.
+Real authority lies with the eight **Dauzhwo**, the Great Lords, who rule their provinces as fiefdoms independent in all but name, each with its own army, justice, taxes and dealings abroad. Below them sit the **Shwizhwo**, lesser lords who pledge personal allegiance in exchange for land. The **Rongleng Tengzhei** ("Son of Heaven of Ten Thousand Dawns") sits at the ceremonial apex, distributing honor but commanding nothing.
 
 The current balance rests on three or four roughly equal Dauzhwo, none willing to risk open war against a coalition of the others. Every generation or so this balance collapses into open civil war before a new equilibrium emerges; the last collapse was the [[lore-empseatwar|War of the Empty Seat]], 629–632 AF ([[lore-hstryjenchai|The History of Jenchai]]). The office of Teng Ja, the Emperor's sword-arm and the one lord the others obey while it is held, has stood vacant since 629 AF, and the race to fill it drives the politics of the eight domains. See [[affiliation-jenchaiempr|Jenchai]] for the detailed political structure.
 
@@ -62,7 +62,7 @@ The current balance rests on three or four roughly equal Dauzhwo, none willing t
 
 In 640 AF the eight houses that hold their mountains around the Emperor's own wait on one decision. The Emperor [[being-weilengjnch|Weileng]], twenty and of age, has not conferred the vacant office of Teng Ja, and every domain shapes its year around the vacancy. The Strait bloc of Shuiwojai and Rinjai backs [[being-henzoshuiwo|Shuiwojai Henzo]], whose silver carries the court. The loyalists, Hojujai and Muwojai, hold for the Hojujai heir. Zenjai and Wojai are courted by both, and either one's choice ends the balance among the Nine.
 
-The signs of it are on the roads. Muwojai's garrisons and toll-keepers watch every envoy bound for [[place-lengwou|Lengwou]], and the lords' envoys fill the town's inns ahead of the Dawn Rite, where the seating is the year's political map. [[place-hojai|Hojai]] rumbles, and the omen-readers disagree on what it says of the regent who holds the mountain. In the north the granaries are empty after a winter on half rations.
+The signs of it are on the roads. Muwojai's garrisons and toll-keepers watch every envoy bound for [[place-lengwou|Lengwou]], and the lords' envoys fill the town's inns ahead of the Dawn Rite, where the seating shows who stands with whom this year. [[place-hojai|Hojai]] rumbles, and the omen-readers disagree on what it says of the regent who holds the mountain. In the north the granaries are empty after a winter on half rations.
 
 On the water the strait is busy and watched. Shuiwojai and Rinjai ships take tolls and plunder, merchants cross for jade and silver, and the islanders and the mainland trade goods while holding each other in contempt.
 
@@ -70,15 +70,15 @@ On the water the strait is busy and watched. Shuiwojai and Rinjai ships take tol
 
 Jenchai exports the finest blade-work in the eastern world, along with sea-salt, dried fish, lacquer-ware, silk, ceramics, and the refined luxury goods of the Great Lords' workshops. It imports mainland jade, tea, bronze, and silver; and, through the long-distance eastern trade, it reaches the [[place-vedyarargn|Vedyaran coast]] and even (more rarely) the ports of [[place-xerathia|Zerathia]].
 
-Each Great Lord controls trade within his own domain; the Emperor does not. The result is a patchwork of harbor policies, tolls, and trading-house alliances. Merchant lineages who maintain good relations with multiple Dauzhwo are among the wealthiest commoners in the archipelago, though their formal caste status keeps them socially subordinate to even the lowest retainer.
+Each Great Lord controls trade within his own domain; the Emperor does not. Each harbor keeps its own rules and tolls, and each trading house its own alliances. Merchant lineages who keep on good terms with several Dauzhwo are among the wealthiest commoners in the archipelago, though their formal caste status keeps them socially subordinate to even the lowest retainer.
 
-**Naval power** is Jenchai's greatest economic and military asset, described under [[affiliation-jenchaiempr|Jenchai]]. The distinction between merchant ship, warship, and pirate ship is less rigid here than in almost any other region of Thalorna.
+**Ships** are Jenchai's greatest strength in trade and in war, as described under [[affiliation-jenchaiempr|Jenchai]]. The distinction between merchant ship, warship, and pirate ship is less rigid here than in almost any other region of Thalorna.
 
 ## Relations with Neighboring Regions
 
-The **west**, across the strait, is Tantsou, the rejected motherland. Raids along the Tantsou coast are a standing institution of Jenchai policy, and the Great Lords openly claim sovereignty over coastal territories that were once part of their ancestral province. The Empire treats this as piracy and insurrection; Jenchai treats it as the rightful reclamation of lands heaven intended for them.
+The **west**, across the strait, is Tantsou, the rejected motherland. Raids along the Tantsou coast are a standing custom of the Great Lords, and they openly claim coastal lands that were once part of their ancestral province. The Empire treats this as piracy and insurrection; Jenchai treats it as the rightful reclamation of lands heaven intended for them.
 
-To the **south**, Jenchai trading ships reach Vedyara and sometimes Zerathian ports, participating in the wider eastern and Vilérian commerce from a safe distance: the archipelago is far enough east that no western power has ever sent an army against it.
+To the **south**, Jenchai trading ships reach Vedyara and sometimes Zerathian ports, and take part in the eastern and Vilérian trade from a safe distance: the archipelago is far enough east that no western power has ever sent an army against it.
 
 To the **north**, the archipelago's outer islands trail off into frozen seas the Jenchai rarely cross. What lies beyond is mostly legend.
 
@@ -91,7 +91,7 @@ Every summit shrine enters its mountain's year in the mountain record, and every
 - **Wejai's reef.** After each typhoon the reefs below the cape of [Wewo]{.name data-type="place/settlement"} on [[place-wejai|Wejai]] give up old wreckage that has lain years under water. Some of it is the planking of hulls of no make the shipwrights of the Nine know, pinned with wood instead of iron. The lord's officers take it under wreck-right, and the Tanchei of the summit enter it as the sea's tribute.
 - **Zenjai's watch.** Zenjai's record holds a standing order that a watch of the levy keep the north shore of [[place-zenjai|Zenjai]] through the months of ice. No entry in the record at [[place-buiwu|Buiwu]] says why, and each lord has kept it because the record orders it. The shore villages light no fire on the side that faces the ice in winter, and the watch reports lights far out on the ice in the deepest cold, where nobody lives.
 - **Zojai's quiet.** The court's record of [[place-zojai|Zojai]] enters tremors in every reign and no eruption since it opens. The shrines teach that the dragon whose name the mountain shares sleeps under it while the Emperor keeps to it, and that this is why the imperial person may not leave the mountain. The record school of the Tanchei says that Zojai is a spent mountain and that the custom grew from the name. The court has never tested either.
-- **The drowned.** The strait has wrecked every fleet the mainland has sent, and its pilots say that the dead of those fleets keep it. [[place-easternstrt|The Eastern Strait]] gives what the coasts have seen and the readings they argue.
+- **The drowned.** The strait has wrecked every fleet the mainland has sent, and its pilots say that the dead of those fleets keep it. [[place-easternstrt|The Eastern Strait]] records what the coasts have seen and the readings they argue over.
 
 The Nine do not agree on what any of this is. The shrines read each entry as the mountain or the lord's dead speaking, the record school reads it as rock, water and weather entered faithfully, and the mainland reads all of it as the disorder of a rebel province. The islands have no Wandwo at the center to classify it. A lord's Wandwo retainers serve his house, and the fishermen take their questions to the Ninwo of the islets.
 

@@ -34,7 +34,7 @@ He wants the town’s quays, lodgings and workshops to profit from the Arbitrato
 
 **The terrace.** His house’s working ground is the largest cut on the hill. He knows the distance from a block on the terrace to a load at the quarry quay, and the wages and teams required between them.
 
-**The guild hall.** Quarry interests hold two of the board’s seats. He relies on that support while making bargains with the harbor, chandlers, teamsters, glassworkers and gladiators represented around the table.
+**The guild hall.** The quarry houses hold two of the board’s seats. He makes his bargains around the table with the members for the harbor, chandlers, teamsters, glassworkers and gladiators.
 
 **The present term.** The board’s magistrates send a young furnace-hand to the arena over a theft his mother denies. [[being-nbrnfsnn|Niburan Fusanuni]], the free arena champion, seeks the truth about the accusation that put him there as a convict. Both inquiries bring petitioners to the guild hall.
 

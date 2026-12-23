@@ -98,7 +98,7 @@ The Svapnasari-sameja is a small, respected mystical sect centered on the [[lore
 
 The Sameja's temples stand at a remove from civic life: a monastery in the uplands, a tower at the edge of the desert, a walled compound in the quietest quarter of a city. The priests keep their own hours and often their own silence. The sect is small beside the [[affiliation-triyangagorvasutka|Triyanga-gorvasutka]], and its counsel carries weight all the same.
 
-Its relationship with the orthodox Triyanga-gorvasutka is cautious but cooperative. The orthodox hierarchy does not contest the Sameja's expertise on dreams, and the Sameja does not contest the orthodox hierarchy's authority over public religion. Each tradition has work the other could not do.
+The Sameja and the orthodox Triyanga-gorvasutka are wary of each other, and they work together. The orthodox hierarchy does not contest the Sameja's expertise on dreams, and the Sameja does not contest the orthodox hierarchy's authority over public religion. Each tradition has work the other could not do.
 
 ### Clergy
 
@@ -128,6 +128,6 @@ The [Order of the Crescent]{.name data-type="affiliation/order"} is an itinerant
 
 ### Geographic Presence
 
-Established Sameja monasteries sit in the northwest of the [[place-vedyarargn|Vedyara Region]], where the [[place-graznmntns|Grazian wall]] runs down into the desert margin of the [[place-dunharargn|Dunhara]]: in the broken uplands there, at a handful of edge-towns along the march road, and at one Pass-Shrine on the westernmost of the crossings. The rest stand in the quiet quarters of the oldest cities. Every major city has at least one Sameja-trained Dorshaka in civic residence, often attached to a royal or great-house household.
+Established Sameja monasteries sit in the northwest of the [[place-vedyarargn|Vedyara Region]], where the [[place-graznmntns|Grazian wall]] runs down into the desert margin of the [[place-dunharargn|Dunhara]]: in the broken uplands there, at a handful of edge-towns along the march road, and at one Pass-Shrine on the westernmost of the crossings. The rest stand in the quiet quarters of the oldest cities. Every major city has at least one Sameja-trained Dorshaka living in it, often attached to a royal or great-house household.
 
 The march suits the sect. It is the one part of the subcontinent where the orthodox hierarchy's public religion sits lightly and the traffic is caravan traffic that comes and goes, so a monastery can keep its own hours without anyone in a capital taking an interest.

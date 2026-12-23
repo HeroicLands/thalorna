@@ -391,7 +391,7 @@ Marrik Háravrel is a 41-year-old man of 5'11" and heavy build, with weathered, 
 
 # Dossier {#dossier}
 
-Marrik Háravrel is Sergeant-at-Arms of the embassy from [[place-dunavarre|Dúnavarre]] to Tantsou under [[being-arancelavren|Aran Kélavren]]. He oversees security and trains its guards.
+Marrik Háravrel is Sergeant-at-Arms of the embassy from [[place-dunavarre|Dúnavarre]] to Tantsou under [[being-arancelavren|Aran Kélavren]]. He keeps watch over the embassy and trains its guards.
 
 ## Plot Hooks
 
@@ -405,7 +405,7 @@ The road watch
 : Between [[place-beravel|Péravel]] and the high forest, Marrik wants the embassy's camps scouted a day ahead, and he asks for riders who know the country.
 
 :::secret {title="What he is really doing"}
-He secretly gathers intelligence. The retinue knows him as Sergeant-at-Arms; he deliberately confides his office as Spymaster only to [[being-arancelavren|Aran Kélavren]].
+He is also the embassy's Spymaster and gathers its secret news. The retinue knows him only as Sergeant-at-Arms, and he has told no one but [[being-arancelavren|Aran Kélavren]] of his second office.
 
-He does not know that [[being-loristaravel|Loris Taravel]] has learned his secret role and feeds him false intelligence. He underestimates the subtlety the work requires.
+He does not know that [[being-loristaravel|Loris Taravel]] has learned his secret office and feeds him false reports. Marrik believes the spying simpler than it is.
 :::

@@ -60,7 +60,7 @@ sohl: {system: {commonSkills: []}}
 
 A tutor of the Order, sitting down with a child whose talent has just been reported and entered on the register, says two things first: "You are not in trouble, and you are not a prisoner; you are on the list, which means nobody will come looking for you now. And you will never teach what we teach you to anyone who is not one of us: not your sister, not your mother, not your best friend, not one small trick. Everything else I tell you this year is detail."
 
-Those two sentences are the Thordimalon (the Arcane Order). It is the dominant arcane guild of the western part of the [[place-ankrscntnnt|Ankaris Continent]] and one of the most powerful institutions in the [[place-midhalnrgn|Midhalión Region]], and it holds a monopoly on the practice, research and teaching of arcane lore throughout the regions under its authority. Only members of the Order are sanctioned to practice magic; everyone else is subject to investigation, sanction and, if necessary, elimination.
+Those two sentences are the Thordimalon (the Arcane Order). It is the dominant arcane guild of the western part of the [[place-ankrscntnnt|Ankaris Continent]] and one of the most powerful institutions in the [[place-midhalnrgn|Midhalión Region]], and it holds a monopoly on the practice, research and teaching of arcane lore throughout the regions under its authority. Only members of the Order are sanctioned to practice magic; everyone else is subject to investigation, punishment and, if necessary, death.
 
 The Order is older than the [[affiliation-vylarinmpr|Vilérian Empire]] it serves. The Vilérian Republic chartered it in 73 BF, and when the Republic became an Empire in Year 1 of the Vilérian reckoning the Order had held its charter for seventy-three years. Outsiders dispute the date of the founding; the Order does not. Its headquarters is the domed chapter house on [Mernel]{.name data-type="place/feature"}, the Scholars' Hill of [[place-orzara|Orzara City]], where the Verdan Maldor sits, and more than seven centuries after the charter it is still, on paper, the College of Arcane Philosophy within the [[affiliation-panepistmm|Epistémion]].
 
@@ -72,7 +72,7 @@ The [[place-helionis|Helionite]] city-states were the leading seat of scholarshi
 
 ### The Wars of Viléria and Helionis
 
-The Vilérian Republic, by 400 BF the dominant military and economic power of the [[place-vylarianse|Vilérian Sea]], turned on [[place-helionis|Helionis]] in 335 BF and took the last of the city-states in 312 BF (see [[lore-helionscnq|the Conquest of Helionis]]). The conquest should have been straightforward. The legions were the finest in western Ankaris, and the Helionite poleis were divided and outmatched in open battle. But the city-states had mages, and they used them.
+The Vilérian Republic, by 400 BF the strongest power in war and trade on the [[place-vylarianse|Vilérian Sea]], turned on [[place-helionis|Helionis]] in 335 BF and took the last of the city-states in 312 BF (see [[lore-helionscnq|the Conquest of Helionis]]). The conquest should have been straightforward. The legions were the finest in western Ankaris, and the Helionite poleis were divided and outmatched in open battle. But the city-states had mages, and they used them.
 
 The wars were the most devastating magical conflict in western Ankarian history. The city-states loosed sorceries that shattered formations, poisoned the land, called storms and earthquakes, and killed on a scale no ordinary weapon could match. Mage-generals decided battles, and some became mage-warlords commanding forces their own city-states could not fully control. The Epistémion had theorized for generations about the ethical limits of arcane power, and it could do nothing to stop its own members from turning their knowledge to war.
 
@@ -132,7 +132,7 @@ The Order outlasted the Republic's change into the Empire and helped to bring it
 
 The Order sorts its members into four ranks, and the _zetmarendos_, elected for life, stands alone above them. Each rank has its own rights, duties and limits. A seat on the Verdan Maldor is an office held by a marendos, who remains a marendos when the seat passes to another.
 
-- **Kosthemoi** (sing. _Kosthemos_): Acolytes. The newly inducted, often children or adolescents identified as having arcane talent. They are evaluated, given basic instruction and brought into the Order's culture. They have no rights within the Order beyond instruction, and they may not practice magic unsupervised. Many never advance; those without enough talent or temperament are moved into clerical and other support work.
+- **Kosthemoi** (sing. _Kosthemos_): Acolytes. The newly inducted, often children or adolescents identified as having arcane talent. They are evaluated, given basic instruction and brought into the Order's culture. They have no rights within the Order beyond instruction, and they may not practice magic unsupervised. Many never advance; those without enough talent or temperament are moved into clerks' work and other service.
 
 - **Galethoi** (sing. _Galethos_): Apprentices. Those whose talent warrants formal training. Each is assigned to a marendos (master) as mentor, and the education combines arcane theory, practical instruction and, just as important, indoctrination in the Order's ways. A _galethos_ (student) may practice magic only under direct supervision. The apprenticeship usually lasts five to ten years; gifted students move faster and mediocre ones may languish far longer.
 
@@ -202,7 +202,7 @@ The [College of Thaumaturgy]{.name data-type="affiliation"}
 : general magical practice; the largest and most influential college
 
 The [College of Alchemy]{.name data-type="affiliation"}
-: transmutation, potion-craft and material science
+: transmutation, potion-craft and the study of materials
 
 The [College of Divination]{.name data-type="affiliation"}
 : prophecy, scrying and the interpretation of signs
@@ -217,7 +217,7 @@ Every member of the Order, from the lowliest _kosthemos_ to the _zetmarendos_, i
 
 **Do not be conspicuous. Do not bring attention or controversy upon the Order.**
 
-A member who draws public notice to the Order's work, whether by a spectacular display, a political indiscretion or simply being too visible, is a liability. The Order's power depends partly on mystique, and mystique depends on discretion. A mage who frightens the populace, antagonizes a local lord, or shows powers that make people ask whether the Order is too dangerous to tolerate threatens the institution itself.
+A member who draws public notice to the Order's work, whether by a spectacular display, a political indiscretion or simply being too visible, endangers it. The Order's power depends partly on mystique, and mystique depends on discretion. A mage who frightens the populace, antagonizes a local lord, or shows powers that make people ask whether the Order is too dangerous to tolerate threatens the institution itself.
 
 **You may never teach magic to anyone outside the Order.**
 
@@ -256,9 +256,9 @@ A typical chapter house is a walled compound, sometimes grand and sometimes mode
 
 Four things keep a chapter house running:
 
-- **Money.** Endowments gathered over centuries, fees for spellwork, income from properties and investments, and above all patronage. Wealthy individuals, noble families, merchant houses and governments support their local chapter in exchange for access. A patron who funds a library wing or endows a chair earns the right to request favors (a consultation, a divination, an enchantment) that the Order provides discreetly and at its own pace. The system is never a crude transaction. It runs on a fiction of scholarly generosity and grateful reciprocity, and everyone involved understands the exchange.
+- **Money.** Endowments gathered over centuries, fees for spellwork, income from lands and other holdings, and above all patronage. Wealthy individuals, noble families, merchant houses and rulers support their local chapter in exchange for its favor. A patron who funds a library wing or endows a chair earns the right to request favors (a consultation, a divination, an enchantment) that the Order provides discreetly and at its own pace. The system is never a crude transaction. It runs on a fiction of scholarly generosity and grateful reciprocity, and everyone involved understands the exchange.
 - **Clerks.** _Galethoi_ and _thermoi_ (adepts) are often employed or loaned as scribes, mathematicians, legal scholars, cartographers, translators and advisors in fields that have nothing to do with magic. A provincial court that cannot afford a full marendos, or does not want one, may still rely on Order-trained clerks to keep its accounts, draft its contracts and interpret its laws. The service buys more than goodwill: it embeds the Order in the administration of every community it touches, gives its junior members practical experience and the chapter an income, and places eyes and ears in every institution that matters.
-- **Schools.** Many chapter houses are the finest schools in their region, teaching mathematics, law, rhetoric, history, natural philosophy and languages to the children of patrons and local elites, with no arcane content at all. Through the schools the Order decides what gets taught: the legal principles its _thermoi_ instill in a generation of provincial magistrates, the histories its scholars write, the mathematics and philosophy it treats as the foundation of learning. A lord educated at the local chapter house thinks in categories the Order defined, remembers history the way the Order tells it and reasons about law the way the Order taught him, without ever learning a spell.
+- **Schools.** Many chapter houses are the finest schools in their region, teaching mathematics, law, rhetoric, history, natural philosophy and languages to the children of patrons and of the great local families, with no arcane content at all. Through the schools the Order decides what gets taught: the legal principles its _thermoi_ instill in a generation of provincial magistrates, the histories its scholars write, the mathematics and philosophy it treats as the foundation of learning. A lord educated at the local chapter house thinks in categories the Order defined, remembers history the way the Order tells it and reasons about law the way the Order taught him, without ever learning a spell.
 - **Knowledge of the powerful.** The marendoi know the secrets of the powerful, since divination finds out what people hide, hold debts of gratitude from patrons they have served, and keep up relations with every significant power in their region. They do not rule, which would be conspicuous. They advise, they know and they remember. A lord who crosses the local chapter may find that his court astrologer has urgent business elsewhere, that the ward on his treasury has lapsed, or that the Order's healers are regrettably unavailable when his heir falls ill.
 
 ### Regional Chapters
@@ -266,13 +266,13 @@ Four things keep a chapter house running:
 The Order keeps regional chapters in every significant city and territory within its sphere, and their strength varies enormously.
 
 [[place-orzara|Orzara]]
-: The Order's headquarters, the domed chapter house on Mernel, at maximum strength and influence. The Verdan Maldor meets here, and the head of the Sekran keeps the first file here.
+: The Order's headquarters, the domed chapter house on Mernel, at the height of its strength and influence. The Verdan Maldor meets here, and the head of the Sekran keeps the first file here.
 
 [[affiliation-provinclys|Alessa]]
 : The great chapters of the heartland, Velisara's fire-school the most famous of them, with the Sekran's regional office beside it.
 
 [[place-helionis|Helionis]]
-: Deeply rooted, as the intellectual birthplace of the Order, and among the most prestigious chapters, with the finest libraries and scholars. Local philosophical-magical traditions have negotiated autonomy, and the Sekran treads carefully. The chapter's oldest teaching line runs to Theradon, not Thirenae.
+: Deeply rooted, as the intellectual birthplace of the Order, and among the most prestigious chapters, with the finest libraries and scholars. Local schools of philosophy and magic have won the right to govern themselves, and the Sekran treads carefully. The chapter's oldest teaching line runs to Theradon, not Thirenae.
 
 [[affiliation-provincvld|Province of Salkalon]] and [[affiliation-provnchyln|Province of Hilen]]
 : Solid chapters with reliable imperial backing.
@@ -296,17 +296,17 @@ The Order keeps regional chapters in every significant city and territory within
 : No presence. The Nordmen have their own velvur traditions and no interest in southern magical bureaucracy.
 
 [[place-byzariargn|Bizaria Region]]
-: Small but growing. The League's commercial interests create demand for Order services.
+: Small but growing. The League's merchants have steady work for Order mages.
 
 ### Beyond Western Ankaris
 
 The Order has tried to extend its influence across the rest of Thalorna with mixed results. It calls these efforts alliances, and it offers learning, spellwork and the standing that comes of being tied to the most powerful arcane institution in the west. In practice it is looking for footholds from which to expand its monopoly, and most foreign powers see that clearly.
 
 [[affiliation-empireakhlth|Empire of Au'Khelathu]]
-: The Order has no presence in Au'Khelathu and no prospect of one. Its agents visit the delta ports as foreign scholars, agents of the Gar-Au's court shadow them while they are there, and the few who have tried to recruit Khelathi mages have been expelled. The Khelathi priestly-magical establishment is older, more deeply rooted and more powerful within its own borders than the Order, and it has no intention of ceding authority. The Order chafes and has no leverage to change the terms.
+: The Order has no presence in Au'Khelathu and no prospect of one. Its agents visit the delta ports as foreign scholars, agents of the Gar-Au's court shadow them while they are there, and the few who have tried to recruit Khelathi mages have been expelled. The Khelathi priestly-magical establishment is older, more deeply rooted and more powerful within its own borders than the Order, and it has no intention of ceding authority. The Order chafes and has no means to change the terms.
 
 [[affiliation-tantsouempr|Empire of Tantsou]]
-: The Order is all but forbidden. Its members are confined to walled envoys' compounds and are forbidden on pain of death to practice magic outside the walls. Tantsou's own arcane traditions are old and highly developed, and the imperial court takes the Order for foreign spies in scholars' robes. The Order keeps its compounds mainly to gather information and to keep a diplomatic presence.
+: The Order is all but forbidden. Its members are confined to walled envoys' compounds and are forbidden on pain of death to practice magic outside the walls. Tantsou's own arcane traditions are old and highly developed, and the imperial court takes the Order for foreign spies in scholars' robes. The Order keeps its compounds mainly to gather information and to keep envoys at the court.
 
 [[place-dunharargn|Dunhara Region]] and the [[place-khzryndsrtrgn|Khazrin Desert Region]]
 : A minimal presence. The desert peoples have their own traditions and no central authority for the Order to negotiate with. Individual agents sometimes travel the caravan routes at their own risk.
@@ -334,16 +334,16 @@ Recruitment
 : The preferred outcome. Most unsanctioned practitioners are simply enrolled in the Order, often on restrictive terms. This is especially common with children and adolescents who have manifested talent without anyone reporting them.
 
 Confiscation
-: Arcane materials, texts and artifacts held by unauthorized persons are seized and either destroyed or added to the Order's archives.
+: Arcane materials, texts and artifacts held by anyone off the register are seized and either destroyed or added to the Order's archives.
 
 Restriction
 : Practitioners who cannot or will not be enrolled may be placed under binding oaths or magical constraints that limit their abilities.
 
 Imprisonment
-: Persistent offenders and those judged dangerous are held in Order facilities, magical prisons kept at several places across western Ankaris.
+: Persistent offenders and those judged dangerous are held in the Order's own prisons, warded by magic, at several places across western Ankaris.
 
 Elimination
-: In extreme cases the Sekran is authorized to kill: rogue mages who threaten public safety, practitioners of categorically forbidden arts, and fugitives who resist everything else.
+: In extreme cases the Sekran is authorized to kill: rogue mages who endanger the people around them, practitioners of the anathema arts, and fugitives who resist everything else.
 
 ### Reputation
 
@@ -353,13 +353,13 @@ The Sekran also runs its own network of agents, informants and sympathizers acro
 
 ## Character
 
-The Order is ancient, conservative and institutional. It plans in decades and centuries. Internal deliberation can take years, and the Order's decision-making is famously slow. Its factions argue endlessly over doctrine, jurisdiction, the interpretation of arcane theory and the right response to every conceivable threat.
+The Order is ancient, conservative and institutional. It plans in decades and centuries. Its councils can deliberate for years, and the Order is famous for slow decisions. Its factions argue endlessly over doctrine, jurisdiction, the interpretation of arcane theory and the right response to every conceivable threat.
 
 Once the Order decides and sets itself in motion, it is patient and relentless, with resources most individuals and some nations cannot match. It does not forget, and it does not forgive defiance of its authority. A Sekran investigation may lie dormant for years and be reopened when new information comes to light or political conditions change.
 
-A long memory and caution have carried the Order through wars, dynastic changes and the rise and fall of nations. The same caution makes it slow to adapt to new magical discoveries, new political realities and new threats.
+A long memory and caution have carried the Order through wars, dynastic changes and the rise and fall of nations. The same caution makes it slow to adapt to new magical discoveries, new rulers and new threats.
 
-The shrewdest members of the Order have come to see, and never say aloud, that the Order may outlast the Empire that created it. Its chapters, colleges and practitioners span borders the legions can no longer defend. Its authority rests on more than imperial decree: on the universal need for magical services and the universal fear of magical chaos. Kings, princes and guild-masters who would never bow to a Vilérian emperor still send their talented children to Order academies, call on Order mages to ward their castles, and accept Order arbitration in arcane disputes.
+The shrewdest members of the Order have come to see, and never say aloud, that the Order may outlast the Empire that created it. Its chapters, colleges and practitioners span borders the legions can no longer defend. Its authority rests on more than imperial decree: on every ruler's need for magic and everyone's fear of magic run wild. Kings, princes and guild-masters who would never bow to a Vilérian emperor still send their talented children to Order academies, call on Order mages to ward their castles, and accept Order arbitration in arcane disputes.
 
 ## Relationship with the Vilérian Court
 
@@ -367,9 +367,9 @@ The Order and the [[affiliation-vylarinmpr|Vilérian]] state have been intertwin
 
 ### The Order as Imperial Instrument
 
-The Order is enormously valuable to the Empire, and the court knows it. Through the Order, Viléria projects power across northwestern Ankaris, even where the legions have no presence and the Orzas's writ has no legal force. A ruler under Order sanction can be crippled: court mages withdrawn, magical defenses stripped, arcane services cut off. The Empire uses the threat of censure as a diplomatic weapon, and more than one foreign prince has found that defying Vilérian interests means losing the most powerful magical institution on the continent.
+The Order is enormously valuable to the Empire, and the court knows it. Through the Order, Viléria reaches across northwestern Ankaris, even where the legions have no presence and the Orzas's writ has no legal force. A ruler under Order sanction can be crippled: court mages withdrawn, magical defenses stripped, arcane services cut off. The Empire uses the threat of censure as a diplomatic weapon, and more than one foreign prince has found that defying Vilérian interests means losing the most powerful magical institution on the continent.
 
-The Order supplies battlefield magic, intelligence through divination and arcane wards for the Empire's strongholds. Its endorsement lends a ruler or a policy legitimacy, and its disapproval can unsettle either. In return the Empire grants it legal authority, institutional protection, tax exemptions, and the political and military muscle to enforce the monopoly where the Order's own power is insufficient.
+The Order supplies battle magic, secrets learned by divination and arcane wards for the Empire's strongholds. Its endorsement lends a ruler or a policy legitimacy, and its disapproval can unsettle either. In return the Empire grants it legal authority, institutional protection, tax exemptions, and the political and military muscle to enforce the monopoly where the Order's own power is insufficient.
 
 ### Espionage and Counter-Espionage
 
@@ -379,7 +379,7 @@ The Order is not naive about this. Senior sekeroi and imperial spymasters watch 
 
 ### The Decline Problem, and the Opportunity
 
-The Empire's decline has strained the arrangement to its limits. As the Empire weakens, the Order's ability to project power through imperial channels shrinks. Former provinces such as [[place-provenzrgn|Provénzia Region]], [[place-tarvenirgn|Tarvénia Region]] and [[affiliation-cnfdrtntrzlnstts|Taruzel]] no longer accept Vilérian authority, and the Order's chapters there must negotiate their own terms with local powers.
+The Empire's decline has strained the arrangement to its limits. As the Empire weakens, the Order can do less and less through the Empire's officers. Former provinces such as [[place-provenzrgn|Provénzia Region]], [[place-tarvenirgn|Tarvénia Region]] and [[affiliation-cnfdrtntrzlnstts|Taruzel]] no longer accept Vilérian authority, and the Order's chapters there must negotiate their own terms with local powers.
 
 For some factions within the Order this is also an opportunity. The decline forces the Order to build direct relationships with the successor states, relationships that no longer pass through the Vilérian court. In Provénzia the Order works under royal oversight, and the Provénzian crown has come to depend on its services. In Taruzel the merchant guilds restrict the Order and also hire its mages. Even in Tarvénia, where the culture is deeply hostile to institutional magic, local lords quietly send their gifted children to Order academies rather than leave the talent untrained.
 

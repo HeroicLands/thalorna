@@ -29,13 +29,13 @@ A register-writer at the [[place-suryadvar|Suryadvar]] shrine, asked by a newcom
 
 The [Grazian Mountains]{.name ref=place-graznmntns} are the unaligned wall north of the Vedyari subcontinent and south of the [[place-khzryndsrtrgn|Khazrin Desert]]. [[place-tantsouregin|Tantsou]] lies north of the range's eastern reach. In the west the range ends in the foothills of the [[place-dunharargn|Dunhara]], and the road between Dunhara and Vedyara goes around it. The ridges answer to no state; the passes are watched by local guides, by the shrines at their summits, and by the occasional lowland garrison at their approaches.
 
-The summits stay under snow and glacier ice throughout the year, even when the lower passes briefly open in late summer, and the peaks catch the dawn an hour before the lowlands beneath them. The glaciers have held their valleys to the same shape since before the [[lore-flksenali|Senali]] arrived on the world, and their snowfields feed half the rivers of Vedyara and a meaningful share of the Khazrin's southwestern oases.
+The summits stay under snow and glacier ice throughout the year, even when the lower passes briefly open in late summer, and the peaks catch the dawn an hour before the lowlands beneath them. The glaciers have held their valleys to the same shape since before the [[lore-flksenali|Senali]] arrived on the world, and their snowfields feed half the rivers of Vedyara and a good share of the Khazrin's southwestern oases.
 
 Vedyari geographers write [the Grazian Range]{.name ref=place-graznmntns} in formal scholarship and [the Grazian Wall]{.name ref=place-graznmntns} in poetry. The foothill janpodas keep a dozen older names in their own dialect, each of them older than the classical Vedyari tongue and none of them translating cleanly.
 
-The range is impassable to organized travel for ten months of the year. Six crossings exist in its two thousand miles. Five are high passes, [[place-meghadvar|Meghadvar]], [[place-suryadvar|Suryadvar]], [[place-tamradvar|Tamradvar]], [[place-jnanadvar|Jnanadvar]] and [[place-shankhadvr|Shankhadvar]], each with a shrine at the summit that says its blessing over every caravan that attempts it. The sixth is [[place-gudesroad|the Guides' Road]], which no shrine blesses and no lowlander walks unled.
+The range is closed to caravans for ten months of the year. Six crossings exist in its two thousand miles. Five are high passes, [[place-meghadvar|Meghadvar]], [[place-suryadvar|Suryadvar]], [[place-tamradvar|Tamradvar]], [[place-jnanadvar|Jnanadvar]] and [[place-shankhadvr|Shankhadvar]], each with a shrine at the summit that says its blessing over every caravan that attempts it. The sixth is [[place-gudesroad|the Guides' Road]], which no shrine blesses and no lowlander walks unled.
 
-All six open briefly in late summer and are dangerous even then. A small population of mountain peoples, who live by guiding caravans across them, knows each road in detail. What crosses is silk and porcelain from Tantsou, gold and gems from Vedyara, and horses and silver from the Khazrin, in small, expensive shipments under the guides' protection. The loads are small, the goods costly and the price at the far end higher still.
+All six open briefly in late summer and are dangerous even then. A small population of mountain peoples, who live by guiding caravans across them, knows each road in detail. What crosses is silk and porcelain from Tantsou, gold and gems from Vedyara, and horses and silver from the Khazrin, in small, costly loads under the guides' protection, and the price at the far end is higher still.
 
 ## Geography
 
@@ -58,7 +58,7 @@ Scholars in Vedyara and in the Khazrin country name three sub-ranges:
 
 ## The Trans-Grazian Peoples
 
-A handful of mountain peoples live scattered across the range, in the few high valleys where sustained habitation is possible. They belong to none of the surrounding civilizations and recognize no outside authority. They are the trans-Grazian guides: [[affiliation-osketguides|the Osket]] of the western and central crossings and [[affiliation-hvarnguides|the Hvarn]] of the Eastern Reach. Without them there is no trans-Grazian trade, and with them it costs a thousand times what the goods are worth in the cities of origin.
+A handful of mountain peoples live scattered across the range, in the few high valleys where people can live the year round. They belong to none of the surrounding civilizations and recognize no outside authority. They are the trans-Grazian guides: [[affiliation-osketguides|the Osket]] of the western and central crossings and [[affiliation-hvarnguides|the Hvarn]] of the Eastern Reach. Without them there is no trans-Grazian trade, and they take roughly half of what each load is worth.
 
 They speak their own languages, [[skill-osketlng|Osket Language]] and [[skill-hvarnlng|Hvarn Language]], which are related to nothing in the lowland families and not to each other, and they keep their own austere religious traditions. Hereditary lines carry the detailed knowledge: the passes open in a given year, the loads a yak-route will take, and the weather signs that run ahead of the storms that close the high country in days.
 
@@ -78,7 +78,7 @@ Each people that looks at the range reads something different in it.
 
 - For the [[lore-vedyariclt|Vedyari]], specific Southern Wall peaks are the dwelling-places of [[affiliation-vrnkpnthn|Varnuka]] deities, and the glacier-springs that feed the great rivers are sites of major pilgrimage. The annual ascent-pilgrimages to the lower slopes draw hundreds of thousands of devotees in the favorable months.
 - For the Tellumi, the north face above the belt is the ancestral homeland, the country their forebears came down from in the first age, through Vurdish as the old houses tell it or by the Western Descent as the houses of the west tell it. Tellumi genealogies root themselves in the seven peaks of the north face, one to each princely house, and most of those peaks no living member of the house has seen.
-- For the [[affiliation-tribestrzd|Atarzád]], the range is theologically irrelevant. In their teaching, the land was promised to them at [[place-mountburqal|Mount Burqal]] in the southeastern Khazrin highlands, and the wall marks the southern edge of the geographic frame of the [Promise of the Tellumel]{.name data-type="lore"}.
+- For the [[affiliation-tribestrzd|Atarzád]], the range has no place in their faith. In their teaching, the land was promised to them at [[place-mountburqal|Mount Burqal]] in the southeastern Khazrin highlands, and the wall only marks the southern edge of the land named in the [Promise of the Tellumel]{.name data-type="lore"}.
 - For the trans-Grazian peoples themselves, the whole range is the dwelling-place of forces they call by names they do not share with outsiders. The rules a lowland caravan must keep to cross safely come from that reckoning, and outsiders are told what to do and not why.
 - For the [[lore-tantsouclt|Tantsou]] of the eastern frontier, the Eastern Reach is the western edge of the celestial empire's mandate, beyond which, in the standard Tantsou view, geography itself becomes increasingly suspect.
 
@@ -104,7 +104,7 @@ The cut passages, leveled caverns and sealed halls under the glaciers, [[place-g
 
 ## The Trade
 
-The trans-Grazian trade is what the range means economically to the lowland civilizations. Three to four caravans a year cross each of the six routes, in the favorable late-summer window. The goods are the high-value, low-weight specialties: silk and porcelain west, gold and gems east, and specialty medicines, manuscripts and certain ritual goods both ways.
+The trans-Grazian trade is what the lowland civilizations take from the range. Three to four caravans a year cross each of the six routes, in the few weeks of late summer when the roads open. The goods are costly and light: silk and porcelain west, gold and gems east, and rare medicines, manuscripts and certain ritual goods both ways.
 
 The guides take roughly half the value as their fee. The caravan organizers take the other half, and are usually Vedyari merchant houses based in [[affiliation-chendrapur|Chendrapur]] or one of the foothill janpodas.
 
