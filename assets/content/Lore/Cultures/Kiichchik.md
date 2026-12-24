@@ -117,7 +117,7 @@ data:
     - name: "Ts'umul'ob"
       definition: "The Blood-Workers, the warrior-priests of Ts'en'ul Tq'an who carry the priesthood's workings out of the cities onto the field; every one has taken a captive alive. The name is built on _ts'umul_, red, the root of _ts'umulal_, blood."
     - name: "Shaq'al'ob"
-      definition: "The Severers, the body of the priesthood that forbids: it pronounces the Blood-Denied sentence, witnesses the Sealed Chambers, and tries workings spoken on a closed day and every working by anyone who is not a priest. The name is built on _shaq'al_, apart from."
+      definition: "The Severers, the body of the priesthood that forbids: it pronounces the Blood-Denied sentence, witnesses the Sealed Chambers, tries workings spoken on a closed day, every working by anyone who is not a priest, and every Blood Flame kept without sanction. The name is built on _shaq'al_, apart from."
     - name: "Ts'ulamalbal"
       definition: "The Keepers of the Court, the priests of Ts'en'ul Tq'an who keep the ball-courts, where the game is a rite, a lawsuit and a sacrifice at once. The name means those who serve the court, from _ts'ulam_, to play, with _-al_ and _-bal_."
     - name: "Ch'um Ish'lan"

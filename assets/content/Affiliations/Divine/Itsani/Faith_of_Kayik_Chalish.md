@@ -63,6 +63,10 @@ data:
         description: >-
           Holds the obsidian mirrors and polished jade with which the sun's rays are drawn into tinder at the sixty-eight-year ceremony, and whenever a lost Blood Flame is kindled again. Held by a Ch'alishbal.
         heldBy: 3
+      Master of the Quenching:
+        description: >-
+          Leads the armed initiates who carry out the Severers' judgment on a Blood Flame kept without sanction: ends its working, puts out its fire, and breaks its hearth, its mirrors and its vessel. Held by a Ch'alishbal.
+        heldBy: 3
       Kindler:
         description: >-
           Runs the sacred fire from the pyramid to the hearths of the city when the new flame catches; the runners are chosen a year in advance. Held by a Tq'an'ik or a Ch'alishbal.
@@ -127,7 +131,7 @@ A priest coming on to the watch cuts for his own [[lore-bloodandfire#catalyst|ca
 
 The blood runs from the sacred vessel as a slow trickle through the whole day and night, one [[lore-bloodandfire#measure|measure]] a day. Many small gifts can make up the measure. A single feeding cannot stand in for the trickle, because a day's measure poured at one hour leaves the flame without blood for the rest of the day.
 
-Through [[lore-itsaniclndr#doors|the five doors]] the watch goes on as on any other day. No priest speaks a new working into the doors, but the working that keeps the flame alive is not new, and the priests of the watch hold it through all five.
+In an ordinary year the watch continues through all [[lore-itsaniclndr#doors|five doors]]. No priest speaks a new working into the doors, but the working that keeps the flame alive is not new. At the end of a round the priests end the working on the last door.
 
 ### The Cost to the City {#cost}
 
@@ -141,7 +145,9 @@ The Blood Flame dies when any one of its conditions fails, even while the wood s
 
 The Ch'alish Ch'ayik must first find the expiation, a human life. The Master of the Living Flame then kindles a new flame at the next clear sunrise, as [[mysticalability-itslivingflame|The Living Flame]] describes. Cloud, rain or a failure at the mirrors puts the kindling off to a later sunrise. A coal from the dead flame is only fire, and no Blood Flame can be lit from it.
 
-The faith teaches that a Blood Flame is a temple's to keep, under the hierarchy's sanction. A flame kept without that sanction is a matter for [[affiliation-shaqalob|the Severers]].
+### Flames Without Sanction {#unsanctioned}
+
+The faith teaches that a Blood Flame is a temple's to keep, under the hierarchy's sanction. A commission of [[affiliation-shaqalob|the Severers]] judges a flame kept without that sanction ([[affiliation-shaqalob#unsanctioned-flames|Flames Without Sanction]]), and the branch carries out the judgment. No Severer of the fire branch sits on such a commission. The **Master of the Quenching** leads armed initiates of the branch to the hearth. They end the working, put out the fire, and break the hearth, its mirrors and its vessel.
 
 ## Organization {#organization}
 
@@ -157,7 +163,7 @@ The fire-priests work in intimate coordination with the solar priests, for the s
 
 ## Relations
 
-With [[affiliation-tzenultqan|Ts'en'ul Tq'an]] the branch shares a premise, a set of flames and a precedence granted to no one else: at the [K'ayik Kul'al]{.name data-type="lore/custom"} ("the Living Flame") the highest fire-priests ascend the pyramid beside the Presiding Ch'alish Tq'an rather than behind him. In practice the solar branch supplies the sanction and the calendar, the fire branch supplies the mechanism, and the two are so closely wound together that in the smaller city-states they are staffed from the same families.
+With [[affiliation-tzenultqan|Ts'en'ul Tq'an]] the branch shares a premise, a set of flames and a precedence granted to no one else: at the [K'ayik Kul'al]{.name data-type="lore/custom"} ("the Living Flame") the highest fire-priests approach the hearth beside the Presiding Ch'alish Tq'an rather than behind him. In practice the solar branch supplies the sanction and the calendar, the fire branch supplies the mechanism, and the two are so closely wound together that in the smaller city-states they are staffed from the same families.
 
 Toward [[affiliation-tzuqilixbal|Ts'uqil Ish'bal]] the relationship is one of divided territory. Fire transforms and the earth dissolves, and the two branches have long since agreed that a body is the death-walkers' and an offering is the fire-keepers', with cremation practiced only where the Ish'bal'ob concede it. The [[affiliation-pikob|Pik'ob]]'s sky burials, which give a body to neither fire nor water, are the exception the fire-priests find hardest to accept.
 

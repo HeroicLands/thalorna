@@ -60,7 +60,7 @@ data:
         heldBy: 3
       First Severer:
         description: >-
-          Holds the law of the closed day, and brings to the Q'emul Tq'an every case that touches more than one city. Held by a Ch'alishbal or a Ch'alish Tq'an.
+          Holds the order's law over closed-day working, working without the right and Blood Flames kept without sanction, and brings to the Q'emul Tq'an every case that touches more than one city. Confirms every sentence on a whole community and takes it to the Q'emul Tq'an. Held by a Ch'alishbal or a Ch'alish Tq'an.
         heldBy: 3
       Warden of the Sealed Chambers:
         description: >-
@@ -105,9 +105,9 @@ At the top stands one more post. The **Q'emul Tq'an**, the Supreme Boundary, is 
 
 ## The Q'emul Tq'an
 
-The Q'emul Tq'an is chosen once in each round of sixty-eight years, after the [K'ayik Kul'al]{.name data-type="lore/custom"}, the Living Flame. Each Presiding Ch'alish Tq'an draws the new fire on his own city's pyramid. Then the **Keeper of the Conclave** summons them all to [[place-kultaqan|Kul'taq'an]], and each carries a coal of his city's new fire in a covered jar. They meet in [[place-tzomalchalix|the Sacred Foundation]] (Ts'omal Ch'alish), and the one they choose lays his coal on the precinct's hearth, where the others lay theirs on top of it. He holds the seat for the whole round, and may be chosen again after the next fire.
+The Q'emul Tq'an is chosen once in each round of sixty-eight years, after the [K'ayik Kul'al]{.name data-type="lore/custom"}, the Living Flame. Each Presiding Ch'alish Tq'an draws the new fire at his own city's hearth. Then the **Keeper of the Conclave** summons them all to [[place-kultaqan|Kul'taq'an]], and each carries a coal of his city's new fire in a covered jar. They meet in [[place-tzomalchalix|the Sacred Foundation]] (Ts'omal Ch'alish), and the one they choose lays his coal on the precinct's hearth, where the others lay theirs on top of it. He holds the seat for the whole round, and may be chosen again after the next fire.
 
-His authority is the hierarchy's and not a city's. He consecrates every Presiding Ch'alish Tq'an, and a city whose hierarch he has not consecrated has a high priest the other cities do not recognize. He rules on every dispute between one city's priesthood and another's. He names the First Severer, and he consecrates the First of the Star House and the First of the Blood-Workers when their own bodies have chosen them. He does not fix any city's calendar, which is each Presiding Ch'alish Tq'an's work, and he cannot choose the head of the Star House, which elects its own.
+His authority is the hierarchy's and not a city's. He consecrates every Presiding Ch'alish Tq'an, and a city whose hierarch he has not consecrated has a high priest the other cities do not recognize. He rules on every dispute between one city's priesthood and another's. He alone sanctions a Blood Flame in a place that has none, because a new flame takes villages from another city's flame. Every sentence on a whole community for a flame kept without sanction comes before him ([[affiliation-shaqalob#unsanctioned-flames|Flames Without Sanction]]). He names the First Severer, and he consecrates the First of the Star House and the First of the Blood-Workers when their own bodies have chosen them. He does not fix any city's calendar, which is each Presiding Ch'alish Tq'an's work, and he cannot choose the head of the Star House, which elects its own.
 
 He holds no army and takes no tribute beyond the estates of the Sacred Foundation, kept by the **Steward of the Sacred Foundation**. The Ts'enmah of Ish'ilankul's cities treat him as their own, and the other realms resent it. When a Q'emul Tq'an dies within the round, the Presiding Ch'alish Tq'an of Kul'taq'an holds the seat until the next fire, and the conclave that follows it is usually asked to confirm him.
 
@@ -191,7 +191,7 @@ The Ts'enmah has no court above his high priest and no appeal anywhere. He stand
 
 A Ts'enmah can pay, give captives, raise a new stair for the temple or humble himself in a rite. He can ask the Q'emul Tq'an to hear the dispute. The Q'emul Tq'an rules between cities, though, and not between a lord and his high priest. The Ts'enmah's strongest hold is the voice he is allowed in the choice of the next high priest.
 
-The Living Flame is the next moment at which every sanction is seen. The people hold that the sun's sanction stands for another round once each city's new fire is drawn. The Presiding Ch'alish Tq'an draws it on his own pyramid. A Ts'enmah in a quarrel with his high priest therefore has reason to settle it before the next flame, which falls in 658 AF.
+The Living Flame is the next moment at which every sanction is seen. The people hold that the sun's sanction stands for another round once each city's new fire is drawn. The Presiding Ch'alish Tq'an draws it at his own city's hearth. A Ts'enmah in a quarrel with his high priest therefore has reason to settle it before the next flame, which falls in 658 AF.
 
 :::secret {title="What the Sun Lords do not know"}
 A Presiding Ch'alish Tq'an is not always sincere when he withdraws a sanction. A high priest who wants a pliable heir can let the Reckoner find no open day for a lord who has done nothing wrong. He then says the gods have turned away. A Voice of Succession who takes gifts can be moved toward a declaration the gods did not give. The Game Master decides in each case whether a withdrawal is the gods' will, a high priest's ambition or a lord's own error.
@@ -220,7 +220,7 @@ Across the branches stand three bodies that belong to the hierarchy as a whole, 
 | --------------------------------------------------- | -------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------- | ------------------------------------------- |
 | [[affiliation-ishilanshulum\|The Star House]]       | _Enables_: computes the day-tables for every city the cords reach                            | [[place-kankul2\|K'ankul]]                                                 | The Q'emul Tq'an, through its Envoy         |
 | [[affiliation-tsumulob\|The Blood-Workers]]         | _Harnesses_: carries the workings onto the field and dedicates captives where they are taken | [[place-ishtalhun\|Ishtal'hun]] and [[place-qptlulneok\|Q'aptel'ul Ne'ok]] | The Q'emul Tq'an, for its ledger            |
-| [[affiliation-shaqalob\|The Severers]]              | _Forbids_: tries every closed-day working and pronounces the Blood-Denied sentence           | Every city                                                                 | The Q'emul Tq'an, through the First Severer |
+| [[affiliation-shaqalob\|The Severers]]              | _Forbids_: tries forbidden workings and unsanctioned flames, and pronounces the sentence     | Every city                                                                 | The Q'emul Tq'an, through the First Severer |
 | [[affiliation-tzumaqkalanil\|The Ts'umaq K'alanil]] | _Has broken_: works on no day the tables open, and something follows when it does            | None                                                                       | No one                                      |
 
 One order carries the hierarchy's word rather than its workings. The [[affiliation-chumishlan|Ch'um Ish'lan]], the Swift Word, is the road priests' relay. A fast closed net of the sun's ordained runners carries the hierarchy's own letters on the Ember Roads. A slow open post carries anyone's messages from shrine to shrine along the common roads, for a fee.
