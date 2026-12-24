@@ -18,4 +18,4 @@ data:
 sohl: {}
 ---
 
-Orelene is a rare silvery metal, harder than steel, that master smiths smelt and work into ingots and ornamental pieces. Its pale sheen and its durability make it the most prized of all metals, sought by weaponcrafters and the crown alike. Only the wealthiest treasuries and greatest nobles can afford orelene in any quantity.
+Orelene is a rare silvery metal, harder than steel, that only Khazari smiths can smelt. Master smiths then work it into ingots and ornamental pieces. Its pale sheen and its durability make it the most prized of all metals, sought by weaponcrafters and the crown alike. Only the wealthiest treasuries and greatest nobles can afford orelene in any quantity.

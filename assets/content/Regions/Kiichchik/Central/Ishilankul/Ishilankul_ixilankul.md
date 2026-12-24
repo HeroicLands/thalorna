@@ -35,7 +35,7 @@ data:
       - level: 4
         title: P'ik'ulbal
         description: >-
-          A guildsman: a feather-worker, stone-cutter, lapidary or potter of a craft ward, where a whole ward works one craft, keeps its patron's shrine and pays its tribute in its work.
+          A guildsman: a feather-worker, stone-cutter, lapidary or potter of a craft ward, where a whole ward works one craft, keeps its patron's shrine and pays its tribute in its work. He wears his guild's tattoo on the forehead or the face.
       - level: 5
         title: Ts'omilbal
         description: >-

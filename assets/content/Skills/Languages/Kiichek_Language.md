@@ -1816,6 +1816,62 @@ data:
     - {form: sh'ukak, class: n, field: Everyday speech, gloss: barrier, concept: barrier}
     - {form: shikum, class: n, field: Everyday speech, gloss: wood, concept: wood}
     - {form: kulum, class: n, field: Everyday speech, gloss: stone; rock, concept: [stone, rock]}
+    - form: k'ayikul
+      class: n
+      field: Everyday speech
+      gloss: peridot
+      note: The fire stone, which comes out of the black stone of the burning mountains; the gem of the land.
+      built: [k'ayik, kulum]
+      source: {kind: coined}
+    - form: ha'maqul
+      class: n
+      field: Everyday speech
+      gloss: opal
+      note: The rainbow stone, for the colors it flashes.
+      built: [ha'maq, kulum]
+      source: {kind: coined}
+    - form: shikul
+      class: n
+      field: Everyday speech
+      gloss: garnet
+      note: The seed stone, for its dark red rounded crystals.
+      built: [shikik, kulum]
+      source: {kind: coined}
+    - form: ishul
+      class: n
+      field: Everyday speech
+      gloss: diamond
+      note: The star stone, hard and clear.
+      built: [ish, kulum]
+      source: {kind: coined}
+    - form: shilikul
+      class: n
+      field: Everyday speech
+      gloss: sapphire
+      note: The blue stone.
+      built: [shilik, kulum]
+      source: {kind: coined}
+    - form: ts'umkul
+      class: n
+      field: Everyday speech
+      gloss: ruby
+      note: The red stone.
+      built: [ts'umul, kulum]
+      source: {kind: coined}
+    - form: k'otsul
+      class: n
+      field: Everyday speech
+      gloss: agate
+      note: The knotted stone, for its bands that ring it like tied cords.
+      built: [k'otsik, kulum]
+      source: {kind: coined}
+    - form: ch'upkul
+      class: n
+      field: Everyday speech
+      gloss: zeolite
+      note: The white stone, whose crystals grow in the hollows of dark stone.
+      built: [ch'upul, kulum]
+      source: {kind: coined}
     - {form: kulishal, class: n, field: Everyday speech, gloss: metal, concept: metal}
     - form: p'uqulal
       class: n

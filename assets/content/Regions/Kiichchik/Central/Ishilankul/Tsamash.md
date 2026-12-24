@@ -24,7 +24,7 @@ In the middle of the market plaza of Tsa'mash stands a rock. It is a dome of dar
 
 ## The Market
 
-The market meets every day, and on the market days of the twenty-day cycle, which it shares in turn with [[place-kultaqan|Kul'taq'an]], it takes over the whole plaza and the streets around it. Each ring around the rock sells one kind of thing. The innermost ring sells jade and feathers. Then come cloth, obsidian from [[place-ishtalhun|Ishtal'hun]], salt, pottery, maize and beans, and at the outer edge slaves and dogs. A trader who sets out his goods in the wrong ring is moved, and a trader who argues is fined.
+The market meets every day, and on the market days of the twenty-day cycle, which it shares in turn with [[place-kultaqan|Kul'taq'an]], it takes over the whole plaza and the streets around it. Each ring around the rock sells one kind of thing. The innermost ring sells jade, [[lore-kiichmatcult#gems|gems]] and feathers. Then come cloth, obsidian from [[place-ishtalhun|Ishtal'hun]], salt, pottery, maize and beans, and at the outer edge slaves and dogs. A trader who sets out his goods in the wrong ring is moved, and a trader who argues is fined.
 
 Cacao is money in Tsa'mash. A load of cloth or a jar of honey is priced in beans and paid in beans, counted out by the hundred on a mat, and small change is a handful of them. The merchant guild judges its own members, and its judges sit on a platform cut into the side of the rock, where any buyer may bring a complaint against a seller. They hear it at once, standing, and their sentence is carried out before the market closes. A seller who gives short measure loses his goods. A seller who passes false beans loses his place in the market for a year.
 

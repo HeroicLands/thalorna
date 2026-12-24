@@ -52,6 +52,22 @@ data:
       definition: "Cacao beans as money: the small money of every heartland market and of wages and small tribute, counted by the twenty, the four hundred and the eight thousand."
     - name: "ha'nakel"
       definition: "Jade, the green stone, named for _ha'nak_, green: the money of lords, passed by weight, with its color and cutting counting for as much."
+    - name: "k'ayikul"
+      definition: "Peridot, the fire stone, the gem of the land, which comes out of the black stone of the burning mountains. The name joins _k'ayik_, a flame, to _kulum_, stone."
+    - name: "ha'maqul"
+      definition: "Opal, the rainbow stone, for the colors it flashes. The name joins _ha'maq_, a rainbow, to _kulum_, stone."
+    - name: "shikul"
+      definition: "Garnet, the seed stone, for its dark red rounded crystals. The name joins _shikik_, seed, to _kulum_, stone."
+    - name: "ishul"
+      definition: "Diamond, the star stone, hard and clear. The name joins _ish_, a star, to _kulum_, stone."
+    - name: "shilikul"
+      definition: "Sapphire, the blue stone. The name joins _shilik_, blue, to _kulum_, stone."
+    - name: "ts'umkul"
+      definition: "Ruby, the red stone. The name joins _ts'umul_, red, to _kulum_, stone."
+    - name: "k'otsul"
+      definition: "Agate, the knotted stone, for its bands that ring it like tied cords. The name joins _k'otsik_, a cord, to _kulum_, stone."
+    - name: "ch'upkul"
+      definition: "Zeolite, the white stone, whose crystals grow in the hollows of dark stone. The name joins _ch'upul_, white, to _kulum_, stone."
     - name: "ha'kin"
       definition: "A mirror; it names Mirror Mountain, _Ha'kin Ts'ultel_, the hill of standing obsidian and mica slabs in the Ash Country, each polished on both faces."
     - name: "k'otsel"
@@ -172,6 +188,8 @@ Wrongs are judged by the same measure. Theft is a debt the victim never agreed t
 
 Success is a long name and a clear account. A commoner's name has two elements, and a person who rises earns a third: a knight raised for his captives, a priest at ordination, a noble at birth. The full name is the only one knotted into the [[skill-ktzlcrdscrpt|census cords]], and the first element alone is the house name, used by kin, by equals and by those above, and never by anyone below. A person's standing is plain from which name the street uses: _Ch'akul_ to his household, _Ch'akul Ts'ultel Tsul_, with the title after it, to everyone beneath him.
 
+Standing also shows on the body. Many nobles bear ritual scars on the face. At ceremonies a noble wears a plumed headdress and a mantle with padded shoulderboards, and the royal houses wear the broadest. A craftsperson wears the tattoo of a guild on the forehead or the face, where anyone can see it ([[lore-kiichmatcult#marks|Kì'ìch'chik Material Culture]]).
+
 Failure is to be struck off. Every free person (_ts'omalil_) is on a ward's roll, with a field from the ward's common land and a share of its labor, its tribute and its levy. A household that cannot pay its tribute sells its labor, and then a member of itself, into slavery for the debt, and buys him back when it can. A person whose crime the ward refuses to answer for is struck from the roll and becomes a _Ts'ikalbal_, one put outside, with no field, no ward temple and no shelter that anyone owes him, and any household may take him as a slave.
 
 The Kì'ìch'chik value most a debt paid early, an exact count, a captive taken alive, maize, cacao and jade, and a steady hand at the moment of the blood. They value least the hoard, waste, a kill where a capture was possible, and a person who keeps no account and so can never be paid or asked to pay. They prize being on time above almost everything. A runner who was never once late is praised at his funeral for that before anything else.
@@ -268,7 +286,7 @@ Many Kì'ìch'chik hold that some souls come again in a later age. The priests d
 
 Coming again is a different thing from the passage below. A soul that passes through Ch'al Ts'umaq comes out reborn on the far side, within its own age. A soul that comes again returns in a later creation, after its whole world has ended. The Kì'ìch'chik say "reborn" for the first and "come again" for the second.
 
-The signs people point to are small, and none of them is a promise. A child dreams of a place nobody has told her of. A man knows a craft he was never taught. A temper or a fear runs in a person the way it ran in nobody else in the house. Nobody claims to remember a whole earlier life, and nobody comes back from the dead. The [[affiliation-tzumaqkalanil|Serpent Awakeners]] teach that a prepared soul can cross into the next age unchanged, and the priesthood counts the teaching heresy.
+The signs people point to are small, and none of them is a promise. A child dreams of a place nobody has told her of. A man knows a craft he was never taught. A temper or a fear runs in a person the way it ran in nobody else in the house. Nobody claims to remember a whole earlier life. Ordinary belief holds that the dead do not come back, and only the forbidden rites of the Serpent Awakeners draw a soul back. The [[affiliation-tzumaqkalanil|Serpent Awakeners]] teach that a prepared soul can cross into the next age unchanged, and the priesthood counts the teaching heresy.
 
 A case from a ward of Ish'ilankul shows how far the readings can part. A girl of six wakes from the same dream for a month. A city stands under water, and her own hands tie a cord. She then ties a knot that no cord-keeper of the ward was taught. Her grandmother says she has come again from an age that ended in the drowning tide. A dream-keeper of [[affiliation-naliktzuqal|Nal'ik Ts'uqal]] says the dream belongs to one of the household's dead and sends the family to the death-walkers. A serpent-keeper says that no soul of a dead sun lives in this one, and that the girl watched a cord-keeper as an infant and forgot it.
 
@@ -349,6 +367,9 @@ The blind spot is the one the ledger cannot see. The Warden of the Debt announce
 
 [[skill-kiichek|Kì'ì'chek Language]]
 : the tongue, its names and its house names
+
+[[lore-kiichmatcult|Kì'ìch'chik Material Culture]]
+: the sacred stones, the gems, the metals, Orelene, ceremonial dress, scars and tattoos
 
 [[affiliation-ixilankul|Ish'ilankul]]
 : the paramount realm, its wards and its houses of youths

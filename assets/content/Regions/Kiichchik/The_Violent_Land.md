@@ -195,7 +195,7 @@ The Khazari keep hidden strongholds in the mountains. Each is more an outpost th
 
 The Khazari come to the mountains for one thing, a heavy gray ore that the Kì'ìch'chik call useless rock. The Kì'ìch'chik cannot make anything of it, and they keep the Khazari from it wherever they can. The struggle never ends. The Khazari keep their outposts hidden and defended at the places where the ore lies.
 
-The Kì'ìch'chik value the metal that the Khazari make of the ore, which is [[miscgear-mithral|Orelene]]. They get it by killing Khazari and raiding their settlements, or from traders and other peoples who have it. Orelene is sacred, and the priesthood controls it.
+The Kì'ìch'chik value the metal that the Khazari make of the ore, which is [[miscgear-orelene|Orelene]]. They get it by killing Khazari and raiding their settlements, or from traders and other peoples who have it. Orelene is sacred, and the priesthood controls it.
 
 :::secret
 The Khazari have no amity with the humans of the land, and they hold them in low regard. They keep to outposts because the land is hostile to them as well. They stay for the land's minerals, some of which are hard to find anywhere else, and they speak with their own kind outside the continent in their own way.

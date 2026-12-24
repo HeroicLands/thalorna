@@ -37,7 +37,7 @@ Cloth dyed with cochineal and woven with a Ts'enmah's seals is not money. It is 
 
 Jade (_ha'nakel_), the green stone, is the money of lords. It passes by weight, but its color and cutting count for as much: a deep, clear green outweighs a cloudy one many times over, and a carved bead or ear-spool of K'ankul work is worth more than the stone in it. A Sun Lord's treasury holds jade, cloth and feathers, and the gifts by which one city acknowledges another are counted in jade. A K'ankul scribe's knowledge is reckoned worth its weight in jade. Only the quetzal feather is worth more.
 
-Gold and silver pass by weight as jade does. The smiths of [[place-nekiahkul|Ne' Ki'ahkul]] work them into ceremonial objects and jewelry, never into money, and the iron and steel of the southern forges are blades, not payment.
+Gold and silver pass by weight as jade does. The smiths of [[place-nekiahkul|Ne' Ki'ahkul]] work them into ceremonial objects and jewelry, never into money, and the iron and steel of the southern forges are blades, not payment. Orelene is a sacred metal, and the priesthood controls it ([[lore-kiichmatcult#orelene|Kì'ìch'chik Material Culture]]).
 
 ## The Market and the Levy
 
