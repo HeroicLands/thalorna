@@ -29,12 +29,18 @@ The realm of [[affiliation-kankul|K'ankul]] keeps its people out of the old jung
 
 The realm's books call the custom an understanding with the people of the forest. They do not say when it was made or by whom. No Senalo has come out of the forest to speak of it within any reckoning the realm keeps, and the realm has never asked for one.
 
+## History {#history}
+
+:::secret {title="History"}
+The Senali left Lirnasto after the destruction that ended the age before this one, when the quakes and fire of the land brought down their hearths.
+:::
+
 ## The Present {#present}
 
 The custom holds, and the realm's hunger for maize land leans on it every dry year. The towns along the forest's edge press close, and the Ha'nalmah who keep the line have more households to turn back each season. A Kulmah's foresters mark a stand for burning, the Ts'enmah sends a man to stop them, and the old trees stand. Nothing has answered the foresters, and the Ha'nalmah of the edge towns read that silence as a debt that the realm is slow to count.
 
 :::secret {title="The grove with no people"}
-The Senali left Lirnasto after the destruction that ended the age before this one, when the quakes and fire of the land brought down their hearths. The grove is abandoned in the sense described under [[lore-flksenali#abandoned-groves|Abandoned Groves]]. It still turns trespassers, it still holds the dead of the conclave in its web, and it shrinks a little each year. Its hearths stood around a cenote the realm's priests have never found.
+The grove is abandoned in the sense described under [[lore-flksenali#abandoned-groves|Abandoned Groves]]. It still turns trespassers, it still holds the dead of the conclave in its web, and it shrinks a little each year. Its hearths stood around a cenote the realm's priests have never found.
 
 The custom is a keeping without its other party. The realm's people believe someone answers a breach, and nobody does. The Game Master decides what a fire in the old trees brings: nothing, a Senali envoy come back for the dead, or something else drawn to the old ground.
 :::

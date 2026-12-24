@@ -25,6 +25,12 @@ A traveler can pole a canoe along the swamp's western channels for days. In the 
 
 The people nearest the swamp are the hunters and fishers of the plateau's eastern rim, who go down in the dry season for feathers, hides and fish and keep to the swamp's edges. They say that the deep swamp belongs to the heron people, that a hunter who follows the herons inward comes home empty-handed and days late, and that nothing worse happens to him. They leave the deep swamp alone. The water priestesses of [[place-ixkulchalix|Ishkul Ch'alish]] count the swamp among the lowland's waters and hold no rite in it. Neither the Ts'enmah of [[affiliation-kuxiixbal|K'ushi Ish'bal]] nor the temples have ever sent anyone to the swamp's people, and none has ever come up to the plateau.
 
+## History {#history}
+
+:::secret {title="History"}
+The Senali left Ilkaivesto after the destruction that ended the age before this one.
+:::
+
 ## The Present {#present}
 
 Traffic toward the waste presses on the swamp's edge. Expeditions outfitting at the plateau look for a way around the fee at the gate of Shelem Ch'alish, and a feather-trader's double price for white heron plumes sends the rim hunters farther into the deep swamp than they would otherwise go. The rim hunters take the plumes from the edges, and the best plumes grow in the deep.
@@ -32,7 +38,7 @@ Traffic toward the waste presses on the swamp's edge. Expeditions outfitting at 
 The swamp keeps its rule for those who go in after them: a hunter who follows the herons inward comes home empty-handed and days late, and nothing worse happens to him. The rim hunters say so with some pride, and a few of them have begun to say it with doubt.
 
 :::secret {title="The grove with no people"}
-The Senali left Ilkaivesto after the destruction that ended the age before this one. The grove is abandoned in the sense described under [[lore-flksenali#abandoned-groves|Abandoned Groves]]. No Keeper steers it, so the network herds a hunter at random and sets him down at a channel he knows, days late. The herons roost on, and the dead of the conclave lie in the grove's earth.
+The grove is abandoned in the sense described under [[lore-flksenali#abandoned-groves|Abandoned Groves]]. No Keeper steers it, so the network herds a hunter at random and sets him down at a channel he knows, days late. The herons roost on, and the dead of the conclave lie in the grove's earth.
 
 The hunter who followed the trader's plumes is lost in the deep swamp, and the Game Master decides whether the grove sets him down in time.
 :::
