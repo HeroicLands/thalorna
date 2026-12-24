@@ -2,6 +2,6 @@
 "thalorna": patch
 ---
 
-**Adventurer’s Guides**
+**Literature and verse**
 
-- The Jenchai guide has a wide whirlpool banner. The full lettered image appears in *A Verse of the Eastern Strait*.
+- The Jenchai guide has a wide whirlpool banner. The full lettered image appears in _A Verse of the Eastern Strait_.
