@@ -26,7 +26,7 @@ permissions:
 
 jobs:
     stamp:
-        uses: HeroicLands/.github/.gitea/workflows/stamp-release-milestones.yml@804819c755fbfac6518da4c695bca1a58016cbf8 # main
+        uses: HeroicLands/.github/.gitea/workflows/stamp-release-milestones.yml@5516ccd1f71187575da42f1d90a94afe32892523 # main
         with:
             tag: ${{ inputs.tag }}
             dry-run: ${{ inputs.dry-run }}

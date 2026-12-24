@@ -159,16 +159,62 @@ or public publication as complete.
 ## Publish images manually
 
 The `publish-cdn.yml` workflow is manual and independent of every site
-job. Its `dest` choice defaults to `internal`; choose `cloudflare` for public
-R2 publication. The default dry run lists the selected set/name and transformed
-uploads without writing. Internal writes use the named
-`PREVIEW_SSH_PRIVATE_KEY`; Cloudflare uses the named `CDN_ENDPOINT`,
-`CDN_BUCKET`, `CDN_ACCESS_KEY_ID` and `CDN_SECRET_ACCESS_KEY` inputs. The shared
-adapter supplies the pinned SSH alias for atlas's forced-rrsync destination.
+job. It publishes the pictures in one release's website image ZIP. It builds no
+pictures of its own.
 
-The underlying commands are `package-build cdn publish --dest internal` and
-`package-build cdn publish --dest cloudflare`, with the workflow's
-set/name and dry-run options. Publish required images to the chosen CDN as an
+### Prepare the release
+
+The workflow needs a published GitHub release of `HeroicLands/thalorna`. A
+draft release does not count. The release must carry two assets, even for a
+dry run:
+
+- `thalorna-website-<version>.zip`, the website image ZIP.
+- `thalorna-website-<version>.zip.sha256`, its checksum file.
+
+The release workflow attaches both assets only when its `website-images` input
+is `true`. This repository leaves that input off by default, so a normal
+release has neither asset. Set `website-images: true` under `with:` in
+`release.yml` before the release you want to publish is cut.
+
+### Start the workflow
+
+Fill in the workflow's inputs:
+
+- `tag` is the release tag, such as `v1.4.2`.
+- `checksum` is the SHA-256 of the ZIP. Open the `.sha256` file and copy the
+  first field of its line, the 64 hexadecimal digits before the file name.
+- `dest` defaults to `internal`. Choose `cloudflare` for public R2
+  publication.
+- `set` and `name` are the set file's name and the set's display name.
+- `dry-run` defaults to `true`.
+
+The workflow downloads the ZIP from the release and checks the ZIP against the
+pasted checksum. It publishes nothing unless they match. A dry run lists the
+selected set and name and the uploads it would make, and writes nothing.
+
+### Secrets
+
+The workflow passes each secret by name. Internal writes use
+`PREVIEW_SSH_PRIVATE_KEY`. Cloudflare writes use `CDN_ENDPOINT`, `CDN_BUCKET`,
+`CDN_ACCESS_KEY_ID` and `CDN_SECRET_ACCESS_KEY`. The shared adapter supplies
+the pinned SSH alias for atlas's forced-rrsync destination.
+
+`PACKAGE_BUILD_GITHUB_API_TOKEN` is optional. It is a read-only GitHub token
+that raises the GitHub API rate limit. The download step sends it only to
+`https://api.github.com`.
+
+### The underlying command
+
+The workflow runs `package-build cdn publish`. The command needs the ZIP's
+path, and the `.sha256` file must sit beside the ZIP:
+
+```sh
+npx package-build cdn publish --dest internal \
+  --zip thalorna-website-1.4.2.zip --set alt-art.json \
+  --name "Thalorna — illustrated" --dry-run
+```
+
+Use `--dest cloudflare` for R2. Publish images to the chosen CDN as an
 explicit operation. Site builds and page deployment neither stage an automatic
 asset closure nor fetch fallback images or start a CDN publication.
 

@@ -1,8 +1,14 @@
 name: Publish pictures to the CDN
 
-# Uploads every Thalorna picture to the CDN and writes the named asset set of
-# the art the module leaves out. Started by hand only; no build or release runs
-# it. A dry run, the default, lists what would upload and writes nothing.
+# Uploads the pictures from a Thalorna release's website image ZIP to the CDN
+# and writes the named asset set of the art the module leaves out. Started by
+# hand only; no build or release runs it.
+#
+# The operator enters the release tag, such as `v1.4.2`, and pastes the SHA-256
+# from the `.sha256` file attached beside that release's website ZIP. The shared
+# workflow downloads the ZIP from the GitHub mirror's release for that tag and
+# publishes nothing unless the ZIP matches the pasted hash. A dry run, the
+# default, lists what would upload and writes nothing.
 
 on:
     workflow_dispatch:
@@ -13,6 +19,14 @@ on:
                 default: internal
                 type: choice
                 options: [internal, cloudflare]
+            tag:
+                description: The release tag whose website image ZIP is published, such as `v1.4.2`.
+                required: true
+                type: string
+            checksum:
+                description: The SHA-256 of the release's website image ZIP, from its `.sha256` file.
+                required: true
+                type: string
             set:
                 description: The set file's name under the package's CDN root.
                 required: true
@@ -34,9 +48,11 @@ permissions:
 
 jobs:
     publish:
-        uses: HeroicLands/.github/.gitea/workflows/publish-package-cdn.yml@804819c755fbfac6518da4c695bca1a58016cbf8 # main
+        uses: HeroicLands/.github/.gitea/workflows/publish-package-cdn.yml@5516ccd1f71187575da42f1d90a94afe32892523 # main
         with:
             dest: ${{ inputs.dest }}
+            tag: ${{ inputs.tag }}
+            checksum: ${{ inputs.checksum }}
             set: ${{ inputs.set }}
             name: ${{ inputs.name }}
             dry-run: ${{ inputs.dry-run }}
@@ -47,3 +63,4 @@ jobs:
             CDN_BUCKET: ${{ secrets.CDN_BUCKET }}
             CDN_ACCESS_KEY_ID: ${{ secrets.CDN_ACCESS_KEY_ID }}
             CDN_SECRET_ACCESS_KEY: ${{ secrets.CDN_SECRET_ACCESS_KEY }}
+            PACKAGE_BUILD_GITHUB_API_TOKEN: ${{ secrets.PACKAGE_BUILD_GITHUB_API_TOKEN }}
