@@ -163,4 +163,4 @@ sohl:
         defense: {blockMod: 0, counterstrikeMod: 0}
 ---
 
-A slender thrusting spear with a leaf-shaped blade and decorative tassel, the Qiang is a polearm that gives reach and flexibility. The silk wrapping and tassel prevent blood from fouling the grip while serving to signal and distract in melee.
+The Qiang is a slender thrusting spear with a leaf-shaped blade and a decorative tassel, and it gives its wielder reach and flexibility. The silk wrapping and the tassel keep blood from fouling the grip. In melee, the wielder uses the tassel to signal and distract.

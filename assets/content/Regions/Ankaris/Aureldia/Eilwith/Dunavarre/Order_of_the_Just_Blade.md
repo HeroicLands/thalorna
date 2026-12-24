@@ -81,7 +81,7 @@ Chaplain of the Order
 
 **Two names for one war.** The Order calls the war a crusade. Its chaplain preaches it as the light of Árdavon carried to a people outside every oath and law, and the knights who ride west believe it. The Seilvri call it the Hunting, and on the western estates and in [[place-wraymouth|Reimauth]] many of the same people who honor the Order call the war a murder.
 
-**The cost.** The road eats men, oxen and silver, and the Synod's [[being-halvrasenvl|Bursar]] has asked the Knight-Marshal how many more summers it needs. The Order wants a larger muster this year and a final campaign into the heart of Teilvari.
+**The cost.** The road costs men, oxen and silver, and the Synod's [[being-halvrasenvl|Bursar]] has asked the Knight-Marshal how many more summers it needs. The Order wants a larger muster this year and a final campaign into the heart of Teilvari.
 
 **The Umbral Court.** The Order hunts [[affiliation-umbralcourt|the Umbral Court]] and has sympathizers of the Court in its own ranks.
 

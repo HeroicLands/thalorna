@@ -7874,7 +7874,7 @@ Provenzal is soft and sung, the coast speech of courtly verse. Its consonants we
 
 **Endings.** Provenzal words end in _-a_, _-e_, _-el_, _-or_, _-ena_ or _-is_. Lyric and courtly words take _-eza_.
 
-**What Provenzal leaves out.** It has no _th_ or _dh_, which soften to _t_ and _d_. It has no _kh_ or _gh_, no _zd_, and no _-os_ from [[skill-helonclng|Helonik Language]].
+**What Provenzal leaves out.** Everyday Provenzal words have no _th_ or _dh_, which soften to _t_ and _d_. Some fixed phrases, borrowings and names keep them, such as the formal greeting _genthe korthe_ and the sample phrases below. It has no _kh_ or _gh_, no _zd_, and no _-os_ from [[skill-helonclng|Helonik Language]].
 
 ## Phonology
 
@@ -7952,7 +7952,7 @@ _Eza cho kerate kete rozon ol tolkemon?_ asks “How many pots do you have?”, 
 
 _Ez varelin_ answers yes, “It is true”; _ar ez_ answers no, “It is not so”. _Varlai ez_ emphatically confirms “Indeed”, while _eza varlai?_ asks “Really?” _Sa cho dokate, de dumva ez soltere_ means “According to what you say, this house is large”: it reports your claim without verifying it. _Sa okandon_ qualifies an apparent truth, as things look. _Jo dokate talv ar chesdande_ offers a guess, a tentative answer without knowing. _Jo lendate varelon: de dumva ez soltere_ sets that claim down as an assumption or premise. _Setdokandon_ is an intentional lie; _setdochemon_ is an untrue assertion that may instead be a mistake. Neither is mere lack of confidence.
 
-_Jo tigate ul cho lokate_ means “I go and you come”. _Jo ar tigate ul cho ar lokate_ negates both events: “I do not go, nor do you come”. _Jo sistete oleti cho lokate_ means “I wait because you come”. _Zai cho lokate, ta jo sistete_ means “If you come, then I wait”. In _zai cho ar lokate, ta jo tigate_, “Unless you come, I go”, the condition is your not coming and the consequence is my going. _Zai denon ar ez ta jo tigate_ gives the alternative consequence: “If this is not so, then I go; otherwise I go”.
+_Jo tigate ul cho lokate_ means “I go and you come”. _Jo ar tigate ul cho ar lokate_ negates both events: “I do not go, nor do you come”. _Jo sistete oleti cho lokate_ means “I wait because you come”. _Zai cho lokate, ta jo sistete_ means “If you come, then I wait”. In _zai cho ar lokate, ta jo tigate_, “Unless you come, I go”, the condition is your not coming and the consequence is my going. _Zai denon ar ez ta jo tigate_ gives the alternative consequence: “If this is not so, then I go”.
 
 _Narti cho lokate, jo tigate_ means “Although you come, I go”; _nartir ritavon, jo tigate_, “Despite danger, I go”. _Cho lokate; nartai jo tigate_ says “You come; however, I go”. _Jo avete tigate; aletai jo sistete_ says “I want to go; instead, I wait”. _Jo marendate ta jo dunate tavate_ gives a purpose: “I learn so that I can act”. In these examples _ta_ introduces either a condition's consequence or a purpose, with each complete clause giving its own subject and action.
 
@@ -8069,7 +8069,7 @@ Revotandis, Zedimis, Ortemandis, Malvotis, Talotis, Kiramis, Melvarandis, Tulemi
 
 In a merchant's house in [[place-jalnazdal|Jalnasdal]], a boy of twelve is learning to say the same thing twice. His tutor gives him a word, _nasdal_, the court where his father's suits are heard, and then its learned twin, _nasdalo_, the court of record the notaries write in; then _docheme_, a speech, and _dochemo_, an oration of the kind the academies teach. By the end of the lesson he can hear which of the two a man has chosen, and why, and what it says about him. That is most of what a Provénzian education is for.
 
-This is the word-hoard of Provenzal, the tongue of the Provénzians. It is the daughter of ancient Vilari that changed most in its sounds. It made articles of all three of the old pointing words, softened its consonants between vowels and let the `n` between two vowels fall, leaving the vowel before it nasal. It has taken words twice from outside. The empire's law books gave it a learned layer, so that many words stand in two forms, the inherited one and the one the notaries took back. The fey-touched north gave it the words for light, dream, longing and song, which is why its lyric has its own sound.
+This is the word-hoard of Provenzal, the tongue of the Provénzians. It is the daughter of ancient Vilari that changed most in its sounds. It made articles of all three of the old pointing words, softened its consonants between vowels and let the `n` between two vowels fall, leaving the vowel before it nasal. It has taken words twice from outside. The empire's law books gave it a learned layer, so that many words stand in two forms, the inherited one and the one the notaries took back. The fey-touched north gave it the words for light, dream, longing and song, and its poetry draws on them.
 
 ## How to read the dictionary {#how-to-read-the-dictionary}
 

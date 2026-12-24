@@ -407,9 +407,7 @@ Dhanesar holds the office of **Koshadyoksha** in [[affiliation-bhumipal|Bhumipal
 
 ## Background
 
-Dhanesar rose through the treasury of [[place-sandyapur|Sandyapur]] as a clerk of the mint and became its superintendent. The Koshadyoksha of Bhumipal reads the revenue and the charge against it at the end of each season, and his accounts have never been proved wrong.
-
-Nobody likes to hear them.
+Dhanesar rose through the treasury of [[place-sandyapur|Sandyapur]] as a clerk of the mint and became its superintendent. The Koshadyoksha of Bhumipal reads the revenue and the charge against it at the end of each season, and his accounts have never been proved wrong. Nobody at court likes to hear them.
 
 ## Psyche
 

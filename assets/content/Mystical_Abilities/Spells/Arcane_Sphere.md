@@ -22,6 +22,6 @@ sohl:
 #   name: Bubble
 ---
 
-To cast Arcane Sphere, the caster speaks a word of containment, and a sphere of crystalline arcane force snaps shut around the target in a shimmering shell. Blows land on it without breaking it, projectiles glance away, and hostile magic scatters across its curve. The sphere moves with the subject inside and holds over any ground and in any situation.
+To cast Arcane Sphere, the caster speaks a word of containment, and a sphere of crystalline arcane force snaps shut around the target in a shimmering shell. Blows land on it without breaking it, projectiles glance away, and hostile magic scatters across its curve. The sphere moves with the subject inside and holds on any ground.
 
-Nothing passes through the sphere in either direction. The subject inside is safe from every attack, and for the same reason cannot attack, cast a spell outward or even speak to those outside. The air inside is finite, and it sets a natural limit on how long the enclosure can last. The caster can dismiss the sphere at will. A powerful, concentrated blow from outside can shatter it. Some practitioners use the sphere against enemies, shutting enemies inside while allies deal with other threats.
+Nothing passes through the sphere in either direction. The subject inside is safe from every attack, and for the same reason cannot attack, cast a spell outward or even speak to those outside. The air inside is finite, so the sphere can last only as long as that air does. The caster can dismiss the sphere at will. A powerful, concentrated blow from outside can shatter it. Some casters shut an enemy inside the sphere while their allies deal with other threats.

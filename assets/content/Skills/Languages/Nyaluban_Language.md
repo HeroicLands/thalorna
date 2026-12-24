@@ -7028,9 +7028,9 @@ Nyáluban is a tongue of the Nyáluban (isolate) family. Fluency measures how mu
 
 ## Overview
 
-Nyáluban is the principal language of the [[affiliation-nylbtrblntn|Nyáluba Tribal Nation]], a confederation of communities occupying the southern reaches of the [[place-xerathia|Zerathia]] continent. Spoken by an estimated 2-3 million people across dispersed communities, Nyáluban is an oral language with no writing tradition of its own, transmitted through memory, song, and ceremonial recitation rather than through written texts. The Nyáluban keep their knowledge in speech, memory and communal recitation.
+Nyáluban is the principal language of the [[affiliation-nylbtrblntn|Nyáluba Tribal Nation]], a confederation of communities occupying the southern reaches of the [[place-xerathia|Zerathia]] continent. Spoken by an estimated 2-3 million people across dispersed communities, Nyáluban is an oral language with no writing tradition of its own, transmitted through memory, song, and ceremonial recitation rather than through written texts.
 
-Nyáluban can be drummed as well as spoken: its drum and tone signals carry complex messages over long distances across the savanna and through forested regions. The drum speech, the tonal phonology and a rich metaphorical vocabulary together set Nyáluban apart among the world's languages.
+Nyáluban can be drummed as well as spoken. Its drum and tone signals carry complex messages over long distances, across the savanna and through the forests. Its vocabulary is rich in metaphor.
 
 ## How Nyáluban sounds
 
@@ -7152,7 +7152,7 @@ Different drum types (bass drums, talking drums, pitch-varying drums) produce di
 Analysis reveals:
 
 Initial Clusters
-: Only a nasal followed by a stop or affricate: mb-, mp-, nd-, nt-, nk-, nj-, nz-. No word opens on a fricative and a stop (sp-, st-, sk-) or on a fricative and a nasal
+: Only mb-, mp-, nd-, nt-, nk-, nj- and nz-. No word opens on a fricative and a stop (sp-, st-, sk-) or on a fricative and a nasal
 
 Syllable Structure
 : Open: every syllable is a consonant and a vowel (CV) or a vowel alone (V). A nasal before a stop is the onset of the syllable that follows it, so mb, nd, nk and nj open syllables rather than close them. A consonant may take a glide (w or y) after it, as in bw or ly. No cluster joins a fricative to a stop

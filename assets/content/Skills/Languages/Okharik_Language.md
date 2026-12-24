@@ -5132,7 +5132,7 @@ Unlike its neighbors, Okharik has developed a robust oral tradition alongside wr
 
 Okharik is the tongue of the savanna clans and their temple-cities.
 
-**The vowels.** _a_, _o_, _e_ and _i_, open and even.
+**The vowels.** _a_, _o_, _e_, _i_ and _u_, open and even.
 
 **The consonants.** _ng_, _mb_, _nd_, _zh_, _sh_, _k_, _r_, _m_ and _b_.
 
@@ -5140,7 +5140,7 @@ Okharik is the tongue of the savanna clans and their temple-cities.
 
 **Coining.** A new word may open on _mb_, _nd_, _ng_, _nk_ or _nt_, and may use _ngw_, as in _ngwelo_.
 
-**Endings.** Okharik words end in _-ing_, _-ari_, _-oro_, _-el_ or _-u_.
+**Endings.** Common endings include _-ing_, _-ari_, _-oro_, _-el_ and _-u_.
 
 ## Phonology
 
@@ -5236,7 +5236,7 @@ Okharik predominantly follows a **Subject-Verb-Object (SVO)** order in declarati
 
 ### Proto-Okharik
 
-Okharik is an isolate language with uncertain external relationships. Okharik may have ancient connections to languages of the far south (possibly related to [[skill-nyalbnlng|Nyáluban]] or other Central Zerathian languages), but evidence is sparse and speculative. Its isolate status has made it a focus of intense linguistic study, as it may represent a linguistic refuge population.
+Okharik is an isolate language with uncertain external relationships. Okharik may have ancient connections to languages of the far south (possibly related to [[skill-nyalbnlng|Nyáluban]] or other Central Zerathian languages), but evidence is sparse and speculative. As an isolate, it may preserve the speech of a refuge population.
 
 ### Classical Period (Age of Kingdoms)
 

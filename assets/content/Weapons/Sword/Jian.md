@@ -163,4 +163,4 @@ sohl:
         defense: {blockMod: 0, counterstrikeMod: 0}
 ---
 
-A straight double-edged blade narrow and supple, the jian rewards skill and timing over strength. The blade tapers gradually to a leaf point, suited equally to the cut and the thrust. Duelists prize the jian for its responsiveness and the way it reads an opponent's intent through the guard's contact.
+The jian is a straight, double-edged blade, narrow and supple, and it depends on skill and timing more than strength. The blade tapers gradually to a leaf point and serves the cut and the thrust equally. Duelists prize the jian because it responds quickly and lets them sense an opponent's intent through contact at the guard.
