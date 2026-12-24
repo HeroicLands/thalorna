@@ -104,6 +104,26 @@ The tables travel as conclusions. A city receives its days and never the arithme
 
 What the tables cannot do, the house says plainly. They are computed for the cities the cords reach. Past the end of the Ember Roads, at sea out of sight of a shrine and south of [[place-qptlulneok|Q'aptel'ul Ne'ok]], the tables give fewer answers with every day's distance, and of [[place-xelemixbalrgn|Shelem Ish'bal Region]] they give none. The house does not say why. It says that the tables give no answer there, and it refuses to compute one.
 
+## One Prediction, Traced {#trace}
+
+The house can say that an eclipse will come. It does not say what the eclipse means. The case below follows one eclipse from the sighting stones to a levy, a wedding and a quarrel over an heir. The war month of the present year has a partial eclipse of the sun, and the city is [[affiliation-neokbaate|Ne'ok Ba'ate]].
+
+1. **Observation.** The astronomers of the observatories keep nightly entries at the sighting stones, and every entry is sent to K'ankul, including the nights that record nothing.
+2. **Prediction.** At K'ankul the **Ts'obanal** carry the counts forward, and a Table-Maker joins them into the eclipse for one city. A second reckoner works the same figures, and the **Keeper of Errors** enters any difference beside a name. The First of the Star House signs the result. Anyone who watches the sky on the day can check it, and the house is held to it. A reckoner who hides a miss is Struck from the Tables.
+3. **Notice.** The Swift Word carries the prediction to the city's Reckoner of Conjunctions, who checks it against his own stones. He gives it to the Presiding Ch'alish Tq'an and announces nothing.
+4. **Interpretation.** The Presiding Ch'alish Tq'an decides what the eclipse means for the reign. The faith holds that on such a day the god of night and water takes part of the day from the fire god. The high priest may read it as a warning to the Ts'enmah, as a sign for the harvest or as no sign at all. No one can check this step against the sky.
+5. **Declaration.** Three days before the eclipse, the Presiding Ch'alish Tq'an announces the day and his reading from the stair. The city hears one plain order: the sun will be bitten at noon, so keep under a roof, let the hearth burn and begin nothing that day.
+
+The household hears step 5. Only the priests and the reckoners know steps 1 to 4, and they know which readings the high priest set aside.
+
+Here the reading at Ne'ok Ba'ate is a warning to the Ts'enmah. [[being-ishkulnktsl|Ishkul Ne'ok Ts'ultel]] had called his levy for the first days of the war month, and the eclipse falls on the day it was to march. The levy waits for the next open day. A farmer's household in a village below the pyramid had paid the solar priests for the day of its son's wedding, and the order closes that day too. The family moves the wedding, and the priests keep the fee. A faction at court has begun to say that the sun has turned from the Ts'enmah. It wants his brother, [[being-nkqptlishb|Ne'ok Q'aptel Ish'bal]], to replace the Ts'enmah's son as heir.
+
+The astronomers' branch holds that the eclipse is a count come round and that it carries no warning. The solar priests of the same city disagree among themselves. The Presiding Ch'alish Tq'an keeps the reading he chose.
+
+:::secret {title="Why the reading was chosen"}
+The Presiding Ch'alish Tq'an of Ne'ok Ba'ate has had a letter from Ish'ilankul, and the reading is not wholly his own. Ish'ilankul wants the isthmus cities to send what they owe before the next Living Flame, and a chastened Ts'enmah is easier to bargain with. The high priest also half believes the reading. He saw the sun go dim in his own youth, and a lord fell within the year. The astronomers know the eclipse was ordinary. The First of the Star House cannot contradict the high priest, and a reckoner who says so aloud is overruled, as astronomers have been before. The case sets no outcome. The Game Master decides whether the Ts'enmah submits, whether the faction at court has a leader and whether Ne'ok Q'aptel Ish'bal wants any part of it.
+:::
+
 ## Recruitment and Standing
 
 The house takes children. Parents bring a child with a head for figures to an observatory's steps at the new year, the city's astronomers set a first examination, and the best of each year are sent to K'ankul as **Children of the Steps**. Birth counts for nothing. The child of a salt-boiler and the son of a Ts'enmah sit the same examination, and the house's records show more of the first than of the second at every rank above Copyist.

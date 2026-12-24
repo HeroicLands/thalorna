@@ -36,7 +36,7 @@ data:
       - level: 4
         title: Ch'alish Tq'an
         description: >-
-          "Sacred Boundary"—high priest of a temple complex, who alone performs the great sacrificial rites at the turning of the cosmic cycles and holds the calculations that predict when an age will end.
+          "Sacred Boundary"—high priest of a temple complex, who alone performs the great sacrificial rites at the turning of the cosmic cycles.
     offices:
       Reckoner of Conjunctions:
         description: >-
@@ -56,7 +56,7 @@ data:
         heldBy: 3
       Voice of Succession:
         description: >-
-          Puts the question to the gods when a Ts'enmah dies and declares whether the heir is sanctioned. Held by a Ch'alish Tq'an.
+          Puts the question to the gods when the city's Ts'enmah dies and declares whether the heir is sanctioned. Held by a Ch'alish Tq'an.
         heldBy: 4
       Keeper of the Codices:
         description: >-
@@ -84,7 +84,7 @@ data:
         heldBy: 3
       Presiding Ch'alish Tq'an:
         description: >-
-          The Ch'alish Tq'an of the city-state's solar pyramid, first among its hierarchs: he fixes the calendar for the whole city, presides at the K'ayik Kul'al, and rules whether the gods approve a Ts'enmah's succession. Held by a Ch'alish Tq'an.
+          The Ch'alish Tq'an of the city-state's solar pyramid, first among its hierarchs: he fixes the calendar for the whole city, presides at the K'ayik Kul'al, and confirms the Voice of Succession's declaration on a Ts'enmah's heir. Held by a Ch'alish Tq'an.
         heldBy: 4
   seat: null
   population: {actual: null}
@@ -119,7 +119,7 @@ The Itsani faith is the unified religious tradition of the [[place-kiichchik|Kì
 
 Unlike the Aureldian tradition, where separate and often competing priesthoods serve individual gods, the Itsani faith is a single religious institution. There is one priesthood, one hierarchy, one cosmic framework. The ten gods are aspects of one divine order, and the faithful do not "choose" a god to follow. A Kì'ì'chek farmer is Itsani. He calls upon [[lore-puqilchaqundty|P'uqil Ch'akun]] when the rains are late, [[lore-tzuqilixbaldty|Ts'uqil Ish'bal]] when his mother dies, [[lore-tzenultqandty|Ts'en'ul Tq'an]] at the solstice, and [[lore-xaqikhanaldty|Shaq'ik Ha'nal]] when his wife labors in childbirth. The gods are not rivals but the interlocking parts of a single cosmic machine, and the priesthood that serves them is trained in the whole of it.
 
-This unified structure gives the Itsani priesthood extraordinary power. Where an Aureldian city might see the priests of one god balanced against the priests of another, a Kì'ì'chek city-state has a single priestly caste that controls the calendar, manages the temples, interprets the celestial cycles, oversees the sacrifices, and mediates between every aspect of divine power and mortal need. The priesthood rivals—and in many city-states exceeds—the authority of the temporal rulers. No seed is planted, no war declared, no marriage consummated, no king crowned, and no building begun without the priests first consulting the celestial cycles to determine whether the day is auspicious. The priestly caste therefore holds a monopoly on the timing of every significant human act, and with it a political power no Ts'enmah can rule without.
+This unified structure gives the Itsani priesthood extraordinary power. Where an Aureldian city might see the priests of one god balanced against the priests of another, a Kì'ì'chek city-state has a single priestly caste that controls the calendar, manages the temples, interprets the celestial cycles, oversees the sacrifices, and mediates between every aspect of divine power and mortal need. The priesthood stands above the temporal rulers, who govern at its sufferance. No seed is planted, no war declared, no marriage consummated, no king crowned, and no building begun without the priests first consulting the celestial cycles to determine whether the day is auspicious. The priestly caste therefore holds a monopoly on the timing of every significant human act, and with it a political power no Ts'enmah can rule without.
 
 ### Theology
 
@@ -141,7 +141,7 @@ The scale and form of sacrifice varies enormously across the Kì'ìch'chik conti
 
 The Itsani priesthood is organized in a three-tier hierarchy that mirrors the structure of the cosmos itself:
 
-**Ch'alish Tq'an** ("Sacred Boundary")—the high priests, one for each major temple complex. The Ch'alish Tq'an is the supreme intermediary between the celestial powers and the mortal world. They alone perform the great sacrificial rites that mark the turning of the cosmic cycles, and they alone possess the most secret astronomical knowledge—the calculations that predict eclipses, planetary conjunctions, and the alignment of the celestial bodies that determine when an age will end. In many city-states, the Ch'alish Tq'an holds authority equal to or greater than the Ts'enmah (king). When a king dies, it is the Ch'alish Tq'an who determines whether the gods approve the succession of the heir—a power that has elevated and destroyed dynasties.
+**Ch'alish Tq'an** ("Sacred Boundary")—the high priests, one for each major temple complex. The Ch'alish Tq'an is the supreme intermediary between the celestial powers and the mortal world. They alone perform the great sacrificial rites that mark the turning of the cosmic cycles, and they alone declare in public what the heavens mean for the city. The astronomers and the Star House compute the eclipses and conjunctions, and the Ch'alish Tq'an interprets them and announces the reading. The Ts'enmah (king) governs at the sufferance of the Ch'alish Tq'an. When a king dies, the city's Voice of Succession, who is a Ch'alish Tq'an, puts the question of the heir to the gods and declares the answer, and the Presiding Ch'alish Tq'an confirms it. That power has elevated and destroyed dynasties.
 
 **Ch'alishbal** ("Sacred Servant")—the ordained priests who maintain the temples, perform daily rituals, instruct the faithful, manage the calendar's application to daily life, and conduct the astronomical observations that keep the calendar accurate. The Ch'alishbal are trained from childhood in mathematics, astronomy, theology, writing, and the interpretation of celestial signs. They are the scribes, the astronomers, the keepers of the codices, and the administrators of the temple economy.
 

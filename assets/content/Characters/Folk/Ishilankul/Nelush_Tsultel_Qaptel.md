@@ -50,7 +50,7 @@ Nelush Ts'ultel Q'aptel is the First Severer of [[affiliation-shaqalob|the Sever
 
 ## Background
 
-He was a priest of the death-walkers' branch, raised to the order as a Hearer and to Speaker of the Sentence in his own city before the Q'emul Tq'an named him First. The order takes the second account of the south, kept by the Wardens of the Sealed Chambers, as the foundation of its law: the waste is what a working spoken on a closed day released. He has read the account and pronounced the Blood-Denied sentence more often than any living Severer.
+He was a priest of the death-walkers' branch, raised to the order as a Hearer and to Speaker of the Sentence in his own city before the Q'emul Tq'an named him First. The order takes the second account of the south, kept by the Wardens of the Sealed Chambers and not taught to the cities, as the foundation of its law. He has read the account and pronounced the Blood-Denied sentence more often than any living Severer.
 
 ## Psyche
 
@@ -60,7 +60,7 @@ He is quiet, exact and merciless in judgment, and kind to the families of the pe
 
 ### Motivation
 
-He wants no closed-day working to go unsentenced, because he believes the south is what one such working did.
+He wants no closed-day working to go unsentenced, because of what the Wardens' account has taught him.
 
 ### Strengths
 

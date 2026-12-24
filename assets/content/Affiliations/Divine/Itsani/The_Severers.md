@@ -103,7 +103,11 @@ So the order tries the closed day and the unlicensed working. An unlicensed work
 
 The sentence is the **Blood-Denied**, the lowest rung of the priesthood's ladder: barred from offering blood, from the calendar and from the funerary rites. The **Speaker of the Sentence** pronounces it before the temple, with the condemned's lineage present, and the Kì'ì'chek count it the one sentence that outlives the body. Death may follow it. Death never replaces it.
 
-The Severers hold a reason for the law that the rest of the priesthood is not asked to share. They take the account the Wardens of the Sealed Chambers keep, that an earlier age's count was broken by a working spoken on a closed day, as the law's foundation, and every Hearer is taught it in his first year. The order treats it as the reason a closed-day working is not one priest's error but a danger to the age.
+The Severers hold a reason for the law that the rest of the priesthood is not asked to share. It comes from the account that the Wardens of the Sealed Chambers keep, and every Hearer is taught it in his first year.
+
+:::secret {title="The reason for the law"}
+The account says that an earlier age's count was broken by a working spoken on a closed day. The order takes it as the law's foundation. It treats it as the reason a closed-day working is not one priest's error but a danger to the age.
+:::
 
 ## What the Order Forbids
 

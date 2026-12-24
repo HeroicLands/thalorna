@@ -3,7 +3,7 @@ shortcode: ishmntshl
 name: {full: "Ish'mel Ne' Toshel"}
 type: being
 subType: npc
-description: "The Voice of Succession of the Itsani priesthood at Kul'taq'an, who puts the question to the gods when a Ts'enmah dies and declares whether the heir is sanctioned."
+description: "The Voice of Succession of the Itsani priesthood at Kul'taq'an, who puts the question to the gods when the Ts'enmah of Kul'taq'an dies and declares whether the heir is sanctioned."
 tags: []
 data:
   icon: icon-delapouiteperson
@@ -46,11 +46,11 @@ Ish'mel Ne' Toshel is a 62-year-old woman who stands 5'3" tall with a light buil
 
 **Age 62. Voice of Succession of the Itsani priesthood at Kul'taq'an. Wants no heir named before the signs are read.**
 
-Ish'mel Ne' Toshel is the Voice of Succession of [[affiliation-itsanpnthn|the Itsani Pantheon]]. When a Ts'enmah dies she carries the question of the heir to the gods in a night's rite at [[place-kultaqan|Kul'taq'an]], and her declaration at dawn is what the Presiding Ch'alish Tq'an confirms. The rite takes the whole night, and the household that has no word by sunrise knows the answer is not what it hoped.
+Ish'mel Ne' Toshel is the Voice of Succession of [[affiliation-itsanpnthn|the Itsani Pantheon]]. When the Ts'enmah of [[place-kultaqan|Kul'taq'an]] dies she carries the question of the heir to the gods in a night's rite, and her declaration at dawn is what the city's Presiding Ch'alish Tq'an confirms. Every other city has a Voice of Succession of its own, and she serves Kul'taq'an alone. The rite takes the whole night, and the household that has no word by sunrise knows the answer is not what it hoped.
 
 ## Background
 
-She has given the answer many times, and almost always the heir the lords expected was the heir she declared. The other two are the reason lords send gifts to her household when a Ts'enmah falls ill. She refuses every gift and writes down who sent it.
+She has given the answer many times, and almost always she declared for the heir the lords expected. Twice she declared for an heir the lords had not expected. That is why they send gifts to her household when a Ts'enmah falls ill. She refuses every gift and writes down who sent it.
 
 :::secret {title="The gifts she keeps"}
 Her book of gifts lists every lord who sent her anything in the last twenty years, and the Q'emul Tq'an's inner circle has asked for a copy.
@@ -95,5 +95,5 @@ Lords whose heirs she has refused.
 
 ## Plot Hooks
 
-1. **A sick Ts'enmah.** A Ts'enmah of a distant city lies dying and his sons have each sent her gifts. Ish'mel Ne' Toshel needs a party to carry her refusals back without being taken for her partisans.
+1. **A sick Ts'enmah.** The Ts'enmah of Kul'taq'an lies dying and his sons have each sent her gifts. Ish'mel Ne' Toshel needs a party to carry her refusals back without being taken for her partisans.
 2. **The unsent answer.** A dying lord's heir has been declared, and the lord's brother asks a party to keep the news from reaching the city before he does.

@@ -51,7 +51,11 @@ Ish Puq'em Ch'upul is the Warden of the Sealed Chambers of [[affiliation-itsanih
 
 ## Background
 
-In the account he keeps, an earlier age's count was broken: its priests spent the whole ledger of an age in one working spoken on a closed day, and the south is what that working released. The Wardens do not publish it, and the hierarchy does not teach it to the cities. He has read it more often than any living priest, and he sleeps badly.
+The Wardens do not publish the account he keeps, and the hierarchy does not teach it to the cities. He has read it more often than any living priest, and he sleeps badly.
+
+:::secret {title="The account he keeps"}
+In the account, an earlier age's count was broken: its priests spent the whole ledger of an age in one working spoken on a closed day, and the south is what that working released.
+:::
 
 ## Psyche
 

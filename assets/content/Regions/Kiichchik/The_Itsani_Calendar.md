@@ -115,6 +115,20 @@ Each sign also sets which of the Ten are ascendant and which diminished on its d
 
 That rule reaches into every household. A family planning a wedding, a house or a journey pays the solar priests to find it an open day, and those fees are one of the solar branch's incomes. A Ts'enmah who means to make war waits on the same reckoning, and a war declared on a forbidden day is held lost before it is fought. Birth cannot wait on the count. The water-marking is given the hour a child is born, whatever the day, and the solar priesthood has never won the argument that it should be delayed. The day still marks the child, because a Kì'ìch'chik name records the circumstances of a birth, and a child born on Balik often carries _Ish'bal_, the jaguar, among its names.
 
+## Asking for a Day {#asking}
+
+A household asks for a day at the ward temple of the solar priests, and it hears one answer: the day is open or it is not. It does not hear which god the day is opened to or what the counts show. The Reckoner of Conjunctions and the priests know those, and [[lore-chumtsena|Ch'um Ts'ena]] sets them out.
+
+The table that applies is the table of the city where the question is asked. A traveler follows the table of the city he stands in. A levy follows the table of the city that called it. Beyond the Ember Roads, the Star House will not vouch for its field tables. South of [[place-qptlulneok|Q'aptel'ul Ne'ok]] they give fewer answers with each day's distance, and none in [[place-xelemixbalrgn|Shelem Ish'bal Region]] ([[affiliation-ishilanshulum|The Star House]]).
+
+A household that goes ahead on a day the priests have refused pays in standing and not in fines. No priest attends the wedding or the raising of the house. The ward's cord is not knotted for it, and the neighbors do not count the marriage made. A Ts'enmah who goes ahead on a refused day pays the same way, and his lords see it.
+
+The water-marking is the one matter outside this. It is given the hour a child is born, whatever the day, and the priests of the branches disagree over why ([[lore-chumtsena|Ch'um Ts'ena]]).
+
+## From the Sky to the Square {#declaration}
+
+Three offices stand between a prediction and a public decision. The Star House computes the count, and the Reckoner of Conjunctions checks it. The Presiding Ch'alish Tq'an decides what a sign means and what the city will do about it. He declares the sign and his reading from the stair of the solar pyramid. The count and the check can be tested against the sky, and the reading cannot. The solar priests have a different task. They announce which days are open, and they sell open days to households. [[affiliation-ishilanshulum#trace|The Star House]] follows one eclipse through each step, and [[affiliation-itsanihierarchy#standing|The Itsani Hierarchy]] says who may challenge each step.
+
 ## The Round of Sixty-Eight Years {#round}
 
 The two counts meet again every sixty-eight years, after 24,820 days. Each Ts'en year opens five signs further along the Tq'an count than the last, so only four signs ever open a year: Ne'ik, Ts'uqik, Shak'il and K'otsal. The number of the opening day climbs by eight each year, and a number past seventeen counts on from one. A year is called by the day that opens it, and the present year, which opened at the winter solstice of 639, is _Q'o Ts'uqik_, Two Death.

@@ -37,7 +37,7 @@ data:
       - level: 4
         title: Ch'alish Tq'an
         description: >-
-          "Sacred Boundary"—high priest of a temple complex, who alone performs the great sacrificial rites at the turning of the cosmic cycles and holds the calculations that predict when an age will end.
+          "Sacred Boundary"—high priest of a temple complex, who alone performs the great sacrificial rites at the turning of the cosmic cycles.
     offices:
       Presiding Ch'alish Tq'an:
         description: >-
@@ -65,7 +65,7 @@ data:
         heldBy: 3
       Voice of Succession:
         description: >-
-          Puts the question to the god when a Ts'enmah dies, and declares whether the heir is sanctioned—a power that has made and unmade dynasties. Held by a Ch'alish Tq'an.
+          Puts the question to the god when the city's Ts'enmah dies, and declares whether the heir is sanctioned—a power that has made and unmade dynasties. Held by a Ch'alish Tq'an.
         heldBy: 4
       Master of Ascent:
         description: >-
@@ -89,7 +89,7 @@ sohl: {system: {commonSkills: [tzenultqan]}}
 
 **Domain:** Order, Cosmic Law, Solar Cycle
 
-The Faith of Ts'en'ul Tq'an venerates [[lore-tzenultqandty|Ts'en'ul Tq'an]] as the greatest and most terrible of the Itsani gods—the sovereign of the [Sun Age]{.name data-type="lore/cosmology"}, the maintainer of cosmic order, and the celestial emperor whose constancy alone prevents the return of chaos. He is not worshipped with comfort or mercy. Rather, Ts'en'ul Tq'an demands absolute fidelity to the cosmic cycle, and his worship is one of rigid duty, sacred obligation, and the grim knowledge that upon his shoulders rests the continuation of existence itself. In this theology, the sun does not rise by divine benevolence—it rises because blood has been spilled, because the gods were satisfied with sacrifice, because mortals have kept faith with their burden. His priests preach that there is no grace in the cosmos, only the reciprocal cycle of gift and obligation.
+The Faith of Ts'en'ul Tq'an venerates [[lore-tzenultqandty|Ts'en'ul Tq'an]] as the greatest and most terrible of the Itsani gods—the sovereign of the [Sun Age]{.name data-type="lore/cosmology"}, the maintainer of cosmic order, and the celestial emperor whose constancy alone prevents the return of chaos. He is not worshipped with comfort or mercy. Rather, Ts'en'ul Tq'an demands absolute fidelity to the cosmic cycle, and his worship is one of rigid duty, sacred obligation, and the grim knowledge that upon his shoulders rests the continuation of existence itself. In this theology, the sun is not a gift. The gods turn it, and the fire god wins each day against the water god with the help of the blood that mortals give. His priests preach that there is no grace in the cosmos, only the reciprocal cycle of gift and obligation.
 
 ## Worship
 
@@ -103,7 +103,7 @@ Vows made to Ts'en'ul Tq'an are the heaviest a Kì'ì'chek can undertake, becaus
 
 ## Organization {#organization}
 
-The great solar pyramids of Ts'en'ul Tq'an are always the tallest structures in any city, their peaks the first to catch dawn light. The Ch'alish Tq'an of Ts'en'ul Tq'an's temple is the most politically powerful religious figure in any city-state—the supreme voice of cosmic order. When a king dies, it is the Ch'alish Tq'an who determines whether the gods approve the heir's succession, a power that has elevated and destroyed dynasties.
+The great solar pyramids of Ts'en'ul Tq'an are always the tallest structures in any city, their peaks the first to catch dawn light. The Ch'alish Tq'an of Ts'en'ul Tq'an's temple is the most politically powerful religious figure in any city-state—the supreme voice of cosmic order. When a king dies, the city's Voice of Succession puts the question of the heir to the god and declares the answer, and the Presiding Ch'alish Tq'an confirms it, a power that has elevated and destroyed dynasties.
 
 Beneath him the solar branch is the largest and the most rigidly ordered of the specialist branches, and alone among them it is organized as a chain of command rather than as a college of experts. The **Ts'enbal** and his computers hold the solar calculations; the **Keeper of the Binding** and the **Master of the Channels** hold the solstice rites themselves; the **Master of Ascent** holds the terraces, and with them the visible order of precedence by which every noble house in the city learns each year where it stands. That last office is trivial in doctrine and enormous in practice, and its holder is courted accordingly.
 

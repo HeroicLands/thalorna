@@ -36,7 +36,7 @@ In [[affiliation-qapteltzakl|Q'aptel Tsa'kul]] there are only the fortress-templ
 
 ## Government
 
-The three realms share the shape of their rule. Every town is two halves, upper and lower, each with its own lord and its own kin groups; households are counted in twenties and in four hundreds; cord-keepers knot the count, and the storehouses above each town hold its stores. Ish'bal Tsa'ku and K'ushi Ish'bal are ruled by Sun Lords who are ordained priests, and in K'ushi Ish'bal the priesthood's word prevails over the Sun Lord's. Q'aptel Tsa'kul has no Sun Lord at all, and its high priest rules it.
+The three realms share the shape of their rule. Every town is two halves, upper and lower, each with its own lord and its own kin groups; households are counted in twenties and in four hundreds; cord-keepers knot the count, and the storehouses above each town hold its stores. The south differs from the heartland in how openly the priesthood rules. In K'ushi Ish'bal the priesthood's word prevails over the Sun Lord's, and the temples say so. Q'aptel Tsa'kul has no Sun Lord at all, and its high priest rules it directly. In Ish'bal Tsa'ku a Sun Lord rules as in the heartland, at the priesthood's sufferance.
 
 ## Current Situation {#present}
 

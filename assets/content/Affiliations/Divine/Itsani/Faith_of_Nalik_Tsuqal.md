@@ -37,7 +37,7 @@ data:
       - level: 4
         title: Ch'alish Tq'an
         description: >-
-          "Sacred Boundary"—high priest of a temple complex, who alone performs the great sacrificial rites at the turning of the cosmic cycles and holds the calculations that predict when an age will end.
+          "Sacred Boundary"—high priest of a temple complex, who alone performs the great sacrificial rites at the turning of the cosmic cycles.
     offices:
       Ch'alish Ts'uqal:
         description: >-
@@ -77,7 +77,7 @@ data:
         heldBy: 3
       Presiding Ch'alish Tq'an:
         description: >-
-          The Ch'alish Tq'an of the city-state's solar pyramid, first among its hierarchs: he fixes the calendar for the whole city, presides at the K'ayik Kul'al, and rules whether the gods approve a Ts'enmah's succession. Held by a Ch'alish Tq'an.
+          The Ch'alish Tq'an of the city-state's solar pyramid, first among its hierarchs: he fixes the calendar for the whole city, presides at the K'ayik Kul'al, and confirms the Voice of Succession's declaration on a Ts'enmah's heir. Held by a Ch'alish Tq'an.
         heldBy: 4
   seat: null
   population: {actual: null}
