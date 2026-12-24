@@ -491,8 +491,8 @@ His Word
 
 ### Weaknesses
 
-The Same Rule Every Time
-: Zerofon applies the rules the same way every time. He sometimes fails to see that a case calls for a different answer, or that circumstances have changed enough to justify one.
+The Same Rule Too Often
+: Zerofon applies the same rule too often, and he knows it. He fights the habit, but he still sometimes fails to see that a case calls for a different answer, or that circumstances have changed enough to justify one.
 
 Distance
 : His discipline and reserve, useful in his work, keep him from growing close to anyone. He finds it hard to speak to what other people feel.

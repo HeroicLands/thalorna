@@ -109,9 +109,11 @@ High Judge of the Temple (regional rank)
 
 ## Who Decides
 
-Two bodies share the work. The council governs. Its members are citizens chosen by lot for one year and never twice, and it prepares the business of a sovereign assembly. Audited magistrates, an elected strátimor and an arsir who names the year serve beside it. Every Helionite city-state keeps the same assembly, council and offices. The temple judges. A priest-judge of [[affiliation-ardavon|Árdavon]] explains the division in a sentence: "The council writes the rules, and the temple says what they mean when two men disagree about them."
+Two bodies share the work. The council governs. Its members are citizens chosen by lot for one year and never twice, and it prepares the business of the assembly, which is sovereign in form. Audited magistrates, an elected strátimor and an arsir who names the year serve beside it. Most Helionite city-states keep the same assembly, council and offices. The temple judges. A priest-judge of [[affiliation-ardavon|Árdavon]] explains the division in a sentence: "The council writes the rules, and the temple says what they mean when two men disagree about them."
 
 The High Judge of the Temple, [[being-dumarsrfrs|Dumares Rafiros]], holds a regional rank beneath the Volsarnor, the one High Judge of the [[affiliation-ardavon|Faith of Árdavon]], who sits in the [[place-provenzrgn|Provénzia Region]]. He is consulted by the council on law and civic honor, and his judgment on a dispute is final in most cases. The Patriarchate of the temple is an ancient honorary title that no one now holds, and he answers to it nominally, as to a tradition. Being a judge of Árdavon is a civic office in Marthelea, in line with the Helionite habit of holding priesthood and magistracy together. The temple has kept the city-state's law since 327 BF, when its assembly lost its standing after [[lore-heladturnedwrk|the Turned Working]] (the battle on [[place-sourplain|the Sour Plain]]) and the first High Judge of the temple at Marthelea, [Nomason]{.name data-type="being/npc"}, took the law into the temple's keeping; the present High Judge sits in an unbroken line from him.
+
+The assembly still meets, votes and keeps its name, and in form it is sovereign. In practice it answers to the temple. The temple's judges try every case of civic honor, and a citizen who opposes the temple may one day face its court. When the assembly passes a measure, the temple decides what the measure means.
 
 ## Standing and Relations
 
@@ -123,7 +125,7 @@ The temple is built of marble from [[place-hadrithon|Hadrithon]], and the dyers 
 
 ## History {#history}
 
-In 327 BF, in the eighth year of the [Vilérian Republic]{.name data-type="affiliation/polity"}'s war, a Marthelean mage-warlord broke a legion on the western road with the war's greatest working, and when the [Dragon Riders]{.name data-type="affiliation"} came over the field the working turned back through the Marthelean citizen levy drawn up behind him and killed it in its ranks ([[lore-heladturnedwrk|the Turned Working]]). The plain is [[place-sourplain|the Sour Plain]]. Marthelea opened its gates to the legion without a siege, its assembly lost its standing, and [Nomason]{.name data-type="being/npc"}, the first High Judge of the temple at Marthelea, took the city-state's law into the temple's keeping, where it stays.
+In 327 BF, in the eighth year of the [Vilérian Republic]{.name data-type="affiliation/polity"}'s war, a Marthelean mage-warlord broke a legion on the western road with the war's greatest working, and when the [Dragon Riders]{.name data-type="affiliation"} came over the field the working turned back through the Marthelean citizen levy drawn up behind him and killed it in its ranks ([[lore-heladturnedwrk|the Turned Working]]). The plain is [[place-sourplain|the Sour Plain]]. Marthelea opened its gates to the legion without a siege, its assembly lost its standing, and [Nomason]{.name data-type="being/npc"}, the first High Judge of the temple at Marthelea, took the city-state's law into the temple's keeping, where it stays. The assembly kept its seat and its name. Since then it has been sovereign in form and has answered to the temple in practice.
 
 ## See Also {#see-also}
 
