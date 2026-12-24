@@ -3,21 +3,21 @@ shortcode: lauhittapsknt
 name: {full: Lauhitta Peskonto}
 type: being
 subType: npc
-description: "A singer of the pines of Hersellonku, the northern Senali conclave of Kì'ìch'chik, brisk and plain-spoken, whose hands are stained green with pitch to the wrist."
+description: "A Senali singer of the pines in exile from Hersellonku in Kì'ìch'chik, brisk and plain-spoken, whose hands are stained green with pitch to the wrist."
 tags: []
 data:
   icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [artisan, mage]
-  occupation: Singer of the Pines
+  occupation: Singer of the Pines, in exile
   lore: []
   culture: senaliclt
-  homes: [hersellonku]
-  affiliations: {nclvhrsllnk: {rank: 1}}
+  homes: []
+  affiliations: {}
   socialTies: {being-kolpavohltnt: acquaintance, being-auverilahlkrnt: friend}
   gender: female
   species: flksenali
-  born: "-179.95"
+  born: "-4319.95"
   died: null
   height: 3'8"
   weight: 59 lbs
@@ -38,13 +38,13 @@ data:
 
 # Appearance {#appearance}
 
-Lauhitta Peskonto is a woman of 820 years who stands 3'8" tall and is of light build. Her black hair is braided and pinned up in a coil, her eyes are large and brown, and her olive skin is lined at the corners of the eyes. Her ears are long and pointed, and her very long eyebrows are braided and ornamented with beads of pine resin where they come down at the outer edges. Her hands are stained green with pitch to the wrist and cannot be washed clean. She wears a long apron of oiled leather over a plain gown and carries a knife made of a single horn.
+Lauhitta Peskonto is a woman of 4,960 years who stands 3'8" tall and is of light build. Her black hair is braided and pinned up in a coil, her eyes are large and brown, and her olive skin is lined at the corners of the eyes. Her ears are long and pointed, and her very long eyebrows are braided and ornamented with beads of pine resin where they come down at the outer edges. Her hands are stained green with pitch to the wrist and cannot be washed clean. She wears a long apron of oiled leather over a plain gown and carries a knife made of a single horn.
 
 # Dossier {#dossier}
 
-**Age 820. Singer of the Pines. Wants the pines to grow the way they are asked.**
+**Age 4,960. Singer of the Pines, in exile. Wants the pines to grow the way they are asked.**
 
-Lauhitta Peskonto is a member of the [[affiliation-nclvhrsllnk|Enclave of Hersellonku]] who sings the living pine. The [[lore-flksenali|Senali]] would rather grow what they need than build it, and she is the one the hearths ask when a pine is to be grown into a shape. Her own hearth is Peskonto, the hearth of the thin smoke.
+Lauhitta Peskonto was a member of the [[affiliation-nclvhrsllnk|Enclave of Hersellonku]] who sings the living pine. The [[lore-flksenali|Senali]] would rather grow what they need than build it, and she was the one the hearths asked when a pine was to be grown into a shape. She left Hersellonku with the conclave at the end of the age before this one. She lives in exile in a less violent part of Thalorna. Her own hearth is Peskonto, the hearth of the thin smoke.
 
 The canoe makers of the Grove say that the pines on the lakes at the edge of the far ridges lean, all of them toward the water and none toward the land. They say it as a curiosity.
 
@@ -53,7 +53,7 @@ The canoe makers of the Grove say that the pines on the lakes at the edge of the
 Lauhitta learned to sing the pines from the singer before her, and for her first two centuries she did little but listen to the trees answer. She has sung for the hearths ever since, and a young hearth comes to her first.
 
 :::secret {title="The hearths on the far lakes"}
-Lauhitta grows Hersellonku's dwellings: she sings a young pine into a house of living wood on an island or a stony shore of the far lakes, and the house stands for as long as the hearth keeps it. The leaning pines of the far lakes are her work.
+Lauhitta grew Hersellonku's dwellings. She sang a young pine into a house of living wood on an island or a stony shore of the far lakes, and the house stood for as long as the hearth kept it. The leaning pines of the far lakes are her work.
 :::
 
 ## Psyche
@@ -64,7 +64,7 @@ Lauhitta is brisk, plain-spoken and impatient with anything unfinished, and she 
 
 ### Motivation
 
-She wants the pines of the far lakes to grow the way they are asked, and she wants her work to outlast the hearths she does it for.
+She wanted the pines of the far lakes to grow the way they were asked, and she wants her work to outlast the hearths she does it for.
 
 ### Strengths
 
@@ -91,7 +91,7 @@ None she would name.
 
 ### Affiliations
 
-- **[[affiliation-nclvhrsllnk|Enclave of Hersellonku]]**: Lauhitta is a Member of the Conclave.
+- **[[affiliation-nclvhrsllnk|Enclave of Hersellonku]]**: Lauhitta was a Member of the Conclave.
 
 ## Plot Hooks
 
@@ -99,5 +99,5 @@ None she would name.
 2. **The leaning pines.** A scholar of the Grove has measured the lean of the pines on the lakes at the edge of the far ridges and found every one leaning toward the water. He hires a party to cross a far ridge and measure the pines beyond it.
 
 :::secret {title="The song she cannot stop"}
-The turning of the paths is partly Lauhitta's work. She sings the roots along the ridge paths so that a way into the pines bends back out of them, and since the bands came she has sung it stronger. This autumn, one stretch of the ridge has begun to turn everyone who walks it, including the conclave's own children, and she cannot end the song. She has not told Kolpavo Haltunto, who relies on the turning, or the ommenda.
+The turning of the paths is partly Lauhitta's work. She sang the roots along the ridge paths so that a way into the pines bent back out of them, and after the bands came she sang it stronger. Before the conclave left, one stretch of the ridge began to turn everyone who walked it, including the conclave's own children, and she could not end the song. She told neither Kolpavo Haltunto, who relied on the turning, nor the ommenda.
 :::

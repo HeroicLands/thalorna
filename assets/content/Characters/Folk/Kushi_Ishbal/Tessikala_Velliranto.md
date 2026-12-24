@@ -3,21 +3,21 @@ shortcode: tessikalavllrn
 name: {full: Tessikala Velliranto}
 type: being
 subType: npc
-description: "A lord of Ilkaivesto, the southern Senali conclave of Kì'ìch'chik, cool-eyed and patient, who wears a white heron's feather behind her ear and stands in water as readily as on a bank."
+description: "A Senali lord in exile from Ilkaivesto in Kì'ìch'chik, cool-eyed and patient, who wears a white heron's feather behind her ear and stands in water as readily as on a bank."
 tags: []
 data:
   icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, woodsman]
-  occupation: Lord of Ilkaivesto
+  occupation: Lord of Ilkaivesto, in exile
   lore: []
   culture: senaliclt
-  homes: [ilkaivesto]
-  affiliations: {nclvlkvst: {rank: 2, office: Hemmikanno}}
+  homes: []
+  affiliations: {}
   socialTies: {being-ennumivospllnt: friend, being-ulpesavovllrnt: friend}
   gender: female
   species: flksenali
-  born: "-1219.95"
+  born: "-5359.95"
   died: null
   height: 4' 3"
   weight: 77 lbs
@@ -38,20 +38,20 @@ data:
 
 # Appearance {#appearance}
 
-Tessikala Velliranto is a woman of 1,860 years who stands 4' 3" tall and is of light build: slender, long in the limb, with long grasping fingers and prehensile toes. Her white hair is worn loose and long, her large eyes are a clear gray, and her sharp-featured face is pale with the faint sheen of a pearl. Her ears are long and pointed, and her very long eyebrows come down at the edges almost like bangs, braided with white heron down. She wears a white heron's feather behind her right ear and a plain gown the color of the reeds. She stands in water to the ankle as readily as on a bank, and she crosses the tree islands from branch to branch on all four limbs.
+Tessikala Velliranto is a woman of 6,000 years who stands 4' 3" tall and is of light build: slender, long in the limb, with long grasping fingers and prehensile toes. Her white hair is worn loose and long, her large eyes are a clear gray, and her sharp-featured face is pale with the faint sheen of a pearl. Her ears are long and pointed, and her very long eyebrows come down at the edges almost like bangs, braided with white heron down. She wears a white heron's feather behind her right ear and a plain gown the color of the reeds. She stands in water to the ankle as readily as on a bank, and she crosses from branch to branch on all four limbs.
 
 # Dossier {#dossier}
 
-**Age 1,860. Lord of Ilkaivesto. Wants the herons left in peace.**
+**Age 6,000. Lord of Ilkaivesto, in exile. Wants the herons left in peace.**
 
-Tessikala Velliranto is a lord of the [[affiliation-nclvlkvst|Enclave of Ilkaivesto]], raised by every voice of the hearths. Her hearth is Velliranto, the hearth of the heron's call. Neither the Ts'enmah nor the temples of [[affiliation-kuxiixbal|K'ushi Ish'bal]] have ever sent anyone to the conclave, and the rim hunters say only that the deep swamp belongs to the heron people.
+Tessikala Velliranto was a lord of the [[affiliation-nclvlkvst|Enclave of Ilkaivesto]], raised by every voice of the hearths. She left Ilkaivesto with the conclave at the end of the age before this one. She lives in exile in a less violent part of Thalorna. Her hearth is Velliranto, the hearth of the heron's call. The rim hunters of the plateau say only that the deep swamp belongs to the heron people.
 
 ## Background
 
-Tessikala was born in the deep swamp in a year of great floods and spent her first wet season in a reed cradle on the water. She learned the herons' calls before she learned the hearths' songs, and the hearths raised her a lord for the long patience with which she has kept the deep swamp as it is.
+Tessikala was born in the deep swamp in a year of great floods and spent her first wet season in a reed cradle on the water. She learned the herons' calls before she learned the hearths' songs, and the hearths raised her a lord for the long patience with which she had kept the deep swamp as it is.
 
 :::secret {title="The hearths among the herons"}
-Tessikala is the Hemmikanno, the Keeper of the Marsh, raised by every voice of the hearths and holding the office for as long as they do not raise another. She governs the conclave, drives out an outlaw, and answers for the herons that roost in the swamp in the thousands, which the hearths hold in a kind of kinship that they do not explain. The hearths trust her judgment, and she is slow to act on any trouble that begins outside the swamp, so it reaches the conclave late.
+Tessikala was the last Hemmikanno, the Keeper of the Marsh. The hearths raised her to the office by every voice, and she held it for as long as they did not raise another. She governed the conclave and drove out outlaws. She answered for the herons that roost in the swamp in the thousands, which the hearths hold in a kind of kinship that they do not explain. The hearths trusted her judgment. She was slow to act on any trouble that began outside the swamp, so it reached the conclave late.
 :::
 
 ## Psyche
@@ -66,7 +66,7 @@ She wants the herons left in peace, and the swamp's deep kept as it is.
 
 ### Strengths
 
-She keeps her word without counting the cost to herself. The swamp itself is her ally.
+She keeps her word without counting the cost to herself. The swamp itself was her ally.
 
 ### Weaknesses
 
@@ -87,11 +87,11 @@ None. The hearths raised her.
 
 ### Enemies
 
-The plume trade, though she has never named it.
+The plume trade, though she never named it.
 
 ### Affiliations
 
-- **[[affiliation-nclvlkvst|Enclave of Ilkaivesto]]**: Tessikala is a Lord.
+- **[[affiliation-nclvlkvst|Enclave of Ilkaivesto]]**: Tessikala was a Lord, and the last Keeper.
 
 ## Plot Hooks
 
@@ -103,5 +103,5 @@ The plume trade, though she has never named it.
 :::
 
 :::secret {title="The kin she cannot judge"}
-Tessikala's own hearth is among those that hold the herons as kin, so she answers for the herons as one of them, and for that reason she cannot be the one to decide what is to be done to the plume trader. She has asked Ennumivo Sepullanto to judge it for her and has told the hearths she will decide at the next flight. She does not intend to decide it herself, and the hearths do not know.
+Tessikala's own hearth is among those that hold the herons as kin, so she answered for the herons as one of them. For that reason she could not be the one to decide what was to be done to the plume trader. She asked Ennumivo Sepullanto to judge it for her and told the hearths she would decide at the next flight. She did not intend to decide it herself, and the hearths did not know.
 :::

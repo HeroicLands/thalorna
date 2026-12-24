@@ -3,21 +3,21 @@ shortcode: auverilahlkrnt
 name: {full: Auverila Halkorinto}
 type: being
 subType: npc
-description: "The seer of Hersellonku, the northern Senali conclave of Kì'ìch'chik, who sits for hours at the edge of a far lake with her feet in the water and reads its still surface."
+description: "A Senali seer in exile from Hersellonku in Kì'ìch'chik, who sits for hours at the edge of a lake with her feet in the water and reads its still surface."
 tags: []
 data:
   icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [cleric, mage]
-  occupation: Seer of the Lakes
+  occupation: Seer of the Lakes, in exile
   lore: []
   culture: senaliclt
-  homes: [hersellonku]
-  affiliations: {nclvhrsllnk: {rank: 1}}
+  homes: []
+  affiliations: {}
   socialTies: {being-lauhittapsknt: friend}
   gender: female
   species: flksenali
-  born: "-699.95"
+  born: "-4839.95"
   died: null
   height: 3'6"
   weight: 51 lbs
@@ -39,22 +39,22 @@ data:
 
 # Appearance {#appearance}
 
-Auverila Halkorinto is a woman of 1,340 years who stands 3'6" tall and is of light build. Her long gray hair is loose and unbound, her skin is pale and fine as paper, and her large left eye is clouded the color of lake ice. Her right eye is a clear gray. Her ears are long and pointed, and her long eyebrows, braided and ornamented with strands of lake reed, trail down at the outer edges. She wears a long gown of undyed linen and sits for hours at the edge of a lake with her feet in the water.
+Auverila Halkorinto is a woman of 5,480 years who stands 3'6" tall and is of light build. Her long gray hair is loose and unbound, her skin is pale and fine as paper, and her large left eye is clouded the color of lake ice. Her right eye is a clear gray. Her ears are long and pointed, and her long eyebrows, braided and ornamented with strands of lake reed, trail down at the outer edges. She wears a long gown of undyed linen and sits for hours at the edge of a lake with her feet in the water.
 
 # Dossier {#dossier}
 
-**Age 1,340. Seer of the Lakes. Wants to read what the water shows and to say it plainly.**
+**Age 5,480. Seer of the Lakes, in exile. Wants to read what the water shows and to say it plainly.**
 
-Auverila Halkorinto is the seer of the [[affiliation-nclvhrsllnk|Enclave of Hersellonku]]. She reads the still surface of the far lakes, a craft the Senali keep among the oldest they have, and gives what she has read and not what she thinks of it. Her hearth is Halkorinto, the hearth of the cold shore.
+Auverila Halkorinto was the seer of the [[affiliation-nclvhrsllnk|Enclave of Hersellonku]]. She read the still surface of the far lakes, a craft the Senali keep among the oldest they have. She gives what she has read and not what she thinks of it. She left Hersellonku with the conclave at the end of the age before this one. She lives in exile in a less violent part of Thalorna. Her hearth is Halkorinto, the hearth of the cold shore.
 
-The Pine People tell of a pale woman sitting at a lake's edge who does not look up when a hunter passes. A hunter who has seen her says he was not looked at and was not afraid.
+The Pine People tell of a pale woman sitting at a lake's edge who does not look up when a hunter passes.
 
 ## Background
 
-Auverila was a singer before she was a seer. In her third century the glare off the lake ice took the sight of her left eye, and in the clouded eye she began to see what the water showed. She has read the lakes for the hearths for more than a thousand years.
+Auverila was a singer before she was a seer. In her third century the glare off the lake ice took the sight of her left eye, and in the clouded eye she began to see what the water showed. She read the far lakes for the hearths for more than a thousand years.
 
 :::secret {title="The ommenda and its Keeper"}
-The _ommenda_ asks Auverila before it sits on a hard matter, and she gives her reading to the council in the words it was given.
+The _ommenda_ asked Auverila before it sat on a hard matter, and she gave her reading to the council in the words it was given.
 :::
 
 ## Psyche
@@ -79,7 +79,7 @@ She reads only what the water offers, and when it offers nothing, the hearths ha
 
 ### Companions
 
-- [[being-lauhittapsknt|Lauhitta Peskonto]]: The singer who sings the trees she watches.
+- [[being-lauhittapsknt|Lauhitta Peskonto]]: The singer who sang the trees she watched.
 - [[being-sorvelittakrsn|Sorvelitta Kersonto]]: A lord.
 
 ### Patrons
@@ -92,7 +92,7 @@ None.
 
 ### Affiliations
 
-- **[[affiliation-nclvhrsllnk|Enclave of Hersellonku]]**: Auverila is a Member of the Conclave.
+- **[[affiliation-nclvhrsllnk|Enclave of Hersellonku]]**: Auverila was a Member of the Conclave.
 
 ## Plot Hooks
 
@@ -100,5 +100,5 @@ None.
 2. **What the lake kept.** A hunter's bone-handled knife has turned up on a market stall in the Grove with pine pitch on its blade, and the hunter's band says that nobody sold it. A party is asked where it came from.
 
 :::secret {title="The shore with no pines"}
-Auverila has read a lake and seen a shore with no pine on it. She does not know whether it is a shore of the past or of what is to come, and she has told no one in the conclave, because the ommenda would take it for a sign that settles an argument it has not finished.
+At Hersellonku, Auverila read a lake and saw a shore with no pine on it. She did not know whether it was a shore of the past or of what was to come. She told no one in the conclave, because the ommenda would have taken it for a sign that settled an argument it had not finished.
 :::

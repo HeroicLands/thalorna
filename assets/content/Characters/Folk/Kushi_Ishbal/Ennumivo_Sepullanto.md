@@ -3,21 +3,21 @@ shortcode: ennumivospllnt
 name: {full: Ennumivo Sepullanto}
 type: being
 subType: npc
-description: "A lord of Ilkaivesto, the southern Senali conclave of Kì'ìch'chik, raised by every voice for a flood season, warm and forthright and as often in a canoe as on a bank."
+description: "A Senali lord in exile from Ilkaivesto in Kì'ìch'chik, raised by every voice for a flood season, warm and forthright and as often in a canoe as on a bank."
 tags: []
 data:
   icon: icon-delapouiteperson
   templatePriority: null
   archetypes: [courtier, woodsman]
-  occupation: Lord of Ilkaivesto
+  occupation: Lord of Ilkaivesto, in exile
   lore: []
   culture: senaliclt
-  homes: [ilkaivesto]
-  affiliations: {nclvlkvst: {rank: 2}}
+  homes: []
+  affiliations: {}
   socialTies: {being-aspelittihrsnt: friend}
   gender: male
   species: flksenali
-  born: "-629.95"
+  born: "-4769.95"
   died: null
   height: 4' 5"
   weight: 76 lbs
@@ -36,20 +36,20 @@ data:
 
 # Appearance {#appearance}
 
-Ennumivo Sepullanto is a man of 1,270 years who stands 4' 5" tall and is of light build: long in the limb, with long grasping fingers and prehensile toes. His silver hair is braided and tied up out of the water, his large eyes are blue, and his sharp-featured face is fair, weathered brown on the backs of the hands. His ears are long and pointed, and his very long eyebrows are braided with silver cord. A scar of old webbing lies between the first two fingers of his left hand. He wears a short tunic of woven reed and carries a long pole of grown wood. He walks upright on a bank and goes on all four limbs along the branches of the tree islands.
+Ennumivo Sepullanto is a man of 5,410 years who stands 4' 5" tall and is of light build: long in the limb, with long grasping fingers and prehensile toes. His silver hair is braided and tied up out of the water, his large eyes are blue, and his sharp-featured face is fair, weathered brown on the backs of the hands. His ears are long and pointed, and his very long eyebrows are braided with silver cord. A scar of old webbing lies between the first two fingers of his left hand. He wears a short tunic of woven reed and carries a long pole of grown wood. He walks upright on a bank and goes on all four limbs along a branch.
 
 # Dossier {#dossier}
 
-**Age 1,270. Lord of Ilkaivesto. Wants nothing done to the herons that has not been paid for.**
+**Age 5,410. Lord of Ilkaivesto, in exile. Wants nothing done to the herons that has not been paid for.**
 
-Ennumivo Sepullanto is a lord of the [[affiliation-nclvlkvst|Enclave of Ilkaivesto]]. The standing is respect and holds no land, hearth or office. His hearth is Sepullanto, the hearth of the floating weed. He is as often in a canoe as on a bank.
+Ennumivo Sepullanto was a lord of the [[affiliation-nclvlkvst|Enclave of Ilkaivesto]]. The standing is respect and holds no land, hearth or office. His hearth is Sepullanto, the hearth of the floating weed. He left Ilkaivesto with the conclave at the end of the age before this one. He lives in exile in a less violent part of Thalorna. He is as often in a canoe as on a bank.
 
 ## Background
 
 Ennumivo was a poler in his youth, like most of his hearth, and knew the channels before he knew the songs. The hearths raised him a lord for the year the wet season ran higher than any the conclave remembers, when he poled every hearth's children across the flood and did not rest until the last was dry.
 
 :::secret {title="The hearths among the herons"}
-Ennumivo poled the children to the tree islands where the hearths stand. He speaks for the herons in the hearths' gatherings, and he sits beside the Keeper, [[being-tessikalavllrn|Tessikala Velliranto]], when she asks for his counsel.
+Ennumivo poled the children to the tree islands where the hearths stood. He spoke for the herons in the hearths' gatherings, and he sat beside the Keeper, [[being-tessikalavllrn|Tessikala Velliranto]], when she asked for his counsel.
 :::
 
 ## Psyche
@@ -83,11 +83,11 @@ None. The hearths raised him.
 
 ### Enemies
 
-The plume trade and the trader who buys by the thousand.
+The plume trade and the trader who bought by the thousand.
 
 ### Affiliations
 
-- **[[affiliation-nclvlkvst|Enclave of Ilkaivesto]]**: Ennumivo is a Lord.
+- **[[affiliation-nclvlkvst|Enclave of Ilkaivesto]]**: Ennumivo was a Lord.
 
 ## Plot Hooks
 
@@ -96,7 +96,7 @@ The plume trade and the trader who buys by the thousand.
 3. **The rule in doubt.** A rim hunter who has always told the swamp's rule with pride has begun to tell it with doubt. He asks a party to go with him to the edge of the deep in the dry season, taking no plumes, and see whether the swamp lets them pass.
 
 :::secret {title="What the kin want"}
-The hearths that hold the herons as kin want more from the plume trader than the plumes back, and Ennumivo is their voice. They want him brought into the swamp, shown the lagoon at dusk with the herons in the thousands, and left to answer to the roost for the price he has set. He has not told the Keeper that this is what the hearths mean.
+The hearths that held the herons as kin wanted more from the plume trader than the plumes back, and Ennumivo was their voice. They wanted the trader brought into the swamp and shown the lagoon at dusk with the herons in the thousands. Then they wanted him left to answer to the roost for the price he had set. Ennumivo did not tell the Keeper that this was what the hearths meant.
 
-A party that enters the deep swamp behind a white heron is met by Ennumivo in a canoe, who offers them a night's shelter and a meal and asks, courteously, what they have heard of the price of plumes. A wrong answer goes unpunished and is not forgotten.
+A party that enters the deep swamp behind a white heron finds the hearths' tree islands empty.
 :::
