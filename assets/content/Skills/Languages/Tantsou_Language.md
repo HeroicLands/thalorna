@@ -145,6 +145,120 @@ data:
       field: "Sky, land and the elements"
       gloss: "jade"
       native: [{text: 󱀒, enc: tanttengchouenc}]
+    - form: jau wei
+      class: n
+      field: "Sky, land and the elements"
+      gloss: "peridot; literally yellow jade"
+      built: [jau, wei]
+      source: {kind: coined}
+    - form: yan wei
+      class: n
+      field: "Sky, land and the elements"
+      gloss: "opal; literally cloud jade, for its milky color"
+      built: [yan, wei]
+      source: {kind: coined}
+    - form: chwi wei
+      class: n
+      field: "Sky, land and the elements"
+      gloss: "garnet; literally blood jade"
+      built: [chwi, wei]
+      source: {kind: coined}
+    - form: zhi wei
+      class: n
+      field: "Sky, land and the elements"
+      gloss: "diamond; literally star jade"
+      built: [zhi, wei]
+      source: {kind: coined}
+    - form: teng wei
+      class: n
+      field: "Sky, land and the elements"
+      gloss: "sapphire; literally sky jade"
+      built: [teng, wei]
+      source: {kind: coined}
+    - form: rin wei
+      class: n
+      field: "Sky, land and the elements"
+      gloss: "ruby; literally red jade"
+      built: [rin, wei]
+      source: {kind: coined}
+    - form: ching gau
+      class: n
+      field: "Sky, land and the elements"
+      gloss: "agate; literally eye stone, for the rings in it"
+      built: [ching, gau]
+      source: {kind: coined}
+    - form: bwi gau
+      class: n
+      field: "Sky, land and the elements"
+      gloss: "zeolite; literally white stone"
+      built: [bwi, gau]
+      source: {kind: coined}
+    - form: ja gau
+      class: n
+      field: "Sky, land and the elements"
+      gloss: "obsidian; literally blade stone"
+      built: [ja, gau]
+      source: {kind: coined}
+    - form: ha gau
+      class: n
+      field: "Sky, land and the elements"
+      gloss: "basalt; literally black stone"
+      built: [ha, gau]
+      source: {kind: coined}
+    - form: chai gau
+      class: n
+      field: "Sky, land and the elements"
+      gloss: "andesite; literally mountain stone"
+      built: [chai, gau]
+      source: {kind: coined}
+    - form: shou gau
+      class: n
+      field: "Sky, land and the elements"
+      gloss: "rhyolite; literally river stone, for its flowing bands"
+      built: [shou, gau]
+      source: {kind: coined}
+    - form: weng gau
+      class: n
+      field: "Sky, land and the elements"
+      gloss: "pumice; literally wind stone, for its lightness"
+      built: [weng, gau]
+      source: {kind: coined}
+    - form: fau shou gau
+      class: n
+      field: "Sky, land and the elements"
+      gloss: "sinter; literally hot-water stone"
+      built: [fau, shou, gau]
+      source: {kind: coined}
+    - form: jau gau
+      class: n
+      field: "Sky, land and the elements"
+      gloss: "sulfur; literally yellow stone"
+      built: [jau, gau]
+      source: {kind: coined}
+    - form: bwi jing
+      class: n
+      field: "Sky, land and the elements"
+      gloss: "silver; literally white metal"
+      built: [bwi, jing]
+      source: {kind: coined}
+    - form: rin jing
+      class: n
+      field: "Sky, land and the elements"
+      gloss: "copper; literally red metal"
+      built: [rin, jing]
+      source: {kind: coined}
+    - form: kwi jing
+      class: n
+      field: "Sky, land and the elements"
+      gloss: "zinc; literally gray metal"
+      built: [kwi, jing]
+      source: {kind: coined}
+    - form: gwen jing
+      class: n
+      field: "Sky, land and the elements"
+      gloss: "lead; literally soft metal"
+      built: [gwen, jing]
+      source: {kind: coined}
     - form: teng
       class: n
       field: Sky, land and the elements

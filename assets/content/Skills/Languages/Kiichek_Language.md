@@ -1872,6 +1872,62 @@ data:
       note: The white stone, whose crystals grow in the hollows of dark stone.
       built: [ch'upul, kulum]
       source: {kind: coined}
+    - form: ha'nakel
+      class: n
+      field: Everyday speech
+      gloss: jade
+      note: The green stone, the money of lords.
+      built: [ha'nak, -el]
+      source: {kind: coined}
+    - form: ha'kinkul
+      class: n
+      field: Everyday speech
+      gloss: obsidian
+      note: The mirror stone, for the mirrors polished from it.
+      built: [ha'kin, kulum]
+      source: {kind: coined}
+    - form: p'uqikul
+      class: n
+      field: Everyday speech
+      gloss: basalt
+      note: The dark stone, heavy and black.
+      built: [p'uqik, kulum]
+      source: {kind: coined}
+    - form: no'tunkul
+      class: n
+      field: Everyday speech
+      gloss: andesite
+      note: The stone of the mountain ranges, gray on their slopes.
+      built: [no'tun, kulum]
+      source: {kind: coined}
+    - form: p'ilashkul
+      class: n
+      field: Everyday speech
+      gloss: rhyolite
+      note: The patterned stone, for its pale bands.
+      built: [p'ilash, kulum]
+      source: {kind: coined}
+    - form: k'aipukul
+      class: n
+      field: Everyday speech
+      gloss: pumice
+      note: The ash stone, which falls with the ash of the burning mountains.
+      built: [k'aipuk, kulum]
+      source: {kind: coined}
+    - form: ts'alamkul
+      class: n
+      field: Everyday speech
+      gloss: sinter
+      note: The spring stone, laid down around a hot spring.
+      built: [ts'alam, kulum]
+      source: {kind: coined}
+    - form: sh'umkul
+      class: n
+      field: Everyday speech
+      gloss: sulfur
+      note: The smell stone, for its reek at the vents.
+      built: [sh'umel, kulum]
+      source: {kind: coined}
     - {form: kulishal, class: n, field: Everyday speech, gloss: metal, concept: metal}
     - form: p'uqulal
       class: n
@@ -1885,6 +1941,41 @@ data:
       gloss: steel
       note: The strong metal, iron hardened at the forge.
       built: [kul'iq, kulishal]
+    - form: k'anulal
+      class: n
+      field: Everyday speech
+      gloss: gold
+      note: The golden metal.
+      built: [k'anul, kulishal]
+      source: {kind: coined}
+    - form: ishchekal
+      class: n
+      field: Everyday speech
+      gloss: silver
+      note: The silver metal, named from the word for its color.
+      built: [ishchek, kulishal]
+      source: {kind: coined}
+    - form: ts'enulal
+      class: n
+      field: Everyday speech
+      gloss: copper
+      note: The sun metal, for its color.
+      built: [ts'en, kulishal]
+      source: {kind: coined}
+    - form: ch'upulal
+      class: n
+      field: Everyday speech
+      gloss: zinc
+      note: The white metal.
+      built: [ch'upul, kulishal]
+      source: {kind: coined}
+    - form: p'ikunal
+      class: n
+      field: Everyday speech
+      gloss: lead
+      note: The soft metal.
+      built: [p'ikun, kulishal]
+      source: {kind: coined}
     - form: kulishbal
       class: n
       field: Everyday speech

@@ -2031,6 +2031,20 @@ data:
       field: "Craft, guild and the kept secret"
       gloss: "bronze"
       source: {kind: inherited}
+    - form: ilthelzarela
+      class: n f
+      field: "Craft, guild and the kept secret"
+      gloss: "zinc"
+      source: {kind: coined}
+      note: "The pale metal."
+      built: [ilthelos, zarela]
+    - form: lomerzarela
+      class: n f
+      field: "Craft, guild and the kept secret"
+      gloss: "lead"
+      source: {kind: coined}
+      note: "The soft metal."
+      built: [lomeros, zarela]
     - form: malkeza
       class: n f
       field: Craft, guild and the kept secret
@@ -5689,6 +5703,118 @@ data:
       source: {"kind": "coined"}
       note: "New ordinary material noun beside talothos, standing stone; not restricted to worked boundary stones."
       concept: ["stone", "rock"]
+    - form: "pirkeltalon"
+      class: "n n"
+      field: "The city: stone, water and the street"
+      gloss: "peridot"
+      source: {"kind": "coined"}
+      note: "The olive stone, for its olive-green color."
+      built: ["pirkelos", "talon"]
+    - form: "karvtalon"
+      class: "n n"
+      field: "The city: stone, water and the street"
+      gloss: "opal"
+      source: {"kind": "coined"}
+      note: "The fire stone, for the colors that flash in it."
+      built: ["karvon", "talon"]
+    - form: "bruzamtalon"
+      class: "n n"
+      field: "The city: stone, water and the street"
+      gloss: "garnet"
+      source: {"kind": "coined"}
+      note: "The blood stone, for its dark red."
+      built: ["bruzamis", "talon"]
+    - form: "kiramtalon"
+      class: "n n"
+      field: "The city: stone, water and the street"
+      gloss: "diamond"
+      source: {"kind": "coined"}
+      note: "The bright stone, hard and clear."
+      built: ["kiramos", "talon"]
+    - form: "zalthentalon"
+      class: "n n"
+      field: "The city: stone, water and the street"
+      gloss: "sapphire"
+      source: {"kind": "coined"}
+      note: "The blue stone."
+      built: ["zalthenos", "talon"]
+    - form: "thalurtalon"
+      class: "n n"
+      field: "The city: stone, water and the street"
+      gloss: "ruby"
+      source: {"kind": "coined"}
+      note: "The red stone."
+      built: ["thaluros", "talon"]
+    - form: "funeltalon"
+      class: "n n"
+      field: "The city: stone, water and the street"
+      gloss: "agate"
+      source: {"kind": "coined"}
+      note: "The cord stone, for its bands, like wound cord."
+      built: ["funela", "talon"]
+    - form: "ilthertalon"
+      class: "n n"
+      field: "The city: stone, water and the street"
+      gloss: "zeolite"
+      source: {"kind": "coined"}
+      note: "The white stone."
+      built: ["iltheros", "talon"]
+    - form: "velmirtalon"
+      class: "n n"
+      field: "The city: stone, water and the street"
+      gloss: "jade"
+      source: {"kind": "coined"}
+      note: "The green stone."
+      built: ["velmiros", "talon"]
+    - form: "kaurtalon"
+      class: "n n"
+      field: "The city: stone, water and the street"
+      gloss: "basalt"
+      source: {"kind": "coined"}
+      note: "The black stone."
+      built: ["kauros", "talon"]
+    - form: "ronethtalon"
+      class: "n n"
+      field: "The city: stone, water and the street"
+      gloss: "andesite"
+      source: {"kind": "coined"}
+      note: "The mountain stone."
+      built: ["ronethos", "talon"]
+    - form: "iltheltalon"
+      class: "n n"
+      field: "The city: stone, water and the street"
+      gloss: "rhyolite"
+      source: {"kind": "coined"}
+      note: "The pale stone."
+      built: ["ilthelos", "talon"]
+    - form: "elztalon"
+      class: "n n"
+      field: "The city: stone, water and the street"
+      gloss: "pumice"
+      source: {"kind": "coined"}
+      note: "The ash stone, light and full of holes."
+      built: ["elza", "talon"]
+    - form: "linthimtalon"
+      class: "n n"
+      field: "The city: stone, water and the street"
+      gloss: "sinter"
+      source: {"kind": "coined"}
+      note: "The spring stone, laid down around a hot spring."
+      built: ["linthima", "talon"]
+    - form: "ameltalon"
+      class: "n n"
+      field: "The city: stone, water and the street"
+      gloss: "sulfur"
+      source: {"kind": "coined"}
+      note: "The yellow stone."
+      built: ["amelos", "talon"]
+    - form: "kaurulthimon"
+      class: "n n"
+      field: "The city: stone, water and the street"
+      gloss: "obsidian"
+      source: {"kind": "coined"}
+      note: "The black glass of the burning mountains."
+      built: ["kauros", "ulthimon"]
     - form: "zarela"
       class: "n f"
       field: "The city: stone, water and the street"
