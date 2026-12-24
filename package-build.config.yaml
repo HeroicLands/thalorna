@@ -79,6 +79,12 @@ relationships:
           # belong to sohl. `package-build deps fetch` caches them, keyed by
           # the `verified` version above so a build names one artifact.
           itemCatalog: true
+    requires:
+        - id: hl-commons
+          contentPackage: commons
+          type: module
+          manifest: https://github.com/HeroicLands/hl-commons/releases/download/v0.0.2/module.json
+          itemCatalog: true
 
 # The fonts release every face is set in. The digest is the one in the
 # release's `.sha256` file; `package-build deps fetch` extracts the zip.
