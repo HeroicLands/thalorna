@@ -213,7 +213,7 @@ A mage thus holds three overlapping affiliations: a **Chapter** (geographic, whe
 
 ### The Thordimthilandon
 
-Every member of the Order, from the lowliest _kosthemos_ to the _zetmarendos_, is bound by the [Thordimthilandon]{.name data-type="lore/law"}, the Order's written code of conduct. The code is extensive and covers everything from the storage of arcane materials to the form of messages between chapters, but its rules come down to two principles, which the tutor of the opening gives a new _kosthemos_ in the same breath:
+Every member of the Order, from the lowliest _kosthemos_ to the _zetmarendos_, is bound by the [Thordimthilandon]{.name data-type="lore/law"}, the Order's written code of conduct. The code is extensive and covers everything from the storage of arcane materials to the form of messages between chapters, but its rules come down to two principles:
 
 **Do not be conspicuous. Do not bring attention or controversy upon the Order.**
 
@@ -359,7 +359,7 @@ Once the Order decides and sets itself in motion, it is patient and relentless, 
 
 A long memory and caution have carried the Order through wars, dynastic changes and the rise and fall of nations. The same caution makes it slow to adapt to new magical discoveries, new rulers and new threats.
 
-The shrewdest members of the Order have come to see, and never say aloud, that the Order may outlast the Empire that created it. Its chapters, colleges and practitioners span borders the legions can no longer defend. Its authority rests on more than imperial decree: on every ruler's need for magic and everyone's fear of magic run wild. Kings, princes and guild-masters who would never bow to a Vilérian emperor still send their talented children to Order academies, call on Order mages to ward their castles, and accept Order arbitration in arcane disputes.
+The shrewdest members of the Order have come to see, and never say aloud, that the Order may outlast the Empire it serves. Its chapters, colleges and practitioners span borders the legions can no longer defend. Its authority rests on more than imperial decree: on every ruler's need for magic and everyone's fear of magic run wild. Kings, princes and guild-masters who would never bow to a Vilérian emperor still send their talented children to Order academies, call on Order mages to ward their castles, and accept Order arbitration in arcane disputes.
 
 ## Relationship with the Vilérian Court
 

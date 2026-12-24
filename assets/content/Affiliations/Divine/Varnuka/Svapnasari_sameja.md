@@ -82,7 +82,7 @@ Deities Venerated
 : [[affiliation-svapnadevas|The Dreaming Host]] (Svapnadevas) as primary; through them [[lore-goddreams|The God of Dreams]] is revered but not named; [[affiliation-kalavrata|Kalavrata]] honored as a companion presence, since the dead and the dream share the threshold
 
 Emphasis
-: Mystical, contemplative, minority sect; oneiromancy, visionary counsel, healing of disturbed minds
+: A small sect given to mysticism and contemplation. It reads dreams, gives counsel from visions and heals troubled minds.
 
 Pronunciation
 : _svahp-nah-SAH-ree sah-MEH-jah_
@@ -102,7 +102,7 @@ The Sameja and the orthodox Triyanga-gorvasutka are wary of each other, and they
 
 ### Clergy
 
-A Nidrapala is an acolyte who attends the dream-chambers of the monastery and keeps watch over sleeping petitioners. A Dorshaka ("Seer") is the working priesthood, trained in dream-reading, meditation and the careful recording of the dreams brought by the faithful. A **Svopna-Achorya** ("Master of Dreams") is the senior priest of a Sameja monastery or temple, almost always a proven oneiromancer of many years' standing.
+A Nidrapala is an acolyte who attends the dream-chambers of the monastery and keeps watch over sleeping petitioners. A Dorshaka ("Seer") is a priest trained to read dreams, meditate and record the dreams the faithful bring. A **Svopna-Achorya** ("Master of Dreams") is the senior priest of a Sameja monastery or temple, almost always a proven oneiromancer of many years' standing.
 
 **Key Skills:** Trance, Astrology, Folklore, Herblore, Physician, Empathy, Singing
 

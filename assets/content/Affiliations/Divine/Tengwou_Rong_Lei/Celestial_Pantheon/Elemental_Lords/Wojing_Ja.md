@@ -86,7 +86,7 @@ sohl: {system: {commonSkills: []}}
 
 Wojing Ja, the Elemental Lord of Fire, appears in the celestial records as an austere figure, devoted wholly to the administration of combustion and transformation and showing neither kindness nor cruelty. Wojing Ja does not manifest in a single form. To those who encounter the Lord through dream-petition or temple vision, he appears as a pillar of ranked flame, each tier a different classification of fire, each burning according to its appointed category and schedule. His voice, when he speaks at all, is the sound of a furnace drawing breath.
 
-Wojing Ja answers to [[lore-weizhuodty|Weizhwo]], the Jade Sovereign, and to no administrative department. The Elemental Lords occupy a rank of their own within the celestial hierarchy: senior appointees who administer the elemental substrata upon which all bureaus depend. Fire, in the Tantsou cosmology, is the principle of _transformation itself_ as well as heat and light: the force that breaks down old classifications so that their matter can be classified again. Wojing Ja therefore holds jurisdiction over every process of change and renewal that requires burning away, as well as over flame.
+Wojing Ja answers to [[lore-weizhuodty|Weizhwo]], the Jade Sovereign, and to no administrative department. The one exception is wildfire classed as "controlled dissolution," where he answers to the [[affiliation-genhen|Bureau of Entropy]] (Hwen Sei). The Elemental Lords occupy a rank of their own within the celestial hierarchy: senior appointees who administer the elemental substrata upon which all bureaus depend. Fire, in the Tantsou cosmology, is the principle of _transformation itself_ as well as heat and light: the force that breaks down old classifications so that their matter can be classified again. Wojing Ja therefore holds jurisdiction over every process of change and renewal that requires burning away, as well as over flame.
 
 ### The Classification of Fire
 
@@ -104,11 +104,11 @@ The Lord of Fire maintains the boundary between five canonical categories of com
 
 ### Authority and Jurisdictional Tensions
 
-Wojing Ja's heaviest administrative burden is his perpetual jurisdictional dispute with the Bureau of Transformation's overseer, Zhinho. Both claim authority over the burning of offerings, the transformation of substances, and the invoking of fire in ritual contexts. The formal resolution, established through multiple precedent-rulings by the Jade Sovereign, grants Zhinho direct authority over the _common_ aspects of fire-transformation (cooking, smithing, simple household burning) while reserving to Wojing Ja the authority over _celestial-administrative_ aspects (the transmission of spirit documents, the execution of bureau directives, the maintenance of fire as a category).
+Wojing Ja's heaviest burden in office is a dispute without end with Zhinho, who oversees the Bureau of Transformation. Both claim authority over the burning of offerings, the transformation of substances, and the invoking of fire in ritual contexts. The Jade Sovereign has settled the dispute in several rulings that now stand as precedent. Zhinho holds direct authority over the _common_ uses of fire to change things: cooking, smithing and simple household burning. Wojing Ja keeps authority over the _celestial-administrative_ uses: sending spirit documents, carrying out bureau orders and keeping fire whole as a category.
 
 In practice the border shifts constantly. Disputes over whether a particular burning falls under "transformation for common use" or "administrative fire" are filed regularly with the Supreme Administrative Court, and the volume of such petitions has created a backlog that extends several celestial accounting periods.
 
-When wildfire is classified as "controlled dissolution," Wojing Ja is subordinate to the [[affiliation-genhen|Bureau of Entropy]] (Hwen Sei) and must work constantly with that bureau's difficult overseer, [[affiliation-genhen|Genhwen]], who views fire as one of his primary tools for managing cosmic unraveling. Wojing Ja jealously guards his authority here, arguing that fires lit at his command differ in kind from entropy's uncontrolled dissolution. The distinction does not hold up well in argument, and Genhwen frequently tests it.
+When wildfire is classified as "controlled dissolution," Wojing Ja is subordinate to the Bureau of Entropy and must work constantly with that bureau's difficult overseer, [[affiliation-genhen|Genhwen]], who views fire as one of his primary tools for managing cosmic unraveling. Wojing Ja jealously guards his authority here, arguing that fires lit at his command differ in kind from entropy's uncontrolled dissolution. The distinction does not hold up well in argument, and Genhwen frequently tests it.
 
 ### Mortal Engagement
 
@@ -118,7 +118,7 @@ The faithful petition Wojing Ja through formal offerings at temple furnaces, by 
 
 **Alchemists and Transmuters** petition Wojing Ja to witness their transformations and certify each as a legitimate category-reclassification, not chaos or corruption, as when an alchemist burns lead in the hope of transmuting it.
 
-**Households in spiritual extremity** make special offerings to Wojing Ja when their hearth-fires refuse to kindle, a sign of spiritual imbalance that may require investigation by the local Tsaiken (Hearth Monitor). The remedy is both practical (cleansing, ritual maintenance) and administrative (filing a petition for reclassification of the household's spiritual status).
+**Households in spiritual extremity** make special offerings to Wojing Ja when their hearth-fires refuse to kindle, a sign of spiritual imbalance that may require investigation by the local Tsaiken (Hearth Monitor). The remedy is partly practical, such as cleansing and ritual upkeep. It is also a matter of paperwork: the household files a petition to have its spiritual status reclassified.
 
 **Undertakers and mortuary workers** petition Wojing Ja for the cremation of bodies, requesting that the fire burn with proper dignity and that the ashes be released to the next stage of dissolution in acceptable form.
 

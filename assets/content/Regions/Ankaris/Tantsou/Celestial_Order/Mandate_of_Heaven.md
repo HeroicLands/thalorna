@@ -29,17 +29,17 @@ In Tantsou teaching the Emperor rules because the celestial bureaucracy assigned
 
 The Emperor's title, **Tengzhei** (Son of Heaven), is a designation of office, not a claim to divine parentage. It names him heaven's appointed agent on the mortal plane, answerable for keeping the classification in order within his jurisdiction. His health and his spiritual balance matter to the whole empire because his own Lei is joined to the empire's, and when the administrator falters, what he administers falters with him.
 
-The Mandate is conditional. A dynasty that fails badly enough (through corruption, incompetence or the slow accumulation of disorder) stores up enough failures to bring on a review. Heaven conducts its reviews slowly, and its verdict, when it comes, is final. The signs of a failing Mandate are disaster, famine, defeat in war and unrest in the provinces, and the Tantsou read them as signs of an administration breaking down.
+The Mandate is conditional. A dynasty that fails badly enough (through corruption, incompetence or the slow accumulation of disorder) stores up enough failures to bring on a review. Heaven conducts its reviews slowly, and its verdict, when it comes, is final. The signs of a failing Mandate are disaster, famine, defeat in war and unrest in the provinces, and the Tantsou read them as signs of an administration breaking down. They do not read them as punishment sent by angry gods.
 
-The present imperial line has held the Mandate for centuries. The empire's mounting troubles (a steppe warlord in the north, a general in revolt, famine in the south) have started quiet talk in some corners of the court, and the question asked there is whether the Emperor's filing is still in order.
+The present imperial line has held the Mandate for centuries. The empire's mounting troubles (a steppe warlord in the north, a general in revolt, famine in the south) have started quiet talk in some corners of the court, and the question asked there is whether the Emperor's filing is still in order. No one asks whether he is a good man.
 
 ## History Turns
 
 In the [[lore-celestlrdr|Celestial Order]] history turns in cycles. The Aureldian west, by contrast, tells its history as a road toward a final reckoning.
 
-The Great Sorting laid down patterns that repeat with variation through time. A dynasty rises, administers well for a time, gathers disorder, and is replaced. The Tantsou count that course the ordinary cycle of an office, as regular as the seasons. The present dynasty plays a part that has been played before and will be played again, When the Mandate passes to a new line, the Tantsou call it succession.
+The Great Sorting laid down patterns that repeat with variation through time. A dynasty rises, administers well for a time, gathers disorder, and is replaced. The Tantsou count that course the ordinary cycle of an office, as regular as the seasons. The present dynasty plays a part that has been played before and will be played again. When the Mandate passes to a new line, the Tantsou call it succession, and they never call it revolution.
 
-The turning view of history shapes what the Tantsou admire. The highest virtue is to keep the pattern correctly. The ideal Emperor is a flawless administrator, who keeps the classification running so smoothly that the [Hwenlei]{.name data-type="lore/cosmology"} never finds a gap. Innovation is suspect and change is dangerous, and the best thing a man can do is keep things as the Great Sorting set them. In Tantsou the hero of the story is the official who files the right form at the right time and keeps heaven's records from falling behind.
+The turning view of history shapes what the Tantsou admire. The highest virtue is to keep the pattern correctly. The ideal Emperor is a flawless administrator. The [Hwenlei]{.name data-type="lore/cosmology"} is the Unclassified, a formless mass of undivided cosmic energy. The ideal Emperor keeps the classification running so smoothly that the Hwenlei never finds a gap. Innovation is suspect and change is dangerous, and the best thing a man can do is keep things as the Great Sorting set them. In Tantsou the hero of the story is the official who files the right form at the right time and keeps heaven's records from falling behind.
 
 ## The Mandate at Work
 
