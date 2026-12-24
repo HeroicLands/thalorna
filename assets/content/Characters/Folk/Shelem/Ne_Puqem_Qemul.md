@@ -85,7 +85,7 @@ None named; a P'ik'ulmah whose canoes are passed over is as dangerous to him as 
 ### Affiliations
 
 - **[[affiliation-xelem|Shelem]]**: He is its Ts'enmah and holds the palace, the temple and the levy.
-- **[[affiliation-chumishlan|Ch'um Ish'lan]]**: The Swift Word reaches his city by river, and its station serves his court.
+- **[[affiliation-chumishlan|P'alik Shilkunik]]**: The Swift Word reaches his city by river, and its station serves his court.
 
 ## Plot Hooks
 

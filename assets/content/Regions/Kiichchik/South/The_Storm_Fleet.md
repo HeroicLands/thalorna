@@ -70,7 +70,7 @@ The **Storm Fleet**, _H'ulshok Ne'kal_ in Kì'ì'chek, the storm on the sea, is 
 
 The fleet sails the way every ship of Ts'alam Ne' sails, from one shore shrine of [[affiliation-xilanixlan|Faith of Shilan Ish'lan]] to the next, and never out of sight of one. Each dawn its **Steersman** watches for the day called at the nearest headland, and a canoe that cannot see a shrine at dawn has lost the day and puts in to the nearest beach to wait. The fleet sails only on days the temple's tables open to the storm god, and before the first voyage of each season the **Binder of the Coast** speaks the binding of storms over the coast on an opened day, with the temple's blood behind it.
 
-The shore shrines carry the [[affiliation-chumishlan|Ch'um Ish'lan]]'s slow post along the coast, and the fleet carries it between them: a temple canoe that passes a shrine takes on whatever the keeper has waiting for the next.
+The shore shrines carry the [[affiliation-chumishlan|P'alik Shilkunik]]'s slow post along the coast, and the fleet carries it between them: a temple canoe that passes a shrine takes on whatever the keeper has waiting for the next.
 
 ## Membership {#membership}
 

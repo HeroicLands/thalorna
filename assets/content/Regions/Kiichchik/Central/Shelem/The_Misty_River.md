@@ -22,7 +22,7 @@ The city of [[place-xelem2|Shelem]] lies on a long ridge where the Ha'nal Ts'uma
 
 The river is the trade road of the realm. [[affiliation-riverhouses|The River Houses]], the merchant families of the river towns, buy the jungle's goods at their own landings, jaguar hides, dried feathers, cacao and sealed jars of medicinal plants, and carry them downriver in their own dugouts, paddled by hired canoe-men, toward the markets of [[affiliation-kankul|K'ankul]] and [[affiliation-ixilankul|Ish'ilankul]]. Shelem's feather market fills the landings on the Ha'nal Ts'uma side of the city's ridge. A family's dugouts go down every few days in the dry season, and a traveler who pays, or works a paddle, rides with the cargo.
 
-The relay stations of [[affiliation-chumishlan|the Ch'um Ish'lan]] stand on the river because the families pay for them, and the Swift Word's runners travel the river route by canoe. The river villages take their fish, their water and their news from the current, and they hunt caiman and harpoon manatee in the lower channels.
+The relay stations of [[affiliation-chumishlan|the P'alik Shilkunik]] stand on the river because the families pay for them, and the Swift Word's runners travel the river route by canoe. The river villages take their fish, their water and their news from the current, and they hunt caiman and harpoon manatee in the lower channels.
 
 A traveler who wants to go anywhere in Shelem asks first which channel, and in which season.
 
@@ -39,7 +39,7 @@ The river peoples keep the Itsani count of the priests and honor the spirits of 
 
 ## Converging Interests {#present}
 
-The Ha'nal Ts'uma is where Shelem's quarrel with the north over who buys at the forest's edge is fought. The River Houses keep the river closed above their landings, so the price the north pays is set on them. The merchant guild of Ish'ilankul sends caravans under its Ch'eshmah and wants to buy upriver where the forest traders come in, and a northern caravan that hires its own canoes finds that no forest trader sells to it twice. The Ch'um Ish'lan's stations on the river exist on the families' payments, and the Swift Word's law that no runner may be delayed is kept on the river as the families choose.
+The Ha'nal Ts'uma is where Shelem's quarrel with the north over who buys at the forest's edge is fought. The River Houses keep the river closed above their landings, so the price the north pays is set on them. The merchant guild of Ish'ilankul sends caravans under its Ch'eshmah and wants to buy upriver where the forest traders come in, and a northern caravan that hires its own canoes finds that no forest trader sells to it twice. The P'alik Shilkunik's stations on the river exist on the families' payments, and the Swift Word's law that no runner may be delayed is kept on the river as the families choose.
 
 ## See Also {#see-also}
 

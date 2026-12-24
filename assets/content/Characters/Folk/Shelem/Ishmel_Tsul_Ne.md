@@ -45,7 +45,7 @@ Ish'mel Tsul Ne' is a 43-year-old man who stands 5'7" tall with a light build. H
 
 **Age 43. Keeper of the Ts'alukul way-station. Wants the relay kept honest at the end of the Road.**
 
-Ish'mel Tsul Ne' is a Keeper of the Way-Station of [[affiliation-chumishlan|the Ch'um Ish'lan]], and he holds the river way-station at [[place-tsalukul|Ts'alukul]], the last on the river route into [[affiliation-xelem|Shelem]]. He keeps its runners and canoe-men, the drum at its door, and the tally of cords in and out. The landings call his station the end of the Road, and the merchant families of [[affiliation-riverhouses|the River Houses]] pay it to carry their messages faster than the slow post can.
+Ish'mel Tsul Ne' is a Keeper of the Way-Station of [[affiliation-chumishlan|the P'alik Shilkunik]], and he holds the river way-station at [[place-tsalukul|Ts'alukul]], the last on the river route into [[affiliation-xelem|Shelem]]. He keeps its runners and canoe-men, the drum at its door, and the tally of cords in and out. The landings call his station the end of the Road, and the merchant families of [[affiliation-riverhouses|the River Houses]] pay it to carry their messages faster than the slow post can.
 
 ## Background
 
@@ -85,7 +85,7 @@ None.
 
 ### Affiliations
 
-- **[[affiliation-chumishlan|The Ch'um Ish'lan]]**: Keeper of the Ts'alukul way-station.
+- **[[affiliation-chumishlan|The P'alik Shilkunik]]**: Keeper of the Ts'alukul way-station.
 
 ## Plot Hooks
 

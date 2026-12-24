@@ -1036,6 +1036,7 @@ data:
       note: An ordinary expression using the word order and phrase constructions in Everyday speech.
       concept: noise
     - {form: ch'umel, class: n, field: Everyday speech, gloss: voice, concept: voice}
+    - {form: p'alik, class: n, field: Everyday speech, gloss: word, concept: word}
     - {form: sh'anal, class: n, field: Everyday speech, gloss: silence, concept: silence}
     - {form: ch'umak, class: adj, field: Everyday speech, gloss: loud, concept: loud}
     - {form: sh'anik, class: adj, field: Everyday speech, gloss: quiet, concept: quiet}
@@ -1759,6 +1760,7 @@ data:
     - {form: k'aih'ul, class: n, field: Everyday speech, gloss: smoke, concept: smoke}
     - {form: k'aipuk, class: n, field: Everyday speech, gloss: ash, concept: ash}
     - {form: k'aikulak, class: n, field: Everyday speech, gloss: coal, concept: coal}
+    - {form: k'aitsik, class: n, field: Everyday speech, gloss: ember, concept: ember}
     - form: k'ayish kul'al
       class: n
       field: Everyday speech
@@ -3913,11 +3915,16 @@ data:
       built: ["ts'ultel", "ts'akan", "-al"]
       gloss: the mountain that moves
     # Factions of the continent: the bodies and the people named in them
-    - name: "Ch'um Ish'lan"
+    - name: "P'alik Shilkunik"
       tongue: kiichek
-      built: ["ch'um-", "ish'lan"]
+      built: ["p'alik", "shilkunik"]
       gloss: the Swift Word
     - {name: The Swift Word, tongue: translation}
+    - name: "Ish'lan K'aitsik"
+      tongue: kiichek
+      built: ["ish'lan", "k'aitsik"]
+      gloss: the Ember Roads
+    - {name: The Ember Roads, tongue: translation}
     - name: "Ch'upalel Ish'lan"
       tongue: kiichek
       built: ["ch'upalum", "-el", "ish'lan"]

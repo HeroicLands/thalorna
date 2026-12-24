@@ -59,7 +59,7 @@ The other three realms of [[place-centralkiichchik|Central Kì'ìch'chik]] answe
 
 **What the reckoner found.** The Star House's tables for the new round set the first dawn rising of K'inish'ilan after the Living Flame one day late. Ne' Ish Q'emul's count is right and the house's is wrong. She has told her Ts'enmah and nobody else, and he means to announce the correction as his own discovery at the Living Flame, before every city's envoys, so that the Star House cannot correct its tables first.
 
-**The road and the sea.** Every cord the isthmus sends north passes through the dispatch of [[affiliation-chumishlan|Ch'um Ish'lan]] at Kul'taq'an, and every Sun Lord of Ne'ok Ba'ate knows his letters pass through priests' hands. [[being-ishkulnktsl|Ishkul Ne'ok Ts'ultel]], Sun Lord of [[place-neokbaate2|Ne'ok Ba'ate]], trusts a sealed gourd carried by his own household, by road and by sea to [[place-tzililnetzik|The Island of Swallows]], more than any runner. The island's ruler, [[being-ishblnkkush|Ish'bal Ne'ok K'ushi]], sends her war canoes where she chooses and on nights when there is nothing to escort.
+**The road and the sea.** Every cord the isthmus sends north passes through the dispatch of [[affiliation-chumishlan|P'alik Shilkunik]] at Kul'taq'an, and every Sun Lord of Ne'ok Ba'ate knows his letters pass through priests' hands. [[being-ishkulnktsl|Ishkul Ne'ok Ts'ultel]], Sun Lord of [[place-neokbaate2|Ne'ok Ba'ate]], trusts a sealed gourd carried by his own household, by road and by sea to [[place-tzililnetzik|The Island of Swallows]], more than any runner. The island's ruler, [[being-ishblnkkush|Ish'bal Ne'ok K'ushi]], sends her war canoes where she chooses and on nights when there is nothing to escort.
 
 **What the gourds carry.** On those nights the island's canoes carry Ishkul Ne'ok Ts'ultel's sealed gourds, unopened, to his envoys and allies along the coast. His letters this season propose that the cities of the isthmus agree among themselves, before the conclave, on what they send to Ish'ilankul in the new round, each sending it on its own day by its own envoy. K'ankul's letter asks him what the isthmus means to send, and his answer is that proposal.
 
@@ -90,7 +90,7 @@ The great plaza of Kul'taq'an at midday, crowded with pilgrims, porters and the 
 
 **Situation.** Kul'taq'an in the seasons before the Living Flame. The precinct of [[place-tzomalchalix|The Sacred Foundation]] is being made ready, and the hostels fill with priests' households.
 
-**NPCs.** Toshel Ishtem Ts'ultel, lean, who wears the white cloak of the Patterned Cloaks to his court. Runners of Ch'um Ish'lan at the dispatch.
+**NPCs.** Toshel Ishtem Ts'ultel, lean, who wears the white cloak of the Patterned Cloaks to his court. Runners of P'alik Shilkunik at the dispatch.
 
 **Player choices.** Take the Sun Lord's commission, ask at the dispatch what goes south, or listen in the hostels.
 

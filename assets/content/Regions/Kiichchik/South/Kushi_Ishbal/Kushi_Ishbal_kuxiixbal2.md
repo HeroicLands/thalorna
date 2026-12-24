@@ -27,7 +27,7 @@ The cities of the plateau are garrison-like. The priesthood claims large portion
 
 ## The Edge of the Road
 
-Messages from [[affiliation-ixilankul|Ish'ilankul]] that reach [[place-kankul2|K'ankul]] in two days take five or six to reach K'ushi Ish'bal's outpost cities, and beyond [[place-qptlulneok|Q'aptel'ul Ne'ok]] the [[affiliation-chumishlan|Ch'um Ish'lan]] falls silent. Those who go south from here do so with offerings and prayers heavy on their lips. The sacred lake of [[place-ixkulchalix|Ishkul Ch'alish]], said to be the eye of the world, is the realm's spiritual heart: the priesthood controls its waters entirely, and only those properly blessed may venture onto it.
+Messages from [[affiliation-ixilankul|Ish'ilankul]] that reach [[place-kankul2|K'ankul]] in two days take five or six to reach K'ushi Ish'bal's outpost cities, and beyond [[place-qptlulneok|Q'aptel'ul Ne'ok]] the [[affiliation-chumishlan|P'alik Shilkunik]] falls silent. Those who go south from here do so with offerings and prayers heavy on their lips. The sacred lake of [[place-ixkulchalix|Ishkul Ch'alish]], said to be the eye of the world, is the realm's spiritual heart: the priesthood controls its waters entirely, and only those properly blessed may venture onto it.
 
 ## Politics {#present}
 

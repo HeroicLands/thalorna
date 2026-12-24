@@ -47,7 +47,7 @@ Puq'em Tsul Ishtem is a 48-year-old man who stands 5'10" tall with a light build
 
 **Age 48. Master of Runners. Wants the road branch's runners treated as the road branch's.**
 
-Puq'em Tsul Ishtem is the Master of Runners of [[affiliation-chumishlan|the Ch'um Ish'lan]], a road priest of [[affiliation-xilanixlan|the Faith of Shilan Ish'lan]]. He chooses runners at the road god's trading fairs, where the young men of the cities race, taking those who win and those who finish without being told to. He trains them, posts them to the way-stations and holds the schedule by which a cord crosses the continent.
+Puq'em Tsul Ishtem is the Master of Runners of [[affiliation-chumishlan|the P'alik Shilkunik]], a road priest of [[affiliation-xilanixlan|the Faith of Shilan Ish'lan]]. He chooses runners at the road god's trading fairs, where the young men of the cities race, taking those who win and those who finish without being told to. He trains them, posts them to the way-stations and holds the schedule by which a cord crosses the continent.
 
 ## Background
 
@@ -87,7 +87,7 @@ The Presiding Ch'alish Tq'an of the road branch.
 
 ### Affiliations
 
-- **[[affiliation-chumishlan|The Ch'um Ish'lan]]**: Master of Runners.
+- **[[affiliation-chumishlan|The P'alik Shilkunik]]**: Master of Runners.
 - **[[affiliation-xilanixlan|Faith of Shilan Ish'lan]]**: a priest of the road branch.
 
 ## Plot Hooks

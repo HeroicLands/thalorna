@@ -71,7 +71,7 @@ Tsul Ne' is an 18-year-old, slight young man standing 5'7" with tawny skin, shor
 
 **Age 18. Trial Runner. Wants to complete his season and support his household.**
 
-Tsul is a Trial Runner of [[affiliation-chumishlan|Ch'um Ish'lan]], learning the slow post outside [[place-tsamash|Tsa'mash]]. He wants his first season completed with every message delivered and enough food left for his household.
+Tsul is a Trial Runner of [[affiliation-chumishlan|P'alik Shilkunik]], learning the slow post outside [[place-tsamash|Tsa'mash]]. He wants his first season completed with every message delivered and enough food left for his household.
 
 ## Background
 

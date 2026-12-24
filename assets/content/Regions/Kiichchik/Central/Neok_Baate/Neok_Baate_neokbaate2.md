@@ -33,7 +33,7 @@ A Ts'enmah rules Ne'ok Ba'ate by descent from his father or his brother, names h
 
 The Sun Lords of Ne'ok Ba'ate are known for their independence. Ishkul Ne'ok keeps the forms of [[affiliation-itsanpnthn|Itsani Pantheon]], the pyramids, the vigesimal count and the 340-day calendar, with a local flavor, and he resents the demands of tributary status. His city is too wealthy and too important to the trade of the north for [[affiliation-ixilankul|Ish'ilankul]] to conquer, and the terrain behind the coast is too broken for an invading army to hold. His Ch'umts'om, the envoy he keeps at the court of Ish'ilankul, speaks for him there and is answered as if he were the Ts'enmah himself, and only that envoy's skill and the marriages of the royal ladies keep the realm's autonomy.
 
-Messages from Ish'ilankul reach the city in two to three days by the [[affiliation-chumishlan|Ch'um Ish'lan]], whose way-stations are fewer and farther apart here than in the heartland. A Ts'enmah of Ne'ok Ba'ate who sets up runners of his own is reminded by the priesthood that no lord on the continent commands a runner, and his runners stop.
+Messages from Ish'ilankul reach the city in two to three days by the [[affiliation-chumishlan|P'alik Shilkunik]], whose way-stations are fewer and farther apart here than in the heartland. A Ts'enmah of Ne'ok Ba'ate who sets up runners of his own is reminded by the priesthood that no lord on the continent commands a runner, and his runners stop.
 
 :::secret {title="The slow letters"}
 Ishkul Ne'ok sends his most private letters by canoe. A painted fold of bark paper, sealed in a gourd, goes down the eastern road to the coast with one of his own household and out by sea to [[place-tzililnetzik|the Island of Swallows]] (Ts'ilil Ne'ts'ik), where the war canoes of the island carry it on to his envoys and his allies. A letter by canoe takes four times as long as a cord on the Swift Word, and no priest of the dispatch ever reads it. His letters this season go to the Ts'enmah of Q'o Kul'qat and of Ne' Ts'umul. They propose that the cities of the isthmus agree among themselves, before the next conclave, on what they will send to Ish'ilankul in the new round, and that each send it on its own day by its own envoy, as Q'o Kul'qat sends its jade.
@@ -41,7 +41,7 @@ Ishkul Ne'ok sends his most private letters by canoe. A painted fold of bark pap
 
 ## Politics {#present}
 
-[[being-ishkulnktsl|Ishkul Ne'ok Ts'ultel]] keeps the forms of the Itsani Pantheon and resents the demands of tributary status. His city is too wealthy and too central to the north's trade to be pressed, and he bargains with the north from that strength. The weighing houses on the road take the city's share from every load. The Ch'um Ish'lan reaches the city with fewer way-stations than in the heartland, and the priesthood reminds a Ts'enmah who sets up runners of his own that no lord commands a runner.
+[[being-ishkulnktsl|Ishkul Ne'ok Ts'ultel]] keeps the forms of the Itsani Pantheon and resents the demands of tributary status. His city is too wealthy and too central to the north's trade to be pressed, and he bargains with the north from that strength. The weighing houses on the road take the city's share from every load. The P'alik Shilkunik reaches the city with fewer way-stations than in the heartland, and the priesthood reminds a Ts'enmah who sets up runners of his own that no lord commands a runner.
 
 ## History {#history}
 

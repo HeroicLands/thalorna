@@ -46,7 +46,7 @@ Toshel Ishkul Puq'em is a 55-year-old man who stands 5'5" tall with a heavy buil
 
 **Age 55. Road Shrine Keeper outside Tsa'mash. Wants every message he is paid to carry to arrive.**
 
-Toshel Ishkul Puq'em is the road priest of a single shrine of [[affiliation-xilanixlan|the Faith of Shilan Ish'lan]] on the common road outside [[place-tsamash|Tsa'mash]], a day from [[place-kultaqan|Kul'taq'an]]. He takes the slow post of [[affiliation-chumishlan|the Ch'um Ish'lan]], the Carried Road, from anyone who pays a few beans of cacao for each shrine a message must pass. He knots it for a sender who cannot read the cords, which is nearly everyone, or learns it by heart, or ties a sealed bundle to it, and he hands it to the next traveler bound for the next shrine.
+Toshel Ishkul Puq'em is the road priest of a single shrine of [[affiliation-xilanixlan|the Faith of Shilan Ish'lan]] on the common road outside [[place-tsamash|Tsa'mash]], a day from [[place-kultaqan|Kul'taq'an]]. He takes the slow post of [[affiliation-chumishlan|the P'alik Shilkunik]], the Carried Road, from anyone who pays a few beans of cacao for each shrine a message must pass. He knots it for a sender who cannot read the cords, which is nearly everyone, or learns it by heart, or ties a sealed bundle to it, and he hands it to the next traveler bound for the next shrine.
 
 ## Background
 
@@ -86,7 +86,7 @@ The sun's Readers, whom he suspects of the retied knots.
 
 ### Affiliations
 
-- **[[affiliation-chumishlan|The Ch'um Ish'lan]]**: a keeper of the Carried Road.
+- **[[affiliation-chumishlan|The P'alik Shilkunik]]**: a keeper of the Carried Road.
 - **[[affiliation-xilanixlan|Faith of Shilan Ish'lan]]**: a road priest.
 
 ## Plot Hooks

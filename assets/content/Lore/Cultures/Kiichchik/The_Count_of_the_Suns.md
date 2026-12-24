@@ -3,7 +3,7 @@ shortcode: countofsuns
 name: {full: The Count of the Suns, kiichek: [ts'obel kil ts'en]}
 type: lore
 subType: literature
-description: "The recitation the Reckoner of Ages gives at the Binding of the Serpent, as the serpent-keepers of K'ankul give it: the four dead suns read out like a builder's record of a collapse, the maize people made able to give back, the count of the fifth sun to the year, and the end of it, which is counted and locked away."
+description: "The recitation the Reckoner of Ages gives at the Binding of the Serpent, as the serpent-keepers of K'ankul give it: the dead suns read out like a builder's record of a collapse, the maize people made able to give back, the count of the present sun to the year, and the end of it, which is counted and locked away."
 tags: [kiichchik]
 data:
   packFolder: settinglore
@@ -23,9 +23,9 @@ data:
 # terran_analog: "The Nahua account of the four suns destroyed before the present one, and the Popol Vuh's makers who build a people, find it wanting and build again, with its paired-word speech; the Maya Long Count read aloud as a figure. Departs: no dead sun has a governing god in this count, the makers' failures are read as an engineering record, and the people of the present age differ from the earlier ones by being able to pay back."
 ---
 
-**The Count of the Suns**, _ts'obel kil ts'en_, is the recitation of the four dead ages of the world that the [[affiliation-puqilchaqun|serpent-keepers]] of [[lore-puqilchaqundty|P'uqil Ch'akun]] give at the [Ts'umaq'tsuqalil]{.name data-type="lore/custom"}, the Binding of the Serpent. The rite is held when the god is believed most restless: after an earthquake, an unseasonable storm or a failed harvest, and on no fixed day, because the head of the serpent-keepers decides when a city needs to hear the ages and when it has heard them too often. The city gathers below the binding temple, the jade and the maize are carried up, and the Reckoner of Ages stands at the head of the stair and recites. At each age the people in the plaza draw their own blood with an obsidian flake, an earlobe or a tongue, and answer with the line every child in the city knows: [Sleep in the cloud. We keep the count.]{.verse}
+**The Count of the Suns**, _ts'obel kil ts'en_, is the recitation of the dead ages of the world that the [[affiliation-puqilchaqun|serpent-keepers]] of [[lore-puqilchaqundty|P'uqil Ch'akun]] give at the [Ts'umaq'tsuqalil]{.name data-type="lore/custom"}, the Binding of the Serpent. The rite is held when the god is believed most restless: after an earthquake, an unseasonable storm or a failed harvest, and on no fixed day, because the head of the serpent-keepers decides when a city needs to hear the ages and when it has heard them too often. The city gathers below the binding temple, the jade and the maize are carried up, and the Reckoner of Ages stands at the head of the stair and recites. At each age the people in the plaza draw their own blood with an obsidian flake, an earlobe or a tongue, and answer with the line every child in the city knows: [Sleep in the cloud. We keep the count.]{.verse}
 
-In the recitation an age is called a sun, because each age had its own sun lit for it. The text given here is the one the serpent-keepers of [[place-kankul2|K'ankul]] use. It reads each dead sun out the way [[affiliation-piqalkulqat|the builder-priests]] of [[lore-piqalkulqatdty|P'iqal Kul'qat]] read out a collapse from the register of their Warden of the Ruins (what fell, in what season, under what load), and closes each with the builder's answer, which is to build again. The solar priests of [[affiliation-ixilankul|Ish'ilankul]] give a shorter count that leaves out the builder's answers and says of every dead sun that its people did not pay. K'ankul's count says only that the count came round, and leaves the paying to the fifth sun, which is the first to have people who can do it. Ish'ilankul also teaches that the builder breathed the world into being at [[place-tzomalchalix|Ts'omal Ch'alish]], where her breath still rises from the vent; K'ankul's count gives her hands, a cord and a stone, and never names the place. The count begins with the first sun it remembers, and the faith holds that ages without number came before it. K'ankul's fourth sun dies of wind and hunger and is never called a jaguar, though the priests of the cities teach that the jaguar sun of a lost age was thrown down in the south. The figure for the fifth sun changes with every recital; this copy states it as the Reckoner gave it in the year 4130 of the Sun Age.
+In the recitation an age is called a sun, because each age had its own sun lit for it. The text given here is the one the serpent-keepers of [[place-kankul2|K'ankul]] use. It reads each dead sun out the way [[affiliation-piqalkulqat|the builder-priests]] of [[lore-piqalkulqatdty|P'iqal Kul'qat]] read out a collapse from the register of their Warden of the Ruins (what fell, in what season, under what load), and closes each with the builder's answer, which is to build again. The solar priests of [[affiliation-ixilankul|Ish'ilankul]] give a shorter count that leaves out the builder's answers and says of every dead sun that its people did not pay. K'ankul's count says only that the count came round, and leaves the paying to the present sun, which is the first to have people who can do it. Ish'ilankul also teaches that the builder breathed the world into being at [[place-tzomalchalix|Ts'omal Ch'alish]], where her breath still rises from the vent; K'ankul's count gives her hands, a cord and a stone, and never names the place. The recitation gives no number to any dead sun. The faith holds that ages without number came before the present one, and it does not say which of them fell in which way. The last dead sun in K'ankul's recitation dies of wind and hunger and is never called a jaguar, though the priests of the cities teach that the jaguar sun of a lost age was thrown down in the south. The figure for the present sun changes with every recital; this copy states it as the Reckoner gave it in the year 4130 of the Sun Age.
 
 : ts'obel kil ts'en {#ts-obel-kil-ts-en}
 
@@ -43,7 +43,7 @@ Sleep, and hear it.
 Sleep in the cloud. We keep the count.
 
 [The Reckoner:]{.speaker}/
-Before the first sun there was no count./
+Before the suns there was no count./
 There was no edge, there was no joining./
 Everything fell./
 There was no ground for it to fall on./
@@ -59,14 +59,14 @@ and it stayed.
 Sleep in the cloud. We keep the count.
 
 [The Reckoner:]{.speaker}/
-This is the first sun./
+This is one sun./
 Nobody counts its years./
 Its people did not stay to count them./
 She built it low, she built it wide,/
 she built it at the water,/
 because there was only water./
 The gods bled and gave their light,/
-and the first sun began./
+and that sun began./
 She made its people./
 They walked on it, they ate from it./
 The count does not say what they gave./
@@ -88,14 +88,14 @@ She built higher.
 Sleep in the cloud. We keep the count.
 
 [The Reckoner:]{.speaker}/
-This is the second sun./
+This is one sun./
 Nobody counts its years./
 Its people did not stay to count them./
 She built it high. The water does not stand there./
 She built it of earth, she built it of wood,/
 because there were earth and wood./
 The gods bled and gave their light,/
-and the second sun began./
+and that sun began./
 She made its people./
 They climbed it, they lit their fires on it./
 The count came round./
@@ -117,14 +117,14 @@ She built in stone.
 Sleep in the cloud. We keep the count.
 
 [The Reckoner:]{.speaker}/
-This is the third sun./
+This is one sun./
 Nobody counts its years./
 Its people did not stay to count them./
 She built it of stone. Fire does not eat stone./
 She set stone on stone, she set it high,/
 because high was how she knew to set it./
 The gods bled and gave their light,/
-and the third sun began./
+and that sun began./
 She made its people./
 They broke the stone for her, they carried it./
 The count came round./
@@ -148,13 +148,13 @@ That is why the sacred peak has steps.
 Sleep in the cloud. We keep the count.
 
 [The Reckoner:]{.speaker}/
-This is the fourth sun./
+This is one sun./
 Nobody counts its years./
 Its people did not stay to count them./
 She built it of stone and built it in steps,/
 the way the sacred peak stands now./
 The gods bled and gave their light,/
-and the fourth sun began./
+and that sun began./
 She made its people./
 They climbed it, they made fields on the steps./
 The count came round./
@@ -188,20 +188,20 @@ Her hands shaped it./
 That is us./
 K'ayik Ch'alish brought the fire,/
 and we stood up, and we spoke./
-In the four suns the gods gave, and only the gods./
-In the fifth sun she made people,/
+In the suns of the past the gods gave, and only the gods./
+In this sun she made people,/
 and the people give back./
 We can mend./
 We can count./
 We can give./
 This is the debt. It is ours./
-The four suns did not have it.
+The suns of the past did not have it.
 
 [The city:]{.speaker}/
 Sleep in the cloud. We keep the count.
 
 [The Reckoner:]{.speaker}/
-Then the gods bled for the fifth sun./
+Then the gods bled for this sun./
 The Sun at the World's Edge gave his heat,/
 and he holds it./
 The Death Jaguar gave the end of things./
@@ -214,7 +214,7 @@ The Builder gave her hands./
 The Walker of Paths gave the roads./
 The Dreamer in Moonlight gave sleep./
 Nine gods gave./
-The fifth sun began./
+This sun began./
 The Blossom of Living Waters came after./
 She gives the springs now, and the count holds her.
 
@@ -222,16 +222,16 @@ She gives the springs now, and the count holds her.
 Sleep in the cloud. We keep the count.
 
 [The Reckoner:]{.speaker}/
-This is the fifth sun./
+This is our sun./
 We count its years./
 Its first year began on One Water,/
 when the sun stood low,/
 and the Sacred Star's priests made a glyph of it./
 Its count is ten four-hundreds,/
-seven twenties and eighteen years./
+six twenties and ten years./
 The Living Flame has been drawn/
-three twenties and nineteen times./
-The fourth twentieth comes soon./
+three twenties times./
+The sixty-first comes soon./
 The Sun at the World's Edge holds it./
 The debt holds it./
 The fire holds it.
@@ -240,7 +240,7 @@ The fire holds it.
 Sleep in the cloud. We keep the count.
 
 [The Reckoner:]{.speaker}/
-The end of the fifth sun is counted too./
+The end of this sun is counted too./
 The priests count it./
 The priests lock the count away./
 It is not told to the city./
@@ -251,7 +251,7 @@ You will wake./
 The sky will fall./
 The gods will bleed again./
 She will build again,/
-and the sixth sun will be better./
+and another sun will be better./
 We will not be in it./
 She will make other people for it.
 
@@ -259,12 +259,12 @@ She will make other people for it.
 Sleep in the cloud. We keep the count.
 
 [The Reckoner:]{.speaker}/
-Not for the sixth sun./
+Not for another sun./
 For the sun of tomorrow./
-We buy a night./
-We buy every night, each one./
+We help the fire god take a day./
+We help him take each day, one by one./
 Tomorrow is no gift./
-Tomorrow is a trade./
+Tomorrow is a fight./
 Give.
 
 [The blood is drawn. The jade and the maize go to the fire.]{.direction}
@@ -272,7 +272,7 @@ Give.
 [The Reckoner:]{.speaker}/
 You sleep in the cloud./
 You lie in the thundercloud./
-We have named the four suns./
+We have named the suns of the past./
 We have said the builders' record./
 You heard it,/
 and you did not wake.
@@ -295,7 +295,7 @@ ishan ke k'ai'an‼
 ch'al p'uqil ishan‼ ni kesh ts'oban.
 
 [ts'obanal]{.speaker}/
-na'ish pe' ts'eqik ts'en, ts'obel shu k'alish./
+na'ish ts'en, ts'obel shu k'alish./
 tq'an shu k'alish, ts'om shu k'alish./
 ch'ek kesh pu'kan./
 sh'akan ch'al sha shu k'alish./
@@ -311,14 +311,14 @@ ke sha ts'anan.
 ch'al p'uqil ishan‼ ni kesh ts'oban.
 
 [ts'obanal]{.speaker}/
-chi' pe' ts'eqik ts'en k'alish./
+chi' pe' ts'en k'alish./
 shu ch'ekbal kish ts'en kil sha ts'oban./
 ch'ekbal kil sha shu ts'anan./
 shi ishal sha ch'alik p'iqal, shi ishal sha p'ishik p'iqal,/
 shi ishal sha ka ne' p'iqal,/
 k'ulik ne' pe'ash k'alish./
 ch'alishmah kesh ts'umulan ke k'inish ch'iman,/
-ke pe' ts'eqik ts'en ch'ulan./
+ke tsi' ts'en ch'ulan./
 shi ishal ch'ekbal kil sha p'ikan./
 shi kesh p'ishkalash sha shilan, shi kesh na sha nal'un./
 ts'obel shu ch'uman, shi kesh ch'ik ch'iman./
@@ -340,14 +340,14 @@ shi ishal ts'ikik tsash p'iqal.
 ch'al p'uqil ishan‼ ni kesh ts'oban.
 
 [ts'obanal]{.speaker}/
-chi' q'o ts'eqik ts'en k'alish./
+chi' pe' ts'en k'alish./
 shu ch'ekbal kish ts'en kil sha ts'oban./
 ch'ekbal kil sha shu ts'anan./
 shi ishal sha ts'ikik p'iqal. ne' ts'i shu ts'anan./
 shi ishal sha na sh'akan p'iqal, shi ishal sha na shikum p'iqal,/
 k'ulik sh'akan ke shikum k'alish./
 ch'alishmah kesh ts'umulan ke k'inish ch'iman,/
-ke q'o ts'eqik ts'en ch'ulan./
+ke tsi' ts'en ch'ulan./
 shi ishal ch'ekbal kil sha p'ikan./
 shi kesh sha pu'tal, shi kesh p'ishkalash sha k'ayumel k'aikun./
 ts'obel sh'ek ch'ulun./
@@ -369,14 +369,14 @@ shi ishal na kulum p'iqal.
 ch'al p'uqil ishan‼ ni kesh ts'oban.
 
 [ts'obanal]{.speaker}/
-chi' lishe ts'eqik ts'en k'alish./
+chi' pe' ts'en k'alish./
 shu ch'ekbal kish ts'en kil sha ts'oban./
 ch'ekbal kil sha shu ts'anan./
 shi ishal sha na kulum p'iqal. k'ayumel kulum shu nal'un./
 shi ishal kulum p'ishkalash kulum p'ishkun ts'akan, shi ishal sha ts'ikik p'ishkun ts'akan,/
 k'ulik shi ishal sha pe'ash ishkal./
 ch'alishmah kesh ts'umulan ke k'inish ch'iman,/
-ke lishe ts'eqik ts'en ch'ulan./
+ke tsi' ts'en ch'ulan./
 shi ishal ch'ekbal kil sha p'ikan./
 shi kesh kulum ch'ul shi ishal p'akun, shi kesh sha ch'upalum./
 ts'obel sh'ek ch'ulun./
@@ -400,13 +400,13 @@ k'ulash kul'qat pu'talal ha'kan.
 ch'al p'uqil ishan‼ ni kesh ts'oban.
 
 [ts'obanal]{.speaker}/
-chi' mushe ts'eqik ts'en k'alish./
+chi' pe' ts'en k'alish./
 shu ch'ekbal kish ts'en kil sha ts'oban./
 ch'ekbal kil sha shu ts'anan./
 shi ishal sha na kulum p'iqal, shi ishal sha pu'talal p'iqal,/
 p'ekal kul'qat ch'ish./
 ch'alishmah kesh ts'umulan ke k'inish ch'iman,/
-ke mushe ts'eqik ts'en ch'ulan./
+ke tsi' ts'en ch'ulan./
 shi ishal ch'ekbal kil sha p'ikan./
 shi kesh sha pu'tal, shi kesh p'ishkalash pu'talal nal'ishak p'ikan./
 ts'obel sh'ek ch'ulun./
@@ -440,20 +440,20 @@ p'ishum kil shi sha p'ikan./
 tsi' ni kesh k'alish./
 k'ayik ch'alish k'ayumel ch'upalum ch'ulun,/
 ke ni kesh kul'ukan, ke ni kesh ch'umun./
-ka mushe ts'en ch'alishmah ch'iman, ch'alishmah pe'ash./
-ka p'o ts'eqik ts'en shi ishal ch'ekbal p'ikan,/
+ka na'ishal ts'en ch'alishmah ch'iman, ch'alishmah pe'ash./
+ka chi' ts'en shi ishal ch'ekbal p'ikan,/
 ke ch'ekbal sh'ek ch'iman./
 ni kesh kul'ik p'akutan./
 ni kesh kul'ik ts'oban./
 ni kesh kul'ik ch'iman./
 chi' ch'imuk k'alish. sha kil ni kesh k'alish./
-mushe ts'en sha shu ha'kan.
+na'ishal ts'en sha shu ha'kan.
 
 [sh'ulum ts'omesh]{.speaker}/
 ch'al p'uqil ishan‼ ni kesh ts'oban.
 
 [ts'obanal]{.speaker}/
-ts'ish ch'alishmah kesh ch'ul p'o ts'eqik ts'en ts'umulan./
+ts'ish ch'alishmah kesh ch'ul chi' ts'en ts'umulan./
 ts'en'ul tq'an k'ayichal ch'iman,/
 ke shi sha p'ishkun./
 ts'uqil ish'bal ts'amelal ch'iman./
@@ -466,7 +466,7 @@ p'iqal kul'qat p'ishum kil shi ch'iman./
 shilan ish'lan ish'lan ch'iman./
 nal'ik ts'uqal ishanel ch'iman./
 pek'ash ch'alishmah ch'iman./
-p'o ts'eqik ts'en ch'ulan./
+chi' ts'en ch'ulan./
 shaq'ik ha'nal ch'ush sh'aqal ch'ulun./
 ch'ish shi ishal ts'alam ch'iman, ke ts'obel shi ishal p'ishkun.
 
@@ -474,16 +474,16 @@ ch'ish shi ishal ts'alam ch'iman, ke ts'obel shi ishal p'ishkun.
 ch'al p'uqil ishan‼ ni kesh ts'oban.
 
 [ts'obanal]{.speaker}/
-chi' p'o ts'eqik ts'en k'alish./
+chi' ts'en kil ni kesh k'alish./
 ni kesh ts'en kil sha ts'oban./
 ts'en pe' ts'eqik kil sha ka pe' ne'ik ch'ulan,/
 ts'enal ke ts'en ch'alik k'alish,/
 ke ch'alishbal kil ish'ilan ch'alish p'ilam kil sha p'ikan./
 ts'obel kil sha olek' pel'ush,/
-nuq'el ts'ob olek' q'ishe ts'en k'alish./
+ts'ishe ts'ob olek' ts'en k'alish./
 k'ayik kul'al/
-lishe ts'ob olek' pek'ash ts'enek ch'ekun./
-mushe ts'ob ts'eqik ch'ush sh'ul ch'ulun./
+lishe ts'ob ts'enek ch'ekun./
+lishe ts'ob pe' ts'eqik ch'ush sh'ul ch'ulun./
 ts'en'ul tq'an sha p'ishkun./
 ch'imuk sha p'ishkun./
 k'ayumel sha p'ishkun.
@@ -492,7 +492,7 @@ k'ayumel sha p'ishkun.
 ch'al p'uqil ishan‼ ni kesh ts'oban.
 
 [ts'obanal]{.speaker}/
-ch'alishbal keash ts'amelal kil p'o ts'eqik ts'en ts'oban./
+ch'alishbal keash ts'amelal kil chi' ts'en ts'oban./
 ch'alishbal sha ts'oban./
 ch'alishbal ts'obel k'eshan./
 ch'alishbal sha ch'ul sh'ulum ts'omesh shu ch'umatan./
@@ -503,7 +503,7 @@ ti ishatun./
 h'ulal pu'kan./
 ch'alishmah kesh sh'ek ts'umulan./
 shi ishal sh'ek p'iqal,/
-ke ts'ishe ts'eqik ts'en nal'esh tsash k'alish./
+ke ts'en shaq'ulik nal'esh tsash k'alish./
 ni kesh ch'ikal sha shu k'alish./
 shi ishal ch'ekbal shaq'ulik ch'ul sha p'ikan.
 
@@ -511,12 +511,12 @@ shi ishal ch'ekbal shaq'ulik ch'ul sha p'ikan.
 ch'al p'uqil ishan‼ ni kesh ts'oban.
 
 [ts'obanal]{.speaker}/
-shu ch'ul ts'ishe ts'eqik ts'en./
+shu ch'ul ts'en shaq'ulik./
 ch'ul ts'en kil ts'ena ch'ush./
-ni kesh p'uqal ch'eshan p'itun./
-ni kesh p'uqal kesh pe' pe' ch'eshan p'itun./
+ni kesh ch'alishmah kil k'ayumel kul'iman ch'ul k'ulik shi cham ts'ena p'itun./
+ni kesh shi cham kul'iman ch'ul k'ulik shi cham ts'ena pe' pe' p'itun./
 ts'ena ch'ush shu ch'imel k'alish./
-ts'ena ch'ush ch'eshel k'alish./
+ts'ena ch'ush shok'al k'alish./
 ch'iman‼
 
 [ts'umulal ts'ikun. ul'om ke kulum ha'nak ch'ul k'ayumel ts'akun.]{.direction}
@@ -524,7 +524,7 @@ ch'iman‼
 [ts'obanal]{.speaker}/
 ti ch'al p'uqil ishan./
 ti ka p'uqil naluman./
-ni kesh mushe ts'en k'elman./
+ni kesh na'ishal ts'en k'elman./
 ni kesh p'ilam kil p'iqalbal ch'uman./
 ti sha k'ai'an,/
 ke ti shu ishatun.
@@ -539,7 +539,7 @@ ch'al p'uqil ishan‼ ni kesh ts'oban.
 : the serpent-keepers, the Reckoner of Ages and the Binding of the Serpent
 
 [[lore-piqalkulqatdty|P'iqal Kul'qat]]
-: the builder of the five suns
+: the builder of the suns
 
 [[affiliation-piqalkulqat|Faith of P'iqal Kul'qat]]
 : the Warden of the Ruins and the record of a collapse

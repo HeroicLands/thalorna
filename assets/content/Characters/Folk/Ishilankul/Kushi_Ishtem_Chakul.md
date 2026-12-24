@@ -44,7 +44,7 @@ K'ushi Ishtem Ch'akul is a 38-year-old woman who stands 5'3" tall with a light b
 
 **Age 38. Reader of the Cords at the central dispatch. Wants to read every word before anyone else does.**
 
-K'ushi Ishtem Ch'akul is a Reader of the Cords of [[affiliation-chumishlan|the Ch'um Ish'lan]] in the central dispatch at [[place-kultaqan|Kul'taq'an]]. She unties, reads and recopies the fast net's cords, and she is one of the few people on the Road allowed to untie one. The runner carries a cord he cannot read, and the person it is addressed to hears it read aloud by a priest, often by her.
+K'ushi Ishtem Ch'akul is a Reader of the Cords of [[affiliation-chumishlan|the P'alik Shilkunik]] in the central dispatch at [[place-kultaqan|Kul'taq'an]]. She unties, reads and recopies the fast net's cords, and she is one of the few people on the Road allowed to untie one. The runner carries a cord he cannot read, and the person it is addressed to hears it read aloud by a priest, often by her.
 
 ## Background
 
@@ -88,7 +88,7 @@ None she trusts.
 
 ### Affiliations
 
-- **[[affiliation-chumishlan|The Ch'um Ish'lan]]**: a Reader of the Cords.
+- **[[affiliation-chumishlan|The P'alik Shilkunik]]**: a Reader of the Cords.
 
 ## Plot Hooks
 

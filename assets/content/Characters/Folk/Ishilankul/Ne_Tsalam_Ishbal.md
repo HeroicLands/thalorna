@@ -46,7 +46,7 @@ Ne' Ts'alam Ish'bal is a 52-year-old woman who stands 5'4" tall with a medium bu
 
 **Age 52. Keeper of the Traveler Rolls. Wants the rolls complete and the right buyers paying for them.**
 
-Ne' Ts'alam Ish'bal is the Keeper of the Traveler Rolls of [[affiliation-chumishlan|the Ch'um Ish'lan]], a priest of [[affiliation-xilanixlan|the Faith of Shilan Ish'lan]] at [[place-tsamash|Tsa'mash]]. Each road shrine keeper notes what passes through his shrine, and she gathers the notes into the branch's rolls with the registers of who traveled where. The rolls are sold, in portions, to kings, merchants and temples. A sealed bundle stays sealed. The cord that says who sent it, to whom and why does not.
+Ne' Ts'alam Ish'bal is the Keeper of the Traveler Rolls of [[affiliation-chumishlan|the P'alik Shilkunik]], a priest of [[affiliation-xilanixlan|the Faith of Shilan Ish'lan]] at [[place-tsamash|Tsa'mash]]. Each road shrine keeper notes what passes through his shrine, and she gathers the notes into the branch's rolls with the registers of who traveled where. The rolls are sold, in portions, to kings, merchants and temples. A sealed bundle stays sealed. The cord that says who sent it, to whom and why does not.
 
 ## Background
 
@@ -86,7 +86,7 @@ The Presiding Ch'alish Tq'an of the road branch.
 
 ### Affiliations
 
-- **[[affiliation-chumishlan|The Ch'um Ish'lan]]**: Keeper of the Traveler Rolls.
+- **[[affiliation-chumishlan|The P'alik Shilkunik]]**: Keeper of the Traveler Rolls.
 - **[[affiliation-xilanixlan|Faith of Shilan Ish'lan]]**: a priest of the road branch.
 
 ## Plot Hooks

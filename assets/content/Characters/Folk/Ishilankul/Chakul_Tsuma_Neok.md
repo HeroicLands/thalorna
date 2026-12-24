@@ -45,7 +45,7 @@ Ch'akul Ts'uma Ne'ok is a 59-year-old man who stands 5'6" tall with a medium bui
 
 **Age 59. Master of the Dispatch. Wants the fast net to carry every word that matters, and the slow road to carry none.**
 
-Ch'akul Ts'uma Ne'ok is the Master of the Dispatch of [[affiliation-chumishlan|the Ch'um Ish'lan]], the Swift Word. He holds the central dispatch at [[place-kultaqan|Kul'taq'an]], the long hall at the foot of the precinct's eastern wall through which every cord on the continent passes sooner or later, and he sets the order of priority on every road. He presents to the Q'emul Tq'an what the cords carry. He is a Ch'alish Tq'an of [[affiliation-tzenultqan|the Faith of Ts'en'ul Tq'an]], the sun's branch, which owns the runners once they are ordained.
+Ch'akul Ts'uma Ne'ok is the Master of the Dispatch of [[affiliation-chumishlan|the P'alik Shilkunik]], the Swift Word. He holds the central dispatch at [[place-kultaqan|Kul'taq'an]], the long hall at the foot of the precinct's eastern wall through which every cord of the fast net passes sooner or later, and he sets the order of priority on every Ember Road. The road priests' shrine post is a separate service that never reaches his hall. He presents to the Q'emul Tq'an what the cords carry. He is a Ch'alish Tq'an of [[affiliation-tzenultqan|the Faith of Ts'en'ul Tq'an]], the sun's branch, which owns the runners once they are ordained.
 
 ## Background
 
@@ -90,7 +90,7 @@ He believes that whatever the priests know is safe, and he has stopped asking wh
 
 ### Affiliations
 
-- **[[affiliation-chumishlan|The Ch'um Ish'lan]]**: Master of the Dispatch.
+- **[[affiliation-chumishlan|The P'alik Shilkunik]]**: Master of the Dispatch.
 - **[[affiliation-tzenultqan|Faith of Ts'en'ul Tq'an]]**: a Ch'alish Tq'an of the sun's branch.
 
 ## Plot Hooks

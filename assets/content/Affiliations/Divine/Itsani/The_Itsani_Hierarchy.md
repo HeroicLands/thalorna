@@ -223,7 +223,7 @@ Across the branches stand three bodies that belong to the hierarchy as a whole, 
 | [[affiliation-shaqalob\|The Severers]]              | _Forbids_: tries forbidden workings and unsanctioned flames, and pronounces the sentence     | Every city                                                                 | The Q'emul Tq'an, through the First Severer |
 | [[affiliation-tzumaqkalanil\|The Ts'umaq K'alanil]] | _Has broken_: works on no day the tables open, and something follows when it does            | None                                                                       | No one                                      |
 
-One order carries the hierarchy's word rather than its workings. The [[affiliation-chumishlan|Ch'um Ish'lan]], the Swift Word, is the road priests' relay. A fast closed net of the sun's ordained runners carries the hierarchy's own letters on the Ember Roads. A slow open post carries anyone's messages from shrine to shrine along the common roads, for a fee.
+One order carries the hierarchy's word rather than its workings. The [[affiliation-chumishlan|P'alik Shilkunik]], the Swift Word, is the road priests' relay. A fast closed net of the sun's ordained runners carries the hierarchy's own letters on the Ember Roads. A slow open post carries anyone's messages from shrine to shrine along the common roads, for a fee.
 
 ## Two Accounts of the South
 

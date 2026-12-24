@@ -285,7 +285,7 @@ Each god is ascendant on four signs, diminished on four and ordinary on the othe
 
 **The authority of the hierarchy.** [[affiliation-itsanihierarchy|The Itsani Hierarchy]] and [[affiliation-ishilanshulum|The Star House]] hold the account of how prediction, divination and the disposal of offerings bind a Sun Lord, the ruler of a city, to the temples.
 
-**The Ember Roads.** [[affiliation-chumishlan|Ch'um Ish'lan]] runs on the narrow Ember Roads of the temples, and ordinary travelers use the common roads that settlements keep.
+**The Ember Roads.** [[affiliation-chumishlan|P'alik Shilkunik]] runs on the narrow Ember Roads of the temples, and ordinary travelers use the common roads that settlements keep.
 
 **Independent flames and heresy.** Every flame needs the same sunlight, blood and watch, whoever keeps it. A commission of [[affiliation-shaqalob|the Severers]] judges flames the hierarchy has not sanctioned, and the fire-keepers enforce its judgments.
 

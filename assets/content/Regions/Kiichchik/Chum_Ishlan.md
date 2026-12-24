@@ -1,6 +1,6 @@
 ---
 shortcode: chumishlan
-name: {full: "Ch'um Ish'lan", en: [The Swift Word]}
+name: {full: "P'alik Shilkunik", en: [The Swift Word]}
 type: affiliation
 subType: order
 description: "The Swift Word: the priesthood's relay, a fast closed net of the sun's ordained runners on the temples' Ember Roads and a slow open post that the road priests carry from shrine to shrine along the common roads for anyone who pays."
@@ -61,14 +61,14 @@ data:
   packFolder: pantheonitsani
 sohl: {system: {commonSkills: []}}
 
-# terran_analog: the chasqui runners of the Inka roads, with the shrine-to-shrine carrying of a pilgrim road; the name joins ch'um- (to speak) to ish'lan (a road) and copies no Maya or Quechua word
+# terran_analog: the chasqui runners of the Inka roads, with the shrine-to-shrine carrying of a pilgrim road; the name joins p'alik (a word) to shilkunik (fast) and copies no Maya or Quechua word
 ---
 
 ## The Swift Word
 
 A way-station of the Swift Word is a hut of fitted stone set off to the side of the Ember Road. A drum hangs at its door, and two young men are asleep or awake inside it at every hour. When the drum on the next rise sounds, one of them is on the road before the runner coming in has reached the door. He sets off ahead of the incoming runner, in the same direction, and the incoming runner draws level with him. The two run side by side while the cord changes hands and the spoken message is said once. Then the relief is gone, and the runner who brought the cord walks back to the hut. He sits down, drinks, and becomes the one who waits.
 
-The **Ch'um Ish'lan**, the Swift Word, is the relay that carries the word of [[affiliation-itsanihierarchy|the Itsani Hierarchy]] across [[place-kiichchik|Kì'ìch'chik Continent]]. Its way-stations stand about half a day's hard run apart on every great Ember Road, from the plateau of [[affiliation-ixilankul|Ish'ilankul]] to the last shrine at [[place-qptlulneok|Q'aptel'ul Ne'ok]], and along the river routes of [[affiliation-xelem|Shelem]] as far as [[place-tsalukul|Ts'alukul]]. Every cord it carries is knotted _k'otsel_, the cords that the [[lore-chumtsena|Ch'um Ts'ena]] needs for its count. The Swift Word is two nets on two kinds of road. The fast, closed net runs on the Ember Roads, and the slow, open net goes along the common roads. The Swift Word quarrels with itself about which of them a message belongs to.
+The **P'alik Shilkunik**, the Swift Word, is the relay that carries the word of [[affiliation-itsanihierarchy|the Itsani Hierarchy]] across [[place-kiichchik|Kì'ìch'chik Continent]]. Its way-stations stand about half a day's hard run apart on every great Ember Road, from the plateau of [[affiliation-ixilankul|Ish'ilankul]] to the last shrine at [[place-qptlulneok|Q'aptel'ul Ne'ok]], and along the river routes of [[affiliation-xelem|Shelem]] as far as [[place-tsalukul|Ts'alukul]]. Every cord it carries is knotted _k'otsel_, the cords that the [[lore-chumtsena|Ch'um Ts'ena]] needs for its count. The Swift Word is two nets on two kinds of road. The fast, closed net runs on the Ember Roads, and the slow, open net goes along the common roads. The Swift Word quarrels with itself about which of them a message belongs to.
 
 ## The Ember Roads and the Common Roads {#two-roads}
 
@@ -76,7 +76,7 @@ The Kì'ìch'chik keep two separate systems of roads. The temples own the Ember 
 
 ### The Ember Roads {#ember-roads}
 
-The _[ish'lan ch'upul]{lang="kiichek"}_, the Ember Roads, belong to the temples. The road priests of [[affiliation-xilanixlan|Faith of Shilan Ish'lan]] keep them, and the builder-priests of [[affiliation-piqalkulqat|Faith of P'iqal Kul'qat]] raise and repair them. An Ember Road is about five feet across, wide enough for two runners to pass. It is built of precisely fitted white limestone and raised above the ground. Astronomers survey its line, and it runs straight wherever the land allows. Handholds are set into its sides at intervals, like the rungs of a ladder. A runner or a priest uses them to climb down to the ground or up onto the paving.
+The _[ish'lan k'aitsik]{lang="kiichek"}_, the Ember Roads, belong to the temples. The road priests of [[affiliation-xilanixlan|Faith of Shilan Ish'lan]] keep them, and the builder-priests of [[affiliation-piqalkulqat|Faith of P'iqal Kul'qat]] raise and repair them. An Ember Road is about five feet across, wide enough for two runners to pass. It is built of precisely fitted white limestone and raised above the ground. Astronomers survey its line, and it runs straight wherever the land allows. Handholds are set into its sides at intervals, like the rungs of a ladder. A runner or a priest uses them to climb down to the ground or up onto the paving.
 
 Nothing stands on an Ember Road. The way-stations of the fast net are huts of the same fitted stone, built off to the side of the paving. They hold food, water and sleeping mats for the runners and for priests on the road, and for nobody else.
 
@@ -98,7 +98,7 @@ The road shrines of Shilan Ish'lan stand on the common roads, often in sight of 
 - **The record.** The keeper notes who passes and what each carries, and the road branch sells portions of the record.
 - **The day.** The keeper speaks the day at dawn from his city's table, and blesses a traveler who is setting out on an opened day.
 - **The post.** The keeper takes letters for the Carried Road.
-- **The pilgrim's token.** The keeper gives a pilgrim of the faith a token and enters the pilgrim's name in the record.
+- **The pilgrim's token.** For a donation in money and in blood, the keeper gives a pilgrim of the faith a token and enters the pilgrim's name in the record. A temple that keeps a Blood Flame casts the tokens from lead melted over the flame and blesses them, and itinerant priests carry them to the shrine keepers.
 - **The road dead.** When a traveler dies on the road, the keeper of the nearest shrine says [[lore-roadrecitation|the road recitation]] over him, for nothing.
 - **The levy.** The priesthood takes its levy on trade, one part in twenty, at the harbors, the river landings and the road shrines, as at the city markets. A load pays once, and the keeper knots the payment into the load's tally cord.
 
@@ -106,7 +106,7 @@ A city's day-table reaches its Reckoner by the fast net. The Reckoner's scribes 
 
 ### Where the Two Meet {#crossings}
 
-Where a common road meets an Ember Road, the road priests keep a crossing. A traveler may cross the paving there, straight over and without stopping, and a cart or a herd crosses the same way. Crossing is lawful, and walking along the paving is not. The Warden of the Ember Roads who holds that stretch answers for the paving and the crossing. The lord of the land answers for the common road on either side. A runner has the way at a crossing, and a traveler waits at the edge until the runner has passed.
+Where a common road meets an Ember Road, the Ember Road is raised and the common road passes under it. A traveler, a cart or a herd goes through the crossing below the paving and never sets foot on it. Passing under is lawful, and climbing onto the paving is not. The Warden of the Ember Roads who holds that stretch answers for the paving and the crossing. The lord of the land answers for the common road on either side. A runner above is never delayed by the traffic below.
 
 ## The Fast Net
 
@@ -114,7 +114,7 @@ The fast net is the runners' road. Its **Ch'umbal**, the Voice Bearers, are orda
 
 The fast net carries the hierarchy's business: [[affiliation-ishilanshulum|the Star House]]'s day-tables and the astronomers' observations, the sentences of [[affiliation-shaqalob|the Severers]], the ledgers of [[affiliation-tsumulob|the Blood-Workers]], the Wardens' accounts of the debt, the Dedicators' lists of captives, and the tribute tallies of every city. A Ts'enmah may send by it, but only through his city's Presiding Ch'alish Tq'an, and the priests decide when his cord runs and whether it runs at all.
 
-**Who may read it.** Nobody on the road. The cords of the fast net are tied in the dispatch knots, and only a **Reader of the Cords** in a dispatch hall may untie one. The runner carries a cord he cannot read and a spoken message he has learned by heart, and he repeats the message only to the next runner and to the Reader at the end of the stage. The person a cord is addressed to hears it read aloud by a priest, and no Ts'enmah receives word from a distant province except from a priest's mouth.
+**Who may read it.** Nobody on the road. The cords of the fast net are tied in the dispatch knots, and only a **Reader of the Cords** in a dispatch hall may untie one. The runner carries a cord he cannot read and a spoken message he has learned by heart, and he repeats the message only to the next runner and to the Reader at the end of the stage. The person a cord is addressed to hears it read aloud by a priest, and no Ts'enmah receives an official dispatch except from a priest's mouth.
 
 **The law of the runner.** No lord may command, delay, inspect or hinder a runner of the Swift Word, and a lord who does is given to the altar. A runner eats at any temple and sleeps at any shrine, and a house that refuses him water has refused the sun. A runner who drops, sells, opens or delays a cord is **Struck from the Swift Word**, and one who opened a cord of the fast net goes to the altar as well.
 
@@ -140,14 +140,14 @@ Readers of the Cords are scribes of the temple schools. A runner who grows old o
 
 ## Rivals
 
-The Ts'enmah of [[affiliation-neokbaate|Ne'ok Ba'ate]] try from time to time to run messengers of their own, and the priesthood breaks each attempt, so that every Sun Lord of the isthmus knows that his cords pass through priests' hands. The merchant families of Shelem's river towns, [[affiliation-riverhouses|the River Houses]], keep canoe-men who are faster on the rivers than any runner, and they pay the Swift Word's relay stations on the rivers, which is where the Swift Word and the families meet. Beyond Q'aptel'ul Ne'ok the Swift Word does not go, and south of it a message travels with whoever is brave enough to carry it, with no mandate and no law to protect him.
+The Ts'enmah of [[affiliation-neokbaate|Ne'ok Ba'ate]] try from time to time to run messengers of their own, and the priesthood breaks each attempt, so that every Sun Lord of the isthmus knows that his official dispatches pass through priests' hands. The merchant families of Shelem's river towns, [[affiliation-riverhouses|the River Houses]], keep canoe-men who are faster on the rivers than any runner, and they pay the Swift Word's relay stations on the rivers, which is where the Swift Word and the families meet. Beyond Q'aptel'ul Ne'ok the Swift Word does not go, and south of it a message travels with whoever is brave enough to carry it, with no mandate and no law to protect him.
 
 ## Rights on the Roads {#rights}
 
 Each rule below says what it protects and where it applies.
 
 The law of the runner
-: No lord may command, delay, inspect or hinder a runner, and a lord who does is given to the altar. The law goes with the runner. It holds on the paving, at a crossing, and on a common road where a stage leaves the Ember Roads to reach an outpost town.
+: No lord may command, delay, inspect or hinder a runner, and a lord who does is given to the altar. The law goes with the runner. It holds on the paving and on a common road where a stage leaves the Ember Roads to reach an outpost town.
 
 Trespass on an Ember Road
 : A person on the paving without the temples' service is a trespasser, however he behaves. The road priests turn him off and enter his name in the shrine record. The temples try trespass as a wrong against the god's road, and the usual sentence is labor on the causeways. A trespasser who blocks or slows a runner has hindered him as well, and the law of the runner applies to him.
@@ -156,7 +156,7 @@ Passage on a common road
 : Any person of the faith may travel a common road, paying the tolls of the land and obeying its lord. A lord may close his roads, but he may not close a road shrine or forbid a traveler its food and shelter.
 
 The pilgrim's token
-: A pilgrim of the faith who wears a road shrine's token may not be taken in a captive-hunt. The token protects the pilgrim on any road and in any land. It does not protect against bandits, who keep no law of the hunt.
+: A pilgrim of the faith who wears a road shrine's token is respected by custom as under the protection of the temple that cast it. The respect is social and local. Near that temple people honor the token, and far from it they may give it little or no regard. Anyone may choose to ignore it, so it does not bind a hunt, and it does nothing against bandits, who keep no law of the hunt. The token is also magic: if the Blood Flame it was cast over sends a beckoning, the holder may feel it, even when not attuned to the token.
 
 Foreigners
 : The priests hold that only the people born into the faith are truly human ([[lore-bloodandfire#who-is-human|Blood and Fire]]), so doctrine gives a foreigner no protection on any road. Custom treats a foreigner as a guest when he has a sanctioned patron, a merchant's license or an official safe-conduct. A shrine feeds such a guest as it feeds any stranger. Any other foreigner is liable to capture.
@@ -197,21 +197,21 @@ A merchant of [[place-tsamash|Tsa'mash]] takes a load of obsidian from [[place-i
 
 She sets out on an opened day, with a traveler's blessing from the shrine keeper on the state of the road. She sleeps at a shrine most nights, and her porters camp beside it and buy food in the nearest settlement. She pays the priesthood's levy, one part in twenty, at the first shrine, and the keeper knots the payment into her tally cord. Each settlement may toll her at its bridges and gates. Each porter costs 20 to 40 beans a day ([[lore-cacaojadecrncy|Cacao and Jade]]).
 
-Her risks are the rains, which turn the low stretches to mud and wash out bridges, and bandits on the descent. She crosses the Ember Road only at the crossings. The shrine record lists her load, and a rival can buy that record.
+Her risks are the rains, which turn the low stretches to mud and wash out bridges, and bandits on the descent. She passes under the Ember Road at the crossings. The shrine record lists her load, and a rival can buy that record.
 
 ### A Pilgrim {#journey-pilgrim}
 
 A potter's widow of K'ankul walks to [[place-tzomalchalix|the Sacred Foundation]] at [[place-kultaqan|Kul'taq'an]]. She takes the common roads west and up onto the plateau, and the walk takes about two weeks. A day before she arrives she sees the thread of white breath that stands over the city's great pyramid.
 
-At the first shrine the keeper gives her a pilgrim's token and enters her name. The shrines feed and lodge her each night and ask nothing. She leaves a bead or a drop of blood from her thumb at each shrine stone. She has paid the solar priests for an opened day of departure, and she waits at a shrine on any day the tables close to the road.
+At the first shrine the keeper gives her a pilgrim's token for a donation of cacao and a few drops of her blood, and enters her name. The shrines feed and lodge her each night and ask nothing. She leaves a bead or a drop of blood from her thumb at each shrine stone. She has paid the solar priests for an opened day of departure, and she waits at a shrine on any day the tables close to the road.
 
-Her token keeps her safe from the captive-hunts of the war month on any road. It does nothing against bandits, a fall or a fever. If she dies on the road, the keeper of the nearest shrine says the road recitation over her.
+Her token may spare her in the captive-hunts of the war month, but only where people honor the temple that cast it. It does nothing against bandits, a fall or a fever. If she dies on the road, the keeper of the nearest shrine says the road recitation over her.
 
 ### A Temple Courier {#journey-courier}
 
 [[affiliation-ishilanshulum|The Star House]] at K'ankul sends a new day-table to Kul'taq'an. Its Master of the Cords has the table knotted into cord and hands it to the Swift Word. Runners carry it in relays on the great eastern Ember Road, day and night, and it reaches the central dispatch in two days. At each way-station the relief sets off ahead of the incoming runner, and the cord changes hands while the two run side by side. A Reader of the Cords unties it at the dispatch.
 
-The cord costs its sender nothing but a priest's leave. The way-stations feed and shelter the runners and nobody else. Its risks are a washed-out stretch, a fallen runner and a lord's men in the way. The law of the runner gives any lord who hinders a runner to the altar.
+The cord costs its sender nothing but a priest's leave. The way-stations feed and shelter the runners and priests on the road, and nobody else. Its risks are a washed-out stretch, a fallen runner and a lord's men in the way. The law of the runner gives any lord who hinders a runner to the altar.
 
 A priest on sacred business may walk the Ember Road himself. A high priest who travels with a litter and a retinue goes by the common roads, because the narrow paving cannot take them. The coals that the high priests carry to the conclave are ordinary embers carried as a token, and a carried coal cannot found a Blood Flame ([[lore-bloodandfire#flame-conditions|Blood and Fire]]).
 
@@ -219,9 +219,9 @@ A priest on sacred business may walk the Ember Road himself. A high priest who t
 
 A war band of Ishtal'hun marches to a captive-hunt on its border with a rival city in Shok'alal, the war month. It sets out on a day the city's tables open for war ([[affiliation-takingsocs|The Taking Societies]]). It marches on the common roads of its own city, and it enters another lord's land only with that lord's leave.
 
-The band carries its own food, because a shrine feeds strangers and not armies. The shrines record the muster, and the road priests know within days which cities are mustering. The band crosses the Ember Road only at a crossing, and it halts there for any runner, because the lord who commands it answers for any runner it delays.
+The band carries its own food, because a shrine feeds strangers and not armies. The shrines record the muster, and the road priests know within days which cities are mustering. The band passes under the Ember Road at a crossing and never delays a runner, because the lord who commands it answers for any runner it delays.
 
-Its risks are the hunt itself and the law of the field. Only a man under arms on the marked field may be taken. A man who takes a farmer at his field, a priest, a runner or a pilgrim wearing a shrine's token has broken that law.
+Its risks are the hunt itself and the law of the field. Only a man under arms on the marked field may be taken. A man who takes a farmer at his field, a priest or a runner has broken that law. A pilgrim's token earns respect only by custom, near the temple that cast it.
 
 ### A Private Message {#journey-letter}
 
@@ -242,7 +242,7 @@ The sun's branch sometimes takes a letter off the Carried Road at a shrine near 
 
 ## What It Wants Now {#present}
 
-The Swift Word wants to keep its monopoly, and it is weakest at its edges. On Shelem's rivers [[affiliation-riverhouses|the River Houses]] carry faster than any runner, and the Swift Word's law says no runner may be delayed while the landings say the Swift Word is very far from Kul'taq'an. A message that reaches [[affiliation-kankul|K'ankul]] in two days takes five or six to the outpost towns of [[affiliation-kuxiixbal|K'ushi Ish'bal]]'s plateau, which stand off the Ember Roads. At the center the monopoly holds: no Ts'enmah receives intelligence from the Swift Word except through the priesthood's hands, so every rebellion and alliance in the continent is known to the Presiding Ch'alish Tq'an of Kul'taq'an before it is known to anyone it threatens.
+The Swift Word wants to keep its monopoly, and it is weakest at its edges. On Shelem's rivers [[affiliation-riverhouses|the River Houses]] carry faster than any runner, and the Swift Word's law says no runner may be delayed while the landings say the Swift Word is very far from Kul'taq'an. A message that reaches [[affiliation-kankul|K'ankul]] in two days takes five or six to the outpost towns of [[affiliation-kuxiixbal|K'ushi Ish'bal]]'s plateau, which stand off the Ember Roads. At the center the monopoly holds: no Ts'enmah receives an official dispatch except through the priesthood's hands, so every rebellion and alliance that reaches the fast net is known to the Presiding Ch'alish Tq'an of Kul'taq'an before it is known to anyone it threatens. Private couriers and the slow post carry what the dispatch never sees.
 
 ## See Also {#see-also}
 

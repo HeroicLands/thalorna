@@ -131,7 +131,7 @@ sohl: {system: {commonSkills: []}}
 
 Ish'bal Tsa'ku holds the land of the [[place-ixbaltzakurgn|Ish'bal Tsa'ku Region]], the mountains, terraced valleys, jungle rivers and western coast that are the richest country of the south. Its cities rival the great ones of [[affiliation-ixilankul|Ish'ilankul]] in grandeur, and its forges make much of the steel the warriors of [[place-kiichchik|Kì'ìch'chik Continent]] carry. The jaguar is its emblem, revered as the spotted image of divine power.
 
-The realm is fully part of the unified priesthood of the [[affiliation-itsanpnthn|Itsani Pantheon]] and bound to the heartland by the _ish'lan ch'upul_, the Ember Roads. The [[affiliation-chumishlan|Ch'um Ish'lan]] reaches it in three to four days from Ish'ilankul, routed through [[affiliation-neokbaate|Ne'ok Ba'ate]] along the great southern Ember Road, and the way-stations on the highland road are well kept. The celestial calendar governs planting and harvest, pilgrimage and sacrifice, and the great pyramids cast their shadows across the terraces.
+The realm is fully part of the unified priesthood of the [[affiliation-itsanpnthn|Itsani Pantheon]] and bound to the heartland by the _ish'lan k'aitsik_, the Ember Roads. The [[affiliation-chumishlan|P'alik Shilkunik]] reaches it in three to four days from Ish'ilankul, routed through [[affiliation-neokbaate|Ne'ok Ba'ate]] along the great southern Ember Road, and the way-stations on the highland road are well kept. The celestial calendar governs planting and harvest, pilgrimage and sacrifice, and the great pyramids cast their shadows across the terraces.
 
 ## Cities and Towns
 

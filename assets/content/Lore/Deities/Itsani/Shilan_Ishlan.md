@@ -12,7 +12,7 @@ Shilan Ish'lan is the Walker of Paths in the [[affiliation-itsanpnthn|Itsani Pan
 
 ## God of the Ember Roads
 
-He is the god of travelers and the pathways they walk. The great causeway roads connecting the major city-states, the _ish'lan ch'upul_ (Ember Roads), are understood as literal manifestations of his presence. They are narrow roads of precisely fitted white limestone, about five feet across. They are raised above the landscape to prevent flooding, and they run straight for hundreds of miles wherever the land allows. Their white stone surfaces reflect moonlight for the runners who use them by night. To walk an Ember Road is to walk in the god's own footsteps, and only those in the temples' service may walk one. Ordinary travelers use the common roads.
+He is the god of travelers and the pathways they walk. The great causeway roads connecting the major city-states, the _ish'lan k'aitsik_ (Ember Roads), are understood as literal manifestations of his presence. They are narrow roads of precisely fitted white limestone, about five feet across. They are raised above the landscape to prevent flooding, and they run straight for hundreds of miles wherever the land allows. Their white stone surfaces reflect moonlight for the runners who use them by night. To walk an Ember Road is to walk in the god's own footsteps, and only those in the temples' service may walk one. Ordinary travelers use the common roads.
 
 ## Worship
 

@@ -65,7 +65,7 @@ In the heartland of [[place-kiichchik|Kì'ìch'chik]] one priesthood serves ever
 
 **What each realm spends.** [[affiliation-kankul|K'ankul]], the lowland realm, computes the calendar tables that every city works by. The tables say which days are open for sowing, building, marrying and war, and on which days a priest's rite takes effect. [[affiliation-neokbaate|Ne'ok Ba'ate]], the realm of the isthmus, holds the one road south. [[affiliation-xelem|Shelem]], the realm of the river towns, holds the feathers every Sun Lord needs to dress his warriors for the rites. Its merchant families buy the feathers at their own river landings and set the price there. South of the heartland, the realm of [[affiliation-ixbaltzaku|Ish'bal Tsa'ku]] asks at every conclave for a head from the south, and no conclave has chosen one.
 
-**Messages.** A message travels as a knotted cord. On the fast post, ordained runners carry cords in relays day and night on the Ember Roads to a central hall at Kul'taq'an, where priests read and copy every cord. The slow post moves along the common roads from road shrine to road shrine with any traveler going that way, and every road priest who handles a cord reads it. A ruler who trusts neither post sends by sea or by hand ([[affiliation-chumishlan|Ch'um Ish'lan]]).
+**Messages.** A message travels as a knotted cord. On the fast post, ordained runners carry cords in relays day and night on the Ember Roads to a central hall at Kul'taq'an, where priests read and copy every cord. The slow post moves along the common roads from road shrine to road shrine with any traveler going that way, and every road priest who handles a cord reads it. A ruler who trusts neither post sends by sea or by hand ([[affiliation-chumishlan|P'alik Shilkunik]]).
 
 **The sky.** [[affiliation-ishilanshulum|The Star House]] is the college of astronomers in K'ankul's capital, and it computes the tables for the next round. [[place-lishepikum|Lishep'ikum]] and [[place-nechakalkul|Ne' Ch'akalkul]] are two other lowland cities. Each city's astronomers copy the other city's newest tables every year. An astronomer who catches the Star House in an error gives her city something to sell.
 
@@ -200,7 +200,7 @@ The clue to such a watch comes during the day and night of silence. Every fire i
 [[affiliation-itsanihierarchy|The Itsani Hierarchy]]
 : the priesthood whose head the conclave chooses
 
-[[affiliation-chumishlan|Ch'um Ish'lan]]
+[[affiliation-chumishlan|P'alik Shilkunik]]
 : the Swift Word, its fast post and its slow post
 
 [[place-centralkiichchik|Central Kì'ìch'chik]]

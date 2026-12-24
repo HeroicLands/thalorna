@@ -19,11 +19,11 @@ data:
 
 ## Overview {#overview}
 
-The dispatch drum sounds from the next rise, and the shrine keeper stops speaking until its echo dies. The fast relay has another cord on the road. His slow post has a boy missing beneath it.
+The dispatch drum sounds from the next rise, and the shrine keeper stops speaking until its echo dies. The fast relay has another cord on the road. A boy carrying the slow post is missing below the Ember Road.
 
 Outside [[place-tsamash|Tsa'mash]], [[being-tshlishkpqm|Toshel Ishkul Puq'em]] hires the party to find [[being-tslne|Tsul Ne']], a Trial Runner overdue at the receiving shrine at the gate of [[place-kultaqan|Kul'taq'an]]. [[being-pqmtslishtm|Puq'em Tsul Ishtem]] supplies the promised pay. This is a search and pursuit over a day of steep paths, followed by a choice about a recovered message and its bearer. Run it for a standard party. A tracker finds the slope quickly, a persuasive character can prevent an interception from becoming a fight, and rope, water and a litter matter as much as weapons.
 
-[[affiliation-chumishlan|Ch'um Ish'lan]]'s fast runners pass overhead while the party searches below. Its protection is formidable; the missing youth's standing is less secure. Finding him is more urgent than deciding which priest gets to tell the story.
+[[affiliation-chumishlan|P'alik Shilkunik]]'s fast runners pass overhead while the party searches below. Its protection is formidable; the missing youth's standing is less secure. Finding him is more urgent than deciding which priest gets to tell the story.
 
 ## What Is Really Happening {#what-is-really-happening}
 
@@ -86,7 +86,7 @@ Tsul is conscious, thirsty and unable to bear weight. He calls only after someon
 
 **Choices.** Splint the ankle and carry him by the switchback; rig a rope up the shorter slope; leave a protected companion with him while others pursue; or fetch Toshel's litter. Preparing a splint and using the path avoids an unnecessary injury check. A rushed haul requires an appropriate treatment or climbing check; failure means pain, exhaustion and a stop to reset the litter, not an automatic death.
 
-**Setback and reroute.** If the party misses the hiding place, Tsul leaves a strip of cloth tied to a root and calls when the next drum sounds. The body and uphill footprints still point to the shelter. If it follows the thief first, place Tsul's call on the route back. At the last clock step his thirst makes him faint; he remains rescuable with prompt care.
+**Setback and reroute.** If the party misses the hiding place, Tsul leaves a strip of cloth tied to a root and calls when the next drum sounds. The body and uphill footprints still point to the shelter. If the party follows the thief first, have Tsul call out on the journey back. At the last clock step his thirst makes him faint; he remains rescuable with prompt care.
 
 ### Scene Three: The Drying Shelter
 
@@ -149,7 +149,7 @@ Toshel gives the party a meal and speaks of its work to travelers. Puq'em offers
 [[place-kultaqan|Kul'taq'an]]
 : the receiving shrine and the dispatch
 
-[[affiliation-chumishlan|Ch'um Ish'lan]]
+[[affiliation-chumishlan|P'alik Shilkunik]]
 : the two posts and their disputed authority
 
 [[scenario-clssxtfrstrnd|The Close of the Sixty-First Round]]

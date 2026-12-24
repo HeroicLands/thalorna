@@ -20,7 +20,7 @@ data:
 
 ## Overview {#overview}
 
-A pilgrim on the road from the west sees Kul'taq'an a day before he reaches it. On a cold morning a thread of white stands over the hills ahead, straight up from the summit of the [[place-tsultelchalish|Ts'ultel Ch'alish]], where the warm breath of a volcanic vent comes out of the greatest pyramid on the continent. Kul'taq'an, the Seat of the Priests, is a city of about 8,400 people in the high valleys of the [[place-ixilankulrgn|Ish'ilankul Region]], one of the city-states of [[affiliation-ixilankul|Ish'ilankul]]. It holds three things no other city has: [[place-tzomalchalix|The Sacred Foundation]] (Ts'omal Ch'alish), where the [[affiliation-itsanpnthn|Itsani Pantheon]] teaches that the creator first breathed the world into being; the seat of the Q'emul Tq'an, the supreme high priest; and the central dispatch of the [[affiliation-chumishlan|Ch'um Ish'lan]], the Swift Word.
+A pilgrim on the road from the west sees Kul'taq'an a day before he reaches it. On a cold morning a thread of white stands over the hills ahead, straight up from the summit of the [[place-tsultelchalish|Ts'ultel Ch'alish]], where the warm breath of a volcanic vent comes out of the greatest pyramid on the continent. Kul'taq'an, the Seat of the Priests, is a city of about 8,400 people in the high valleys of the [[place-ixilankulrgn|Ish'ilankul Region]], one of the city-states of [[affiliation-ixilankul|Ish'ilankul]]. It holds three things no other city has: [[place-tzomalchalix|The Sacred Foundation]] (Ts'omal Ch'alish), where the [[affiliation-itsanpnthn|Itsani Pantheon]] teaches that the creator first breathed the world into being; the seat of the Q'emul Tq'an, the supreme high priest; and the central dispatch of the [[affiliation-chumishlan|P'alik Shilkunik]], the Swift Word.
 
 ## The City
 
@@ -36,12 +36,12 @@ Kul'taq'an has more priests than any other city on the continent. The Q'emul Tq'
 
 ## The Dispatch
 
-At the foot of the precinct's eastern wall stands the central dispatch: a long, low hall with a door at each end, and a runner coming in or going out of one of them at every hour of the day and night. The Ch'umbal of the Swift Word run the Ember Roads in relays, and every cord carried anywhere on the continent passes through this hall sooner or later. Inside, priestly scribes untie the _k'otsel_ (knotted cords), read them, copy them and send the copies on. A message crosses the plateau in a day, and the astronomers of [[affiliation-kankul|K'ankul]] send their observations here in two.
+At the foot of the precinct's eastern wall stands the central dispatch: a long, low hall with a door at each end, and a runner coming in or going out of one of them at every hour of the day and night. The Ch'umbal of the Swift Word run the Ember Roads in relays, and every cord of the fast net passes through this hall sooner or later. The road priests' slow post goes from shrine to shrine on the common roads and never comes here. Inside, priestly scribes untie the _k'otsel_ (knotted cords), read them, copy them and send the copies on. A message crosses the plateau in a day, and the astronomers of [[affiliation-kankul|K'ankul]] send their observations here in two.
 
-No lord commands a runner, and no Ts'enmah reads a cord before the priests have read it. The dispatch is the reason a Sun Lord of the plateau keeps a kinsman in Kul'taq'an, whatever city he rules.
+No lord commands a runner, and no Ts'enmah reads a cord of the fast net before the priests have read it. The dispatch is the reason a Sun Lord of the plateau keeps a kinsman in Kul'taq'an, whatever city he rules.
 
 :::secret {title="The extra copy"}
-Every cord that passes through the dispatch is copied once more than its sender knows. The extra copy goes down a stair under the hall to a sealed archive kept by the Q'emul Tq'an's inner circle, and the archive holds every message the Swift Word has carried in the present round. This year the inner circle is reading the cords that the Presiding Ch'alish Tq'an of the other cities send one another about the coming conclave, and it knows which of them mean to choose whom.
+Every cord that passes through the dispatch is copied once more than its sender knows. The extra copy goes down a stair under the hall to a sealed archive kept by the Q'emul Tq'an's inner circle, and the archive holds every cord the fast net has carried in the present round. This year the inner circle is reading the cords that the Presiding Ch'alish Tq'an of the other cities send one another about the coming conclave, and it knows which of them mean to choose whom.
 :::
 
 ## Politics {#present}

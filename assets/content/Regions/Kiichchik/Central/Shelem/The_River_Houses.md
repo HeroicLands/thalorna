@@ -72,7 +72,7 @@ A family's seat on its town council is held by its canoes and its trade. A famil
 
 In Shelem the families rule. The heads of a town's families sit on its council with its priests, choose its speaker, the **Ts'omeshmah**, each year when the town renews its trade agreements with the north, and give the gifts by which the town's allegiance is renewed. Disputes between families are judged in the council house by the heads of the other families, and a family that will not accept the council's judgment finds no canoe-man in the town who will paddle for it.
 
-In the north the families are traders, received in the courts of the Sun Lords as men with goods and news, and seated below every noble. Their factors in the northern markets are the first to hear what a court is buying, and they send it home by the Carried Road of the [[affiliation-chumishlan|Ch'um Ish'lan]] and by their own canoes, whichever is faster on the day. A Sun Lord who wants to know what is happening in Shelem asks a factor, and a factor who wants a favor from a Sun Lord tells him.
+In the north the families are traders, received in the courts of the Sun Lords as men with goods and news, and seated below every noble. Their factors in the northern markets are the first to hear what a court is buying, and they send it home by the Carried Road of the [[affiliation-chumishlan|P'alik Shilkunik]] and by their own canoes, whichever is faster on the day. A Sun Lord who wants to know what is happening in Shelem asks a factor, and a factor who wants a favor from a Sun Lord tells him.
 
 ## Rivals
 
@@ -105,5 +105,5 @@ Each year's renewal of the council's trade agreements and gifts with the north s
 [[place-tsalukul|Ts'alukul]]
 : the City of Rivers, the greatest of the river towns
 
-[[affiliation-chumishlan|The Ch'um Ish'lan]]
+[[affiliation-chumishlan|The P'alik Shilkunik]]
 : the Swift Word, whose river stations the families pay
