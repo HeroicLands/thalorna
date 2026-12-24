@@ -7,7 +7,7 @@ description: "The strait between the Tantsou mainland and the Jenchai archipelag
 tags: [strait, sea]
 data:
   lore: []
-  parents: [jenchairgn]
+  parents: [ankrscntnnt]
   borders:
     - {to: tantsouregin, bearing: W}
     - {to: jenchairgn, bearing: E}
