@@ -902,9 +902,11 @@ In the autumn of 639 the High Jarl, [[being-ulthorvhrnd|Ulthorv Hrindaruk]], and
 
 ## The Present Pressure {#present}
 
-The Lonagar have no ships to meet the jarls on the water, and the coasters are not coming. The clans are short of salt to cure their catch, and a moor people without salt eats its stock before spring. Sennog has sent his fighters east along the cliffs to watch for the pact's ships and to kill the crews of any that land, and he has sent word south to the Kelgar, who are at war with the same Jarldom and want the same thing.
+The Lonagar have no ships to meet the jarls on the water. Only a few coasters still reach the western inlets. The clans are short of salt to cure their catch, and a moor people without salt eats its stock before spring. Sennog has sent his fighters east along the cliffs to watch for the pact's ships and to kill the crews of any that land, and he has sent word south to the Kelgar, who are at war with the same Jarldom and want the same thing.
 
 The clans of the western inlets, which the jarls' ships have not reached, want no war at all. They have begun to trade with the few coasters that still come round the western cape, and they keep their bargains to themselves.
+
+Sennog leads by the shamans' naming, and the western clans hold what salt there is. A western war-chief who trades with the cape coasters can sell that salt to the eastern clans or keep it back. That choice weighs more at the headland than the War-Leader's word. The shamans have a quieter lever, because a shaman reads the fog for the boats. A shaman who reads the fog against a sailing keeps the clan's boats on the strand, and few boat-holders put out against that reading. Sennog's claim also rests on his clan's loss, and the clans that lost nothing to the pact give that loss less weight.
 
 ## The Gathering Place {#gathering-place}
 

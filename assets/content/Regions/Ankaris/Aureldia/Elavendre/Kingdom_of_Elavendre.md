@@ -469,7 +469,8 @@ The monarchs of Élavendre as the histories name them. Where a monarch, a house 
 ## Hooks {#hooks}
 
 - **The guides and the guarded.** The queen grants an Order expedition guides out of [[place-liranel|Liranel]] at once, and the expedition has quietly hired guards to go where the guides do not. She wants to know where it means to go.
-- **A complaint the court does not hear.** A noble house's son, hired as a guard by the Order, comes back from an [[lore-aralwen|Araelwen]] with a Warden's arrow in him, and his father petitions the magistrates, who ask only whether he was warned.
+- **A complaint the court does not hear.** A noble house's son, hired as a guard by the Order, comes back from an [[lore-aralwen|Araelwen]] with a Warden's arrow in him, and his father petitions the magistrates, who ask only whether he was warned. The court gives him no judgment, so the father looks for other roads to the queen. He can try the Order's patrons, a Councilor of the Crown, or a bard willing to satirize the Wardens at court.
+- **The proved houses.** Yélaras is the queen's only child. If the line of Kírethel ended, the Bardic Circle would choose the next monarch from the houses whose descent the Colleges have proved. The houses that hope for that choice court the bards who keep the proofs.
 - **The prince's friends.** Yélaras's friends at the University are planning a survey of the thin places for the summer, and he means to go with them.
 
 ## See Also

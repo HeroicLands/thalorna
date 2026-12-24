@@ -1131,7 +1131,7 @@ The Stormwùd is oak and hazel in the low ground and pine on the ridges, with lo
 - **[[affiliation-jrldmstrmvld|The Jarldom of Stormveld]].** The enemy. The forest-edge steadings and the Kelgar traded cattle and raided each other's stock from the taking of the plain until the jarls of Vuldstead and [[place-drasknes|Drasknes]] swore their pact against the tribe in 638. Thirty Kelgar taken in that raid are thralls at Vuldstead and Drasknes.
 - **[[affiliation-bradhar|The Bradhar]].** Rivals for the high pastures between their countries. The Kelgar clans driven west from the plain's edge now graze ground the Bradhar call theirs, and there has been blood over it twice since the raid.
 - **[[lore-grukaraelwyth|The Grukar]].** Fought without pause. The nest at Heizòlbreik raids the herds driven west, and a young nest has taken the emptied glen nearest the plain, [[place-kineglen|Kain-glen]], whose clan wants it back.
-- **[[affiliation-lonagar|The Lonagar]].** Trading partners and nothing more. Kelgar hides and cattle go north to the Lonagar inlets, and Lonagar salt and fish come south.
+- **[[affiliation-lonagar|The Lonagar]].** Trading partners and kin by marriage. Kelgar hides and cattle go north to the Lonagar inlets, and Lonagar salt and fish come south.
 
 ## History {#history}
 
@@ -1144,6 +1144,8 @@ In the spring of 638 [[being-vrithorvmrvd|Vrithorv Marvidrok]] of Vuldstead and 
 The war has not ended and no one has offered to end it. The forest-edge district under Vuldstead has stood to arms since the burning, and its men watch the trees for the blow they expect at their own steadings. Bronnakh's clans have taken back none of their cattle and none of their thirty people.
 
 The shamans are divided. Some hold that the Kelgar should strike Vuldstead itself before the summer moot, while the jarls quarrel over the High Jarl's seat. Others hold that the clans driven west cannot fight Stormveld and the Bradhar at once, and that the high pastures must be settled first. Bronnakh has said he will take the war to Vuldstead, and he has also sent a shaman to the Lonagar inlets to ask what a Nordman hall pays for its own people when they are taken.
+
+Bronnakh's hold on the other clans comes as much from his loss as from his title. The jarls took his own clan's herds, and the families of the thirty captives back him because he means to get their people back. The shamans have a lever of their own outside the gathering. A shaman keeps the clan's law of inheritance and says which heir holds a dead herder's cattle, and a war-chief who crosses his shaman can see his kin's herds divided against him. The clan of Kain-glen is likely to back whichever course wins its glen back from the Grukar first.
 
 ## The Gathering Place {#gathering-place}
 

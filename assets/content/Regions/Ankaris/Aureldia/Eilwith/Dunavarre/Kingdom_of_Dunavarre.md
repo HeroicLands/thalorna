@@ -1563,6 +1563,12 @@ Ambassador
 
 **Abroad.** The embassy to Tantsou is the Synod's boldest act on the world's stage, and the [[affiliation-umbralcourt|Umbral Court]] takes an interest in it.
 
+## How Influence Really Runs {#influence}
+
+Every officer of the realm answers to the closed session, and a writ under its seal binds each of them. The officers still carry weight that the list of offices does not show. Sir Orvand Kéthavel is no mage and holds no seat. The realm honors his Order for its own sake, and a session that cut its war short would have to face the knights. As Bursar, Halvra Senavel can make each summer's road building cost more than the Synod wants to pay. She cannot end the war herself. Talira Venavel decides which cargo the call at Reivònmuur detains, and a merchant whose relic is released owes the Warden of the Ports a favor. The realm believes that Ithrel Ildavel keeps a great deal that is not written down, and officers who quarrel with the Archivist weigh what he may know.
+
+The Justiciar applies the law as written. The Synod can change it, and a friend among the Synod's mages can press for a change after a subject loses in court.
+
 ## Character
 
 Dúnavarre's culture is a blend of Eilwìthan mysticism and Élavendren refinement, filtered through the Arcane Order's scholarly discipline. The kingdom has absorbed considerable cultural influence from [[place-elavendre|Élavendre]] through centuries of close contact, giving its aristocracy a polish that contrasts with the rougher manners of Aldorath's feudal lords or the Peshtar barbarians. Education and literacy are prized. The Synod encourages learning as a matter of policy, and Dúnavarre's schools and libraries are among the finest on the island.

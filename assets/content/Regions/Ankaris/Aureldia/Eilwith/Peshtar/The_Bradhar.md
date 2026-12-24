@@ -1398,6 +1398,8 @@ The legion is coming. [[being-godstanhrdl|Godstan Hardli]], the Vandraks at Kaer
 
 Taskain means to meet the legion in the pines, where it cannot form, and she needs the river clans to do it. The river clans live by the Kaermauth trade and have no wish to lose it, and their shamans have not agreed to follow her. Meanwhile the Kelgar push into the high pastures behind her, and the hill clans want to know why their War-Leader faces south while the Kelgar take their summer grazing.
 
+Taskain's title gives her no right to order a clan into the field. The shamans who named her can name another war-chief at the stone circle, and her hold rests on the hill clans' fighters and on the watch-burgs she burned. A clan's standing is reckoned in mares, so a shaman of a clan rich in horses carries more weight at the gathering than the shaman of a poor one. The river clans weigh the factors' salt and iron against her war. The Bradhar and the Lonagar are kin by many marriages, and a Lonagar word for or against her reaches the gathering through those families.
+
 ## The Gathering Place {#gathering-place}
 
 The Bradhar gather on a bare shoulder of moor above the pines, at a ring of stones from which the sea and the legion's camp at Kaermauth can both be seen on a clear day. The shamans keep the autumn gathering there at the turn of the hunting year, and they name a War-Leader there when the clans need one.

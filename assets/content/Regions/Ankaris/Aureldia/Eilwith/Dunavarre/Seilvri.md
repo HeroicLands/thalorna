@@ -436,7 +436,7 @@ The fighters choose a **War-Leader** and follow for as long as they choose. The 
 
 ## Range {#range}
 
-Before the war the Seilvri held the wooded valleys between Dúnavarre's estates and Seirasto. The Order has taken the valleys and the Synod has granted them to estates. What is left to the people is Teilvari, the deepest of their woods, high against Seirasto's edge and a hard week from any road.
+Before the war the Seilvri held the wooded valleys between Dúnavarre's estates and Seirasto. The Order has taken the valleys and the Synod has granted them to estates. What is left to the people is Teilvari, the deepest of their woods, high against Seirasto's edge.
 
 ## Relations {#relations}
 
@@ -453,6 +453,8 @@ The Seilvri descend from Peshtar clans who came south into these woods long befo
 Each summer the Knight-Captain of the West, [[being-merraddovvrn|Sir Merrad Dovavren]], rides out of [[place-kelivren|Kelivren]] with knights fresh from the tournament, cuts the road a few miles deeper into Teilvari and burns the clearings it reaches. Each winter the Seilvri take back what they can of the forest's edge. The road goes deeper every year. Arvanir's bowmen hold the passes into the deep wood, and they lose men they cannot replace.
 
 The people are divided over what the war is for. Neilwa holds that the people's first duty is to their dead, who lie unsettled in the Hùshwùd because no Seilvri has been able to reach them and keep the rite since the killing. Arvanir holds that the living must come first, and that a people that spends its fighters on a wood the Order has posted will have no one left to keep anything.
+
+The Elder holds office for life, and the war-leader answers to her at the gathering. Each of them still has ways to press the other. Arvanir's bowmen hold the passes, and the households that depend on them for warning weigh his word beside Neilwa's. The fighters chose him, and they can stop following him if the gathering sends them to the Hùshwùd against his advice. Neilwa settles the quarrels between households, and a household that wants a quarrel settled in its favor has reason to stand with her. Many households have kin among the few hundred who came out to the estates, and the estate stewards press those kin for word of Teilvari.
 
 ## The Gathering Place {#gathering-place}
 

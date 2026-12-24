@@ -470,7 +470,9 @@ The kings of House Lédravren as the histories name them. Where a king or a year
 - **One more voice.** The Count of Atavel needs one more Peer to take the office of First Peer from the [[being-rutalplnvr|Earl of Degavel]], and the Earl of Hárivren has not declared.
 - **The writ of resumption.** [[being-itrolaldrvn|Itrola Lédravren]] wants a sight of Vélarik III's writ, which the [[being-velzoreaitv|Chancellor]] keeps at Jalnasdal.
 - **The salt loan.** The [[being-gredalekalv|Treasurer]] wants to know which coastal houses will lend before he asks.
-- **Two accounts of one raid.** The [[being-talvenekmrl|Warden]] and the [[being-jarvelplnvr|Marshal]] disagree about the frontier, and the king wants a third account.
+- **Two accounts of one raid.** The [[being-talvenekmrl|Warden]] and the [[being-jarvelplnvr|Marshal]] disagree about the frontier, and the king wants a third account. The Marshal is the Earl of Degavel's brother, so his reports from Torvila Keravel carry the Pélanvri interest at court as well as the frontier's.
+- **The king's door.** A petition that cannot pass the Council can still reach the king in private. The [[being-neltavaolnr|Chamberlain]] decides who sees the king in private. Gefavel and both Council parties seek her help to get an audience.
+- **The regent's friendship.** The king has no child, and the [[being-solkimervtn|Justiciar]] would rule as regent if the king could not. The high courts also hear every claim that the crown has broken the Charter, so each party wants the Justiciar's friendship before its appeal reaches Aurelane.
 
 ## See Also {#see-also}
 
