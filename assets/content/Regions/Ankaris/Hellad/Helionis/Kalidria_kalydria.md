@@ -122,7 +122,7 @@ Arsir
 
 Kalidria's government is its patron families, and they compete by spending: each wants to fund the most lavish production, the most magnificent temple and the most celebrated festival. A Kalidrian chorus-master, drilling a chorus in the weeks before a festival, says it as a working rule: "The patron pays for the masks and the dinner afterward, and then he sits in the front row to find out what his money bought." The people who hold power in the town are the people who pay for what the town comes to see.
 
-The families rule inside the forms every Helionite city-state keeps: a sovereign assembly, a council chosen by lot, audited magistrates, an elected strátimor and a year-naming arsir. This year's arsir is [[being-aghrnsrmks|Ághranes Ramikos]], a son of one of the patron families, who means his year to be remembered for its festival.
+The families rule within the common Helionite constitution, with its sovereign assembly, its council chosen by lot, its audited magistrates and its elected strátimor. The arsir gives the year his name. This year's arsir is [[being-aghrnsrmks|Ághranes Ramikos]], a son of one of the patron families, who means his year to be remembered for its festival.
 
 ## The Academy of the Silver Veil
 
@@ -138,7 +138,7 @@ Kalidria's strength lies in influence and not in arms. The patron families use a
 
 ## Current Situation {#present}
 
-Of the twelve hinterland towns Kalidria holds [[place-jalimea|Jalimea]], whose pigments the painters buy, and [[place-zarakia|Zarakia]], whose hired swords the patron families keep. Some of those swords follow [[affiliation-blackflame|the Black Flame]], and Zarakia's garrison has not decided whether that is a danger or a convenience.
+The Helionite city-states hold twelve hinterland towns. Two belong to Kalidria. The painters buy their pigments from [[place-jalimea|Jalimea]], and the patron families keep hired swords from [[place-zarakia|Zarakia]]. Some of the hired swords follow [[affiliation-blackflame|the Black Flame]], and Zarakia's garrison has not decided whether that is a danger or a convenience.
 
 ## Commerce and Currency {#commerce}
 
@@ -146,7 +146,7 @@ Kalidria uses the [[lore-vylrncrncy|Vilérian currency]] (Solden / Ardin / Ogdel
 
 ## History {#history}
 
-Kalidria came under the [Vilérian Republic]{.name data-type="affiliation/polity"} with the rest of Helionis in the conquest of 335 to 312 BF ([[lore-helionscnq|The Conquest of Helionis]]), and it kept its council, its theaters and its patron families. About 260 BF the families founded the Academy of the Silver Veil ([[lore-heladsilverveil|the Founding of the Silver Veil]]). From about 468 to 471 AF Pelagora closed the coast to Kalidrian and Thirenaean ships that would not pay its dues, and Kalidria raised levies with Thirenae and marched on the Pelagoran hinterland; after three summers Pelagora cut its dues to a third, and Kalidria paid them and reopened its harbors ([[lore-heladharbors|The War of the Harbors]]). At the Games that followed, [Sothamira Thelkhides]{.name data-type="being/npc"}, a graduate of the Academy who had come as a Kalidrian herald's companion, brokered the terms the city-states have fought by since ([[lore-heladtruce|The Truce of the Games]]).
+Kalidria came under the [Vilérian Republic]{.name data-type="affiliation/polity"} with the rest of Helionis in the conquest of 335 to 312 BF ([[lore-helionscnq|The Conquest of Helionis]]), and it kept its council, its theaters and its patron families. About 260 BF the families founded the Academy of the Silver Veil ([[lore-heladsilverveil|the Founding of the Silver Veil]]). From about 468 to 471 AF, Pelagora closed the coast to Kalidrian and Thirenaean ships that would not pay its dues. Kalidria raised levies with Thirenae and marched on the Pelagoran hinterland. After three summers Pelagora cut its dues to a third, and Kalidria paid them and reopened its harbors ([[lore-heladharbors|The War of the Harbors]]). At the Games that followed, [Sothamira Thelkhides]{.name data-type="being/npc"}, a graduate of the Academy who had come as a Kalidrian herald's companion, brokered the terms the city-states have fought by since ([[lore-heladtruce|The Truce of the Games]]).
 
 ## See Also {#see-also}
 

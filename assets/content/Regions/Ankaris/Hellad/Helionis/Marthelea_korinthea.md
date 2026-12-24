@@ -109,17 +109,17 @@ High Judge of the Temple (regional rank)
 
 ## Who Decides
 
-Two bodies share the work. The council governs inside the forms every Helionite city-state keeps: a sovereign assembly, a council chosen by lot, audited magistrates, an elected strátimor and an arsir who names the year. The temple judges. A priest-judge of [[affiliation-ardavon|Árdavon]] explains the division in a sentence: "The council writes the rules, and the temple says what they mean when two men disagree about them."
+Two bodies share the work. The council governs. Its members are citizens chosen by lot for one year and never twice, and it prepares the business of a sovereign assembly. Audited magistrates, an elected strátimor and an arsir who names the year serve beside it. Every Helionite city-state keeps the same assembly, council and offices. The temple judges. A priest-judge of [[affiliation-ardavon|Árdavon]] explains the division in a sentence: "The council writes the rules, and the temple says what they mean when two men disagree about them."
 
 The High Judge of the Temple, [[being-dumarsrfrs|Dumares Rafiros]], holds a regional rank beneath the Volsarnor, the one High Judge of the [[affiliation-ardavon|Faith of Árdavon]], who sits in the [[place-provenzrgn|Provénzia Region]]. He is consulted by the council on law and civic honor, and his judgment on a dispute is final in most cases. The Patriarchate of the temple is an ancient honorary title that no one now holds, and he answers to it nominally, as to a tradition. Being a judge of Árdavon is a civic office in Marthelea, in line with the Helionite habit of holding priesthood and magistracy together. The temple has kept the city-state's law since 327 BF, when its assembly lost its standing after [[lore-heladturnedwrk|the Turned Working]] (the battle on [[place-sourplain|the Sour Plain]]) and the first High Judge of the temple at Marthelea, [Nomason]{.name data-type="being/npc"}, took the law into the temple's keeping; the present High Judge sits in an unbroken line from him.
 
 ## Standing and Relations
 
-The common Helionite ranks apply in Marthelea, from the citizen by descent down to the sojourner who pays tax without a vote. Marthelea is aligned with the [[affiliation-arldnpnthn|Aureldian pantheon]], and it shares the [[skill-helonclng|Helonik tongue]], its gods and its festivals with the other six city-states.
+Marthelea keeps the common Helionite ranks. A citizen by descent ranks above a sojourner, who pays tax without a vote. The lowest rank is the átimor, a man the courts have stripped of civic honor, and in Marthelea the temple is the court that tries honor. The temple's god, Árdavon, belongs to the [[affiliation-arldnpnthn|Aureldian pantheon]], and Marthelea is aligned with that pantheon. Its [[skill-helonclng|Helonik tongue]], its gods and its festivals are the ones the other six city-states keep.
 
 ## Current Situation {#present}
 
-Two of the twelve hinterland towns belong to Marthelea: [[place-hadrithon|Hadrithon]], whose marble builds the temple, and [[place-sufanos|Sufanos]], whose alum and sulfur the dyers and fire-makers buy. Marauders take the oxen and grain on Hadrithon's road, and a following of [[affiliation-blackflame|the Black Flame]] keeps a shrine at Sufanos. The council and the temple's High Judge divide the work of rule between them.
+The temple is built of marble from [[place-hadrithon|Hadrithon]], and the dyers and fire-makers buy alum and sulfur from [[place-sufanos|Sufanos]]. These are the city-state's two hinterland towns, out of the twelve that the Helionite city-states hold. Marauders take the oxen and grain on Hadrithon's road, and a following of [[affiliation-blackflame|the Black Flame]] keeps a shrine at Sufanos. The council and the temple's High Judge divide the work of rule between them.
 
 ## History {#history}
 

@@ -27,9 +27,9 @@ Flirnorv is a broad, slow-spoken man of forty-eight with a farmer's hands, a bea
 
 # Dossier {#dossier}
 
-Flirnorv Seedkeeper is the steward of harvests of [[place-hvulgdal|Hvulgdal]]. [[being-hlaskynda|Jarl Hlaskinda]] has put her harvests in his hands, and he decides when the fields are sown, what is stored against the winter and what goes to market.
+Flirnorv Seedkeeper is the steward of harvests of [[place-hvulgdal|Hvulgdal]]. [[being-hlaskynda|Jarl Hlaskinda]] has put her harvests in his hands. He sets the day the fields are sown, decides how much grain goes into the winter store and chooses what is sold at market.
 
-A farmer of the dale with a quarrel over seed-corn or a share of the threshing takes it to Flirnorv before the jarl, and the dale accepts his word on it. He keeps the seed-corn store under the jarl's hall, and the byname comes from the key to it.
+When farmers of the dale fall out over seed-corn or over what each is owed from the threshing, they come to Flirnorv before the jarl. The dale abides by his ruling. His byname comes from the key he holds to the seed-corn store under the jarl's hall.
 
 ## Background
 
@@ -57,7 +57,7 @@ He trusts the dale's ways more than any stranger's, and he is slow to bargain wi
 
 ### Patrons
 
-- [[being-hlaskynda|Hlaskinda]]: the jarl of Hvulgdal, who gave him the stewardship and keeps for herself only the questions a jarl answers.
+- [[being-hlaskynda|Hlaskinda]]: the jarl of Hvulgdal, who gave him the stewardship. She decides for herself only what a jarl must decide.
 
 ### Enemies
 
@@ -69,6 +69,6 @@ He trusts the dale's ways more than any stranger's, and he is slow to bargain wi
 
 ## Plot Hooks
 
-1. **The seed-corn quarrel.** Two farmers bring Flirnorv a dispute over seed-corn. He asks the party to witness his ruling so neither farmer can later deny what he decided.
+1. **The seed-corn quarrel.** Two farmers bring Flirnorv a dispute over seed-corn, and he asks the party to witness his ruling so that neither can deny afterward what was decided.
 2. **What goes to market.** A trader wants more of the dale's surplus than Flirnorv will sell, and asks the party to find what would change his mind.
 3. **The empty store.** Seed-corn has gone missing from the store under the jarl's hall, and Flirnorv holds the only key.

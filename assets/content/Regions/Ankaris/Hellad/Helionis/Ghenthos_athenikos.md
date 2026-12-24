@@ -115,15 +115,15 @@ Arsir
 
 ## Who Decides
 
-The patron families hold the city-state, and they hold it inside the forms the seven city-states share. The assembly of citizens stays sovereign. A council chosen by lot prepares its business and changes every year. The strátimor, the one officer the citizens elect, commands the city-state's forces. The arsir presides for a year and lends it his name, so every record in Ghenthos is dated by whoever held the office. This year's arsir is [[being-ghnadsbsrs|Ghánadis Basiros]], of a patron family, who means his year to put Rakiria's gold into the fleet and the mint.
+The patron families hold the city-state, and they hold it through the common Helionite offices. The assembly of citizens stays sovereign. A council chosen by lot prepares its business and changes every year. The strátimor, the one officer the citizens elect, commands the city-state's forces. The arsir presides for a year and lends it his name, so every record in Ghenthos is dated by whoever held the office. This year's arsir is [[being-ghnadsbsrs|Ghánadis Basiros]], of a patron family, who means his year to put Rakiria's gold into the fleet and the mint.
 
 ## Standing and Relations
 
-In Ghenthos a citizen by descent votes and serves in the militia, a freedman works and trades without a vote for life, and a sojourner pays tax and stands the levy as a resident foreigner. Ghenthos is aligned with the [[affiliation-arldnpnthn|Aureldian pantheon]] and shares the [[skill-helonclng|Helonik tongue]], its gods and its festivals with the other six city-states, among which it competes in everything else.
+In Ghenthos a citizen by descent votes and serves in the militia, a freedman works and trades without a vote for life, and a sojourner pays tax and stands the levy as a resident foreigner. Ghenthos is aligned with the [[affiliation-arldnpnthn|Aureldian pantheon]], and its magistrates swear their oaths of office at the altar of Árdavon, one of the pantheon's gods. It speaks the [[skill-helonclng|Helonik tongue]] and keeps the same gods and festivals as the other six city-states. In everything else it competes with them.
 
 ## Current Situation {#present}
 
-Of the twelve hinterland towns Ghenthos holds [[place-rakiria|Rakiria]] and [[place-daminea|Daminea]], and the assembly spends Rakiria's gold on the fleet and the mint, while Daminea sends wool and horses. Steppe clans raid Daminea in the spring, and Rakiria guards its gold against thieves from within as well as bands from outside.
+Ghenthos takes gold from [[place-rakiria|Rakiria]] and wool and horses from [[place-daminea|Daminea]], the two towns it holds in a hinterland of twelve. The assembly spends Rakiria's gold on the fleet and the mint. Steppe clans raid Daminea in the spring, and Rakiria guards its gold against thieves from within as well as bands from outside.
 
 ## History {#history}
 
