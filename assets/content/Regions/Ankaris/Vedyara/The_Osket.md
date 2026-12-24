@@ -62,7 +62,6 @@ data:
         description: >-
           Setter of a season's price against a caravan's worth, and keeper of what is owed between lineages. Held by a Road-holder or a Guide-mother.
         heldBy: 5
-  seat: oskhelt
   range: [vedyarargn]
   population: {actual: 21000}
   territorial_population: {actual: 21000}
