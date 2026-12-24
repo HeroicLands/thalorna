@@ -16,6 +16,7 @@ kind: composed
 address: thalorna-none-image-vileriaguidebanner
 format: webp
 size: { width: 1792, height: 768 }
+longEdge: 1792
 master: assets/masters/non-ai/paintings/the-maison-carree-nismes.png#sha256:56146ce7787e8c6ff6f450094dbdf3fae8dcc31e9d67ce98a3406f273c9ae81a
 crop: { left: 980, top: 940, width: 2077, height: 890 }
 text:

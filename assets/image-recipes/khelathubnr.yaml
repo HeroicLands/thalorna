@@ -12,6 +12,7 @@ address: thalorna-none-image-khelathubnr
 format: webp
 quality: 90
 size: { width: 1792, height: 768 }
+longEdge: 1792
 script:
     interpreter: python3
     file: utils/banner-meqes/render.py

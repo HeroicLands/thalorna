@@ -16,6 +16,7 @@ kind: composed
 address: thalorna-none-image-tantsouguidebanner
 format: webp
 size: { width: 1792, height: 768 }
+longEdge: 1792
 master: assets/masters/non-ai/paintings/the-great-wall-of-china.png#sha256:3454c73b1649bcb8743e1fa7cac6c797c5bb3c3a8c4c83e81f0d799859f4e74b
 crop: { left: 14, top: 41, width: 2338, height: 1002 }
 text:
