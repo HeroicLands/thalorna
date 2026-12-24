@@ -10,6 +10,7 @@ import {
     assertEncodingMigrationPreserved,
     beforeEncodingMigration,
     inAmericanSpelling,
+    withNameForms,
 } from "./encoding-preservation.mjs";
 import { notePath } from "./note-index.mjs";
 
@@ -81,6 +82,22 @@ test("migration comparison rejects lost records, changed concepts, senses, names
         assert.throws(() => assertEncodingMigrationPreserved(current, before));
     }
 });
+test("baseline aliases move to the current note's name lists and maps", () => {
+    const baseline = { name: { full: "Qqarvel", aliases: ["Karvel", "qarvelan"] } };
+    const listed = { name: { full: "Qqarvel", en: ["Karvel"], dunh: ["qarvelan"] } };
+    assert.deepEqual(withNameForms(baseline, listed), listed);
+    const mapped = {
+        name: { full: "Qqarvel", en: ["Karvel"], dunh: { full: "qarvelan", demonym: "qarveli" } },
+    };
+    assert.deepEqual(withNameForms(baseline, mapped), mapped);
+    const aliased = {
+        name: { full: "Qqarvel", dunh: { full: "qarvel", aliases: ["Karvel", "qarvelan"] } },
+    };
+    assert.deepEqual(withNameForms(baseline, aliased), aliased);
+    const lost = { name: { full: "Qqarvel", dunh: { full: "qarvelan" } } };
+    assert.equal(withNameForms(baseline, lost), baseline);
+});
+
 test("a register row gains its current construction and nothing else", () => {
     const { before, current } = fixture();
     current.fm.data.register[0].built = ["qar-", "vel"];

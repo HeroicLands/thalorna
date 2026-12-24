@@ -5,7 +5,11 @@ type: mysticalability
 subType: spiritaction
 description: "A discrete act carried out through an allied spirit, governed by its Spirit Power."
 tags: []
-data: {kind: psychicgift, icon: lorcpsychicwaves, templatePriority: 0, packFolder: mysticalabilities}
+data:
+  kind: psychicgift
+  icon: lorcpsychicwaves
+  templatePriority: 0
+  packFolder: mysticalabilities
 sohl: {system: {assocSkillCode: spirit, masteryLevelBase: 0, levelBase: 0}}
 ---
 

@@ -94,7 +94,7 @@ The [[affiliation-steelkin|Steel Kin]] of Ne' Ki'ahkul make the south's steel. W
 
 Other peoples have their own names for these stones and metals. [[skill-vylarilng|Vilari]] is the tongue of the Vilérian court. [[skill-tantsoulng|Tantsou]] is the imperial speech of Tantsou. Most of the names join a plain word to the word for stone or metal, and the table gives the sense of each in parentheses.
 
-| English  | Kì'ì'chek                          | Vilari                         | Tantsou                          |
+| Material | Kì'ì'chek                          | Vilari                         | Tantsou                          |
 | -------- | ---------------------------------- | ------------------------------ | -------------------------------- |
 | Obsidian | _ha'kinkul_ (mirror stone)         | _kaurulthimon_ (black glass)   | _ja gau_ (blade stone)           |
 | Jade     | _ha'nakel_ (green stone)           | _velmirtalon_ (green stone)    | _wei_                            |

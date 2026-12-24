@@ -98,6 +98,14 @@ test("Nyáluban preserves all original meanings, optional writings and name inte
     const before = beforeEncodingMigration(language.file);
     const normalizedRaw = restoreApproved(language.raw, [
         [
+            "rather than through written texts.\n\nNyáluban can be drummed as well as spoken. Its drum and tone signals carry complex messages over long distances, across the savanna and through the forests. Its vocabulary is rich in metaphor.",
+            "rather than through written texts. The Nyáluban keep their knowledge in speech, memory and communal recitation.\n\nNyáluban can be drummed as well as spoken: its drum and tone signals carry complex messages over long distances across the savanna and through forested regions. The drum speech, the tonal phonology and a rich metaphorical vocabulary together set Nyáluban apart among the world's languages.",
+        ],
+        [
+            ": Only mb-, mp-, nd-, nt-, nk-, nj- and nz-. No word opens",
+            ": Only a nasal followed by a stop or affricate: mb-, mp-, nd-, nt-, nk-, nj-, nz-. No word opens",
+        ],
+        [
             "Nyáluban is the principal language of the [[affiliation-nylbtrblntn|Nyáluba Tribal Nation]], a confederation of communities occupying the southern reaches of the [[place-xerathia|Zerathia]] continent. Spoken by an estimated 2-3 million people across dispersed communities, Nyáluban is an oral language with no writing tradition of its own, transmitted through memory, song, and ceremonial recitation rather than through written texts. The Nyáluban keep their knowledge in speech, memory and communal recitation.",
             "Nyáluban is the principal language of the [[affiliation-nylbtrblntn|Nyáluba Tribal Nation]], a confederation of communities occupying the southern reaches of the [[place-xerathia|Zerathia]] continent. Spoken by an estimated 2-3 million people across dispersed communities, Nyáluban is an oral language with no writing tradition of its own, transmitted through memory, song, and ceremonial recitation rather than through written texts. This linguistic orientation reflects a cultural emphasis on the spoken word, memory, and communal participation in the creation and preservation of knowledge.",
         ],

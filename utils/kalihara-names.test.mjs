@@ -100,9 +100,12 @@ test("a name resolves as a listed name, a given name with a lineage, or stems jo
 test("names that resolve to the language note pass", () => {
     withTree(
         {
-            "warm.md": place({ full: "The Warm", kali: ["Sul-vaan"] }, "warm"),
+            "warm.md": place({ full: "The Warm", kali: { full: "Sul-vaan" } }, "warm"),
             "hero.md": being("Ilumanei Reiluvao"),
-            "goat.md": place({ full: "Cloud Goat", kali: ["Avoluthei"] }, "goat"),
+            "goat.md": place(
+                { full: "Cloud Goat", kali: { full: "Avoluthei", aliases: ["Sul-vaan"] } },
+                "goat",
+            ),
         },
         (root) => {
             const { findings } = check({ root });
@@ -112,7 +115,7 @@ test("names that resolve to the language note pass", () => {
 });
 
 test("a Kalihari name in no list is found, with its position", () => {
-    const text = place({ full: "The Warm", kali: ["Sul-qux"] });
+    const text = place({ full: "The Warm", kali: { full: "Sul-qux" } });
     withTree({ "warm.md": text }, (root) => {
         const { findings } = check({ root });
         assert.equal(findings.length, 1);
@@ -122,6 +125,27 @@ test("a Kalihari name in no list is found, with its position", () => {
         const before = text.slice(0, offset);
         assert.equal(findings[0].line, before.split("\n").length);
         assert.equal(findings[0].column, offset - before.lastIndexOf("\n"));
+    });
+});
+
+test("every form of a Kalihari name map is read: its full name, aliases and demonym", () => {
+    const text = place({
+        full: "The Warm",
+        kali: { full: "Avoluthei", demonym: "Quxari", aliases: ["Sul-vaan", "Zzzz"] },
+    });
+    withTree({ "warm.md": text }, (root) => {
+        const messages = check({ root }).findings.map((f) => f.message);
+        assert.equal(messages.length, 2);
+        assert.match(messages[0], /"Zzzz" in name\.kali/);
+        assert.match(messages[1], /"Quxari" in name\.kali\.demonym/);
+    });
+});
+
+test("a Kalihari name list is read as well as a map", () => {
+    withTree({ "warm.md": place({ full: "The Warm", kali: ["Sul-vaan", "Sul-qux"] }) }, (root) => {
+        const { findings } = check({ root });
+        assert.equal(findings.length, 1);
+        assert.match(findings[0].message, /"Sul-qux" in name\.kali/);
     });
 });
 
@@ -136,7 +160,7 @@ test("a Kalihara being whose name is not a given name and lineage is found", () 
 test("a note outside Kalihara is not read", () => {
     const elsewhere = note({
         shortcode: "elsewhere",
-        name: { full: "Elsewhere", kali: ["Zzzz"] },
+        name: { full: "Elsewhere", kali: { full: "Zzzz" } },
         type: "place",
         data: { parents: [] },
     });

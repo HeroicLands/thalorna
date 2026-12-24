@@ -12,6 +12,7 @@ import { splitFrontmatter } from "@heroiclands/package-build/engine/diagnostics"
 import { pieceGlosses } from "@heroiclands/package-build/engine/word-rows";
 import { dictionaryAndTermRows } from "@heroiclands/package-build/engine/dictionary-rows";
 import { REGISTER_KINDS } from "@heroiclands/package-build/engine/language-terms";
+import { nameFormLists } from "@heroiclands/package-build/engine/name-forms";
 import { CONTENT_DIR, addressOf, notePath } from "./note-index.mjs";
 import { respellVileria } from "../contrib/vileria-sweep.mjs";
 import { withGuidePairSpellings, withGuidePairProse } from "./guide-pair-preservation.mjs";
@@ -1028,11 +1029,13 @@ function withRegisterSplits(fm, file) {
 
 /** Keep every meaning, class, concept, native writing, name and English reading. */
 /**
- * The baseline with its `name.aliases` moved to the language lists the current
- * note gives. A note lists its other names under language codes; a baseline
- * alias is kept when one of the current note's lists holds it, ignoring case,
- * because a form under a caseless language is written lowercase. A baseline
- * alias no list holds stays, so the comparison reports where it went.
+ * The baseline with its `name.aliases` moved to the language entries the
+ * current note gives. A note names its subject in other languages under
+ * language codes, each a list of forms or a map of `full` and `aliases`; a
+ * baseline alias is kept when the forms of one of the current note's entries
+ * hold it, ignoring case, because a form under a caseless language is written
+ * lowercase. A baseline alias no entry holds stays, so the comparison reports
+ * where it went.
  *
  * @param {object} fm - A baseline frontmatter.
  * @param {object} [current] - The current frontmatter of the same note.
@@ -1041,12 +1044,12 @@ function withRegisterSplits(fm, file) {
 export function withNameForms(fm, current) {
     const aliases = fm?.name?.aliases;
     if (!Array.isArray(aliases)) return fm;
-    const lists = Object.entries(current?.name ?? {}).filter(([, forms]) => Array.isArray(forms));
-    const held = new Set(lists.flatMap(([, forms]) => forms.map(lower)));
+    const entries = nameFormLists(current?.name);
+    const held = new Set(entries.flatMap(([, forms]) => forms.map(lower)));
     if (!aliases.every((alias) => held.has(lower(String(alias))))) return fm;
     const copy = structuredClone(fm);
     delete copy.name.aliases;
-    for (const [code, forms] of lists) copy.name[code] = structuredClone(forms);
+    for (const [code] of entries) copy.name[code] = structuredClone(current.name[code]);
     return copy;
 }
 

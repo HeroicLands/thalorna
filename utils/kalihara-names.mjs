@@ -10,7 +10,9 @@
  * language note (`skill-kalihrlng`). The names checked are read from
  * frontmatter only:
  *
- * - each entry of `name.kali` of a note the frontmatter places on Kalihara;
+ * - each form under `name.kali` of a note the frontmatter places on Kalihara:
+ *   every entry of a list, or a map's `full` and each of its `aliases`, as
+ *   package-build's `nameFormLists` reads them, and a map's `demonym`;
  * - the `name.full` of each Kalihara being, whose name is a Kalihari given
  *   name and lineage.
  *
@@ -35,6 +37,7 @@
 import path from "node:path";
 import { fold, kaliharaNotes, readNotes, report, runCli } from "./kalihara-notes.mjs";
 import { isEntry } from "./is-entry.mjs";
+import { languageDemonyms, nameFormLists } from "@heroiclands/package-build/engine/name-forms";
 
 /** The command-line usage. */
 export const USAGE = [
@@ -134,8 +137,10 @@ export function check({ root = "." } = {}) {
         const name = note.fm.name;
         if (!name || typeof name !== "object") continue;
         const subjects = [];
-        if (Array.isArray(name.kali))
-            for (const n of name.kali) if (typeof n === "string") subjects.push(["name.kali", n]);
+        for (const [code, forms] of nameFormLists(name))
+            if (code === "kali") for (const n of forms) subjects.push(["name.kali", n]);
+        for (const [code, demonym] of languageDemonyms(name))
+            if (code === "kali") subjects.push(["name.kali.demonym", demonym]);
         if (note.fm.type === "being" && typeof name.full === "string")
             subjects.push(["name.full", name.full]);
         for (const [field, value] of subjects) {

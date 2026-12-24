@@ -87,19 +87,6 @@ export function format(f) {
     return `${where} error: ${f.message}`;
 }
 
-/** Every name a note declares in `name.full`, `name.en`, `name.kali` and `name.aliases`, as one list. */
-export function declaredNames(fm) {
-    const n = fm?.name;
-    if (typeof n === "string") return [n];
-    if (!n || typeof n !== "object") return [];
-    const out = [];
-    if (typeof n.full === "string") out.push(n.full);
-    for (const key of ["en", "kali", "aliases"]) {
-        if (Array.isArray(n[key])) out.push(...n[key].filter((x) => typeof x === "string"));
-    }
-    return out;
-}
-
 /**
  * Every note of a content root with its parsed frontmatter and text.
  *
