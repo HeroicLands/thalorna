@@ -1,0 +1,12 @@
+# SPDX-License-Identifier: CC-BY-SA-4.0
+# The Whirlpools in Naruto Strait, cropped for the Jenchai guide banner.
+# Work: the Jenchai guide banner
+# Rights: CC-BY-SA-4.0.
+
+kind: composed
+address: thalorna-none-image-jenchaiguidebanner
+format: webp
+size: { width: 1792, height: 768 }
+longEdge: 1792
+master: assets/masters/non-ai/paintings/the-whirlpools-in-naruto-strait-awa-province-awa-naruto-no-fukei.png#sha256:4f669f49054a867903296c31f0283469d387c87ac474dd821fcc1d85317b60f5
+crop: { left: 4, top: 58, width: 2912, height: 1248 }

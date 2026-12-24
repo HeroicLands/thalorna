@@ -39,6 +39,8 @@ rija kino du hi,/
 tsei chin un gi.
 :::
 
+![[thalorna-none-image-easternstraitpoem|The Whirlpools in Naruto Strait, with A Verse of the Eastern Strait]]
+
 ## See Also
 
 [[place-easternstrt|The Eastern Strait]]

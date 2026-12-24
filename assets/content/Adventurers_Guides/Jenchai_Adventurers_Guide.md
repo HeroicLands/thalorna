@@ -8,7 +8,7 @@ tags: []
 data:
   packFolder: adventurersguides
   culture: jenchaiclt
-  banner: thalorna-none-image-easternstraitpoem
+  banner: thalorna-none-image-jenchaiguidebanner
 ---
 
 > On the third morning the snow lay deep enough on the retainer's shoulders to keep its shape when he breathed.
