@@ -1,6 +1,6 @@
 ---
 shortcode: vyalendra
-name: {full: The Shaper of Worlds, vedy: [vyalendra]}
+name: {full: The Shaper of Worlds, vedy: {full: vyalendra}}
 type: affiliation
 subType: faithtradition
 description: "Religion of the architect of existence"

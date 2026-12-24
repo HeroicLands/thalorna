@@ -1,6 +1,11 @@
 ---
 shortcode: pdmvldnrkrt
-name: {full: Podmavoli Danurkirti, given: Podmavoli, clan: Danurkirti, en: [Ink], vedy: [podmi]}
+name:
+  full: Podmavoli Danurkirti
+  given: Podmavoli
+  clan: Danurkirti
+  en: [Ink]
+  vedy: {full: podmi}
 type: being
 subType: character
 description: "A cartographer and scholar of Suvargeri who writes her commentary at an academy of Chendrapur and is drawing the Great Map for the Assembly of the Compact."

@@ -1,6 +1,6 @@
 ---
 shortcode: harbordue
-name: {full: The Harbor Due, en: [Harbor Due], taru: [besiku yutalush]}
+name: {full: The Harbor Due, en: [Harbor Due], taru: {full: besiku yutalush}}
 type: lore
 subType: gathering
 description: "Besikar's rite on the first fair morning after the Thunderhead Vigil, which opens the city's sailing season: the First of the Council walks out to the head of the breakwater without his seal, every house carries a stone to set where the winter took one, the roll When the Sea Owed Nothing is read, and half of a split tally goes into the harbor mouth."

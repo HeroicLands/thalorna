@@ -1,6 +1,6 @@
 ---
 shortcode: prtrkpdmdksh
-name: {full: Pritarika Padmadiksha, given: Pritarika, clan: Padmadiksha, vedy: [pripri]}
+name: {full: Pritarika Padmadiksha, given: Pritarika, clan: Padmadiksha, vedy: {full: pripri}}
 type: being
 subType: character
 description: "A Sabhasadaka of the Suvargeri sabhra and head of the Padmadiksha house, who governs two estates and works to reform Vedyaran society."

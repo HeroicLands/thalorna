@@ -3,7 +3,7 @@ shortcode: imprlhrlds
 name:
   full: Imperial College of Heralds
   en: [The College of Heralds, The Heralds]
-  vyl: [Kalzothalon]
+  vyl: {full: Kalzothalon}
 type: affiliation
 subType: governmental
 description: "The Kalzothalon, the Imperial College of Heralds: the desk of the Imperial Offices that keeps the roll of arms, marks, liveries and precedence of every house of the Vilérian Empire, settles who stands where before the throne, and sends heralds in the throne's name."

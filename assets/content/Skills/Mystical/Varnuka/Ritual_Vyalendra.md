@@ -1,6 +1,6 @@
 ---
 shortcode: vyalendra
-name: {full: "Ritual: Vyalendra", en: [The Shaper of Worlds], vedy: [vyalendra]}
+name: {full: "Ritual: Vyalendra", en: [The Shaper of Worlds], vedy: {full: vyalendra}}
 type: skill
 subType: mystical
 description: "One of Vyalendra's Ordeals for Favor, each a trial of the builder's own hands and hunger."

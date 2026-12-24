@@ -3,7 +3,7 @@ shortcode: tribestrzd
 name:
   full: Tribes of Atarzád
   en: [The Flame-born, The Twelve Tribes]
-  atar: [atárzadegan, atarzád]
+  atar: {full: atárzadegan, aliases: [atarzád]}
   demonym: Atarzád
 type: affiliation
 subType: polity

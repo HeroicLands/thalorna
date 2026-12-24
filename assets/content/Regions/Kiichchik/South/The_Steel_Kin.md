@@ -1,6 +1,6 @@
 ---
 shortcode: steelkin
-name: {full: The Steel Kin, kiichek: ["Kul'iqal Nalash"]}
+name: {full: The Steel Kin, kiichek: {full: "Kul'iqal Nalash"}}
 type: affiliation
 subType: guild
 description: "The six smith kin groups of Ne' Ki'ahkul who alone know how the south's steel is made: they marry among themselves, owe the Sun Lord a set weight of it each year, and sell the rest under their own marks."

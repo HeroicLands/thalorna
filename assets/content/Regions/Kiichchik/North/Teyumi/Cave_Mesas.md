@@ -1,6 +1,6 @@
 ---
 shortcode: wahaulahuvorgn
-name: {full: Cave Mesas, teyu: [wahaula huvo], demonym: Wahaula Huvomi}
+name: {full: Cave Mesas, teyu: {full: wahaula huvo}, demonym: Wahaula Huvomi}
 type: place
 subType: region
 description: "High, green-topped mesas cut by deep canyons on the northern edge of the Teyumi Region, where the towns have moved their houses into the alcoves under the cliffs and the Moon Door keeps their stores."

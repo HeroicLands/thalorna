@@ -1,6 +1,6 @@
 ---
 shortcode: ganokashalda
-name: {full: The Reckoners' College, vedy: [ganoka-shalda]}
+name: {full: The Reckoners' College, vedy: {full: ganoka-shalda}}
 type: affiliation
 subType: arcanetradition
 description: "The reckoners' college at Chendrapur—the calendar, the eclipse, the tide and the Weighing, computed in a notation nobody reads without the syllabary."

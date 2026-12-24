@@ -1,6 +1,6 @@
 ---
 shortcode: garngurazhld
-name: {full: Garn-guráz Hold, khaz: [garn-guráz], demonym: Garn-gurazi}
+name: {full: Garn-guráz Hold, khaz: {full: garn-guráz}, demonym: Garn-gurazi}
 type: affiliation
 subType: polity
 description: "The Khazari of Garn-guráz, the largest stronghold of Tantsou's north-western mountain line, governed by the council of its houses' elders, fed by the Nouwen terrace villages below it, and sending its people by turns to keep the wall's gates and the north."

@@ -1,6 +1,6 @@
 ---
 shortcode: durraskclt
-name: {full: Durrask, pesh: [durrask], demonym: Durrask}
+name: {full: Durrask, pesh: {full: durrask}, demonym: Durrask}
 type: lore
 subType: culture
 description: "The Durrask of the Thornwold: a forest people of the oak folds south of Lake Eilìssa, who keep the count of every death the lowlands owe them and raid to settle it."

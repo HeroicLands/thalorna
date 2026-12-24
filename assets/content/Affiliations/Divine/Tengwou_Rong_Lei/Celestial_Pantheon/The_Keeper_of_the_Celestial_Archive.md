@@ -3,7 +3,7 @@ shortcode: wantou
 name:
   full: The Keeper of the Celestial Archive
   en: [The Archive of All Records]
-  tant: [Wantou, Chou Sei]
+  tant: {full: Wantou, aliases: [Chou Sei]}
 type: affiliation
 subType: faithtradition
 description: "The Archive of All Records in the Celestial Order, which keeps the master record of the Great Sorting and every amendment since."

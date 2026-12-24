@@ -1,6 +1,6 @@
 ---
 shortcode: tzomalchalix
-name: {full: The Sacred Foundation, kiichek: [Ts'omal Ch'alish]}
+name: {full: The Sacred Foundation, kiichek: {full: Ts'omal Ch'alish}}
 type: place
 subType: site
 description: "The holiest site in Kì'ìch'chik: the walled precinct at the heart of Kul'taq'an around the volcanic vent where P'iqal Kul'qat first breathed the world into being, crowned by the Ts'ultel Ch'alish and seat of the Q'emul Tq'an."

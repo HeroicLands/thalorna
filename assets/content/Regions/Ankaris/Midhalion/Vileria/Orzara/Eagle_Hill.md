@@ -1,6 +1,6 @@
 ---
 shortcode: arvel
-name: {full: Eagle Hill, vyl: [Arvel]}
+name: {full: Eagle Hill, vyl: {full: Arvel}}
 type: place
 subType: feature
 description: "The highest of Orzara's six hills, crowned by the walled Inner City and the Grand Palace, with the sealed Eyrie of the Dragon Riders beneath; the old Orzas has adopted nobody, and everyone on the hill is counting what that will cost."

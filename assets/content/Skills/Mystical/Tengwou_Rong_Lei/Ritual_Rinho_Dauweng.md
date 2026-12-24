@@ -1,6 +1,6 @@
 ---
 shortcode: rinhodaoweng
-name: {full: "Ritual: Rinho Dauweng", tant: [Rinho Dauweng]}
+name: {full: "Ritual: Rinho Dauweng", tant: {full: Rinho Dauweng}}
 type: skill
 subType: mystical
 description: "A petition to the Lord of Wood."

@@ -1,6 +1,6 @@
 ---
 shortcode: vylarismths
-name: {full: The Mouths, en: [The Mouths of the Vilaris], vyl: [Kozmai]}
+name: {full: The Mouths, en: [The Mouths of the Vilaris], vyl: {full: Kozmai}}
 type: place
 subType: feature
 description: "The fan of channels, reed-marsh and mudflat where the River Vilaris meets the Vilérian Sea below Elissara—eel-fishers' and smugglers' country, and one of the great Talimari nurseries of the sea."

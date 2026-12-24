@@ -1,6 +1,6 @@
 ---
 shortcode: zghrgunav
-name: {full: Zaghar-gunáv, khaz: [zaghar-gunáv], en: [The Delving of Ore]}
+name: {full: Zaghar-gunáv, khaz: {full: zaghar-gunáv}, en: [The Delving of Ore]}
 type: place
 subType: site
 description: "The first Khazari hold cut outside Khazartúrn, sealed and in good order."

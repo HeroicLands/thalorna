@@ -1,6 +1,6 @@
 ---
 shortcode: shunyakupa
-name: {full: The Empty Well, vedy: [shunyakupa]}
+name: {full: The Empty Well, vedy: {full: shunyakupa}}
 type: place
 subType: site
 description: "A great lineage's well on the eastern plateau, filled with stones by its own keepers about 360 AF when the crown failed to defend it, among the abandoned well-villages of the dead droveway the Empty Circuit left."

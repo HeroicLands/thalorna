@@ -1,6 +1,6 @@
 ---
 shortcode: taqralng
-name: {full: Taqra Language, en: [Wyrmhand Speech], taqr: [taqra]}
+name: {full: Taqra Language, en: [Wyrmhand Speech], taqr: {full: taqra}}
 type: skill
 subType: language
 description: "The spoken tongue of the Wyrmhands, who hold the dragons' households: short words of a, i and u, closed on k, q, n, r or w, with no hiss in it, and no script of its own."

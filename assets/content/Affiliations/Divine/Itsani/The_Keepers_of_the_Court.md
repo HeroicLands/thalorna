@@ -1,6 +1,6 @@
 ---
 shortcode: courtkeepers
-name: {full: The Keepers of the Court, kiichek: ["Ts'ulamalbal"]}
+name: {full: The Keepers of the Court, kiichek: {full: "Ts'ulamalbal"}}
 type: affiliation
 subType: order
 description: "The priests who keep the ball-courts of the Itsani cities, where the game is a rite, a lawsuit and a sacrifice at once: a dispute between houses or cities is played there, and the losing side pays."

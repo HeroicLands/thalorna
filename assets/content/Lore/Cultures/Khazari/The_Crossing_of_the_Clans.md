@@ -1,6 +1,6 @@
 ---
 shortcode: clanscrossing
-name: {full: The Crossing of the Clans, khaz: [sargh-fudhál]}
+name: {full: The Crossing of the Clans, khaz: {full: sargh-fudhál}}
 type: lore
 subType: literature
 description: "The Khazari deep song of their own beginning, sung below at the turning of the year: the lamp lit, the seven clans counted by name, the old realm named once, the crossing, a world found already standing, and the end left unknown."

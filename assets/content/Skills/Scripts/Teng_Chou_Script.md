@@ -1,6 +1,9 @@
 ---
 shortcode: tengchouscript
-name: {full: Teng Chou Script, en: [Celestial Record], tant: [Teng Chou, Dou Chou]}
+name:
+  full: Teng Chou Script
+  en: [Celestial Record]
+  tant: {full: Teng Chou, aliases: [Dou Chou]}
 type: skill
 subType: script
 description: "The Celestial Record—the shared logographic writing of Tantsou and Jenchai, read alike by people who cannot speak to one another."

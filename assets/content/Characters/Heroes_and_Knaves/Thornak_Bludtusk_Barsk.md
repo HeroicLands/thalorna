@@ -5,7 +5,7 @@ name:
   given: Thornak
   clan: Mahnlin
   en: [The Boar-Totem Warrior]
-  varo: [bludtusk barsk, thornak ira mahnlin]
+  varo: {full: bludtusk barsk, aliases: [thornak ira mahnlin]}
 type: being
 subType: character
 description: "A Hrodthúl of Eichengrund who leads the village's hunting band under its boar totem and is known beyond it by the byname Bludtusk Barsk, the bloody tusk of the boar."

@@ -1,6 +1,6 @@
 ---
 shortcode: zelegezu2
-name: {full: Zelegezu, khel: [zele]}
+name: {full: Zelegezu, khel: {full: zele}}
 type: being
 subType: npc
 description: "The Halzi'a of the old assize-courts of Khelenet-Zu, a calculating noble of middling talent who compensates with calculation."

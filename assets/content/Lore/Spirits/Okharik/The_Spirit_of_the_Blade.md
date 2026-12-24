@@ -1,6 +1,6 @@
 ---
 shortcode: shengelspr
-name: {full: The Spirit of the Blade, okha: [Zohu Shéngeling]}
+name: {full: The Spirit of the Blade, okha: {full: Zohu Shéngeling}}
 type: lore
 subType: spirit
 description: "Zohira of the blade—seated in the Magara Spirit Blades, which choose their wielders and cut both physical and spiritual foes."

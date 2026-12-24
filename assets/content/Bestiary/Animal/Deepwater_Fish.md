@@ -1,6 +1,6 @@
 ---
 shortcode: dpwtrfsh
-name: {full: Deepwater Fish, kali: [Koavanu]}
+name: {full: Deepwater Fish, kali: {full: Koavanu}}
 type: being
 subType: creature
 description: "A pale, eyeless-looking bottom fish of twelve to fifteen feet that lives in the deep water around the Massif and rises to the surface of the Bowl Lake in the dry season."

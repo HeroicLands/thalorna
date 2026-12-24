@@ -1,6 +1,6 @@
 ---
 shortcode: storaldstjrnk
-name: {full: Stóraldstjori, en: [Saga-Master], nord: [sogmadur]}
+name: {full: Stóraldstjori, en: [Saga-Master], nord: {full: sogmadur}}
 type: lore
 subType: law
 description: "Acclaimed by his peers when his composed sagas enter the standing repertoire, in the Skalds' Circle."

@@ -1,6 +1,6 @@
 ---
 shortcode: seamensgld
-name: {full: Seamen's Guild of Elissara, en: [The Seamen's Guild], vyl: [The Korvela]}
+name: {full: Seamen's Guild of Elissara, en: [The Seamen's Guild], vyl: {full: The Korvela}}
 type: affiliation
 subType: guild
 description: "The guild of the merchant seamen of Elissara, whose mark is pricked on every hand's right arm and whose roll every ship that sails from the city must hire from."

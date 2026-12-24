@@ -1,6 +1,6 @@
 ---
 shortcode: vshvkhlrtndds
-name: {full: Vishvakhila Ratnadasa, given: Vishvakhila, clan: Ratnadasa, vedy: [vishvu]}
+name: {full: Vishvakhila Ratnadasa, given: Vishvakhila, clan: Ratnadasa, vedy: {full: vishvu}}
 type: being
 subType: character
 description: "A chandler of Chendrapur who turned his father's candle workshop into a business sought by the great houses and holds influence in the chandlers' shrena."

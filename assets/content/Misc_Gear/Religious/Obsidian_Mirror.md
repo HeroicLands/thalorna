@@ -1,6 +1,6 @@
 ---
 shortcode: obsdnmirror
-name: {full: Obsidian Mirror, kiichek: [Ha'kin]}
+name: {full: Obsidian Mirror, kiichek: {full: Ha'kin}}
 type: miscgear
 description: "A polished disk of volcanic glass held to the sun; it draws the new fire and, the priests say, shows a warrior's true face."
 tags: []

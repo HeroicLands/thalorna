@@ -1,6 +1,6 @@
 ---
 shortcode: wojingja
-name: {full: "Ritual: Wojing Ja", tant: [Wojing Ja]}
+name: {full: "Ritual: Wojing Ja", tant: {full: Wojing Ja}}
 type: skill
 subType: mystical
 description: "A petition to the Lord of Fire."

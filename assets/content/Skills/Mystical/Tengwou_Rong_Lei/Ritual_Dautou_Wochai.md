@@ -1,6 +1,6 @@
 ---
 shortcode: daotouwochai
-name: {full: "Ritual: Dautou Wochai", tant: [Dautou Wochai]}
+name: {full: "Ritual: Dautou Wochai", tant: {full: Dautou Wochai}}
 type: skill
 subType: mystical
 description: "A formal petition to the Lord of Metal."

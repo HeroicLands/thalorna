@@ -1,6 +1,6 @@
 ---
 shortcode: salthouse
-name: {full: The Salt House, kiichek: ["Sh'ulum Ne'shik"]}
+name: {full: The Salt House, kiichek: {full: "Sh'ulum Ne'shik"}}
 type: place
 subType: site
 description: "A terraced house of many rooms on a rock island in the southern salt flats of Ch'akul Tsa'kul, grown over with salt crystal like frost, whose rooms keep cloth, baskets and seated dead as the salt found them."

@@ -1,6 +1,6 @@
 ---
 shortcode: stormfleet
-name: {full: The Storm Fleet, kiichek: ["H'ulshok Ne'kal"]}
+name: {full: The Storm Fleet, kiichek: {full: "H'ulshok Ne'kal"}}
 type: affiliation
 subType: order
 description: "The war canoes of the storm god's temple at Ts'alam Ne', crewed by priests and by faithful paying off vowed debts: they escort the temples' cargoes from shrine to shrine along the coast and watch every cargo for the priesthood's levy."

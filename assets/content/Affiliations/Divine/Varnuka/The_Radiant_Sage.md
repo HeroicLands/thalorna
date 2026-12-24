@@ -1,6 +1,6 @@
 ---
 shortcode: jnanasura
-name: {full: The Radiant Sage, vedy: [jnanasura]}
+name: {full: The Radiant Sage, vedy: {full: jnanasura}}
 type: affiliation
 subType: faithtradition
 description: "Religion of the god of wisdom and of the work of the mind."

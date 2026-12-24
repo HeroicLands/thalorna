@@ -1,6 +1,6 @@
 ---
 shortcode: nrthcopprcrncy
-name: {full: Northern Copper, oset: [tsikenha], kelw: [lukwa]}
+name: {full: Northern Copper, oset: {full: tsikenha}, kelw: {full: lukwa}}
 type: lore
 subType: economy
 description: "How the north of Kì'ìch'chik reckons its wealth in cold-hammered lake copper: weighed at Ha'nal Shi'lan, given at feasts, paid for a death, worn for office and buried with the dead."

@@ -3,7 +3,7 @@ shortcode: jenchaiempr
 name:
   full: Jenchai Empire
   en: [Nine Mountains, Kingdom of Mountains and Seas]
-  tant: [Chaiwong]
+  tant: {full: Chaiwong}
   demonym: Jenchai
 type: affiliation
 subType: polity

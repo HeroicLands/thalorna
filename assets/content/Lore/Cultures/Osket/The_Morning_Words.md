@@ -1,6 +1,6 @@
 ---
 shortcode: morningwords
-name: {full: The Morning Words, oske: [ongelshar]}
+name: {full: The Morning Words, oske: {full: ongelshar}}
 type: lore
 subType: literature
 description: "The short instructions an Osket guide-mother gives her daughter on the road, a few to a stage, each with its reason left out: the three looks, the peak and not the sky, the bird, the three ways of knowing kept apart, the door, the one man it is shut on, the lost cord, and the word that ends the question, as a guide-mother of Suryadvar gave them with a caravan in hearing."

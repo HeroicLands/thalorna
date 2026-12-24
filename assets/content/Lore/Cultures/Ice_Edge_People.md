@@ -1,6 +1,6 @@
 ---
 shortcode: tikupilaritclt
-name: {full: Ice-Edge People, tiku: [tikupilarit], demonym: Tikupilarit}
+name: {full: Ice-Edge People, tiku: {full: tikupilarit}, demonym: Tikupilarit}
 type: lore
 subType: culture
 description: "The Ice-Edge People of the far northwestern coast—sea hunters of the kayak and the toggling harpoon, who hold that an animal goes home only when its meat has reached every house it was owed to, and what they hold a person owes to the village, the dead and the animals."

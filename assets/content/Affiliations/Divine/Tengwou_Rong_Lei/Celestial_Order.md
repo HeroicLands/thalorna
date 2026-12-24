@@ -1,6 +1,6 @@
 ---
 shortcode: tengwouronglei
-name: {full: Celestial Order, en: [Celestial Court], tant: [Tengwou Rong Lei]}
+name: {full: Celestial Order, en: [Celestial Court], tant: {full: Tengwou Rong Lei}}
 type: affiliation
 subType: faithtradition
 description: "Tantsou celestial bureaucracy where gods are appointed officials, magic is classified, and cosmic order requires unceasing administrative work."

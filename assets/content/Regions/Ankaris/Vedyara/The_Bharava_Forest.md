@@ -3,7 +3,7 @@ shortcode: bharavaban
 name:
   full: The Bharava Forest
   en: [The Forest Country]
-  vedy: [bharavaban]
+  vedy: {full: bharavaban}
   demonym: Bharavabani
 type: place
 subType: region

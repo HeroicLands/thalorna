@@ -1,6 +1,6 @@
 ---
 shortcode: tharivaan
-name: {full: "Ritual: Thari-vaan", en: [The Living Whole], kali: [Thari-vaan]}
+name: {full: "Ritual: Thari-vaan", en: [The Living Whole], kali: {full: Thari-vaan}}
 type: skill
 subType: mystical
 description: "The custodians' trained craft of the tending-acts that keep Kalihara's works, from the Dawn Tending to the Rite of Last Tending; it has nothing to do with being answered."

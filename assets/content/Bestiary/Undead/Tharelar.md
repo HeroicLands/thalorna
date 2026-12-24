@@ -1,6 +1,6 @@
 ---
 shortcode: bonesentry
-name: {full: Tharelar, en: [The Bone Sentry], khel: [tharelar]}
+name: {full: Tharelar, en: [The Bone Sentry], khel: {full: tharelar}}
 type: being
 subType: creature
 description: "A damut stripped to the bone and set at a tomb door to stand its post, striking whoever crosses the threshold without its raiser's token."

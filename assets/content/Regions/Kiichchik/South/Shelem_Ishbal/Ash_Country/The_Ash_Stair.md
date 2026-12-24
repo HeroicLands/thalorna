@@ -1,6 +1,6 @@
 ---
 shortcode: ashstair
-name: {full: The Ash Stair, kiichek: ["Pu'talal K'aipuk"]}
+name: {full: The Ash Stair, kiichek: {full: "Pu'talal K'aipuk"}}
 type: place
 subType: site
 description: "A day's descent of ash terraces below the gate of the south, where ash-storms bury the unready standing up and most parties turn back."

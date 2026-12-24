@@ -1,6 +1,6 @@
 ---
 shortcode: ropesayings
-name: {full: The Sayings at the Rope, hvar: [zvazd dreiv]}
+name: {full: The Sayings at the Rope, hvar: {full: zvazd dreiv}}
 type: lore
 subType: literature
 description: "The Hvarn rope-sayings, said one to each arm-length as a rope is greased in the closed months, from the knot at one end to the knot at the other: the party and the self, the stick and the snow, the Storm-reader's word, the debt said aloud, the name and its place, and one saying, about the one the house has named, that nobody says back."

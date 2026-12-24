@@ -1,6 +1,6 @@
 ---
 shortcode: kayikchalix
-name: {full: Faith of K'ayik Ch'alish, en: [The Sacred Flame], kiichek: [K'ayik Ch'alish]}
+name: {full: Faith of K'ayik Ch'alish, en: [The Sacred Flame], kiichek: {full: K'ayik Ch'alish}}
 type: affiliation
 subType: faithtradition
 description: "Fire, transformation and sacrifice—the god who alone converts the blood-offering into divine substance, and whose Blood Flame each city lets die only at the close of the sixty-eight-year round."

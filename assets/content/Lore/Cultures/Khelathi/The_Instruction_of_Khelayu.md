@@ -1,6 +1,6 @@
 ---
 shortcode: rethetkhlyu
-name: {full: The Instruction of Khelayu, khel: [rethet elu khelayu]}
+name: {full: The Instruction of Khelayu, khel: {full: rethet elu khelayu}}
 type: lore
 subType: literature
 description: "The maxims a Keeper of the King-Lists wrote for his son on the day of the son's ordination as a copyist, in the age of the Restored Crown, as a schoolboy copied them with his teacher's corrections in the margin."

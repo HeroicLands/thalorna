@@ -1,6 +1,6 @@
 ---
 shortcode: lizelas
-name: {full: "Ritual: Lizelas", en: [The Nurturer], vyl: [Lizelas]}
+name: {full: "Ritual: Lizelas", en: [The Nurturer], vyl: {full: Lizelas}}
 type: skill
 subType: mystical
 description: "The ritual skill of the Faith of Lizelas, the Nurturer."

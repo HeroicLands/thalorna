@@ -1,6 +1,6 @@
 ---
 shortcode: simimanik
-name: {full: Trading Shore, demonym: Simi Manikrit, tiku: [simi manik]}
+name: {full: Trading Shore, demonym: Simi Manikrit, tiku: {full: simi manik}}
 type: place
 subType: settlement
 description: "Trading Shore: the southernmost village of the Ice Coast, where the Cedar People land every midsummer to trade, and where the watch on the headland looks for their war canoes."

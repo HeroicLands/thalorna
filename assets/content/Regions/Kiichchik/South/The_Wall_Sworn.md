@@ -1,6 +1,6 @@
 ---
 shortcode: wallsworn
-name: {full: The Wall-Sworn, kiichek: ["Sh'ulakbal"]}
+name: {full: The Wall-Sworn, kiichek: {full: "Sh'ulakbal"}}
 type: affiliation
 subType: order
 description: "The sworn brotherhood of the secular garrison companies on the southern edge of K'ushi Ish'bal: men who set their own names aside for a wall-name, hold the walls, and guide the expeditions down across the threshold to the gate."

@@ -1,6 +1,6 @@
 ---
 shortcode: twocords
-name: {full: The Case of the Two Cords, oske: [aukh wugh tsumshar]}
+name: {full: The Case of the Two Cords, oske: {full: aukh wugh tsumshar}}
 type: lore
 subType: literature
 description: "The old case between the Suryadvar hearths of Utenkhar and Qarsolt, told at a meeting at the cols as both hearths tell it: the road-holder who went up against his mother's morning to bring a snowbound party down, the far road he brought them down by, the lowlanders' pidgin that cannot say how it knows, and the two dead whom both hearths' cords keep at different stages, with the Speaker's opening and closing words and nothing settled between them."

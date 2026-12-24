@@ -1,6 +1,10 @@
 ---
 shortcode: osetakona
-name: {full: Maple People, kiichek: [Shik'ul Ch'akal], oset: [osetakona], demonym: Osetakona}
+name:
+  full: Maple People
+  kiichek: {full: Shik'ul Ch'akal}
+  oset: {full: osetakona}
+  demonym: Osetakona
 type: affiliation
 subType: polity
 description: "The Maple People of the northeastern lakes and forests, whom the south calls the Otter People: eight nations of longhouse farmers joined in the Grove, governed by councils whose speakers the longhouses choose each thaw at their sugar camps."

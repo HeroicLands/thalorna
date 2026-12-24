@@ -1,6 +1,6 @@
 ---
 shortcode: kayikchalix
-name: {full: "Ritual: K'ayik Ch'alish", en: [The Sacred Flame], kiichek: [K'ayik Ch'alish]}
+name: {full: "Ritual: K'ayik Ch'alish", en: [The Sacred Flame], kiichek: {full: K'ayik Ch'alish}}
 type: skill
 subType: mystical
 description: "The feeding of the flame, by which an offering burned with the branch's formula is said to be delivered to the god it was given for."

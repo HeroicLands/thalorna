@@ -1,6 +1,6 @@
 ---
 shortcode: turemrecital
-name: {full: The Recitation of the Breaking, telu: [Turemtsemhat]}
+name: {full: The Recitation of the Breaking, telu: {full: Turemtsemhat}}
 type: lore
 subType: literature
 description: "The fixed text the Tellumi recite at every festival, every court ceremonial and every princely funeral: the Atarzád taken in as guests, the twelve years of the war city by city, the war-house of Zargandur riding out of the north gate, the names not read, the archive burned at Shirvan, and the case kept open, with the tablets cited as evidence and the ending left where the record ends."

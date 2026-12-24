@@ -1,6 +1,6 @@
 ---
 shortcode: kaljekor
-name: {full: The Golden Flame, okha: [Kaljekor], demonym: Kaljekoré}
+name: {full: The Golden Flame, okha: {full: Kaljekor}, demonym: Kaljekoré}
 type: place
 subType: settlement
 description: "The harbor city of Okharis: a pyramid temple that is also a market, the Scales on which trade oaths are sworn, and the quays where the Khelathi houses buy."

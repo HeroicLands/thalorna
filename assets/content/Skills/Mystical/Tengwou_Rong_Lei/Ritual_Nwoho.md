@@ -1,6 +1,6 @@
 ---
 shortcode: nuoho
-name: {full: "Ritual: Nwoho", en: [The Burning Dissolution, The Unmaker], tant: [Nwoho]}
+name: {full: "Ritual: Nwoho", en: [The Burning Dissolution, The Unmaker], tant: {full: Nwoho}}
 type: skill
 subType: mystical
 description: "Nwoho is invoked and never worshipped, by those who wish to destroy something so completely that the celestial administration loses track of it."

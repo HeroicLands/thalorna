@@ -1,6 +1,9 @@
 ---
 shortcode: genhen
-name: {full: The Minister of Entropy, en: [The Bureau of Unraveling], tant: [Genhwen, Hwen Sei]}
+name:
+  full: The Minister of Entropy
+  en: [The Bureau of Unraveling]
+  tant: {full: Genhwen, aliases: [Hwen Sei]}
 type: affiliation
 subType: faithtradition
 description: "The Bureau of Unraveling in the Celestial Order, which conducts licensed endings and is the most closely watched office in the hierarchy."

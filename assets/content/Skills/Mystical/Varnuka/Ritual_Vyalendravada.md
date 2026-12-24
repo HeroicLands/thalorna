@@ -3,7 +3,7 @@ shortcode: vyalendravada
 name:
   full: "Ritual: Vyalendravada"
   en: [The Doctrine of Vyalendra, Vyalendran School]
-  vedy: [vyalendravada]
+  vedy: {full: vyalendravada}
 type: skill
 subType: mystical
 description: "The Tracing of the Pattern: the temple's central diagram is refreshed in chalk on the sanctum floor each day and the priest walks its lines."

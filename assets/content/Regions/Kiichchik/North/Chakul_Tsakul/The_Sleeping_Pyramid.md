@@ -1,6 +1,6 @@
 ---
 shortcode: sleepingpyr
-name: {full: The Sleeping Pyramid, kiichek: ["Kul'qat Ishan"]}
+name: {full: The Sleeping Pyramid, kiichek: {full: "Kul'qat Ishan"}}
 type: place
 subType: site
 description: "A white pyramid in the northern sand seas of Ch'akul Tsa'kul that the dunes bury and uncover, so that some years only its top shrine shows above the sand and some years its painted tiers stand clear."

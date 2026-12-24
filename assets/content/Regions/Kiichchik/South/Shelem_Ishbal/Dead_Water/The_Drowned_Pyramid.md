@@ -1,6 +1,6 @@
 ---
 shortcode: drownedpyr
-name: {full: The Drowned Pyramid, kiichek: ["Ch'al Ne'"]}
+name: {full: The Drowned Pyramid, kiichek: {full: "Ch'al Ne'"}}
 type: place
 subType: site
 description: "A round pyramid of stone rings rising out of the reeds of the Dead Water, its lower rings under the brown water and its top ring dry, where the swamp's reptilian things bask by day and leave the stone to whoever comes by night."

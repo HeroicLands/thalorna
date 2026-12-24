@@ -1,6 +1,6 @@
 ---
 shortcode: citywatchorz
-name: {full: The City Watch, en: [The Watch, The Watch of Orzara], vyl: [Zorala]}
+name: {full: The City Watch, en: [The Watch, The Watch of Orzara], vyl: {full: Zorala}}
 type: affiliation
 subType: venture
 description: "The Zorala, the City Watch of Orzara: a standing branch of the legions staffed by veteran-citizens, keeping the capital's peace, its gates and its fires from a walled watch-house on nearly every Circle, under the Veramus of Order."

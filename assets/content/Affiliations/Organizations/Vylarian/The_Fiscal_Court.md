@@ -1,6 +1,6 @@
 ---
 shortcode: tolvan
-name: {full: The Fiscal Court, en: [The Imperial Tax Court], vyl: [The Tolvan]}
+name: {full: The Fiscal Court, en: [The Imperial Tax Court], vyl: {full: The Tolvan}}
 type: affiliation
 subType: governmental
 description: "Vilérian imperial taxation administration—sets imperial tax rates, awards Tolar collection contracts, audits the tax-farmers, and adjudicates taxpayer disputes; collects only in the empire's direct-governance territory (Viléria proper), and claims Helionis on paper."

@@ -1,6 +1,6 @@
 ---
 shortcode: kwatuhosa
-name: {full: South House, teyu: [kwatuhosa], demonym: Kwatuhosami}
+name: {full: South House, teyu: {full: kwatuhosa}, demonym: Kwatuhosami}
 type: place
 subType: settlement
 description: "The South House: the great house at the mouth of a desert wash where every trader out of the south arrives first, and where the Keeper of the South Road decides what goes north."

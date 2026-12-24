@@ -1,6 +1,6 @@
 ---
 shortcode: antel
-name: {full: The Old Hill, vyl: [Antel]}
+name: {full: The Old Hill, vyl: {full: Antel}}
 type: place
 subType: feature
 description: "The Old Hill of Orzara, where the Republic's city stood before the Founder walled Arvel; its early monuments weather unrepaired, its Circle has gone shabby, and its old Senate hall stands empty above its cellars."

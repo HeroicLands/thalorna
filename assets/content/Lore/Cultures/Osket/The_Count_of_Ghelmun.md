@@ -1,6 +1,6 @@
 ---
 shortcode: ghelmuncount
-name: {full: The Count of Ghelmun, oske: [ghelmun yoighboik]}
+name: {full: The Count of Ghelmun, oske: {full: ghelmun yoighboik}}
 type: lore
 subType: literature
 description: "The Ghelmun hearth's count of the dead of Meghadvar, said by its guide-mother at the closing of the open months while the cord-keeper ties: the road stage by stage from the last terrace to the col and down to the far descent, every dead with the load and the day and how the count knows it, the year the cord was lost and the road walked again, and the ones before that, who are kept and not said."

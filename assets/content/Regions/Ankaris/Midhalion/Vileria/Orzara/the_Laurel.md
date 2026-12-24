@@ -1,6 +1,6 @@
 ---
 shortcode: selvin
-name: {full: the Laurel, vyl: [Selvin]}
+name: {full: the Laurel, vyl: {full: Selvin}}
 type: place
 subType: feature
 description: "The greener and newer of the twin patrician hills of Orzara, its gardens and great houses the address of the rising, with the Gilded Quarter on its lower slopes; new titles bought from the throne build here, and House Mardovanes dines the succession on its crown."

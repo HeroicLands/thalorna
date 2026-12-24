@@ -1,6 +1,6 @@
 ---
 shortcode: prtmjkydr
-name: {full: Pritimaja Kayadara, given: Pritimaja, clan: Kayadara, vedy: [pritu]}
+name: {full: Pritimaja Kayadara, given: Pritimaja, clan: Kayadara, vedy: {full: pritu}}
 type: being
 subType: character
 description: "A jeweler of Chendrapur known for new cutting techniques and for pieces that seem to hold trapped light."

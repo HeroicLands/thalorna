@@ -1,6 +1,6 @@
 ---
 shortcode: kawiskaklng
-name: {full: Kawiskak Language, kwsk: [kawiskak]}
+name: {full: Kawiskak Language, kwsk: {full: kawiskak}}
 type: skill
 subType: language
 description: "The unwritten tongue of the Spruce People of the northern forest: soft, full of w, with only three vowels, and words that close on a breath and a k."

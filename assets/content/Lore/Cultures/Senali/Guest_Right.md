@@ -1,6 +1,6 @@
 ---
 shortcode: ellevirsa
-name: {full: Guest-Right, sina: [ellevirsa]}
+name: {full: Guest-Right, sina: {full: ellevirsa}}
 type: lore
 subType: literature
 description: "The Senali origin song cut into a stone at Sirmenne: how they came into a valley that was not theirs, what was already in it, the council that argued over the human bands, and the saying that left the valley open."

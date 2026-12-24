@@ -1,6 +1,6 @@
 ---
 shortcode: owarel
-name: {full: Owarel, selw: [owarel], demonym: Owarelwe}
+name: {full: Owarel, selw: {full: owarel}, demonym: Owarelwe}
 type: place
 subType: settlement
 description: "Owarel, the one high island of the Selowe: canoe-houses along its lagoon beach, the two rival schools of navigators, the great trees every long-voyaging hull is cut from, and the stream mouth where Talimari bands brood each spring."

@@ -1,6 +1,6 @@
 ---
 shortcode: yesomaclt
-name: {full: Canopy Foragers, ekpe: [Yesoma], demonym: Yesoma}
+name: {full: Canopy Foragers, ekpe: {full: Yesoma}, demonym: Yesoma}
 type: lore
 subType: culture
 description: "The canopy foragers of the central Zerathian forest: mobile bands of the deep interior who share everything and call the forest their parent."

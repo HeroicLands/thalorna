@@ -2,7 +2,7 @@
 shortcode: nclvtlvst
 name:
   full: Enclave of Tilvaisto
-  sina: [tilvaisto]
+  sina: {full: tilvaisto}
   en: [The Place of the Seam of Light]
   demonym: Tilvaistonu
 type: affiliation

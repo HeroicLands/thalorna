@@ -1,6 +1,6 @@
 ---
 shortcode: greenspring
-name: {full: The Green Spring, kiichek: ["Ts'alam Ha'nak"]}
+name: {full: The Green Spring, kiichek: {full: "Ts'alam Ha'nak"}}
 type: place
 subType: site
 description: "A walled pool of clear water among palms and fig trees at the bottom of a stone-lined sink in the western mesas of Ch'akul Tsa'kul, the kindest water in the desert, where those who sleep beside it do not wake."

@@ -1,6 +1,6 @@
 ---
 shortcode: darvenaroad
-name: {full: The Darvena Road, prov: [Valera Darvena]}
+name: {full: The Darvena Road, prov: {full: Valera Darvena}}
 type: place
 subType: route
 description: "The road from Bataren north through the deep wood of Darvena to Liranel in Élavendre, five days on foot, the chief trade road between Provénzia and Élavendre and the one land way between them that stays open through the winter."

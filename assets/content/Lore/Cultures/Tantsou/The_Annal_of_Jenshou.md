@@ -1,6 +1,6 @@
 ---
 shortcode: annaljenshou
-name: {full: The Annal of Jenshou, tant: [Jenshou Nye Chou]}
+name: {full: The Annal of Jenshou, tant: {full: Jenshou Nye Chou}}
 type: lore
 subType: literature
 description: "The first nine years of a district annal kept under the Houweng Emperor by the Tanchei recorder of Jenshou, a river town of nine channels: the corvée taken upriver to raise a Prince's ancestral hall, the dikes left unmended, the flood of the seventh year written with the verb the Prince's office required and the one it did not, the magistrate given Rwising, the recorder's note at the end of the reign, and the two readings the schools still argue."

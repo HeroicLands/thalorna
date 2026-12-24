@@ -1,6 +1,6 @@
 ---
 shortcode: youweng
-name: {full: The Demon Realm, en: [The Infernal Realms], tant: [Youweng]}
+name: {full: The Demon Realm, en: [The Infernal Realms], tant: {full: Youweng}}
 type: affiliation
 subType: faithtradition
 description: "The Youweng of the Celestial Order: the realm of what the Great Sorting could not resolve, the five Demon Lords who rule it, and the unlicensed clerks who petition them."

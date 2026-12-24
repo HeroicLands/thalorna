@@ -1,6 +1,6 @@
 ---
 shortcode: lizelas
-name: {full: Faith of Lizelas, en: [The Nurturer], vyl: [Lizelas]}
+name: {full: Faith of Lizelas, en: [The Nurturer], vyl: {full: Lizelas}}
 type: affiliation
 subType: faithtradition
 description: "Fertility."

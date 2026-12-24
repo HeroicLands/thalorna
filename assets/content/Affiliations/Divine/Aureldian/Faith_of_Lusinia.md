@@ -1,6 +1,6 @@
 ---
 shortcode: lusinia
-name: {full: Faith of Lusinia, en: [The World-Weaver], elav: [Lusinia]}
+name: {full: Faith of Lusinia, en: [The World-Weaver], elav: {full: Lusinia}}
 type: affiliation
 subType: faithtradition
 description: "Creation."

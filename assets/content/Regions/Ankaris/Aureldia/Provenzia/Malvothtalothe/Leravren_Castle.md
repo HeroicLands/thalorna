@@ -1,6 +1,6 @@
 ---
 shortcode: leravrncstl
-name: {full: Leravren Castle, demonym: Leravrenian, prov: [Torvila Leravren]}
+name: {full: Leravren Castle, demonym: Leravrenian, prov: {full: Torvila Leravren}}
 type: place
 subType: settlement
 description: "The castle town of the lordship of Leravren in the Talote, Kaldin al Lénavel's hall on the mountain road, where the timber and ore of the high valleys pay his toll and the priests of the Black Flame keep his fire."

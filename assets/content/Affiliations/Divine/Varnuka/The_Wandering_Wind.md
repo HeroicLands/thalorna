@@ -1,6 +1,6 @@
 ---
 shortcode: pavanajitras
-name: {full: The Wandering Wind, en: [The Wind Spirits of the Road], vedy: [pavanajitras]}
+name: {full: The Wandering Wind, en: [The Wind Spirits of the Road], vedy: {full: pavanajitras}}
 type: affiliation
 subType: faithtradition
 description: "The Wandering Wind, a company of minor wind-spirits who guide travelers, carry merchant-ships before favorable gales, and whisper the road's omens to those who have learned to listen."

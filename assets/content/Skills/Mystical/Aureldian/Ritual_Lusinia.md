@@ -1,6 +1,6 @@
 ---
 shortcode: lusinia
-name: {full: "Ritual: Lusinia", en: [The World-Weaver], elav: [Lusinia]}
+name: {full: "Ritual: Lusinia", en: [The World-Weaver], elav: {full: Lusinia}}
 type: skill
 subType: mystical
 description: "The ritual skill of the Faith of Lusinia, the World-Weaver."

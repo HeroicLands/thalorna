@@ -1,6 +1,6 @@
 ---
 shortcode: selmoros
-name: {full: "Ritual: Sélmoros", en: [The Silent Judge], elav: [Sélmoros]}
+name: {full: "Ritual: Sélmoros", en: [The Silent Judge], elav: {full: Sélmoros}}
 type: skill
 subType: mystical
 description: "The ritual skill of the Faith of Sélmoros, the Silent Judge."

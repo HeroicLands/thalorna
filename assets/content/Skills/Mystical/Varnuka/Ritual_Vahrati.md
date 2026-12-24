@@ -1,6 +1,6 @@
 ---
 shortcode: vahrati
-name: {full: "Ritual: Vahrati", en: [The Keeper of Decay], vedy: [vahrati]}
+name: {full: "Ritual: Vahrati", en: [The Keeper of Decay], vedy: {full: vahrati}}
 type: skill
 subType: mystical
 description: "One of Vahrati's Ordeals for Favor: a long act of receiving an ending, and not of causing one."

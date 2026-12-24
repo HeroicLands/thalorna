@@ -1,6 +1,6 @@
 ---
 shortcode: tsitarargn
-name: {full: Pine Country, oset: [tsitaraten], demonym: Tsitaratenkona}
+name: {full: Pine Country, oset: {full: tsitaraten}, demonym: Tsitaratenkona}
 type: place
 subType: region
 description: "The Grove's cold northern edge, where the Pine People farm short summers among the pines and the hunting bands driven south from the far woods are asking to come in."

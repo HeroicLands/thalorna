@@ -1,6 +1,6 @@
 ---
 shortcode: alfrdbrnwl
-name: {full: Wilred Barnwell, aelw: [Thalos Greimuur]}
+name: {full: Wilred Barnwell, aelw: {full: Thalos Greimuur}}
 type: being
 subType: npc
 description: "Wilred Barnwell compounds remedies and reads difficult texts for the households of Kings-hollow."

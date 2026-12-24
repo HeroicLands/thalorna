@@ -1,6 +1,6 @@
 ---
 shortcode: aldthchltn
-name: {full: Dùnith Chilton, aelw: [Shénasene Lysandra Goldliif]}
+name: {full: Dùnith Chilton, aelw: {full: Shénasene Lysandra Goldliif}}
 type: being
 subType: npc
 description: "Dùnith Chilton is a priest of Ólvenia in Ashford."

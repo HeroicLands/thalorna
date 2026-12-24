@@ -1,6 +1,6 @@
 ---
 shortcode: mountburqal
-name: {full: Mount Burqal, atar: [burqal]}
+name: {full: Mount Burqal, atar: {full: burqal}}
 type: place
 subType: feature
 description: "The black-rock peak at the southern edge of Diqraqor, above the eastern half of the Tellumel, where the Atarzád teach that Ataros gave the Promise in the Unconsuming Flame, and the holiest ground they have."

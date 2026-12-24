@@ -1,6 +1,6 @@
 ---
 shortcode: kenuvasokorgn
-name: {full: Canal Plain, teyu: [kenuva soko], demonym: Kenuva Sokomi}
+name: {full: Canal Plain, teyu: {full: kenuva soko}, demonym: Kenuva Sokomi}
 type: place
 subType: region
 description: "Hot river lowlands at the desert's edge, watered by miles of hand-dug canals—the cotton fields and spread-out towns of the lowland Turquoise People, and the start of the western trail."

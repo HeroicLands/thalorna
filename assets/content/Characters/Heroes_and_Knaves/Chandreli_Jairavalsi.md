@@ -1,6 +1,6 @@
 ---
 shortcode: chndrljrvls
-name: {full: Chandreli Jairavalsi, given: Chandreli, clan: Jairavalsi, vedy: [chandri]}
+name: {full: Chandreli Jairavalsi, given: Chandreli, clan: Jairavalsi, vedy: {full: chandri}}
 type: being
 subType: character
 description: "A Companion of the Twilight House in Vyalendra, born to a Vedyari courtesan and a Bizarian merchant, who also serves the Adanshreni and answers to three masters at once."

@@ -1,6 +1,6 @@
 ---
 shortcode: tworoofs
-name: {full: The Telling of the Two Roofs, hvar: [kuzhdzel]}
+name: {full: The Telling of the Two Roofs, hvar: {full: kuzhdzel}}
 type: lore
 subType: literature
 description: "The Hvarn hearth-telling of how the long house began: two fires caught by one storm at the Butter Stone, a valley shut by snow, a wall cut or a roof carried, the dead said aloud to each other through one winter, and the first turn made as payment for what the silence cost, with the Klemverd hearth's correction kept in it."

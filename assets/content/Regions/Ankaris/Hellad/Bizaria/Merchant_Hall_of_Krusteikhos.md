@@ -1,6 +1,6 @@
 ---
 shortcode: merchanthall
-name: {full: Merchant Hall of Krusteikhos, en: [The Merchant Hall], biza: [Harvel]}
+name: {full: Merchant Hall of Krusteikhos, en: [The Merchant Hall], biza: {full: Harvel}}
 type: place
 subType: structure
 description: "The vast, ornate hall at Krusteikhos, built where the five cities swore the Compact, that is the League's parliament and exchange under one roof, where the League council sits, the city keeps its standard and the bankers write the loans the council votes on."

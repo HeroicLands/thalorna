@@ -1,6 +1,6 @@
 ---
 shortcode: argenna
-name: {full: Oracular Sanctuary at Argenna, prov: [Argenna]}
+name: {full: Oracular Sanctuary at Argenna, prov: {full: Argenna}}
 type: place
 subType: site
 description: "The Oracular Sanctuary of Zunelas in Provénzia, whose dream-omens draw pilgrims from across the continent."

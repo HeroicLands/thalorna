@@ -1,6 +1,6 @@
 ---
 shortcode: tharivaan
-name: {full: The Living Whole, kali: [Thari-vaan]}
+name: {full: The Living Whole, kali: {full: Thari-vaan}}
 type: affiliation
 subType: faithtradition
 description: "Reverence for the interconnected whole; ecological balance."

@@ -1,6 +1,6 @@
 ---
 shortcode: zhaosou
-name: {full: The Unsorted, en: [The Walking Contradiction], tant: [Zhausou]}
+name: {full: The Unsorted, en: [The Walking Contradiction], tant: {full: Zhausou}}
 type: affiliation
 subType: criminal
 description: "Confusion."

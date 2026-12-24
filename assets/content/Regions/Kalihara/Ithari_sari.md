@@ -1,6 +1,6 @@
 ---
 shortcode: itharisari
-name: {full: Ithari-sari, en: [The Floor on the Massif], kali: [Ithari-sari]}
+name: {full: Ithari-sari, en: [The Floor on the Massif], kali: {full: Ithari-sari}}
 type: place
 subType: structure
 description: "An inherited work on the western shoulder of Kalihara's Massif, a floor of gray substance the size of a hall that does nothing anyone has seen, is tended harder than any other work on the island, and closes every Tenth-Year Walk."

@@ -1,6 +1,6 @@
 ---
 shortcode: luwandoclt
-name: {full: River-keepers, ekpe: [Luwando], demonym: Luwando}
+name: {full: River-keepers, ekpe: {full: Luwando}, demonym: Luwando}
 type: lore
 subType: culture
 description: "The river-keepers of the central Zerathian forest: fishers, foragers and hosts along the great rivers, and the forest's door for northern trade."

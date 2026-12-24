@@ -1,6 +1,6 @@
 ---
 shortcode: tsiorhenrgn
-name: {full: Dawn Shore, oset: [tsiorhen], demonym: Tsiorhenkona}
+name: {full: Dawn Shore, oset: {full: tsiorhen}, demonym: Tsiorhenkona}
 type: place
 subType: region
 description: "The Grove's eastern edge, where the Great River widens into the sea and the Dawn People fish its coves—the shore where the men from the water came ashore."

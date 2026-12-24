@@ -1,6 +1,6 @@
 ---
 shortcode: mukwasis
-name: {full: Wolf Beach, kelw: [mukwasis], demonym: Mukwasisanuk}
+name: {full: Wolf Beach, kelw: {full: mukwasis}, demonym: Mukwasisanuk}
 type: place
 subType: settlement
 description: "Wolf Beach: the Wolf House's village at the head of the longest inlet, where the eulachon grease is rendered and carried over the mountains on the Grease Trail, and where a captive went over the passes for sale this summer."

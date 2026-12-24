@@ -1,6 +1,6 @@
 ---
 shortcode: marendas
-name: {full: Faith of Marendas, en: [Keeper of Sacred Wisdom], vyl: [Marendas]}
+name: {full: Faith of Marendas, en: [Keeper of Sacred Wisdom], vyl: {full: Marendas}}
 type: affiliation
 subType: faithtradition
 description: "Knowledge."

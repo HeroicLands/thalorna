@@ -1,6 +1,6 @@
 ---
 shortcode: wantou
-name: {full: "Ritual: Wantou", en: [The Keeper of the Celestial Archive], tant: [Wantou]}
+name: {full: "Ritual: Wantou", en: [The Keeper of the Celestial Archive], tant: {full: Wantou}}
 type: skill
 subType: mystical
 description: "A petition to Chou Sei, the Archive of All Records, for citations from the record of the Great Sorting and every amendment since."

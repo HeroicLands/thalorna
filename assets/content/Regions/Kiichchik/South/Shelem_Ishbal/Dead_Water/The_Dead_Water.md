@@ -1,6 +1,6 @@
 ---
 shortcode: deadwater
-name: {full: The Dead Water, demonym: Ne' Ts'uqilalil, kiichek: ["Ne' Ts'uqil"]}
+name: {full: The Dead Water, demonym: Ne' Ts'uqilalil, kiichek: {full: "Ne' Ts'uqil"}}
 type: place
 subType: region
 description: "The swamps of the waste's great rivers, south of the Sick Forest: reed, mud and fever, with things in the water that are neither snake nor lizard and a lake whose water is sweet."

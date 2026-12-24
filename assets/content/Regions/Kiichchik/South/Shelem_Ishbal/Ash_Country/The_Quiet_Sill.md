@@ -1,6 +1,6 @@
 ---
 shortcode: quietsill
-name: {full: The Quiet Sill, kiichek: ["Ish'lan Sh'anik"]}
+name: {full: The Quiet Sill, kiichek: {full: "Ish'lan Sh'anik"}}
 type: place
 subType: site
 description: "A mile of smooth gray, as wide as a road and flush with the ground, running through the Ash Country, where ash will not settle, a boot is warm and a footstep makes no sound."

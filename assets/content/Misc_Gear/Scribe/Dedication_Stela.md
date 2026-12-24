@@ -1,6 +1,6 @@
 ---
 shortcode: dedstela
-name: {full: Dedication Stela, kiichek: [Shok'al Kulum]}
+name: {full: Dedication Stela, kiichek: {full: Shok'al Kulum}}
 type: miscgear
 description: "A carved stone raised at the turn of the count; it records what the Ts'enmah's reign chose to remember."
 tags: []

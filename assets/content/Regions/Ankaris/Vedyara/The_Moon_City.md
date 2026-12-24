@@ -1,6 +1,6 @@
 ---
 shortcode: chendrapur2
-name: {full: The Moon City, vedy: [chendrapur], demonym: Chendrapuri}
+name: {full: The Moon City, vedy: {full: chendrapur}, demonym: Chendrapuri}
 type: place
 subType: settlement
 description: "The white city at the head of the Chandramahi delta—the capital of the city-state, the gem market the whole region cuts for, and the nine quarters the Nine Houses keep."

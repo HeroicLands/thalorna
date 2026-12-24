@@ -1,6 +1,6 @@
 ---
 shortcode: menutsa
-name: {full: The Mother, tarv: [Menutsa]}
+name: {full: The Mother, tarv: {full: Menutsa}}
 type: affiliation
 subType: spirittradition
 description: "The oldest faith of Tarvénia's mountain villages: the Mother who is the mountains, kept in the caves under the later gods, who has only yes and no, sends the hail for a lie and is sworn upon at every oath stone, with the village wise-women who heal in her way."

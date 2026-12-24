@@ -1,6 +1,6 @@
 ---
 shortcode: rngtrndpths
-name: {full: The Ring of Turned Paths, aele: [khálpilonpu]}
+name: {full: The Ring of Turned Paths, aele: {full: khálpilonpu}}
 type: place
 subType: site
 description: "A ring of living silver birch in a hollow of the Silver Forests where the Senali turn every path away, and where the wood has been closed hardest of all for three seasons running."

@@ -1,6 +1,6 @@
 ---
 shortcode: edwalddunmor
-name: {full: Edwald Dùnmor, aelw: [Father Edwald]}
+name: {full: Edwald Dùnmor, aelw: {full: Father Edwald}}
 type: being
 subType: npc
 description: A priest of the Temple of Ólvenia in Ashford who views Dùnith Chilton as a useful asset but no more than that.

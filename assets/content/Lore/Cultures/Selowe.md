@@ -1,6 +1,6 @@
 ---
 shortcode: seloweclt
-name: {full: Selowe, selw: [selowe], demonym: Selowe}
+name: {full: Selowe, selw: {full: selowe}, demonym: Selowe}
 type: lore
 subType: culture
 description: "The Selowe, the sea-road people of the low islands beyond the Surta-samedra—where rank is the roads a navigator keeps, every canoe belongs to a line of mothers, and the open sea between the islands is shared with the Talimari."

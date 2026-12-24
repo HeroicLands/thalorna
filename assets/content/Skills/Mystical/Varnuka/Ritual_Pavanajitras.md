@@ -3,7 +3,7 @@ shortcode: pavanajitras
 name:
   full: "Ritual: Pavanajitras"
   en: [The Wandering Wind, The Wind Spirits of the Road]
-  vedy: [pavanajitras]
+  vedy: {full: pavanajitras}
 type: skill
 subType: mystical
 description: "One of Pavanajitras' Ordeals for Favor, kept on the road itself and at no shrine."

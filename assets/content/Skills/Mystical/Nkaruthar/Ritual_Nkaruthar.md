@@ -3,7 +3,7 @@ shortcode: nkaruthar
 name:
   full: "Ritual: Nkaru'thar"
   en: [The Eternal Flame, The Three Flames, The Triune Fire]
-  okha: [Nkaru'thar]
+  okha: {full: Nkaru'thar}
 type: skill
 subType: mystical
 description: "The ritual skill of Nkaru'thar, the Eternal Flame."

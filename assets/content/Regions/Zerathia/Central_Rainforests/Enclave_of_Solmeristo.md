@@ -2,7 +2,7 @@
 shortcode: nclvslmrst
 name:
   full: Enclave of Solmeristo
-  sina: [solmeristo]
+  sina: {full: solmeristo}
   en: [The Place of the Smell of Rain]
   demonym: Solmeristonu
 type: affiliation

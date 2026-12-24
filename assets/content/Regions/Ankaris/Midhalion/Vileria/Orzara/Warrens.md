@@ -1,6 +1,6 @@
 ---
 shortcode: warrensorz
-name: {full: Warrens, vyl: [Katsur]}
+name: {full: Warrens, vyl: {full: Katsur}}
 type: place
 subType: site
 description: "The dense tenement wards of Orzara that fill the valleys and lower slopes, packed thickest on Nerval above the Wharves: many-storied tengali of brick and timber, crowded and fire-prone, home to the citizen-veterans and the sponsored working folk who keep their place inside the line."

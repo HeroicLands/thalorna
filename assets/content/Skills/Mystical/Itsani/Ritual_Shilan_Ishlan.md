@@ -1,6 +1,6 @@
 ---
 shortcode: xilanixlan
-name: {full: "Ritual: Shilan Ish'lan", en: [The Walker of Paths], kiichek: [Shilan Ish'lan]}
+name: {full: "Ritual: Shilan Ish'lan", en: [The Walker of Paths], kiichek: {full: Shilan Ish'lan}}
 type: skill
 subType: mystical
 description: "The Ish'lan Tsoqol, the traveler's blessing, spoken over a caravan or a runner at the outset."

@@ -1,6 +1,6 @@
 ---
 shortcode: meghadvar
-name: {full: The Storm-Door, vedy: [meghadvar]}
+name: {full: The Storm-Door, vedy: {full: meghadvar}}
 type: place
 subType: feature
 description: "The storm-door—the westernmost crossing of the wall, held by no fortress and no toll, blessed from a shrine-tower of the Svapnasari-sameja, and shut from below by the monsoon."

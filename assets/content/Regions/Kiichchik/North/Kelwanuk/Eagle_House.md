@@ -1,6 +1,6 @@
 ---
 shortcode: eaglehouse
-name: {full: Eagle House, kelw: [tsilkasanuk]}
+name: {full: Eagle House, kelw: {full: tsilkasanuk}}
 type: affiliation
 subType: lineage
 description: "The noble house of Tsilkasis that holds the first seat on the Cedar People's coast: its chief speaks first, leads the houses in war and sends the coast's Seat Holder to the compact, for as long as its gifts are the greatest."

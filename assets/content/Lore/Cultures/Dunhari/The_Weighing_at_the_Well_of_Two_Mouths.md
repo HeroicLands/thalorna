@@ -1,6 +1,6 @@
 ---
 shortcode: twomouthsweighing
-name: {full: The Weighing at the Well of Two Mouths, dunh: [sevvar re vazhmavad]}
+name: {full: The Weighing at the Well of Two Mouths, dunh: {full: sevvar re vazhmavad}}
 type: lore
 subType: literature
 description: "The weighing the Farumak poets keep as precedent: the Khozrun and the Padeshun recite their lines to a well with two mouths before judging poets of a third tribe at Vazhmavad, the eldest judge hears one line in the Khozrun recitation that was made in the cities, strikes it, and gives each mouth to the line that dug it, and the settlement is recited and binds."

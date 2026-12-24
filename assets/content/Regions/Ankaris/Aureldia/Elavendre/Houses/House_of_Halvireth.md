@@ -1,6 +1,6 @@
 ---
 shortcode: hsehalvireth
-name: {full: House of Hálvireth, elav: [Hálvireth]}
+name: {full: House of Hálvireth, elav: {full: Hálvireth}}
 type: affiliation
 subType: lineage
 description: "A lowland house of the Berav basin holding river-meadows below Péravel, which claims the old blood through a Dhárgandi woman the Dhárgandi do not remember, and sings at every feast a debt to the house of Orethan, whose line has ended."

@@ -1,6 +1,6 @@
 ---
 shortcode: meiwo
-name: {full: "Ritual: Meiwo", en: [The Minister of Dreams], tant: [Meiwo]}
+name: {full: "Ritual: Meiwo", en: [The Minister of Dreams], tant: {full: Meiwo}}
 type: skill
 subType: mystical
 description: "A dream-petition filed with Mei Sei, the Bureau of Night Counsel, by a Tantsou who wishes to be answered in sleep."

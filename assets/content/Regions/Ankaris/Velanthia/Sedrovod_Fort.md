@@ -1,6 +1,6 @@
 ---
 shortcode: sdrvdfrt
-name: {full: Sedrovod Fort, velt: [Sedrovod tverad]}
+name: {full: Sedrovod Fort, velt: {full: Sedrovod tverad}}
 type: place
 subType: structure
 description: "A stone fort of the paid wardens on the forest road, apart from any town, where Varokh war-bands cross the edge in autumn."

@@ -1,6 +1,6 @@
 ---
 shortcode: damsnghlrn
-name: {full: Dámasun Gholaron, given: Dámasun, clan: Gholaron, helo: [Kléandir]}
+name: {full: Dámasun Gholaron, given: Dámasun, clan: Gholaron, helo: {full: Kléandir}}
 type: being
 subType: character
 description: "A Helionite priest from the southern hill country, known as Kléandir, who serves among the crew of the Tamzir and tells little of his thirty missing years."

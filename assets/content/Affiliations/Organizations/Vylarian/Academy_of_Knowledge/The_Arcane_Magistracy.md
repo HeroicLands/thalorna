@@ -1,6 +1,6 @@
 ---
 shortcode: kandral
-name: {full: The Arcane Magistracy, vyl: [Kandral]}
+name: {full: The Arcane Magistracy, vyl: {full: Kandral}}
 type: affiliation
 subType: governmental
 description: "The magistracy of the Vilérian Republic that held the Republic's arcanists as state property from the conquest of Helionis in 312 BF to the Therona of Alessa in 75 BF; its register is in the Thordimalon's keeping."

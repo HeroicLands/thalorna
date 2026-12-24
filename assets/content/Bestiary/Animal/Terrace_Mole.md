@@ -1,6 +1,6 @@
 ---
 shortcode: trrcml
-name: {full: Terrace Mole, kali: [Manulua]}
+name: {full: Terrace Mole, kali: {full: Manulua}}
 type: being
 subType: creature
 description: "A dog-sized burrower with broad forelimbs and soft gray fur that works the terrace banks by night, and whose tunnels carry water through the terrace walls."

@@ -1,6 +1,6 @@
 ---
 shortcode: tanzho
-name: {full: The First Classifier, en: [The Celestial Dragon], tant: [Tanzho]}
+name: {full: The First Classifier, en: [The Celestial Dragon], tant: {full: Tanzho}}
 type: affiliation
 subType: faithtradition
 description: "Tanzho, the Celestial Dragon at the apex of the Celestial Order: the principle of classification itself, who hears no petitions and keeps no temples."

@@ -3,7 +3,7 @@ shortcode: tzenultqan
 name:
   full: "Ritual: Ts'en'ul Tq'an"
   en: [The Sun at the World's Edge]
-  kiichek: [Ts'en'ul Tq'an]
+  kiichek: {full: Ts'en'ul Tq'an}
 type: skill
 subType: mystical
 description: "The Binding of the Return, the winter-solstice chant said to hold the sun to its road, and at the scale of one person the binding of a vow."

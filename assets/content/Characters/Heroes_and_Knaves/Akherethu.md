@@ -1,6 +1,6 @@
 ---
 shortcode: akherethu2
-name: {full: Akherethu, given: Akherethu, khel: [akhe]}
+name: {full: Akherethu, given: Akherethu, khel: {full: akhe}}
 type: being
 subType: character
 description: "Commander of the Imperial Guard, answerable to the Gar-Au alone, and careful never to be seen taking a side at court"

@@ -1,6 +1,6 @@
 ---
 shortcode: nalduvorkas
-name: {full: Nalduvorkas, en: [The Dark Master], khaz: [Hadar dhamív], tant: [Ha Chen]}
+name: {full: Nalduvorkas, en: [The Dark Master], khaz: {full: Hadar dhamív}, tant: {full: Ha Chen}}
 type: being
 subType: npc
 description: "The ruler of the dead of the far north, spoken of by his title alone."

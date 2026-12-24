@@ -1,6 +1,6 @@
 ---
 shortcode: kubindoclt
-name: {full: Court-keepers, ekpe: [Kubindo], demonym: Kubindo}
+name: {full: Court-keepers, ekpe: {full: Kubindo}, demonym: Kubindo}
 type: lore
 subType: culture
 description: "The court-keepers of the central Zerathian forest: foraging tribes each bound to one spirit-place, whose manners an elder keeps."

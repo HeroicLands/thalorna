@@ -1,6 +1,6 @@
 ---
 shortcode: ishilanshulum
-name: {full: The Star House, kiichek: [Ish'ilan Sh'ulum]}
+name: {full: The Star House, kiichek: {full: Ish'ilan Sh'ulum}}
 type: affiliation
 subType: order
 description: "The college of reckoners at K'ankul that computes the day-tables for every city the cords reach: the body that reads each day's favor for the Ten and the days closed to their workings."

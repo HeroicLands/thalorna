@@ -1,6 +1,6 @@
 ---
 shortcode: vuthraka
-name: {full: The Wild Flame, okha: [Vuthraka], demonym: Vuthraké}
+name: {full: The Wild Flame, okha: {full: Vuthraka}, demonym: Vuthraké}
 type: place
 subType: settlement
 description: "The garrison town on the southern frontier of Okharis, where the temple of war keeps the Warden of the Flame, the Ashborn and the Warden's Brand."

@@ -1,6 +1,6 @@
 ---
 shortcode: bearhouse
-name: {full: Bear House, kelw: [lamekanuk]}
+name: {full: Bear House, kelw: {full: lamekanuk}}
 type: affiliation
 subType: lineage
 description: "The noble house of Lamekis at the mouth of the South River, which receives the Shell-Bead coast's beads, sells captives to every house, and gives feasts greater than the first seat can answer."

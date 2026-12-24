@@ -1,6 +1,6 @@
 ---
 shortcode: amqelenset2
-name: {full: Amqelenset, khel: [amqe]}
+name: {full: Amqelenset, khel: {full: amqe}}
 type: being
 subType: npc
 description: "A powerful nobleman and architect, whose commissions shape the capital and whose favor is not lightly given"

@@ -1,6 +1,6 @@
 ---
 shortcode: smoothstep
-name: {full: The Smooth Step, kiichek: ["Pu'talal Ts'elun"]}
+name: {full: The Smooth Step, kiichek: {full: "Pu'talal Ts'elun"}}
 type: place
 subType: site
 description: "The gray swelling at the foot of Ne' Ch'akalkul's westernmost pyramid, where the court reckoners stand to watch the bright star rise: the one step in the city that no mason laid."

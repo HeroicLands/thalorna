@@ -1,6 +1,10 @@
 ---
 shortcode: hayopokta
-name: {full: Sun Mound, demonym: Hayo Poktali, kiichek: [Ts'uma No'tun], tokc: [hayo pokta]}
+name:
+  full: Sun Mound
+  demonym: Hayo Poktali
+  kiichek: {full: Ts'uma No'tun}
+  tokc: {full: hayo pokta}
 type: place
 subType: settlement
 description: "The Sun Mound, chief town of the One Fire and seat of the Fire Holder, on the floodplain of the great river."

@@ -1,6 +1,6 @@
 ---
 shortcode: kamavrata
-name: {full: "Ritual: Kamavrata", en: [The Celestial Lover], vedy: [kamavrata]}
+name: {full: "Ritual: Kamavrata", en: [The Celestial Lover], vedy: {full: kamavrata}}
 type: skill
 subType: mystical
 description: "One of Kamavrata's Ordeals for Favor: a long act of devotion to beauty or to another's need, and not a single ceremony."

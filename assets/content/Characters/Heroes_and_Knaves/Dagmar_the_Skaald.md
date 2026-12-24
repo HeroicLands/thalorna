@@ -1,6 +1,6 @@
 ---
 shortcode: dagmrskaald
-name: {full: Ralthvir the Skald, given: Ralthvir, en: [the Rogue Skald], nord: [ralthvir]}
+name: {full: Ralthvir the Skald, given: Ralthvir, en: [the Rogue Skald], nord: {full: ralthvir}}
 type: being
 subType: character
 description: "A clanless skald of Norgaad, exiled for a crime nobody names, who winters at the silver camp of Flarnbrekka and travels with the seid Tvarninda to compose her saga."

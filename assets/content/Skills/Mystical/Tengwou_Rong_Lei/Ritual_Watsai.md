@@ -3,7 +3,7 @@ shortcode: watsai
 name:
   full: "Ritual: Watsai"
   en: [The Forger of False Records, The Counterfeit Scribe]
-  tant: [Watsai]
+  tant: {full: Watsai}
 type: skill
 subType: mystical
 description: "The deliberate corruption of the imperial classification apparatus from within."

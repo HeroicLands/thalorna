@@ -1,6 +1,6 @@
 ---
 shortcode: greenmoonlit
-name: {full: The Green Moonlight, kiichek: ["Ts'uqal Ha'nak"]}
+name: {full: The Green Moonlight, kiichek: {full: "Ts'uqal Ha'nak"}}
 type: place
 subType: feature
 description: "Valleys of the Sick Forest carpeted with luminous fungi that light the night a sickly green, beautiful, quiet and full of sleepers who do not wake."

@@ -1,6 +1,6 @@
 ---
 shortcode: nuoho
-name: {full: The Burning Dissolution, en: [The Unmaker], tant: [Nwoho]}
+name: {full: The Burning Dissolution, en: [The Unmaker], tant: {full: Nwoho}}
 type: affiliation
 subType: criminal
 description: "Destruction."

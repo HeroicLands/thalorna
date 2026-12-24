@@ -1,6 +1,6 @@
 ---
 shortcode: univperavel
-name: {full: University of Péravel, elav: [Zétmarendon]}
+name: {full: University of Péravel, elav: {full: Zétmarendon}}
 type: affiliation
 subType: guild
 description: "The Epistémion campus at Péravel, chartered about 150 AF and held by the Thordimalon: a federation of courts and four Zulen chapterhouses that teaches the children of the nobility, licenses the book trade and fits out the Order's expeditions into the interior."

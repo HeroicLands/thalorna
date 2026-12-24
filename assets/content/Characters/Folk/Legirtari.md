@@ -1,6 +1,6 @@
 ---
 shortcode: legirtari
-name: {full: Legirtari, khel: [legi]}
+name: {full: Legirtari, khel: {full: legi}}
 type: being
 subType: npc
 description: "A high priestess and patron, whose relationship with the artisan she funds is the subject of rumors neither of them troubles to deny"

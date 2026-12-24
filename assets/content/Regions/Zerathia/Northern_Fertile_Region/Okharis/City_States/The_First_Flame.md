@@ -1,6 +1,6 @@
 ---
 shortcode: zarhanis
-name: {full: The First Flame, okha: [Zarhanis], demonym: Zarhanisé}
+name: {full: The First Flame, okha: {full: Zarhanis}, demonym: Zarhanisé}
 type: place
 subType: settlement
 description: "The spiritual capital of Okharis: the great pyramid and the First Ember, the King's court, and the granaries that hold the realm's tribute."

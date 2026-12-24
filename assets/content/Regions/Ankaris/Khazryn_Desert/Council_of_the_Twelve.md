@@ -1,6 +1,6 @@
 ---
 shortcode: cncltwelve
-name: {full: Council of the Twelve, atar: [ghizolukhem]}
+name: {full: Council of the Twelve, atar: {full: ghizolukhem}}
 type: affiliation
 subType: governmental
 description: "The common council of the twelve Atarzád tribes, which sits for six weeks each year at Toqelez, keeps the treasury and the Covenant, and acclaims a Zhudek when a crisis needs one."

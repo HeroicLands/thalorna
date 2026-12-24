@@ -1,6 +1,6 @@
 ---
 shortcode: tikumanikrgn
-name: {full: Ice Coast, tiku: [tiku manik], demonym: Tiku Manikrit}
+name: {full: Ice Coast, tiku: {full: tiku manik}, demonym: Tiku Manikrit}
 type: place
 subType: region
 description: "Low capes, cliff islands and a shallow sea that freezes every winter, on the far northwestern coast of Northern Kì'ìch'chik: the hunting shore of the Ice-Edge People."

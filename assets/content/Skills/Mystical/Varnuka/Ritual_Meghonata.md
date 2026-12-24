@@ -1,6 +1,6 @@
 ---
 shortcode: meghonata
-name: {full: "Ritual: Meghonata", en: [Lord of Thunder], vedy: [meghonata]}
+name: {full: "Ritual: Meghonata", en: [Lord of Thunder], vedy: {full: meghonata}}
 type: skill
 subType: mystical
 description: "One of Meghonata's Ordeals for Favor, for which the weather sets the hour and the devotee does not."

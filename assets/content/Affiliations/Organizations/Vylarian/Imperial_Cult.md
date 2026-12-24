@@ -1,6 +1,6 @@
 ---
 shortcode: imperialcult
-name: {full: Imperial Cult, en: [The Imperial Cult, The State Cult], vyl: [Zalvon]}
+name: {full: Imperial Cult, en: [The Imperial Cult, The State Cult], vyl: {full: Zalvon}}
 type: affiliation
 subType: faithtradition
 description: "The state cult of the Vilérian Empire: the veneration of dead Orzoi as divine or half-divine by the Senate's vote, an offering every subject makes as a declaration of loyalty, and a department of state with temples in every city, the sovereign as its chief priest and an officer who hears the oaths sworn in court."

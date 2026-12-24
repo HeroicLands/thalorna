@@ -1,6 +1,6 @@
 ---
 shortcode: deadmountain
-name: {full: The Dead Mountain, kiichek: ["Ts'ultel Ts'uqil"]}
+name: {full: The Dead Mountain, kiichek: {full: "Ts'ultel Ts'uqil"}}
 type: place
 subType: feature
 description: "A cold, dead cone among the burning mountains of the Ash Country, with a cavern at its foot where the old fire dragon Ch'umel Sh'aqal lives, and goods laid in rows at its mouth."

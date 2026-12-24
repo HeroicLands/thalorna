@@ -1,6 +1,10 @@
 ---
 shortcode: tenlayaclt
-name: {full: Grass People, kiichek: ["P'enqal Ch'akal"], tenl: [tenlaya], demonym: Tenlaya}
+name:
+  full: Grass People
+  kiichek: {full: "P'enqal Ch'akal"}
+  tenl: {full: tenlaya}
+  demonym: Tenlaya
 type: lore
 subType: culture
 description: "The Grass People of the northern plains—their beliefs, their mores, and what they hold a person owes."

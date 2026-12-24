@@ -1,6 +1,6 @@
 ---
 shortcode: neumenos
-name: {full: Neumenos, helo: [Rhezin Neumenos], vyl: [Zulen Neumenos]}
+name: {full: Neumenos, helo: {full: Rhezin Neumenos}, vyl: {full: Zulen Neumenos}}
 type: affiliation
 subType: arcanetradition
 description: "The current of spirit in the Zemor Hodhis—mind, soul, summoning and prophecy—and the Fellowship of Spirit, the most closely watched of the Thordimalon's six fellowships."

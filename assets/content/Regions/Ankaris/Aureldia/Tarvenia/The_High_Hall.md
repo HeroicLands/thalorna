@@ -1,6 +1,6 @@
 ---
 shortcode: lezkorahall
-name: {full: The High Hall, tarv: [Harka Thelvar]}
+name: {full: The High Hall, tarv: {full: Harka Thelvar}}
 type: place
 subType: structure
 description: "The High King's hall on the lip of the plateau at Lezkora, where the lords of Tarvénia elect a High King, hear him swear the terms and light his hearth from the Sacred Forge."

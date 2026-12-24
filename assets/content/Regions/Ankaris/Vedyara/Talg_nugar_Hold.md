@@ -2,7 +2,7 @@
 shortcode: talgnugarhld
 name:
   full: Talg-nugár Hold
-  khaz: [talg-nugár]
+  khaz: {full: talg-nugár}
   en: [The Watching of the Snow]
   demonym: Talg-nugari
 type: affiliation

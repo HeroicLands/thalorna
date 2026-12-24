@@ -1,6 +1,6 @@
 ---
 shortcode: wehioshtergn
-name: {full: Cairn Plain, tenl: [wehi oshte], demonym: Wehi Oshteya}
+name: {full: Cairn Plain, tenl: {full: wehi oshte}, demonym: Wehi Oshteya}
 type: place
 subType: region
 description: "The high, dry short-grass plain under the western mountains, crossed by drive lanes of stone cairns older than any band, where the great herds winter and the bands drive them over the cliffs each autumn."

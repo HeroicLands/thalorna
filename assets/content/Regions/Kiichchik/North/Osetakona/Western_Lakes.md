@@ -1,6 +1,6 @@
 ---
 shortcode: kahnionrgn
-name: {full: Western Lakes, oset: [kahnionten], demonym: Kahniontenkona}
+name: {full: Western Lakes, oset: {full: kahnionten}, demonym: Kahniontenkona}
 type: place
 subType: region
 description: "The inland seas of the west, where the Copper People dig pure copper on the Copper Lake's shore and the Birch People hold the forest's edge against the grass."

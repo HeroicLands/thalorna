@@ -1,6 +1,6 @@
 ---
 shortcode: fawo
-name: {full: "Ritual: Fawo", en: [The Minister of Material Fortune], tant: [Fawo]}
+name: {full: "Ritual: Fawo", en: [The Minister of Material Fortune], tant: {full: Fawo}}
 type: skill
 subType: mystical
 description: "A petition to Falou Sei, the Bureau of Allocation, which holds the schedules by which harvest quality and commercial fortune are distributed."

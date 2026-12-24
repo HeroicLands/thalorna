@@ -1,6 +1,6 @@
 ---
 shortcode: zefaris
-name: {full: Zefaris, helo: [Rhezin Zefaris], vyl: [Zulen Zefaris]}
+name: {full: Zefaris, helo: {full: Rhezin Zefaris}, vyl: {full: Zulen Zefaris}}
 type: affiliation
 subType: arcanetradition
 description: "The current of air in the Zemor Hodhis—wind, weather, sound and illusion—and the Fellowship of Air, the smallest of the six and the Sekran's source of intelligence."

@@ -5,7 +5,7 @@ name:
   given: Atazkharu
   clan: Oroqidur
   en: [The Silent Jackal, The Desert Wanderer]
-  dunh: [chuyelqiimod, chuel]
+  dunh: {full: chuyelqiimod, aliases: [chuel]}
 type: being
 subType: character
 description: "An Oroqidur ranger of the Khazrin called the Silent Jackal, who keeps the basin at the hunters' camp of Kherzulakhem between his journeys and guides the astrologer Amqelet-Zelemu Legulu’akun."

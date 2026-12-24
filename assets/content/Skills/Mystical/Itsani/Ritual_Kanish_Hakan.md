@@ -1,6 +1,6 @@
 ---
 shortcode: kanixhakan
-name: {full: "Ritual: K'anish Ha'kan", en: [The Golden Giver], kiichek: [K'anish Ha'kan]}
+name: {full: "Ritual: K'anish Ha'kan", en: [The Golden Giver], kiichek: {full: K'anish Ha'kan}}
 type: skill
 subType: mystical
 description: "The blessing of the seed at the Chuqtik."

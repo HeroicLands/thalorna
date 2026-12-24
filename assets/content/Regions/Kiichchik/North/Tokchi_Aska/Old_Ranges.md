@@ -1,6 +1,6 @@
 ---
 shortcode: poktaskorgn
-name: {full: Old Ranges, tokc: [poktasko hoshalo], demonym: Poktasko Hoshaloli}
+name: {full: Old Ranges, tokc: {full: poktasko hoshalo}, demonym: Poktasko Hoshaloli}
 type: place
 subType: region
 description: "Long worn ridges of oak, hickory and chestnut east of the great river, where the hill towns of the One Fire farm narrow bottomlands and have more than once lit their fires from a rival Holder."

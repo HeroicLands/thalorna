@@ -1,6 +1,6 @@
 ---
 shortcode: solden
-name: {full: Vilérian Solden, vyl: [Solden]}
+name: {full: Vilérian Solden, vyl: {full: Solden}}
 type: miscgear
 description: "Imperial gold coin of the Tarmeks Orzan; the largest Vilérian denomination."
 tags: [jewelry_cash]

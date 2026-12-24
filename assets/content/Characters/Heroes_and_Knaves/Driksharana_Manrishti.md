@@ -1,6 +1,6 @@
 ---
 shortcode: drikaranamn
-name: {full: Driksharana Manrishti, given: Driksharana, clan: Manrishti, vedy: [driksha]}
+name: {full: Driksharana Manrishti, given: Driksharana, clan: Manrishti, vedy: {full: driksha}}
 type: being
 subType: character
 description: "A domestic servant of Chendrapur who has served one great-house household for a decade, known for his attentiveness and discretion."

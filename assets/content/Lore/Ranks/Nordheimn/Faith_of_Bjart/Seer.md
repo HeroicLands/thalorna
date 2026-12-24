@@ -1,6 +1,6 @@
 ---
 shortcode: tindesarrnk
-name: {full: Seer, sina: [iltorin]}
+name: {full: Seer, sina: {full: iltorin}}
 type: lore
 subType: law
 description: "Newly called to Bjart's service, learning dream-reading, healing and the tending of groves under an Ansorun, in the faith of Bjart."

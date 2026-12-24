@@ -1,6 +1,6 @@
 ---
 shortcode: tikupilarit
-name: {full: Ice-Edge People, tiku: [tikupilarit], demonym: Tikupilarit}
+name: {full: Ice-Edge People, tiku: {full: tikupilarit}, demonym: Tikupilarit}
 type: affiliation
 subType: polity
 description: "The Ice-Edge People of the far northwestern coast: some two hundred villages of sea hunters, each ruled by the talk of its winter house, bound to each other by the shares they send and the Sent-Share Feast, and to no one else."

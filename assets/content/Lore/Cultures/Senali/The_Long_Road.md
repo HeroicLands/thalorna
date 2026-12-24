@@ -1,6 +1,6 @@
 ---
 shortcode: longroad
-name: {full: The Long Road, sina: [tirvali]}
+name: {full: The Long Road, sina: {full: tirvali}}
 type: lore
 subType: literature
 description: "The tale the Senali who hold office in Tantsou tell on the evening a Senalo is first entered on an imperial roll: a clerk cuts a name to three signs, a scholar answers to a road for forty years, and the planting roll has the last word."

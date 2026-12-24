@@ -1,6 +1,6 @@
 ---
 shortcode: brazemas
-name: {full: Faith of Brazemas, en: [The Thunderer], vyl: [Brazemas]}
+name: {full: Faith of Brazemas, en: [The Thunderer], vyl: {full: Brazemas}}
 type: affiliation
 subType: faithtradition
 description: "Storms."

@@ -1,6 +1,6 @@
 ---
 shortcode: malkisis
-name: {full: Orca Beach, kelw: [malkisis], demonym: Malkisisanuk}
+name: {full: Orca Beach, kelw: {full: malkisis}, demonym: Malkisisanuk}
 type: place
 subType: settlement
 description: "Orca Beach: the whaling village of the Orca House on the outer coast, where twenty slaves were killed at a feast, where the count that ended the killing is still kept, and where slaves are now freed as gifts."

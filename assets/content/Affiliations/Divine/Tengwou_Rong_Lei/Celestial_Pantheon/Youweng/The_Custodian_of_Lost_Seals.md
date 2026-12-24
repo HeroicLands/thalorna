@@ -1,6 +1,6 @@
 ---
 shortcode: yozhuo
-name: {full: The Custodian of Lost Seals, en: [The Seal-Thief], tant: [Yozhwo]}
+name: {full: The Custodian of Lost Seals, en: [The Seal-Thief], tant: {full: Yozhwo}}
 type: affiliation
 subType: criminal
 description: "Lies."

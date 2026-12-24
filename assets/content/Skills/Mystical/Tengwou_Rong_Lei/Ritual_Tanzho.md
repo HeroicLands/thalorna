@@ -1,6 +1,6 @@
 ---
 shortcode: tanzho
-name: {full: "Ritual: Tanzho", en: [Celestial Dragon, The First Classifier], tant: [Tanzho]}
+name: {full: "Ritual: Tanzho", en: [Celestial Dragon, The First Classifier], tant: {full: Tanzho}}
 type: skill
 subType: mystical
 description: "There is no rite of invocation: Tanzho is the principle of classification and is not prayed to."

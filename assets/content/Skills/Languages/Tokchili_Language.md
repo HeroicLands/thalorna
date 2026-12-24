@@ -1,6 +1,6 @@
 ---
 shortcode: tokchilng
-name: {full: Tokchili Language, tokc: [tokchili]}
+name: {full: Tokchili Language, tokc: {full: tokchili}}
 type: skill
 subType: language
 description: "The unwritten tongue of the One Fire, spoken in the mound towns of the great river and, with a salt accent, on the shell islands of the gulf coast."

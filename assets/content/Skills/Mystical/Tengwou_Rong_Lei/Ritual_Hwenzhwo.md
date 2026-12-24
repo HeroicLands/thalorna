@@ -3,7 +3,7 @@ shortcode: henzhuo
 name:
   full: "Ritual: Hwenzhwo"
   en: [The Lord of the Unclassified, The First Refusal]
-  tant: [Hwenzhwo]
+  tant: {full: Hwenzhwo}
 type: skill
 subType: mystical
 description: "No petition is filed and no prayer is said, because invocation requires categorizing and Hwenzhwo is the refusal of category."

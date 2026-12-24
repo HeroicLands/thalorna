@@ -1,6 +1,6 @@
 ---
 shortcode: blackpyramid
-name: {full: The Black Pyramid, kiichek: ["Kul'qat P'uqan"]}
+name: {full: The Black Pyramid, kiichek: {full: "Kul'qat P'uqan"}}
 type: place
 subType: site
 description: "A stepped pyramid of black stone at the head of the deepest box canyon in the badlands of Ch'akul Tsa'kul, its upper faces fused and run like wax, where the fire dragon Nal'uk K'anul keeps his hoard."

@@ -1,6 +1,9 @@
 ---
 shortcode: klhrflora
-name: {full: Flora of Kalihara, en: [Stilt Tree, Ember Bloom], kali: [Manuluor, Kalovail]}
+name:
+  full: Flora of Kalihara
+  en: [Stilt Tree, Ember Bloom]
+  kali: {full: Manuluor, aliases: [Kalovail]}
 type: lore
 subType: bestiary
 description: "Two plants of Kalihara that the islanders use and tend: the Stilt Tree of the mangrove edge, whose dead prop roots make the fence stakes, and the Ember Bloom of the terrace margins, whose root gives a red dye."

@@ -1,6 +1,6 @@
 ---
 shortcode: tansheyawa
-name: {full: Bison Ford, demonym: Tanshe Yawaya, tenl: [tanshe yawa]}
+name: {full: Bison Ford, demonym: Tanshe Yawaya, tenl: {full: tanshe yawa}}
 type: place
 subType: settlement
 description: "Bison Ford: the largest earth-lodge village of the Grass People, where the herds cross the river and the hunting bands come each autumn to trade meat and robes for corn under the Corn Hoe."

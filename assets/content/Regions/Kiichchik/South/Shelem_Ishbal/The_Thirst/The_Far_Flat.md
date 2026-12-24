@@ -1,6 +1,6 @@
 ---
 shortcode: farflat
-name: {full: The Far Flat, kiichek: ["Nalum Sh'aqal"]}
+name: {full: The Far Flat, kiichek: {full: "Nalum Sh'aqal"}}
 type: place
 subType: feature
 description: "The greatest dry lake of the Thirst, a white floor of salt where the mountain on the far shore never comes nearer and parties walk until their water runs out."

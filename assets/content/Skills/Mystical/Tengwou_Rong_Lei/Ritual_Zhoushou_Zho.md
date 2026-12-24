@@ -1,6 +1,6 @@
 ---
 shortcode: zhoushouzho
-name: {full: "Ritual: Zhoushou Zho", tant: [Zhoushou Zho]}
+name: {full: "Ritual: Zhoushou Zho", tant: {full: Zhoushou Zho}}
 type: skill
 subType: mystical
 description: "A petition to the Lord of Water."

@@ -1,6 +1,6 @@
 ---
 shortcode: yombelspr
-name: {full: The Mother of Rivers, okha: [Yombel Ngoriring]}
+name: {full: The Mother of Rivers, okha: {full: Yombel Ngoriring}}
 type: lore
 subType: spirit
 description: "Zohira of rivers—met at every ford in Okharis, and the one a tribe deals with about water it must cross or drink."

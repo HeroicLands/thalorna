@@ -1,6 +1,6 @@
 ---
 shortcode: shuqashclt
-name: {full: Shell-Bead People, shuq: [shuqash], demonym: Shuqash}
+name: {full: Shell-Bead People, shuq: {full: shuqash}, demonym: Shuqash}
 type: lore
 subType: culture
 description: "The Shell-Bead People of the golden western coast and its oak valleys—their beliefs, their mores, and what they hold a person owes."

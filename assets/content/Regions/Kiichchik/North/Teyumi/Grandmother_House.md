@@ -1,6 +1,6 @@
 ---
 shortcode: yaahosa
-name: {full: Grandmother House, teyu: [yaahosa], demonym: Yaahosami}
+name: {full: Grandmother House, teyu: {full: yaahosa}, demonym: Yaahosami}
 type: place
 subType: settlement
 description: "The Grandmother House: the oldest great house of the Canyon of Houses, at its mouth, where the canyon feast is held, the sun watcher names the days for every town, and the rain chief has called for a Dry Search."

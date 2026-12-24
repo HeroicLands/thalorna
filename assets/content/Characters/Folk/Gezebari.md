@@ -1,6 +1,6 @@
 ---
 shortcode: gezebari2
-name: {full: Gezebari, khel: [geze]}
+name: {full: Gezebari, khel: {full: geze}}
 type: being
 subType: npc
 description: "A merchant-prince dealing in fine goods, whose caravans move what the capital's houses want and cannot get elsewhere"

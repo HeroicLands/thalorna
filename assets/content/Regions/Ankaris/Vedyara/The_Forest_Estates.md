@@ -3,7 +3,7 @@ shortcode: bhrvdvbhon
 name:
   full: The Forest Estates
   en: [The Devabhona]
-  vedy: [bharava-devabhona, devabhona]
+  vedy: {full: bharava-devabhona, aliases: [devabhona]}
   demonym: Bharava-devabhoni
 type: affiliation
 subType: polity

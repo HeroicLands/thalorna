@@ -1,6 +1,6 @@
 ---
 shortcode: thebruise
-name: {full: The Bruise, kiichek: ["H'ulal Ts'upal"]}
+name: {full: The Bruise, kiichek: {full: "H'ulal Ts'upal"}}
 type: place
 subType: feature
 description: "A basin in the Thirst under a sky that is purple every hour of the day and night, where shadows point inward, voices carry wrong and wounds will not close."

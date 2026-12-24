@@ -1,6 +1,6 @@
 ---
 shortcode: kptfr
-name: {full: The Kept Fire, en: [The Hall Under the Hill], elav: [Káralson]}
+name: {full: The Kept Fire, en: [The Hall Under the Hill], elav: {full: Káralson}}
 type: place
 subType: site
 description: "A hall under a hill in the southern Áuldalon forest margin, reached by a swept Vilérian path, where the drovers say old soldiers keep the door and offer bread that no one should accept."

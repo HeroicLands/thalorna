@@ -1,6 +1,6 @@
 ---
 shortcode: kenrisaten
-name: {full: Snow Place, oset: [kenrisaten], demonym: Kenrisatenkona}
+name: {full: Snow Place, oset: {full: kenrisaten}, demonym: Kenrisatenkona}
 type: place
 subType: settlement
 description: "Snow Place, the largest village of the Pine People, on a river below a falls, where the nation's council sits and the hunting bands camped on the rivers are asking to be taken in."

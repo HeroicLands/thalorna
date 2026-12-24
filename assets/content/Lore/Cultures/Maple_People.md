@@ -1,6 +1,10 @@
 ---
 shortcode: osetakonaclt
-name: {full: Maple People, kiichek: ["Shik'ul Ch'akal"], oset: [osetakona], demonym: Osetakona}
+name:
+  full: Maple People
+  kiichek: {full: "Shik'ul Ch'akal"}
+  oset: {full: osetakona}
+  demonym: Osetakona
 type: lore
 subType: culture
 description: "The Maple People of the northeastern lakes—their beliefs, their mores, and what they hold a person owes."

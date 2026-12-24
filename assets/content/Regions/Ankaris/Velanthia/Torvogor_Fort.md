@@ -1,6 +1,6 @@
 ---
 shortcode: trvgrfrt
-name: {full: Torvogor Fort, velt: [Torvogor tverad]}
+name: {full: Torvogor Fort, velt: {full: Torvogor tverad}}
 type: place
 subType: structure
 description: "A stone fort of the paid wardens above a river that leaves the Grukar country, whose bell and signal fire warn the villages when canoes come down."

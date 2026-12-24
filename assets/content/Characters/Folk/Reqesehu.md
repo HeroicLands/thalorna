@@ -1,6 +1,6 @@
 ---
 shortcode: reqesehu
-name: {full: Reqesehu, khel: [reqe]}
+name: {full: Reqesehu, khel: {full: reqe}}
 type: being
 subType: npc
 description: "A scribe whose estate, when it fell in, proved to contain rather more than anyone had expected, and rather more than one party wanted found"

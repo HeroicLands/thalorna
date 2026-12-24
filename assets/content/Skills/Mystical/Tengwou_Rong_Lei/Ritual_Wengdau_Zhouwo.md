@@ -1,6 +1,6 @@
 ---
 shortcode: wengdaozhouwo
-name: {full: "Ritual: Wengdau Zhouwo", tant: [Wengdau Zhouwo]}
+name: {full: "Ritual: Wengdau Zhouwo", tant: {full: Wengdau Zhouwo}}
 type: skill
 subType: mystical
 description: "A petition to the Lord of Earth."

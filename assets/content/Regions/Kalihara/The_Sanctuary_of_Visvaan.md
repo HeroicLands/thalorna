@@ -1,6 +1,6 @@
 ---
 shortcode: veshvaan
-name: {full: The Sanctuary of Visvaan, kali: [Visvaan], demonym: Visvaanei}
+name: {full: The Sanctuary of Visvaan, kali: {full: Visvaan}, demonym: Visvaanei}
 type: place
 subType: settlement
 description: "The oldest and largest sanctuary of Kalihara's custodians, on a shoulder of the Massif in the middle of the Bowl Lake, where the deepest archives of inherited procedure are kept."

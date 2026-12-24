@@ -1,6 +1,10 @@
 ---
 shortcode: kelwanukclt
-name: {full: Cedar People, kelw: [kelwanuk], kiichek: ["Ish'bal Ki'ahk"], demonym: Kelwanuk}
+name:
+  full: Cedar People
+  kelw: {full: kelwanuk}
+  kiichek: {full: "Ish'bal Ki'ahk"}
+  demonym: Kelwanuk
 type: lore
 subType: culture
 description: "The Cedar People of the western coast—their beliefs, their mores, and what they hold a person owes."

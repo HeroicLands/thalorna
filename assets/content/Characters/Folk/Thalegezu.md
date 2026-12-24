@@ -1,6 +1,6 @@
 ---
 shortcode: thalegezu2
-name: {full: Thalegezu, khel: [thale]}
+name: {full: Thalegezu, khel: {full: thale}}
 type: being
 subType: npc
 description: "An elderly scribe, meticulous, and the last man in the bureau who remembers how the older filings were arranged"

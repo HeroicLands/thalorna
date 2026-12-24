@@ -1,6 +1,6 @@
 ---
 shortcode: ostakaten
-name: {full: Kettle, oset: [ostakaten], demonym: Ostakatenkona}
+name: {full: Kettle, oset: {full: ostakaten}, demonym: Ostakatenkona}
 type: place
 subType: settlement
 description: "The Kettle: the palisaded longhouse village by the Great Falls where the Grove's great council sits, and which is about to move."

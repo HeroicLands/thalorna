@@ -1,6 +1,6 @@
 ---
 shortcode: tzokilkul
-name: {full: The Walled City, kiichek: [Ts'okilkul], demonym: Ts'okilkulalil}
+name: {full: The Walled City, kiichek: {full: Ts'okilkul}, demonym: Ts'okilkulalil}
 type: place
 subType: settlement
 description: "The Walled City: K'ankul's harbor town on the sea-cliffs, walled on three sides and open to the sea on the fourth, whose lamp temple guides canoes through the one gap in the reef."

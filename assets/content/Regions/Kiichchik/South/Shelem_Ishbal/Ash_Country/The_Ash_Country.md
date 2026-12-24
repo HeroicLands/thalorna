@@ -1,6 +1,6 @@
 ---
 shortcode: ashcountry
-name: {full: The Ash Country, demonym: K'aipukalalil, kiichek: ["K'aipukal"]}
+name: {full: The Ash Country, demonym: K'aipukalalil, kiichek: {full: "K'aipukal"}}
 type: place
 subType: region
 description: "The first country of the waste below the gate: ash terraces, boiling ground, black glass and a dead mountain where the old fire dragon Ch'umel Sh'aqal lairs."

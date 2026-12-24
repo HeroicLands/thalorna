@@ -1,6 +1,6 @@
 ---
 shortcode: shellstrand
-name: {full: Shell Strand, shuq: [hamil]}
+name: {full: Shell Strand, shuq: {full: hamil}}
 type: miscgear
 description: "A cord of drilled shell beads as long as a grown forearm; the unit of every price on the Bead Coast."
 tags: [jewelry_cash]

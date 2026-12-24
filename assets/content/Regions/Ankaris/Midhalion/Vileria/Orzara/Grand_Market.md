@@ -1,6 +1,6 @@
 ---
 shortcode: grandmarketorz
-name: {full: Grand Market, vyl: [Delalon Melvar]}
+name: {full: Grand Market, vyl: {full: Delalon Melvar}}
 type: place
 subType: site
 description: "The commercial heart of Orzara, on the central flats around the Grand Market Circle: the largest licensed market in the Empire, the chandlers who retail what the city does not make, the counting-houses of the Danvar and the Council Hall of the Tevran Maldor."

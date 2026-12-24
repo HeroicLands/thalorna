@@ -1,6 +1,6 @@
 ---
 shortcode: tzumaqkalanil
-name: {full: The Serpent Awakeners, kiichek: [Ts'umaq K'alanil]}
+name: {full: The Serpent Awakeners, kiichek: {full: Ts'umaq K'alanil}}
 type: affiliation
 subType: faithtradition
 description: "Hunted jungle sects who teach that the Sun Age is beyond saving and that waking the storm-serpent would be a mercy—and whose recently dead rise again, pulled back, they say, out of Ch'al Ts'umaq."

@@ -1,6 +1,6 @@
 ---
 shortcode: hidalis
-name: {full: Hidalis, helo: [Rhezin Hidalis], vyl: [Zulen Hidalis]}
+name: {full: Hidalis, helo: {full: Rhezin Hidalis}, vyl: {full: Zulen Hidalis}}
 type: affiliation
 subType: arcanetradition
 description: "The current of water in the Zemor Hodhis—cold, flow, healing and divination—and the Fellowship of Water, the Thordimalon's healers, diviners and mediators."

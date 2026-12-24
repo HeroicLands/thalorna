@@ -1,6 +1,6 @@
 ---
 shortcode: nuowo
-name: {full: "Ritual: Nwowo", en: [The Minister of Dissolution], tant: [Nwowo]}
+name: {full: "Ritual: Nwowo", en: [The Minister of Dissolution], tant: {full: Nwowo}}
 type: skill
 subType: mystical
 description: "A petition to Nwo Sei, the Bureau of Returns."

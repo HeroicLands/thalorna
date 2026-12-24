@@ -1,6 +1,9 @@
 ---
 shortcode: vylrncrncy
-name: {full: Vilérian Currency, en: [Vilérian Coinage, Bit], vyl: [Solden, Ardin, Ogdel]}
+name:
+  full: Vilérian Currency
+  en: [Vilérian Coinage, Bit]
+  vyl: {full: Solden, aliases: [Ardin, Ogdel]}
 type: lore
 subType: economy
 description: "Standard currency of western and central Ankaris—the three-coin Vilérian system (Solden, Ardin, Ogdel/Bit) and the paper scrip layered above it; accepted as foreign currency in the Northern Fertile Region of Zerathia."

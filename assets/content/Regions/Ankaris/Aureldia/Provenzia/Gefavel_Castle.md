@@ -1,6 +1,6 @@
 ---
 shortcode: gefavelcstl
-name: {full: Gefavel Castle, demonym: Gefavelian, prov: [Torvila Gefavel]}
+name: {full: Gefavel Castle, demonym: Gefavelian, prov: {full: Torvila Gefavel}}
 type: place
 subType: settlement
 description: "The stronghold of the Princess of Gefavel in the Satvote, where Itrola Lédravren governs her branch's lands in the seasons between the Council's sittings and counts what the Resumption cost her."

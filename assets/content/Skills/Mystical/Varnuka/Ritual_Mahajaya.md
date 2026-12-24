@@ -1,6 +1,6 @@
 ---
 shortcode: mahajaya
-name: {full: "Ritual: Mahajaya", en: [The Eternal Preserver], vedy: [mahajaya]}
+name: {full: "Ritual: Mahajaya", en: [The Eternal Preserver], vedy: {full: mahajaya}}
 type: skill
 subType: mystical
 description: "One of Mahajaya's Ordeals for Favor: a long public trust, kept where the community can watch it fail or hold."

@@ -1,6 +1,6 @@
 ---
 shortcode: hvarnrollnight
-name: {full: When the Roll Is Longer Than the Night, hvar: [rouzen zhurnezd]}
+name: {full: When the Roll Is Longer Than the Night, hvar: {full: rouzen zhurnezd}}
 type: lore
 subType: literature
 description: "The question a child asks at the close of the recitation on the longest night, and the answers the hearths of the Hvarn give it every winter, each in its own words and none of them the word: two nights, a longer house, everyone saying their own, the ground having had everyone, the Bone-bringer going down, and one question about the door that the Winter-speaker rules out of the order of speaking."

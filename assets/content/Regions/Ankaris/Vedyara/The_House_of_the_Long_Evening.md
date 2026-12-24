@@ -1,6 +1,6 @@
 ---
 shortcode: sandyagrha
-name: {full: The House of the Long Evening, vedy: [sandyagriha]}
+name: {full: The House of the Long Evening, vedy: {full: sandyagriha}}
 type: place
 subType: structure
 description: >-

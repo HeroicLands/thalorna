@@ -1,6 +1,6 @@
 ---
 shortcode: wemaqcalling
-name: {full: The Calling at Vomek, sovi: [Vomekoqod]}
+name: {full: The Calling at Vomek, sovi: {full: Vomekoqod}}
 type: lore
 subType: literature
 description: "The names of the tribe killed at the Green Oasis, as the elders of the tribe that took in its survivors speak them to the four winds in their own camp and refuse to speak them at the water: a Sovidur calling, with the dovaq's refusal of the banner kept word for word and the orghun given no name."

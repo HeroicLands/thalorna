@@ -1,6 +1,6 @@
 ---
 shortcode: clansquarrel
-name: {full: The Quarrel of the Clans, khaz: [sargh-dugár]}
+name: {full: The Quarrel of the Clans, khaz: {full: sargh-dugár}}
 type: lore
 subType: literature
 description: "The Khazari account of the Quarrel at Khazartúrn: the sittings of the city's council over farmland, the mines and a fair share, the two sendings that cut the first holds outside the valley, and the setting down of the ordering, read below to an elder before the oath of a council seat."

@@ -1,6 +1,6 @@
 ---
 shortcode: nkaruthar
-name: {full: The Eternal Flame, en: [The Three Flames, The Triune Fire], okha: [Nkaru'thar]}
+name: {full: The Eternal Flame, en: [The Three Flames, The Triune Fire], okha: {full: Nkaru'thar}}
 type: affiliation
 subType: faithtradition
 description: "Creation, destruction, and renewal."

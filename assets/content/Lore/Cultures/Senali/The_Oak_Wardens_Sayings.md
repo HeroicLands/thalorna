@@ -1,6 +1,6 @@
 ---
 shortcode: saunari
-name: {full: The Oak-Warden's Sayings, sina: [sorvel ortinnoren saunari]}
+name: {full: The Oak-Warden's Sayings, sina: {full: sorvel ortinnoren saunari}}
 type: lore
 subType: literature
 description: "The sayings of one Oak-Warden of Aelirosse to the Oak-Pupil he taught, in the fixed stanza the Senali pass a saying on in, as an Áelendan foster-child learned them in the grove and at the sickbed, ending on the Oak-Pupil's own."

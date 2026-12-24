@@ -1,6 +1,6 @@
 ---
 shortcode: sideris
-name: {full: Sideris, helo: [Rhezin Sideris], vyl: [Zulen Sideris]}
+name: {full: Sideris, helo: {full: Rhezin Sideris}, vyl: {full: Zulen Sideris}}
 type: affiliation
 subType: arcanetradition
 description: "The current of metal in the Zemor Hodhis—craft, binding, warding and enchantment—and the Fellowship of Metal, which holds the College of Enchantment and anchors the Thordimalon's conservatives."

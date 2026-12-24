@@ -3,7 +3,7 @@ shortcode: skaldscrcl
 name:
   full: The Skalds' Circle
   en: [The Memory of the North, The Skalds' Guild]
-  nord: [skaldahringur]
+  nord: {full: skaldahringur}
 type: affiliation
 subType: fellowship
 description: "Pan-Nordlands fellowship of skalds—keepers of saga, kin-line, and the spoken record of every kingdom, hall, and free company across the north."

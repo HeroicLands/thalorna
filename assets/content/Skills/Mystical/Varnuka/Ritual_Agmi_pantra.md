@@ -3,7 +3,7 @@ shortcode: agmipantra
 name:
   full: "Ritual: Agmi-pantra"
   en: [Agmi Pantra, The Path of the Flame, Flame Path]
-  vedy: [agmi-pantra]
+  vedy: {full: agmi-pantra}
 type: skill
 subType: mystical
 description: "The Purgation: a fast, a formal confession and the burning of an object that stands for what is to be released."

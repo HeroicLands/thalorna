@@ -1,6 +1,6 @@
 ---
 shortcode: gathamose2
-name: {full: Gathamose, khel: [gatha]}
+name: {full: Gathamose, khel: {full: gatha}}
 type: being
 subType: npc
 description: "An influential critic of the theater, whose notices can make or unmake a season and who knows it"

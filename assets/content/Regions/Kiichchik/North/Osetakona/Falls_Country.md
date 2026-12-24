@@ -1,6 +1,6 @@
 ---
 shortcode: kahsiotargn
-name: {full: Falls Country, oset: [kahsiotaten], demonym: Kahsiotatenkona}
+name: {full: Falls Country, oset: {full: kahsiotaten}, demonym: Kahsiotatenkona}
 type: place
 subType: region
 description: "The heart of the Grove around the Great Falls and down the Great River: the Kettle, the longest portage in the north, the Beaver People's marshes and the empty Lake of Islands."

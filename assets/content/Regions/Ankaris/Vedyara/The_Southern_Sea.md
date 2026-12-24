@@ -1,6 +1,6 @@
 ---
 shortcode: meghrsmdra
-name: {full: The Southern Sea, vedy: [meghra-samedra], demonym: Meghra-samedri}
+name: {full: The Southern Sea, vedy: {full: meghra-samedra}, demonym: Meghra-samedri}
 type: place
 subType: region
 description: "The southern ocean off Vedyara—the sea the monsoon comes from, the road to the Khelathi delta, and the wettest coast in Thalorna."

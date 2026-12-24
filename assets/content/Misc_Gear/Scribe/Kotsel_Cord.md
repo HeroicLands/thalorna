@@ -1,6 +1,6 @@
 ---
 shortcode: kotselcord
-name: {full: K'otsel Cord, kiichek: [K'otsel]}
+name: {full: K'otsel Cord, kiichek: {full: K'otsel}}
 type: miscgear
 description: "A cord of colored threads knotted in a system only trained readers decode; it carries numbers, tribute tallies and the day's count."
 tags: []

@@ -1,6 +1,6 @@
 ---
 shortcode: warmlodge
-name: {full: The Warm Lodge, oset: [tsiotarie kahnisa]}
+name: {full: The Warm Lodge, oset: {full: tsiotarie kahnisa}}
 type: place
 subType: site
 description: "A low gray dome on the riverbank below Ha'nal Shi'lan, open on its south side in a smooth oval, warm and faintly lit within through the winter, where the Market Council holds its winter sittings."

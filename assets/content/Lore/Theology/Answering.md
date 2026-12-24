@@ -1,6 +1,6 @@
 ---
 shortcode: tiatorenhsa
-name: {full: Answering, oset: [tiatorenhsa]}
+name: {full: Answering, oset: {full: tiatorenhsa}}
 type: lore
 subType: theology
 description: "The faith of the Maple People: every power wants something and can be answered—the Warm Brother and the Cold Brother who boiled the world down, the Great Sturgeon under the lakes and the healers who serve the households."

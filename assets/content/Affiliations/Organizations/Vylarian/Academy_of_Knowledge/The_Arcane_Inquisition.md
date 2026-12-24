@@ -1,6 +1,6 @@
 ---
 shortcode: sekran
-name: {full: The Arcane Inquisition, vyl: [Sekran]}
+name: {full: The Arcane Inquisition, vyl: {full: Sekran}}
 type: affiliation
 subType: order
 description: "The Thordimalon's inquisition, constituted a clause before the Order itself under a first commission, to establish what happened at Alessa, that has never been closed."

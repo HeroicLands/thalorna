@@ -1,6 +1,6 @@
 ---
 shortcode: riverhouses
-name: {full: The River Houses, kiichek: ["P'ik'ul Sh'ulum"]}
+name: {full: The River Houses, kiichek: {full: "P'ik'ul Sh'ulum"}}
 type: affiliation
 subType: lineage
 description: "The merchant families of Shelem's river towns: each with its own landing, its own dugouts and its seat on the town council, and together the only door through which the jungle's goods go north."

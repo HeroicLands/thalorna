@@ -1,6 +1,6 @@
 ---
 shortcode: haluozhao
-name: {full: The Black Lotus Society, en: [The Black Lotus], tant: [Ha Lwo Zhau]}
+name: {full: The Black Lotus Society, en: [The Black Lotus], tant: {full: Ha Lwo Zhau}}
 type: affiliation
 subType: criminal
 description: "Black Lotus Society operating through bureaucratic leverage, moral ledgers, and spiritual manipulation within Tantsou's classification system."

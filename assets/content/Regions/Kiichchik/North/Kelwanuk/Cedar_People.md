@@ -1,6 +1,10 @@
 ---
 shortcode: kelwanuk
-name: {full: Cedar People, kelw: [kelwanuk], kiichek: [Ish'bal Ki'ahk], demonym: Kelwanuk}
+name:
+  full: Cedar People
+  kelw: {full: kelwanuk}
+  kiichek: {full: Ish'bal Ki'ahk}
+  demonym: Kelwanuk
 type: affiliation
 subType: polity
 description: "The Cedar People of the western coast, whom the south calls the Eagle People: plank-house villages on the salmon rivers, noble houses ranked by what they give, and no rule above the house."

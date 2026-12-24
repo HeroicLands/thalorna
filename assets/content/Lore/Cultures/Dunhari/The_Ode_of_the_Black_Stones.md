@@ -1,6 +1,6 @@
 ---
 shortcode: blackstonesode
-name: {full: The Ode of the Black Stones, dunh: [sharvend re qodar qazram]}
+name: {full: The Ode of the Black Stones, dunh: {full: sharvend re qodar qazram}}
 type: lore
 subType: literature
 description: "The ode of the poet Siaran Bergoz on one end-sound throughout: the empty camp of the Beluri and its three blackened hearth-stones, the night crossing of the Pale Floor on a gray she-camel, and the boast of the Bergoz, whose grandfather killed his last camel for a guest of the tribe at feud with his own."

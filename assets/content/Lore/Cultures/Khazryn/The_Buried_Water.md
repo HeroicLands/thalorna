@@ -1,6 +1,6 @@
 ---
 shortcode: waterunder
-name: {full: The Buried Water, sovi: [Uruvolkuyad]}
+name: {full: The Buried Water, sovi: {full: Uruvolkuyad}}
 type: lore
 subType: literature
 description: "The Oroqidur star-song of the lake under the sand: the lake people and their canals, the wells dug down toward their dead, the water that went to ground to find them, the well-mother at the bottom of the stair, the kings in their stone houses, and the day the water comes up again, sung at the hidden oasis on the first night of the grass with a star to every stanza."

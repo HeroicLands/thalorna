@@ -1,6 +1,6 @@
 ---
 shortcode: hipalhalaq
-name: {full: Crossing Shore, demonym: Hipal Halaqash, shuq: [hipal halaq]}
+name: {full: Crossing Shore, demonym: Hipal Halaqash, shuq: {full: hipal halaq}}
 type: place
 subType: settlement
 description: "The Crossing Shore: a small town above a long rock shelf at the east end of the Bead Coast's channel, where the astronomer-priests send strands after the dead whose own were too short."

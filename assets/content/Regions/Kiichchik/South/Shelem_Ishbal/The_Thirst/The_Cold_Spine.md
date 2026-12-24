@@ -1,6 +1,6 @@
 ---
 shortcode: coldspine
-name: {full: The Cold Spine, kiichek: ["Ch'upum Ha'kanal"]}
+name: {full: The Cold Spine, kiichek: {full: "Ch'upum Ha'kanal"}}
 type: place
 subType: site
 description: "A low gray ridge of long ribs in the gravel of the Thirst, cold at noon, which the walkers of the plains will not cross, so that parties camp against it; the clear stretch grows shorter every season."

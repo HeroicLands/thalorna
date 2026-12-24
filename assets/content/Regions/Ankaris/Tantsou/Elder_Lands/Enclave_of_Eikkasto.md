@@ -1,6 +1,6 @@
 ---
 shortcode: nclvkkst
-name: {full: Enclave of Eikkasto, sina: [eikkasto], demonym: Eikkastonu}
+name: {full: Enclave of Eikkasto, sina: {full: eikkasto}, demonym: Eikkastonu}
 type: affiliation
 subType: polity
 description: "The Senali of Eikkasto, an enclave of Tantsou in an old yew forest toward the western end of the north-western mountain line, kept by its Eikkanno and known at court for the sages it sends to advise the human elite."

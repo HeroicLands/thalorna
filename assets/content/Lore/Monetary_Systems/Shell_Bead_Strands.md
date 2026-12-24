@@ -1,6 +1,6 @@
 ---
 shortcode: shellbeadcrncy
-name: {full: Shell-Bead Strands, en: [Shell Money], shuq: [shuq, hamil]}
+name: {full: Shell-Bead Strands, en: [Shell Money], shuq: {full: shuq, aliases: [hamil]}}
 type: lore
 subType: economy
 description: "The money of the Shuqash of the Bead Coast: drilled shell beads strung by the strand, measured along the forearm, and the only true money in the north."

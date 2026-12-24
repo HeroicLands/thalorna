@@ -1,6 +1,6 @@
 ---
 shortcode: kopenmokin
-name: {full: Flint Hill, demonym: Kopen Mokinya, tenl: [kopen mokin]}
+name: {full: Flint Hill, demonym: Kopen Mokinya, tenl: {full: kopen mokin}}
 type: place
 subType: settlement
 description: "Flint Hill: the upstream village of the Village River, whose lodge owners own the flint pits in the bluffs above it, and whose men finish the best points on the plains over their winter fires."

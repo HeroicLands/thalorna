@@ -1,6 +1,6 @@
 ---
 shortcode: writtenwall
-name: {full: The Written Wall, kiichek: ["Sh'ulak P'ilam"]}
+name: {full: The Written Wall, kiichek: {full: "Sh'ulak P'ilam"}}
 type: place
 subType: site
 description: "A mesa in the badlands of Ch'akul Tsa'kul whose cliff is cut from foot to rim with rows of signs no scribe can read, each in its own hollow, and every hollow a den of scorpions."

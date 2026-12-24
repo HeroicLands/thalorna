@@ -1,6 +1,6 @@
 ---
 shortcode: mirrormountain
-name: {full: Mirror Mountain, kiichek: ["Ha'kin Ts'ultel"]}
+name: {full: Mirror Mountain, kiichek: {full: "Ha'kin Ts'ultel"}}
 type: place
 subType: site
 description: "A hill of standing obsidian and mica slabs in the Ash Country, where a warrior walking between them sees every death he might die and must choose one."

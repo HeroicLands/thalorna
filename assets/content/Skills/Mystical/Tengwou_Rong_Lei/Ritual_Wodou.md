@@ -1,6 +1,6 @@
 ---
 shortcode: wodou
-name: {full: "Ritual: Wodou", en: [The Minister of Roads], tant: [Wodou]}
+name: {full: "Ritual: Wodou", en: [The Minister of Roads], tant: {full: Wodou}}
 type: skill
 subType: mystical
 description: "A petition to Dou Sei, the Bureau of Passage, which administers movement between classified regions and so the boundaries themselves."

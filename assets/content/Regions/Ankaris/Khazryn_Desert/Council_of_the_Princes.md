@@ -1,6 +1,6 @@
 ---
 shortcode: cnclprinces
-name: {full: Council of the Princes, telu: [tselvun]}
+name: {full: Council of the Princes, telu: {full: tselvun}}
 type: affiliation
 subType: governmental
 description: "The yearly meeting of the seven Tellumi princely houses at Amradad, under the High Shekhul of Ahurdaen, which speaks for the Tellumi Confederation and governs no oasis."

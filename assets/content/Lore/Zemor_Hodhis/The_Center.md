@@ -1,6 +1,6 @@
 ---
 shortcode: kentra
-name: {full: The Center, en: [The Centered], vyl: [Kentra]}
+name: {full: The Center, en: [The Centered], vyl: {full: Kentra}}
 type: affiliation
 subType: arcanetradition
 description: "Mastery of all six currents of the Zemor Hodhis, pursued by rare mages of the Thordimalon through decades of practice and informal mutual teaching."

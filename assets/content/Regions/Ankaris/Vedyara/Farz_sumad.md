@@ -1,6 +1,6 @@
 ---
 shortcode: farzsumad
-name: {full: Farz-sumád, khaz: [farz-sumád], en: [The Raising of the Forge]}
+name: {full: Farz-sumád, khaz: {full: farz-sumád}, en: [The Raising of the Forge]}
 type: place
 subType: site
 description: "The second Khazari hold cut outside Khazartúrn, where the first forge outside the city was lit; sealed and in good order."

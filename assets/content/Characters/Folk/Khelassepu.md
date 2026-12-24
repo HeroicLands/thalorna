@@ -1,6 +1,6 @@
 ---
 shortcode: khelassepu
-name: {full: Khelassepu, khel: [khela]}
+name: {full: Khelassepu, khel: {full: khela}}
 type: being
 subType: npc
 description: "Senior Accountant and Principal Auditor, whose right hand did the work that exposed a great deal and whose position shielded her while it was done"

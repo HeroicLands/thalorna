@@ -1,6 +1,6 @@
 ---
 shortcode: gatheringend
-name: {full: The Gathering on the End, sina: [oltandiren aulirakko]}
+name: {full: The Gathering on the End, sina: {full: oltandiren aulirakko}}
 type: lore
 subType: literature
 description: "The account, carried down from Ethalosse, of the open convocation the Senali called in the Age of the Deep Wood on how the world ends, which has never reached accord and so has never closed: four sung speeches, the exchanges between them, and the answer the Élavendren court received when it asked for one word."

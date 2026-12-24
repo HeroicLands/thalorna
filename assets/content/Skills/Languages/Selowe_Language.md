@@ -1,6 +1,6 @@
 ---
 shortcode: selowelng
-name: {full: Selowe Language, selw: [selowe]}
+name: {full: Selowe Language, selw: {full: selowe}}
 type: skill
 subType: language
 description: "The unwritten tongue of the Selowe, the sea-road people of the low islands beyond the Surta-samedra: open, light words full of l, a greeting that says a star brought you, and sea-roads kept in memory by the schools of navigators."

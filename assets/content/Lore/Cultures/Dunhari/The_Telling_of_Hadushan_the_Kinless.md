@@ -1,6 +1,6 @@
 ---
 shortcode: hadushantelling
-name: {full: The Telling of Hadushan the Kinless, dunh: [sevvar re hadushan]}
+name: {full: The Telling of Hadushan the Kinless, dunh: {full: sevvar re hadushan}}
 type: lore
 subType: literature
 description: "The Mushtan's winter telling, in prose with its speeches in verse, of Hadushan, cast out of the Gildash for killing his cousin, who ate the salt of a Mushtan widow, held her household's herd against northern raiders while its men were away on escort, and was claimed by the Mushtan at the price of the herd he saved."

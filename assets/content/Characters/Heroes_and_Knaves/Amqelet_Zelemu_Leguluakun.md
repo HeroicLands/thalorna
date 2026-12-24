@@ -1,6 +1,10 @@
 ---
 shortcode: amqltzlmlglq
-name: {full: Amqelet-Zelemu Legulu’akun, given: Amqelet-Zelemu, clan: Legulu’akun, khel: [amqe]}
+name:
+  full: Amqelet-Zelemu Legulu’akun
+  given: Amqelet-Zelemu
+  clan: Legulu’akun
+  khel: {full: amqe}
 type: being
 subType: character
 description: "An astrologer of Amqelu-Legez, born to a family of court scholars at Khelunu, who has set out on a pilgrimage to the oldest star-shrines of Au'Khelathu to learn what the Convergence of the Nine Moons will do to the Court of the Nine Moons."

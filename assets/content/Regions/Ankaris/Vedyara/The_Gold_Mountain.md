@@ -1,6 +1,6 @@
 ---
 shortcode: goldmountain
-name: {full: The Gold Mountain, vedy: [suvargeri]}
+name: {full: The Gold Mountain, vedy: {full: suvargeri}}
 type: place
 subType: feature
 description: "The gold-bearing mountain at the head of the Bharava, whose alluvial wash has paid for three great temples, twenty-three pilgrim hostels and fourteen centuries of constitutional argument."

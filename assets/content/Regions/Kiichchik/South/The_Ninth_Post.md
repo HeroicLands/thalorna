@@ -1,6 +1,6 @@
 ---
 shortcode: ninthpost
-name: {full: The Ninth Post, kiichek: ["Pek'ash Kulum"]}
+name: {full: The Ninth Post, kiichek: {full: "Pek'ash Kulum"}}
 type: place
 subType: site
 description: "The gray post at the south gate of Shelem Ch'alish that every departing traveler touches: seamless, unmarked, warm in the mountain cold, and giving a little under the palm."

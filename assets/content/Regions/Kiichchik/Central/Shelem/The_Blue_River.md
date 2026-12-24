@@ -1,6 +1,6 @@
 ---
 shortcode: hanalxilik
-name: {full: The Blue River, kiichek: [Ha'nal Shilik]}
+name: {full: The Blue River, kiichek: {full: Ha'nal Shilik}}
 type: place
 subType: feature
 description: "The Blue River, the eastern of Shelem's two great rivers, carrying hides, feathers, cacao and medicines down to the northern markets."

@@ -1,6 +1,6 @@
 ---
 shortcode: madukupa
-name: {full: The Sweet Well, vedy: [madukupa]}
+name: {full: The Sweet Well, vedy: {full: madukupa}}
 type: place
 subType: site
 description: "A Samonta's hill-fort in the foothills of the march, built over the one well for forty miles that has never failed."

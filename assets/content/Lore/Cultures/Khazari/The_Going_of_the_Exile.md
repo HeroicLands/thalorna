@@ -1,6 +1,6 @@
 ---
 shortcode: balvfunad
-name: {full: The Going of the Exile, khaz: [balv-funád]}
+name: {full: The Going of the Exile, khaz: {full: balv-funád}}
 type: lore
 subType: literature
 description: "The Khazari exile's lament for Gisvin of Tanv-guráz, keeper of a gate, who carried his hold's stores out to the starving tribe below it and was put out of the rock; framed by the record of his sentence and two endings the holds disagree on."

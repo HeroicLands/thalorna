@@ -1,6 +1,6 @@
 ---
 shortcode: palecity
-name: {full: The Pale City, kiichek: ["Kulal Ch'upul"]}
+name: {full: The Pale City, kiichek: {full: "Kulal Ch'upul"}}
 type: place
 subType: site
 description: "Plazas, causeways and a stepped pyramid deep in the Sick Forest, every stone of them wrapped in white fungus like felt, where a party's own tracks are grown over by morning."

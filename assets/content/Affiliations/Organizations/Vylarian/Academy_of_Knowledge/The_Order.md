@@ -1,6 +1,6 @@
 ---
 shortcode: ordoarcanis
-name: {full: The Order, en: [The Arcane Order], vyl: [Thordimalon]}
+name: {full: The Order, en: [The Arcane Order], vyl: {full: Thordimalon}}
 type: affiliation
 subType: guild
 description: "Arcane monopoly chartered by the Senate in 73 BF, wielding state power to regulate all magic and extend control through academy chapterhouses."

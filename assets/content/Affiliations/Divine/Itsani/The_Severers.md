@@ -1,6 +1,6 @@
 ---
 shortcode: shaqalob
-name: {full: The Severers, kiichek: [Shaq'al'ob]}
+name: {full: The Severers, kiichek: {full: Shaq'al'ob}}
 type: affiliation
 subType: order
 description: "The body of the Itsani priesthood that forbids: it pronounces the Blood-Denied sentence, witnesses the Sealed Chambers, tries workings spoken on a closed day and every working by anyone who is not a priest, and judges every Blood Flame kept without sanction."

@@ -1,6 +1,6 @@
 ---
 shortcode: anrjhrshkr
-name: {full: Anuraja Harshakar, given: Anuraja, clan: Harshakar, vedy: [anva]}
+name: {full: Anuraja Harshakar, given: Anuraja, clan: Harshakar, vedy: {full: anva}}
 type: being
 subType: character
 description: "A merchant's son of Chendrapur trained in the craft of the shadow-brotherhoods, who takes paid contracts through a broker and keeps his work to himself."

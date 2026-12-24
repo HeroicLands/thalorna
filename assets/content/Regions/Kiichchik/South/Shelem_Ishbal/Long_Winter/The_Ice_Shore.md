@@ -1,6 +1,6 @@
 ---
 shortcode: iceshore
-name: {full: The Ice Shore, kiichek: ["Ilkan Ne'kul"]}
+name: {full: The Ice Shore, kiichek: {full: "Ilkan Ne'kul"}}
 type: place
 subType: feature
 description: "The southern coast of Kì'ìch'chik, a wall of ice above a black sea under permanent winter, where nothing lands and nothing leaves."

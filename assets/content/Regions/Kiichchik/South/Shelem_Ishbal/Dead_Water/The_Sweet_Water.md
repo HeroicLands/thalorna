@@ -1,6 +1,6 @@
 ---
 shortcode: sweetwater
-name: {full: The Sweet Water, kiichek: ["Ne' Nal'ishik"]}
+name: {full: The Sweet Water, kiichek: {full: "Ne' Nal'ishik"}}
 type: place
 subType: feature
 description: "A clear lake in the swamps of the Dead Water whose water tastes clean and sweet, and drives mad or wastes away whoever drinks it."

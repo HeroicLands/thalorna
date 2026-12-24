@@ -1,6 +1,6 @@
 ---
 shortcode: selmoros
-name: {full: Faith of Sélmoros, en: [The Silent Judge], elav: [Sélmoros]}
+name: {full: Faith of Sélmoros, en: [The Silent Judge], elav: {full: Sélmoros}}
 type: affiliation
 subType: faithtradition
 description: "Death."

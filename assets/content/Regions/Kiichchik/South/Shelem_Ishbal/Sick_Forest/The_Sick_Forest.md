@@ -1,6 +1,6 @@
 ---
 shortcode: sickforest
-name: {full: The Sick Forest, demonym: Shikesh Ts'ik'alalil, kiichek: ["Shikesh Ts'ik'al"]}
+name: {full: The Sick Forest, demonym: Shikesh Ts'ik'alalil, kiichek: {full: "Shikesh Ts'ik'al"}}
 type: place
 subType: region
 description: "A rotting forest east of the Ash Country, where fungi grow the size of houses, spores bring madness or death, and the valleys glow green at night."

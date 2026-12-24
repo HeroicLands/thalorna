@@ -1,6 +1,6 @@
 ---
 shortcode: tqanbook
-name: {full: Tq'an Book, kiichek: [Tq'an P'ilam]}
+name: {full: Tq'an Book, kiichek: {full: Tq'an P'ilam}}
 type: miscgear
 description: "A temple's folded record of what each sign of the 340-day count brought at its last turn, read aloud at the month's close."
 tags: []

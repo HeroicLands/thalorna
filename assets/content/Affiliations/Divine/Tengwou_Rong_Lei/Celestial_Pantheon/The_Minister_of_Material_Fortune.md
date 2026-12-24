@@ -3,7 +3,7 @@ shortcode: fawo
 name:
   full: The Minister of Material Fortune
   en: [The Bureau of Allocation]
-  tant: [Fawo, Falou Sei]
+  tant: {full: Fawo, aliases: [Falou Sei]}
 type: affiliation
 subType: faithtradition
 description: "The Bureau of Allocation in the Celestial Order, which distributes harvest and commercial fortune by each household's moral ledger."

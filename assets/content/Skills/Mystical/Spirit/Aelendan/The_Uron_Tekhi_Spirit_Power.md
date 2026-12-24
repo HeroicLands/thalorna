@@ -1,6 +1,6 @@
 ---
 shortcode: uronsprt
-name: {full: The Uron Tekhi Spirit Power, aele: [the uron tekhi]}
+name: {full: The Uron Tekhi Spirit Power, aele: {full: the uron tekhi}}
 type: skill
 subType: mystical
 description: "Standing with the Uron Tekhi—how this Kindred is approached, asked one question, and its answer read."

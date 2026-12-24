@@ -1,6 +1,6 @@
 ---
 shortcode: nipanheshehin
-name: {full: "Earth's Breath", tenl: [nipan heshehin]}
+name: {full: "Earth's Breath", tenl: {full: nipan heshehin}}
 type: lore
 subType: theology
 description: "The faith of the Grass People: the earth that breathes out the grass and the herds, the Sun, the Thunders and the Corn Grandmother, the bundle keepers, doctors and callers who deal with them, and the argument over why the herds are thin."

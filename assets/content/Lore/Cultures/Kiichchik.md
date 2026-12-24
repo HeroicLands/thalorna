@@ -1,6 +1,6 @@
 ---
 shortcode: kiichchikclt
-name: {full: Kì'ìch'chik, kiichek: ["Kì'ìch'chik"], demonym: Kì'ìch'chik}
+name: {full: Kì'ìch'chik, kiichek: {full: "Kì'ìch'chik"}, demonym: Kì'ìch'chik}
 type: lore
 subType: culture
 description: "The Kì'ìch'chik of the pyramid cities—their beliefs, their mores, and what they hold a person owes."

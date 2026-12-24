@@ -1,6 +1,6 @@
 ---
 shortcode: douyo
-name: {full: The Lost Road, en: [The Guide Who Leads Astray], tant: [Douyo]}
+name: {full: The Lost Road, en: [The Guide Who Leads Astray], tant: {full: Douyo}}
 type: affiliation
 subType: criminal
 description: "Misdirection."

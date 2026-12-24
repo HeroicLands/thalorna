@@ -1,6 +1,6 @@
 ---
 shortcode: hseveldarin
-name: {full: House of Véldarin, en: [House Véldarin], elav: [Véldarin]}
+name: {full: House of Véldarin, en: [House Véldarin], elav: {full: Véldarin}}
 type: affiliation
 subType: lineage
 description: "A minor noble house of Elanmere with a long tradition of service on the kingdom's borders, whose retired head keeps its name sound and whose son and heir commands the crown's garrison at Elanmere."

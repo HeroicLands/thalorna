@@ -3,7 +3,7 @@ shortcode: triyangagorvasutka
 name:
   full: "Ritual: Triyanga-gorvasutka"
   en: [Triyanga Gorvasutka, Tradition of the Three Forms, Triyanga Tradition]
-  vedy: [triyanga-gorvasutka]
+  vedy: {full: triyanga-gorvasutka}
 type: skill
 subType: mystical
 description: "The Triple Blessing: the three Achoryas or their deputies speak the formulas of shaping, preserving and transforming in sequence."

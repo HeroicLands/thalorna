@@ -1,6 +1,9 @@
 ---
 shortcode: zhaosou
-name: {full: "Ritual: Zhausou", en: [The Unsorted, The Walking Contradiction], tant: [Zhausou]}
+name:
+  full: "Ritual: Zhausou"
+  en: [The Unsorted, The Walking Contradiction]
+  tant: {full: Zhausou}
 type: skill
 subType: mystical
 description: "The Nwotsou Rwi invokes Zhausou in its recruitment rituals."

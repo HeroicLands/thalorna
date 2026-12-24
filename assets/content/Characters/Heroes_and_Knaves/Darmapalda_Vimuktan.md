@@ -1,6 +1,6 @@
 ---
 shortcode: drmpldvmkt
-name: {full: Darmapalda Vimuktan, given: Darmapalda, clan: Vimuktan, vedy: [darmu]}
+name: {full: Darmapalda Vimuktan, given: Darmapalda, clan: Vimuktan, vedy: {full: darmu}}
 type: being
 subType: character
 description: "A bodyguard of Danurkot of the first rank, who works from the margins of Vedyaran society for wealthy and discreet clients."

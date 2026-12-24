@@ -1,6 +1,6 @@
 ---
 shortcode: suvrtrtnsn
-name: {full: Suvarti Ratnisen, given: Suvarti, clan: Ratnisen, vedy: [suvi]}
+name: {full: Suvarti Ratnisen, given: Suvarti, clan: Ratnisen, vedy: {full: suvi}}
 type: being
 subType: character
 description: "A toymaker of Chendrapur whose toys of imagination and learning are valued by families of means, and who has refused every offer to expand her workshop."

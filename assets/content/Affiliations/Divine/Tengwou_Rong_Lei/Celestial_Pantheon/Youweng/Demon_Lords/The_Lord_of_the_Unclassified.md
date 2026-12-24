@@ -1,6 +1,6 @@
 ---
 shortcode: henzhuo
-name: {full: The Lord of the Unclassified, en: [The First Refusal], tant: [Hwenzhwo]}
+name: {full: The Lord of the Unclassified, en: [The First Refusal], tant: {full: Hwenzhwo}}
 type: affiliation
 subType: criminal
 description: "Chaos."

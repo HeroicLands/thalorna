@@ -1,6 +1,6 @@
 ---
 shortcode: zhenho
-name: {full: "Ritual: Zhinho", en: [The Minister of Fire], tant: [Zhinho]}
+name: {full: "Ritual: Zhinho", en: [The Minister of Fire], tant: {full: Zhinho}}
 type: skill
 subType: mystical
 description: "The burning that files every petition, governed by Ho Sei, the Bureau of Transformation."

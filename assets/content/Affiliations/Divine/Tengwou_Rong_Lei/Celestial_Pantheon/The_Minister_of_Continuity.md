@@ -1,6 +1,9 @@
 ---
 shortcode: neitsai
-name: {full: The Minister of Continuity, en: [The Bureau of Creation], tant: [Neitsai, Tsai Sei]}
+name:
+  full: The Minister of Continuity
+  en: [The Bureau of Creation]
+  tant: {full: Neitsai, aliases: [Tsai Sei]}
 type: affiliation
 subType: faithtradition
 description: "The Bureau of Creation in the Celestial Order, which keeps every classified thing true to its kind: a lineage, a crop, a craft, a healed bone."

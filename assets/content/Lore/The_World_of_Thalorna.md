@@ -1,6 +1,6 @@
 ---
 shortcode: worldthlrn
-name: {full: The World of Thalorna, en: [Thalorna], nord: [mannguard]}
+name: {full: The World of Thalorna, en: [Thalorna], nord: {full: mannguard}}
 type: place
 subType: world
 data:

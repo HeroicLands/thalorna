@@ -1,6 +1,6 @@
 ---
 shortcode: koyalolint
-name: {full: Last Shore, tokc: [koyalo lintako], demonym: Koyoli}
+name: {full: Last Shore, tokc: {full: koyalo lintako}, demonym: Koyoli}
 type: place
 subType: settlement
 description: "The Last Shore, the southernmost shell town of the One Fire, among mangrove islands at the end of the gulf coast, whose captains say they have sailed farther south than anyone."

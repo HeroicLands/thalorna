@@ -1,6 +1,6 @@
 ---
 shortcode: pirethos
-name: {full: Pirethos, helo: [Rhezin Pirethos], vyl: [Zulen Pirethos]}
+name: {full: Pirethos, helo: {full: Rhezin Pirethos}, vyl: {full: Zulen Pirethos}}
 type: affiliation
 subType: arcanetradition
 description: "The current of fire in the Zemor Hodhis—heat, light, energy and transformation through destruction—and the Fellowship of Fire, the Thordimalon's warrior school and the backbone of the Sekran."

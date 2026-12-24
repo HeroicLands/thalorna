@@ -1,6 +1,6 @@
 ---
 shortcode: zunelas
-name: {full: Faith of Zunelas, en: [The Veiled Dreamer], vyl: [Zunelas]}
+name: {full: Faith of Zunelas, en: [The Veiled Dreamer], vyl: {full: Zunelas}}
 type: affiliation
 subType: faithtradition
 description: "Dreams."

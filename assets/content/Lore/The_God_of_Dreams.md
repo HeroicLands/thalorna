@@ -1,6 +1,11 @@
 ---
 shortcode: goddreams
-name: {full: The God of Dreams, en: [Zunelas], khaz: [lubát], nord: [bjart], sina: [aulveira]}
+name:
+  full: The God of Dreams
+  en: [Zunelas]
+  khaz: {full: lubát}
+  nord: {full: bjart}
+  sina: {full: aulveira}
 type: lore
 subType: deity
 tags: [deity, elder-races, senali, khazari, dreams, light]

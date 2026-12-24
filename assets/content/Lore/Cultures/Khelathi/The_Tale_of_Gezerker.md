@@ -3,7 +3,7 @@ shortcode: qethgezerker
 name:
   full: The Tale of Gezerker
   en: [The Tale of Gezerker Who Came Home to Close]
-  khel: [qethunet elu gezerker]
+  khel: {full: qethunet elu gezerker}
 type: lore
 subType: literature
 description: "A Khelathi court tale of the scribe who read the Measure false for the struck house, lived forty years past the last canal, and came home to enter the true column and be asked at his own Reading."

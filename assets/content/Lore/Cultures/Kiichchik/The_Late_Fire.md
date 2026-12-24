@@ -1,6 +1,6 @@
 ---
 shortcode: latefire
-name: {full: The Late Fire, kiichek: ["k'ayumel ch'ush ts'ekal"]}
+name: {full: The Late Fire, kiichek: {full: "k'ayumel ch'ush ts'ekal"}}
 type: lore
 subType: literature
 description: "The stair text of the fire temple at Ne' Ts'umul: the Living Flame that closed the forty-fifth round of the Sun Age, a dawn under cloud, a Reckoner who declared the age ended and a high priest who refused to hear it before sunset, and a Master of the Living Flame who stood at the mirror all day and gave his eyes; with the river quarter's tale of the ember that was never put out."

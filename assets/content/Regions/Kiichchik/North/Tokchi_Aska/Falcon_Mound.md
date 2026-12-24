@@ -1,6 +1,6 @@
 ---
 shortcode: kiyopokta
-name: {full: Falcon Mound, demonym: Kiyo Poktali, tokc: [kiyo pokta]}
+name: {full: Falcon Mound, demonym: Kiyo Poktali, tokc: {full: kiyo pokta}}
 type: place
 subType: settlement
 description: "The Falcon Mound, the double-walled town on the western bank where the One Fire musters against the plains bands, the falcon dancers train, and maize is traded for robes in the same season as the raids."

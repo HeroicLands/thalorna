@@ -1,6 +1,6 @@
 ---
 shortcode: boilingground
-name: {full: The Boiling Ground, kiichek: ["Ne' K'ayich"]}
+name: {full: The Boiling Ground, kiichek: {full: "Ne' K'ayich"}}
 type: place
 subType: feature
 description: "A field of geysers, mud pots and scalding pools in the Ash Country, where vents open without warning under a party's feet."

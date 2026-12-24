@@ -1,6 +1,10 @@
 ---
 shortcode: tenlaya
-name: {full: Grass People, kiichek: [P'enqal Ch'akal], tenl: [tenlaya], demonym: Tenlaya}
+name:
+  full: Grass People
+  kiichek: {full: P'enqal Ch'akal}
+  tenl: {full: tenlaya}
+  demonym: Tenlaya
 type: affiliation
 subType: polity
 description: "The Grass People of the central plains, whom the south calls the Coyote People: bison hunters on foot and earth-lodge farmers, led by whoever leads this season."

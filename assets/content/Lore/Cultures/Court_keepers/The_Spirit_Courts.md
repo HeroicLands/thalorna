@@ -1,6 +1,6 @@
 ---
 shortcode: spiritcrts
-name: {full: The Spirit-Courts, ekpe: [kubi]}
+name: {full: The Spirit-Courts, ekpe: {full: kubi}}
 type: lore
 subType: custom
 description: "The spirit-courts of the central Zerathian forest: places each held by one spirit and the manners owed there, kept by a court-keeper tribe through an elder who may never lead, where the tribe gathers at the new moon, buries its dead and lays the sick for a night."

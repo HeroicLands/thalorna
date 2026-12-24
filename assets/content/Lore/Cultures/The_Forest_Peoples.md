@@ -1,6 +1,6 @@
 ---
 shortcode: bikoclt
-name: {full: The Forest Peoples, ekpe: [Biko], demonym: Biko}
+name: {full: The Forest Peoples, ekpe: {full: Biko}, demonym: Biko}
 type: lore
 subType: culture
 description: "The forest peoples of central Zerathia: many small tribes in four loose traditions, one tongue, four standings and nothing above the tribe."

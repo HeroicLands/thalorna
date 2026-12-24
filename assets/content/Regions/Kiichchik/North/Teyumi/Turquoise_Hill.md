@@ -1,6 +1,6 @@
 ---
 shortcode: teyupotama
-name: {full: Turquoise Hill, demonym: Teyu Potamami, teyu: [teyu potama]}
+name: {full: Turquoise Hill, demonym: Teyu Potamami, teyu: {full: teyu potama}}
 type: place
 subType: settlement
 description: "Turquoise Hill: the digging camp in the bare hills north of the Canyon of Houses, where work parties from every town cut turquoise out of the rock in turn, and the deep pits are going quiet."

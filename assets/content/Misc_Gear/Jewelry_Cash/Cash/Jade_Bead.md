@@ -1,6 +1,6 @@
 ---
 shortcode: jadebead
-name: {full: Jade Bead, kiichek: ["Ha'nakel"]}
+name: {full: Jade Bead, kiichek: {full: "Ha'nakel"}}
 type: miscgear
 description: "A drilled bead of green jade, passed by weight and color; the money of Kì'ìch'chik lords."
 tags: [jewelry_cash]

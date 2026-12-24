@@ -1,6 +1,6 @@
 ---
 shortcode: tokchihinch
-name: {full: Other Fire, tokc: [tokchi hinchaka]}
+name: {full: Other Fire, tokc: {full: tokchi hinchaka}}
 type: place
 subType: settlement
 description: "The Other Fire, chief of the hill towns of the Old Ranges, which kept a rival Holder's fire through the Scattering and lights its New Fire from a coal its own Keeper carries home."

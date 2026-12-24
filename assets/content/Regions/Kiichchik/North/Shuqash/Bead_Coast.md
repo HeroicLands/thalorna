@@ -1,6 +1,6 @@
 ---
 shortcode: shuqhalaqrgn
-name: {full: Bead Coast, shuq: [shuq halaq], demonym: Shuq Halaqash}
+name: {full: Bead Coast, shuq: {full: shuq halaq}, demonym: Shuq Halaqash}
 type: place
 subType: region
 description: "Gold summer hills, kelp-filled waters and a channel of islands on the western coast of Northern Kì'ìch'chik: the beaches and bead islands of the Shell-Bead People."

@@ -1,6 +1,6 @@
 ---
 shortcode: zhimbalspr
-name: {full: The Shadow of the Forest, okha: [Zhimbalu Ombing]}
+name: {full: The Shadow of the Forest, okha: {full: Zhimbalu Ombing}}
 type: lore
 subType: spirit
 description: "Zohira of the hunt and of the guardian predators—the spirit a candidate meets in the Spirit Hunt, and the one that decides whether they return."

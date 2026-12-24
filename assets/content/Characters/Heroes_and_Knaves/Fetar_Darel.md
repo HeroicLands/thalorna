@@ -1,6 +1,6 @@
 ---
 shortcode: fethardhrl
-name: {full: Fetar Darel, given: Fetar, clan: Darel, prov: [Fet]}
+name: {full: Fetar Darel, given: Fetar, clan: Darel, prov: {full: Fet}}
 type: being
 subType: character
 description: "The pilot of the Tamzir, a cheerful dyer's son of Blavera in the Zuravlen valley and arguably the finest pilot on the Vilérian Sea."

@@ -1,6 +1,9 @@
 ---
 shortcode: meiwo
-name: {full: The Minister of Dreams, en: [The Bureau of Night Counsel], tant: [Meiwo, Mei Sei]}
+name:
+  full: The Minister of Dreams
+  en: [The Bureau of Night Counsel]
+  tant: {full: Meiwo, aliases: [Mei Sei]}
 type: affiliation
 subType: faithtradition
 description: "The Bureau of Night Counsel in the Celestial Order, which answers dream-petitions and delivers omens, and whose god holds the Dream portfolio in other pantheons too."

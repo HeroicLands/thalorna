@@ -1,6 +1,6 @@
 ---
 shortcode: mahajaya
-name: {full: The Eternal Preserver, vedy: [mahajaya]}
+name: {full: The Eternal Preserver, vedy: {full: mahajaya}}
 type: affiliation
 subType: faithtradition
 description: "Religion of the goddess of preservation, order, harmony and abundance."

@@ -3,7 +3,7 @@ shortcode: wansouzhuo
 name:
   full: The Chief Auditor of Souls
   en: [The Ministry of Final Account]
-  tant: [Wansou Zhwo, Singwou]
+  tant: {full: Wansou Zhwo, aliases: [Singwou]}
 type: affiliation
 subType: faithtradition
 description: "The Ministry of Final Account in the Celestial Order, whose Chief Auditor reviews every soul's moral ledger at death and passes its sentence."

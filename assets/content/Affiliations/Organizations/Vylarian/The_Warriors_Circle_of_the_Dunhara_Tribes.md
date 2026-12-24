@@ -7,7 +7,7 @@ name:
     - The Quarterly Hall
     - Dunhara Warrior's Circle
     - The Warrior's Circle
-  dunh: [tigh'bahvaran]
+  dunh: {full: tigh'bahvaran}
 type: affiliation
 subType: governmental
 description: "The ancient circle of acclaimed Dunhari warriors, meeting at the season-turns at the Stone of Ranaz to keep the peace among the tribes and to gather them against an enemy no tribe could face alone."

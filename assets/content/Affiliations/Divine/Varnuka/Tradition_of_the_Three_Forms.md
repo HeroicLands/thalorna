@@ -1,6 +1,9 @@
 ---
 shortcode: triyangagorvasutka
-name: {full: Tradition of the Three Forms, en: [Triyanga Tradition], vedy: [triyanga-gorvasutka]}
+name:
+  full: Tradition of the Three Forms
+  en: [Triyanga Tradition]
+  vedy: {full: triyanga-gorvasutka}
 type: affiliation
 subType: faithtradition
 description: "Orthodox, foundational religion of most of Vedyara, balanced veneration of the cosmic triad."

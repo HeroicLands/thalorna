@@ -1,6 +1,6 @@
 ---
 shortcode: hvarnaccount
-name: {full: The Account of Tudzelv, hvar: [zeil]}
+name: {full: The Account of Tudzelv, hvar: {full: zeil}}
 type: lore
 subType: literature
 description: "The account a Hvarn Reach-guide gave the winter council for a Roadwalker lost at the Knee of Jnanadvar, kept as the model account and told to Roadwalkers by an old guide: the road and who gave it, the party on the rope, the weather, the ground stage by stage, the questions from the floor, the council's word, and two descents at the thaw."

@@ -1,6 +1,6 @@
 ---
 shortcode: weizhuo
-name: {full: "Ritual: Weizhwo", tant: [Weizhwo]}
+name: {full: "Ritual: Weizhwo", tant: {full: Weizhwo}}
 type: skill
 subType: mystical
 description: "The celestial notarization of a record."

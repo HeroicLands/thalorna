@@ -1,6 +1,6 @@
 ---
 shortcode: anlaghafu
-name: {full: Anlaghafu, given: Anlaghafu, khel: [anla]}
+name: {full: Anlaghafu, given: Anlaghafu, khel: {full: anla}}
 type: being
 subType: character
 description: "High priest of Qe'aret at Khelunu, whose judgment carries into the courts and whose enemies find it difficult to reach him"

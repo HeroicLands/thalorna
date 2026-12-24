@@ -3,7 +3,7 @@ shortcode: puqilchaqun
 name:
   full: "Ritual: P'uqil Ch'akun"
   en: [The Feathered Storm-Serpent]
-  kiichek: [P'uqil Ch'akun]
+  kiichek: {full: P'uqil Ch'akun}
 type: skill
 subType: mystical
 description: "Two workings for the god's two aspects: the k'ishkan ch'alish, the rain-calling, and the Ts'umaq'tsuqalil, the Binding of the Serpent."

@@ -1,6 +1,6 @@
 ---
 shortcode: shuqash
-name: {full: Shell-Bead People, shuq: [shuqash], demonym: Shuqash}
+name: {full: Shell-Bead People, shuq: {full: shuqash}, demonym: Shuqash}
 type: affiliation
 subType: polity
 description: "The Shell-Bead People of the golden western coast: some sixty towns under hereditary chiefs, none ruling another, held together by shell-bead money, the Canoe Kin and the astronomer-priests."

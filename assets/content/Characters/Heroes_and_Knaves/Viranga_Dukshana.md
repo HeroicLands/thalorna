@@ -1,6 +1,6 @@
 ---
 shortcode: vrngdkshn
-name: {full: Viranga Dukshana, given: Viranga, clan: Dukshana, vedy: [viru]}
+name: {full: Viranga Dukshana, given: Viranga, clan: Dukshana, vedy: {full: viru}}
 type: being
 subType: character
 description: "The young head of the House of Dukshana in Suvargeri, who rotates crops, sets fair prices and argues for his methods in the sabhra."

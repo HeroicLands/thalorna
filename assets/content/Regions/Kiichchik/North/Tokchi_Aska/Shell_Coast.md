@@ -1,6 +1,6 @@
 ---
 shortcode: koyalorgn
-name: {full: Shell Coast, tokc: [koyalo koyoli], demonym: Koyoli}
+name: {full: Shell Coast, tokc: {full: koyalo koyoli}, demonym: Koyoli}
 type: place
 subType: region
 description: "Salt marsh, mangrove and barrier islands on a warm, shallow gulf, where the shell towns of the One Fire stand on heaps of their own shells, dig canals for their canoes and take the Fire Holder's coal on the terms of the Shell Promise."

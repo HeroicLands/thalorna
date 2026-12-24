@@ -1,6 +1,6 @@
 ---
 shortcode: sarkenaelzen
-name: {full: The Ashen Temple, vyl: [Sarkena Elzen]}
+name: {full: The Ashen Temple, vyl: {full: Sarkena Elzen}}
 type: place
 subType: structure
 description: "Sarkena Elzen, the Ashen Temple: the great temple of the Black Flame in the Vanor of Orzara, seat of the High Flame-Warden of Viléria, kept apart from the Temple of the Twelve that refuses its god's niche."

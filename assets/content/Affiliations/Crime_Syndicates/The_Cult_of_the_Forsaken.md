@@ -1,6 +1,6 @@
 ---
 shortcode: nuotsourui
-name: {full: The Cult of the Forsaken, en: [The Forsaken], tant: [Nwotsou Rwi]}
+name: {full: The Cult of the Forsaken, en: [The Forsaken], tant: {full: Nwotsou Rwi}}
 type: affiliation
 subType: criminal
 description: "Nihilist cult of the forsaken preaching destruction total and everlasting, venerating Demon Lords, and deploying the undead to destabilize imperial administration."

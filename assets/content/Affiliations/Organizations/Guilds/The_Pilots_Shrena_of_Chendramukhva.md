@@ -3,7 +3,7 @@ shortcode: nshrnchmk
 name:
   full: The Pilots' Shrena of Chendramukhva
   en: [The Pilots' Shrena, The Pilots]
-  vedy: [nau shrena]
+  vedy: {full: nau shrena}
 type: affiliation
 subType: guild
 description: "The guild of pilots who survey the shifting bar at the mouth of the Chandramahi and take every deep-water hull across it, keeping charts it never sells."

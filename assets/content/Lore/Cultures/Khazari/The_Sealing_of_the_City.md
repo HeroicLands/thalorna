@@ -1,6 +1,6 @@
 ---
 shortcode: sealingcity
-name: {full: The Sealing of the City, khaz: [zagath-bugán]}
+name: {full: The Sealing of the City, khaz: {full: zagath-bugán}}
 type: lore
 subType: literature
 description: "The Khazari guardians' lament sung below after the reading of the account of Khazartúrn: the fallen guardians carried to their chambers, the cleaning counted stair by stair, the skylights unmade, the fountains shut, and the words said once at the gate."

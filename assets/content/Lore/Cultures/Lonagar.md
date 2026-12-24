@@ -1,6 +1,6 @@
 ---
 shortcode: lonagarclt
-name: {full: Lonagar, pesh: [lonagar], demonym: Lonagar}
+name: {full: Lonagar, pesh: {full: lonagar}, demonym: Lonagar}
 type: lore
 subType: culture
 description: "The Lonagar of the Nordmuur: a forest people of the wooded folds above the northern inlets, who herd the moor, fish the sea, and strike every bargain in the fog before their dead."

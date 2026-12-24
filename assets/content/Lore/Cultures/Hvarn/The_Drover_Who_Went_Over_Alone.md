@@ -1,6 +1,6 @@
 ---
 shortcode: droveralone
-name: {full: The Drover Who Went Over Alone, hvar: [kuzhdzel]}
+name: {full: The Drover Who Went Over Alone, hvar: {full: kuzhdzel}}
 type: lore
 subType: literature
 description: "The Hvurnash hearth's comic telling against itself: a young Drover who went up the scholars' door on a closed day to look keen, walked the whole upper shelf alone by the roll with one beast and a lowland envoy's crate, was written into two registers he could not read, and was told by the council floor that he crossed himself and did not cross."

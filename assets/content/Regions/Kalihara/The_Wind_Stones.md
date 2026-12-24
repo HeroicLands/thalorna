@@ -1,6 +1,6 @@
 ---
 shortcode: windstones
-name: {full: The Wind-Stones, kali: [Naothuri-sul]}
+name: {full: The Wind-Stones, kali: {full: Naothuri-sul}}
 type: place
 subType: structure
 description: "The twelve inherited works along the crest of Kalihara's Ring, on which the storms from the sea break and come down on the Bowl as rain; three have gone white and the custodians say two work badly."

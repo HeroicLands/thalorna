@@ -1,6 +1,6 @@
 ---
 shortcode: teyumiclt
-name: {full: Turquoise People, kiichek: [Ishtem Tsul], teyu: [teyumi], demonym: Teyumi}
+name: {full: Turquoise People, kiichek: {full: Ishtem Tsul}, teyu: {full: teyumi}, demonym: Teyumi}
 type: lore
 subType: culture
 description: "The Turquoise People of the desert's northern rim—their beliefs, their mores, and what they hold a person owes."

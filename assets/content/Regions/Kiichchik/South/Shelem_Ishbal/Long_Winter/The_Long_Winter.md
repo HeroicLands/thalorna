@@ -1,6 +1,6 @@
 ---
 shortcode: longwinter
-name: {full: The Long Winter, demonym: Ne'kulalalil, kiichek: ["Ne'kulal"]}
+name: {full: The Long Winter, demonym: Ne'kulalalil, kiichek: {full: "Ne'kulal"}}
 type: place
 subType: region
 description: "The far south of the waste, months beyond the gate, where winter never ends, breath freezes solid and the ruins of an older age are said to lie under the ice."

@@ -1,6 +1,6 @@
 ---
 shortcode: khelamose
-name: {full: Khelamose, khel: [khela]}
+name: {full: Khelamose, khel: {full: khela}}
 type: being
 subType: npc
 description: "A master smith and rival, who has taken on an apprentice he should not have and is teaching what he should not teach"

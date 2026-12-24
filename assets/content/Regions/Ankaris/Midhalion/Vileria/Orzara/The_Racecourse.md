@@ -1,6 +1,6 @@
 ---
 shortcode: rathaunamelvar
-name: {full: The Racecourse, vyl: [Rathauna Melvar]}
+name: {full: The Racecourse, vyl: {full: Rathauna Melvar}}
 type: place
 subType: structure
 description: "The Rathauna Melvar, Orzara's colossal racecourse in the valley between Antel and Nerval, where the racing factions run their chariots, the throne stages its games, and a quarter-million voices tell the Orzas the mood of his city."

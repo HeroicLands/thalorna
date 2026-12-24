@@ -1,6 +1,6 @@
 ---
 shortcode: yatsalargn
-name: {full: Outer Islands, kelw: [yatsala], demonym: Yatsalanuk}
+name: {full: Outer Islands, kelw: {full: yatsala}, demonym: Yatsalanuk}
 type: place
 subType: region
 description: "The great islands off the middle of the Cedar People's coast, across a strait a day wide: the oldest cedars, the canoe builders of the Adze House, and the house that sat first before the Eagle House."

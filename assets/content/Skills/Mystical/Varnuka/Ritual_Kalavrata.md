@@ -1,6 +1,6 @@
 ---
 shortcode: kalavrata
-name: {full: "Ritual: Kalavrata", en: [The Gatekeeper of Death], vedy: [kalavrata]}
+name: {full: "Ritual: Kalavrata", en: [The Gatekeeper of Death], vedy: {full: kalavrata}}
 type: skill
 subType: mystical
 description: "One of Kalavrata's Ordeals for Favor, undertaken beside the dying or the dead."

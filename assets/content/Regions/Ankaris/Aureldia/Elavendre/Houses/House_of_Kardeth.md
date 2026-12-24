@@ -1,6 +1,6 @@
 ---
 shortcode: hsekardeth
-name: {full: House of Kardeth, en: [House Kardeth], elav: [Kardeth]}
+name: {full: House of Kardeth, en: [House Kardeth], elav: {full: Kardeth}}
 type: affiliation
 subType: lineage
 description: "A noble house of Lirve named for its old seat at Kardeth near Liranel, whose head sits on the Town Council of Port Aelion: led by Lady Lyenna, widow of Lord Kenrel, who was killed on the Elanmere road, while his cousin Heltan asks how."

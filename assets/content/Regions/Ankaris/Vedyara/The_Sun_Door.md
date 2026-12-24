@@ -1,6 +1,6 @@
 ---
 shortcode: suryadvar
-name: {full: The Sun-Door, vedy: [suryadvar]}
+name: {full: The Sun-Door, vedy: {full: suryadvar}}
 type: place
 subType: feature
 description: "The greatest of the northern passes—the road under Suryagarha that forks beyond the throat for the Khazrin and for Tantsou, and the one crossing a caravan can plan a year around."

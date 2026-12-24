@@ -3,7 +3,7 @@ shortcode: strmcltsbzhrms
 name:
   full: The Storm Cults of Bazhrámish
   en: [The Storm Cults, The Followers of the Thundering Voice, Storm Cults of Bazhrámish]
-  dunh: [baharami-vadukesh]
+  dunh: {full: baharami-vadukesh}
 type: affiliation
 subType: faithtradition
 description: "Decentralized religious network of the Dunhara tribes—storm-shamans, weather-readers, and chosen vessels of the storm god Bazhrámish, whose authority crosses tribal boundaries and shapes the ritual life of every Dunhari camp."

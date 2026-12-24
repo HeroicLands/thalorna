@@ -1,6 +1,6 @@
 ---
 shortcode: kelgarclt
-name: {full: Kelgar, pesh: [kelgar], demonym: Kelgar}
+name: {full: Kelgar, pesh: {full: kelgar}, demonym: Kelgar}
 type: lore
 subType: culture
 description: "The Kelgar of the Stormwùd: mounted raiders of the Peshtar's eastern forest, who win their cattle from their enemies and measure a life by what it gave away."

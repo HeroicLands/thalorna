@@ -1,6 +1,6 @@
 ---
 shortcode: tsknhkhnion
-name: {full: Copper Lake, oset: [tsikenha kahnion]}
+name: {full: Copper Lake, oset: {full: tsikenha kahnion}}
 type: place
 subType: feature
 description: "The westernmost of the Western Lakes, cold, deep and dangerous, where the Copper People dig pure copper from the ridges of its northern shore and its long island."

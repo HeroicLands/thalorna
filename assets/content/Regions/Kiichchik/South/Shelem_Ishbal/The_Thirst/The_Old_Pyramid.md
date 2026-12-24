@@ -1,6 +1,6 @@
 ---
 shortcode: oldpyramid
-name: {full: The Old Pyramid, kiichek: ["Kul'qat Sh'amik"]}
+name: {full: The Old Pyramid, kiichek: {full: "Kul'qat Sh'amik"}}
 type: place
 subType: site
 description: "A crumbling pyramid among the bare ranges of the southern Thirst, its inner passage and chamber painted from floor to ceiling with columns of small seated figures, birds and boats that no scribe of the south can read."

@@ -1,6 +1,6 @@
 ---
 shortcode: douyo
-name: {full: "Ritual: Douyo", en: [The Lost Road, The Guide Who Leads Astray], tant: [Douyo]}
+name: {full: "Ritual: Douyo", en: [The Lost Road, The Guide Who Leads Astray], tant: {full: Douyo}}
 type: skill
 subType: mystical
 description: "A small rite the handlers of the Nwotsou Rwi perform just before going to work, invoking the Guide Who Leads Astray."

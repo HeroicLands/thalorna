@@ -1,6 +1,6 @@
 ---
 shortcode: watsai
-name: {full: The Forger of False Records, en: [The Counterfeit Scribe], tant: [Watsai]}
+name: {full: The Forger of False Records, en: [The Counterfeit Scribe], tant: {full: Watsai}}
 type: affiliation
 subType: criminal
 description: "Lies."

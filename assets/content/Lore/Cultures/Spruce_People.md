@@ -1,6 +1,6 @@
 ---
 shortcode: kawiskakclt
-name: {full: Spruce People, kwsk: [kawiskak], demonym: Kawiskak}
+name: {full: Spruce People, kwsk: {full: kawiskak}, demonym: Kawiskak}
 type: lore
 subType: culture
 description: "The Spruce People of the northern forest—family hunting bands on snowshoe and canoe, who meet at the fishing lakes each summer and answer to nobody beyond them."

@@ -1,6 +1,6 @@
 ---
 shortcode: audryhrdng
-name: {full: Audri Harding, aelw: [Shénasene Callista Treidwind]}
+name: {full: Audri Harding, aelw: {full: Shénasene Callista Treidwind}}
 type: being
 subType: npc
 description: "Audri Harding is a priest of Ólvenia in Greiwater, where she witnesses contracts and mediates cargo disputes."

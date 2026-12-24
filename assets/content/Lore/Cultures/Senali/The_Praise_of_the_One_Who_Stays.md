@@ -1,6 +1,6 @@
 ---
 shortcode: onewhostays
-name: {full: The Praise of the One Who Stays, sina: [sendeppinnoren tellame]}
+name: {full: The Praise of the One Who Stays, sina: {full: sendeppinnoren tellame}}
 type: lore
 subType: literature
 description: "The Senali praise-song of the unnamed king who held the joint crown of Eilwìth, one deed to a stanza and the king never named, kept by the Vardain and sung in the valleys beneath Vorgald on the night the road to the Gate closes."

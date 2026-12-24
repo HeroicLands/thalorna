@@ -1,6 +1,6 @@
 ---
 shortcode: hlskmylsvrtrnr
-name: {full: Hlusmil Svartrunar, given: Hlusmil, nord: [svartrunar]}
+name: {full: Hlusmil Svartrunar, given: Hlusmil, nord: {full: svartrunar}}
 type: being
 subType: character
 description: "A feared necromancer whose desecration of the Senali enclave of Haulonna is the most notorious of his sagas."

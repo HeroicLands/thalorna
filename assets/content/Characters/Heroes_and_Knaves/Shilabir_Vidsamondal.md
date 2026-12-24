@@ -1,6 +1,6 @@
 ---
 shortcode: shlbrvdsmndl
-name: {full: Shilabir Vidsamondal, given: Shilabir, clan: Vidsamondal, vedy: [shilu]}
+name: {full: Shilabir Vidsamondal, given: Shilabir, clan: Vidsamondal, vedy: {full: shilu}}
 type: being
 subType: character
 description: "A senior mining foreman of Danurkot, trained by a master miner, known for his strength, his careful reading of the stone and his strict safety rules."

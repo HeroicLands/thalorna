@@ -1,6 +1,6 @@
 ---
 shortcode: rasikara
-name: {full: "Ritual: Rasikara", en: [The Flame of Renewal], vedy: [rasikara]}
+name: {full: "Ritual: Rasikara", en: [The Flame of Renewal], vedy: {full: rasikara}}
 type: skill
 subType: mystical
 description: "One of Rasikara's Ordeals for Favor, each a controlled encounter with the fire the household hearth-flame is kept to avoid."

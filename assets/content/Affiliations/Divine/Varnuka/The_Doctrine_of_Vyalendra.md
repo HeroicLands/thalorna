@@ -1,6 +1,6 @@
 ---
 shortcode: vyalendravada
-name: {full: The Doctrine of Vyalendra, en: [Vyalendran School], vedy: [vyalendravada]}
+name: {full: The Doctrine of Vyalendra, en: [Vyalendran School], vedy: {full: vyalendravada}}
 type: affiliation
 subType: faithtradition
 description: "Monistic and scholarly religion tied to the building trades and the great academies."

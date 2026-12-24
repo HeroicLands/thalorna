@@ -1,6 +1,6 @@
 ---
 shortcode: pozeras
-name: {full: "Ritual: Pozeras", en: [The Wayfarer], vyl: [Pozeras]}
+name: {full: "Ritual: Pozeras", en: [The Wayfarer], vyl: {full: Pozeras}}
 type: skill
 subType: mystical
 description: "The ritual skill of the Faith of Pozeras, the Wayfarer."

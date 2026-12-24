@@ -1,6 +1,6 @@
 ---
 shortcode: henushewan
-name: {full: The Forks, demonym: Henu Shewanya, tenl: [henu shewan]}
+name: {full: The Forks, demonym: Henu Shewanya, tenl: {full: henu shewan}}
 type: place
 subType: settlement
 description: "The Forks: the fortified downstream village of the Village River, nearest the One Fire, a third burned last winter in answer to the Coyote band's raids, whose lodge owners now refuse that band at the autumn trading."

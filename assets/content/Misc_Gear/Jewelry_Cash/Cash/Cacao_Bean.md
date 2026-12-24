@@ -1,6 +1,6 @@
 ---
 shortcode: cacaobean
-name: {full: Cacao Bean, kiichek: ["Ch'ishel"]}
+name: {full: Cacao Bean, kiichek: {full: "Ch'ishel"}}
 type: miscgear
 description: "A dried cacao bean; the small money of the Kì'ìch'chik markets, counted by the twenty, forty to the Ardin."
 tags: [jewelry_cash]

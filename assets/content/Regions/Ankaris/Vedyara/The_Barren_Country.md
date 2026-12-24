@@ -3,7 +3,7 @@ shortcode: vandyabhumi
 name:
   full: The Barren Country
   en: [The Central Plateau]
-  vedy: [vandyabhumi]
+  vedy: {full: vandyabhumi}
   demonym: Vandyabhumi
 type: place
 subType: region

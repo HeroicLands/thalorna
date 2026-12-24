@@ -3,7 +3,7 @@ shortcode: svapnasarisameja
 name:
   full: "Ritual: Svapnasari-sameja"
   en: [Svapnasari Sameja, Assembly of the Dream-Followers, Dream Assembly]
-  vedy: [svapnasari-sameja]
+  vedy: {full: svapnasari-sameja}
 type: skill
 subType: mystical
 description: "The dream-reading: a petitioner sleeps at the monastery and a Dorshaka records what is dreamed."

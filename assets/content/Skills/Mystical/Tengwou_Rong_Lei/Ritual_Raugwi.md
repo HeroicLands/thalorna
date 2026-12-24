@@ -1,6 +1,6 @@
 ---
 shortcode: raogui
-name: {full: "Ritual: Raugwi", tant: [Raugwi]}
+name: {full: "Ritual: Raugwi", tant: {full: Raugwi}}
 type: skill
 subType: mystical
 description: "A formal petition to the Bureau of Thunder and Rain for an emergency water allocation in drought or for storm suppression in a critical harvest."

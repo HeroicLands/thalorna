@@ -1,6 +1,6 @@
 ---
 shortcode: hanaltzuma
-name: {full: The Misty River, kiichek: [Ha'nal Ts'uma]}
+name: {full: The Misty River, kiichek: {full: Ha'nal Ts'uma}}
 type: place
 subType: feature
 description: "The Misty River, the larger of Shelem's two great rivers, whose flooded forest and thousands of kilometers of channels are the realm's roads."

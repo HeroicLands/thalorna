@@ -3,7 +3,7 @@ shortcode: grosdrnrgd
 name:
   full: Tvarninda the Seid of Norgaad
   en: [Tvarninda, the Seid of Norgaad]
-  nord: [tvarninda]
+  nord: {full: tvarninda}
 type: being
 subType: npc
 description: "A seid raised near Gnaldurfjord in Norgaad, a wandering healer and seer who gathers companions to find relics she believes can bind Njorven, the Sea Wraith."

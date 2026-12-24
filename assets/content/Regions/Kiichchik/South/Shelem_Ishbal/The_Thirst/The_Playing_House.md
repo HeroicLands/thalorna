@@ -1,6 +1,6 @@
 ---
 shortcode: playinghouse
-name: {full: The Playing House, kiichek: ["Ts'ulam Ch'alish"]}
+name: {full: The Playing House, kiichek: {full: "Ts'ulam Ch'alish"}}
 type: place
 subType: site
 description: "A great ballcourt of red stone in the Thirst, swept clean though nobody keeps it, where at dusk tall players wait to play a challenger for a boon, a life or a name."

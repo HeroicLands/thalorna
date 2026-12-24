@@ -1,6 +1,6 @@
 ---
 shortcode: hazhao
-name: {full: The Shadow Sect, en: [Shadow Folk], tant: [Ha Zhau, Hatsou]}
+name: {full: The Shadow Sect, en: [Shadow Folk], tant: {full: Ha Zhau, aliases: [Hatsou]}}
 type: affiliation
 subType: criminal
 description: "Rogue Shadow Sect of escaped Wandwo sorcerers offering forbidden magic while pursuing liberation of magic itself from the empire's classification system."

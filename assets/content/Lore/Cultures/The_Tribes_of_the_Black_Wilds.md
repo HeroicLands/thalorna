@@ -1,6 +1,6 @@
 ---
 shortcode: henhatoutsouclt
-name: {full: The Tribes of the Black Wilds, tant: [Hwenhatoutsou], demonym: Hwenhatoutsou}
+name: {full: The Tribes of the Black Wilds, tant: {full: Hwenhatoutsou}, demonym: Hwenhatoutsou}
 type: lore
 subType: culture
 description: "The Hwenhatoutsou—the steppe tribes of the Black Wilds north of the Empire of Tantsou."

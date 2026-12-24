@@ -2,7 +2,7 @@
 shortcode: nclvhlsst
 name:
   full: Enclave of Helsaisto
-  sina: [helsaisto]
+  sina: {full: helsaisto}
   en: [The Place of Shade]
   demonym: Helsaistonu
 type: affiliation

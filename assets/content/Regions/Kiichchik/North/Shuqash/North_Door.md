@@ -1,6 +1,6 @@
 ---
 shortcode: tikoqhipay
-name: {full: North Door, demonym: Tikoq Hipayash, shuq: [tikoq hipai]}
+name: {full: North Door, demonym: Tikoq Hipayash, shuq: {full: tikoq hipai}}
 type: place
 subType: settlement
 description: "The North Door: the northernmost town of the Bead Coast, behind the coast's only palisade, which sends the Northern Strand to the Cedar People every spring."

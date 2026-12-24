@@ -1,6 +1,6 @@
 ---
 shortcode: housename
-name: {full: The House Name, kiichek: [k'elal kil sh'ulum]}
+name: {full: The House Name, kiichek: {full: k'elal kil sh'ulum}}
 type: lore
 subType: literature
 description: "The word-dance of Kul'taq'an, danced at the opening of the war month: a war-leader and the noble he took in a captive-hunt speak to each other by full name and title across the days before the summer solstice, the captive's city sends a ransom that the vow forbids, and on the stair each at last says the other's house name."

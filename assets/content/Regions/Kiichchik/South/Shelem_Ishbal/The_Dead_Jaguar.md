@@ -1,6 +1,6 @@
 ---
 shortcode: xelemixbal2
-name: {full: The Dead Jaguar, kiichek: ["Shelem Ish'bal"]}
+name: {full: The Dead Jaguar, kiichek: {full: "Shelem Ish'bal"}}
 type: place
 subType: site
 description: "The reputed heart of the waste and the place it is named for: a plain of black glass, warm at night, that no two returners place in the same direction."

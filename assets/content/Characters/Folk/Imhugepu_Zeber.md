@@ -1,6 +1,6 @@
 ---
 shortcode: imhugepuzebr
-name: {full: Imhugepu Zeber, khel: [imhu]}
+name: {full: Imhugepu Zeber, khel: {full: imhu}}
 type: being
 subType: npc
 description: "Ritualist and warrior of the Zeghet'Nelgu, keeper of the old rites"

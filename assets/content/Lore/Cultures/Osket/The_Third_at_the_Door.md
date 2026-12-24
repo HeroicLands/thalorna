@@ -1,6 +1,6 @@
 ---
 shortcode: thirddoor
-name: {full: The Third at the Door, oske: [achilk shomol]}
+name: {full: The Third at the Door, oske: {full: achilk shomol}}
 type: lore
 subType: literature
 description: "The Tsokhar store-talk of a short winter, told by a woman who was a child at the hearth that year: the drover who wintered at the door every year and was fed again, the hearth-kin whose roof fell, the hand-measure of the store, and the third who came in the storm, whom the warden did not open to and did not name, and what the drover did that night, which the hearth has never spoken of to him."

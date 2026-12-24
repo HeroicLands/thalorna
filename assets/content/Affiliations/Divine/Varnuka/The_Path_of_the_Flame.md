@@ -1,6 +1,6 @@
 ---
 shortcode: agmipantra
-name: {full: The Path of the Flame, en: [Flame Path], vedy: [agmi-pantra]}
+name: {full: The Path of the Flame, en: [Flame Path], vedy: {full: agmi-pantra}}
 type: affiliation
 subType: faithtradition
 description: "The ascetic, reformist sect centered on Rasikara's purging fire that brings purification."

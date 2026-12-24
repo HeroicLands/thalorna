@@ -1,6 +1,6 @@
 ---
 shortcode: bradharclt
-name: {full: Bradhar, pesh: [bradhar], demonym: Bradhar}
+name: {full: Bradhar, pesh: {full: bradhar}, demonym: Bradhar}
 type: lore
 subType: culture
 description: "The Bradhar of the Haiwùd: horse-people of the high moor above the Peshtar pines, who count wealth in mares and ride with their dead in the winter hunt."

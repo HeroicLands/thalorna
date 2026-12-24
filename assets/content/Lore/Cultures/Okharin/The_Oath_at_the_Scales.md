@@ -1,6 +1,6 @@
 ---
 shortcode: scalesoath
-name: {full: The Oath at the Scales, okha: [zhepulu semboling mbedoling]}
+name: {full: The Oath at the Scales, okha: {full: zhepulu semboling mbedoling}}
 type: lore
 subType: literature
 description: "The Kaljekor market tale of a salt-trader who wet his salt and a Tálumeng widow who watered her heifer, both sworn true on the Scales at the Market of Flames: the year and a day the market waited to see who would be ruined, and the judgment the Flameweavers gave at the beam."

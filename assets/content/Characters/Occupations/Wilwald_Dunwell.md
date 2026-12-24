@@ -1,6 +1,6 @@
 ---
 shortcode: oswaldunwl
-name: {full: Wilwald Dùnwell, aelw: [Sir Sedrìk Ashveil]}
+name: {full: Wilwald Dùnwell, aelw: {full: Sir Sedrìk Ashveil}}
 type: being
 subType: npc
 description: "Wilwald Dùnwell holds a small manor beside the royal forest at Kings-hollow in the Kingdom of Aldorath."

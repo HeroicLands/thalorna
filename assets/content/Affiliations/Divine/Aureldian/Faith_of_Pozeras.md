@@ -1,6 +1,6 @@
 ---
 shortcode: pozeras
-name: {full: Faith of Pozeras, en: [The Wayfarer], vyl: [Pozeras]}
+name: {full: Faith of Pozeras, en: [The Wayfarer], vyl: {full: Pozeras}}
 type: affiliation
 subType: faithtradition
 description: "Voyages."

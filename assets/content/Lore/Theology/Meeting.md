@@ -1,6 +1,6 @@
 ---
 shortcode: nakpulalas
-name: {full: Meeting, kelw: [nakpulalas]}
+name: {full: Meeting, kelw: {full: nakpulalas}}
 type: lore
 subType: theology
 description: "The faith of the Cedar People: every gift must meet its answer, the forest's gift can never be answered, and the year is spent keeping count of what the coast takes from the sea, the forest and the salmon—the healers who bargain with the dead, the free-run days and the debt nights."

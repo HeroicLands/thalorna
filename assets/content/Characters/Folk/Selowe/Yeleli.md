@@ -1,6 +1,6 @@
 ---
 shortcode: yeleli
-name: {full: Yeleli, selw: [yeleli]}
+name: {full: Yeleli, selw: {full: yeleli}}
 type: being
 subType: npc
 description: "The first navigator of Owarel and master of the Yeluwe school, who keeps more sea-roads than anyone living in the Selowe Islands and will steer a mourning canoe into the season's storms."

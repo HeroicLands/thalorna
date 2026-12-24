@@ -1,6 +1,6 @@
 ---
 shortcode: lumaponu
-name: {full: Rain Road, teyu: [luma ponu]}
+name: {full: Rain Road, teyu: {full: luma ponu}}
 type: lore
 subType: theology
 description: "The faith of the Turquoise People: the Sun, the rain that answers open storerooms, the dead who hold up the fields, the company elders who settle sickness, and the Dry Search that shuts the storerooms to find a dry heart."

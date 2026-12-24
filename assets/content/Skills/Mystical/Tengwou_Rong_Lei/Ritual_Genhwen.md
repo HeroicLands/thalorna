@@ -1,6 +1,6 @@
 ---
 shortcode: genhen
-name: {full: "Ritual: Genhwen", en: [The Minister of Entropy], tant: [Genhwen]}
+name: {full: "Ritual: Genhwen", en: [The Minister of Entropy], tant: {full: Genhwen}}
 type: skill
 subType: mystical
 description: "A petition to Hwen Sei, the Bureau of Unraveling, which conducts authorized unraveling."

@@ -1,6 +1,9 @@
 ---
 shortcode: zhenho
-name: {full: The Minister of Fire, en: [The Bureau of Transformation], tant: [Zhinho, Ho Sei]}
+name:
+  full: The Minister of Fire
+  en: [The Bureau of Transformation]
+  tant: {full: Zhinho, aliases: [Ho Sei]}
 type: affiliation
 subType: faithtradition
 description: "The Bureau of Transformation in the Celestial Order, which governs fire and so carries every petition burned to every bureau."

@@ -1,6 +1,6 @@
 ---
 shortcode: arvon
-name: {full: Inner City, demonym: Arvonen, en: [Eagle City], vyl: [Arvon]}
+name: {full: Inner City, demonym: Arvonen, en: [Eagle City], vyl: {full: Arvon}}
 type: place
 subType: settlement
 description: "Arvon, the Eagle City—the walled citadel atop Arvel at the heart of Orzara, the sacred and administrative core of the Vilérian Empire, holding the Temple District, the Palace District, the Senate, the imperial guard, the Imperial Offices, the inner Epistémion, and the Grand Palace."

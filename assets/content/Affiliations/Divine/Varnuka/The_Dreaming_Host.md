@@ -1,6 +1,6 @@
 ---
 shortcode: svapnadevas
-name: {full: The Dreaming Host, en: [The Celestial Host of Dreams], vedy: [svapnadevas]}
+name: {full: The Dreaming Host, en: [The Celestial Host of Dreams], vedy: {full: svapnadevas}}
 type: affiliation
 subType: faithtradition
 description: "The celestial court, a host of spirits who weave dreams, carry omens, and stand between mortal minds and the divine order."

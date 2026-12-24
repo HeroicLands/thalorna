@@ -1,6 +1,6 @@
 ---
 shortcode: seilvriclt
-name: {full: Seilvri, pesh: [seilvri], demonym: Seilvri}
+name: {full: Seilvri, pesh: {full: seilvri}, demonym: Seilvri}
 type: lore
 subType: culture
 description: "The Seilvri of Teilvari: a peaceful forest people of western Dúnavarre, who keep their household clearings, settle every quarrel without blood, and owe their dead a rite they cannot reach to give."

@@ -1,6 +1,9 @@
 ---
 shortcode: tzenultqan
-name: {full: Faith of Ts'en'ul Tq'an, en: [The Sun at the World's Edge], kiichek: [Ts'en'ul Tq'an]}
+name:
+  full: Faith of Ts'en'ul Tq'an
+  en: [The Sun at the World's Edge]
+  kiichek: {full: Ts'en'ul Tq'an}
 type: affiliation
 subType: faithtradition
 description: "Order, cosmic law and the solar cycle—the sovereign of the Sun Age, whose sunrise the gods turn and whose day the fire god wins with the help of fire and blood."

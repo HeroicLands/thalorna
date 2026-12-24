@@ -1,6 +1,6 @@
 ---
 shortcode: shorinyadty
-name: {full: The Great Brightness, nyal: [shorinya ndafo]}
+name: {full: The Great Brightness, nyal: {full: shorinya ndafo}}
 type: lore
 subType: deity
 description: "The Great Brightness of the Nyáluba—the diffuse source from which every spirit came and to which all return, named and never addressed, and the reason every share goes to the guides."

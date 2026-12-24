@@ -1,6 +1,9 @@
 ---
 shortcode: ixilanchalix
-name: {full: "Ritual: Ish'ilan Ch'alish", en: [The Sacred Star], kiichek: [Ish'ilan Ch'alish]}
+name:
+  full: "Ritual: Ish'ilan Ch'alish"
+  en: [The Sacred Star]
+  kiichek: {full: Ish'ilan Ch'alish}
 type: skill
 subType: mystical
 description: "The Reckoning, the computation of where the planets of the Tq'an count meet and part."

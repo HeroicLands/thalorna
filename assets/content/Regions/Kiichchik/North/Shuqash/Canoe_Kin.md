@@ -1,6 +1,6 @@
 ---
 shortcode: canoekin
-name: {full: Canoe Kin, shuq: [kulayash]}
+name: {full: Canoe Kin, shuq: {full: kulayash}}
 type: affiliation
 subType: guild
 description: "The company of plank holders of the Shell-Bead coast that alone builds, owns and commands the plank canoes, holds every canoe in shares of one plank each, keeps the coast's only common store, and answers to no chief."

@@ -1,6 +1,6 @@
 ---
 shortcode: zemorhodhis
-name: {full: The Six Ways, helo: [Zemor Hodhis], vyl: [The Thizaron]}
+name: {full: The Six Ways, helo: {full: Zemor Hodhis}, vyl: {full: The Thizaron}}
 type: affiliation
 subType: arcanetradition
 description: "The framework of arcane philosophy in western Ankaris: six currents, the rheza, that the Thordimalon holds to be the whole of magic."

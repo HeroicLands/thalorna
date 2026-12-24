@@ -1,6 +1,6 @@
 ---
 shortcode: walkinggroves
-name: {full: The Walking Groves, kiichek: ["Shik'tel Shilan"]}
+name: {full: The Walking Groves, kiichek: {full: "Shik'tel Shilan"}}
 type: place
 subType: site
 description: "Groves of hollow trees around springs in the Thirst that are not where they were, kept by small keepers who are rude to the rude and give the only directions in the waste worth having."

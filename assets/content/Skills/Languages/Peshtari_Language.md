@@ -1,6 +1,6 @@
 ---
 shortcode: peshtarilng
-name: {full: Peshtari Language, pesh: [lodor]}
+name: {full: Peshtari Language, pesh: {full: lodor}}
 type: skill
 subType: language
 description: "The unwritten tongue of Eilwìth's five tribal peoples, grown from the speech of the Pelwar refugees and the Varkhad who came among them: short words of a and o, soft inside and hard at the close."

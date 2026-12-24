@@ -1,6 +1,6 @@
 ---
 shortcode: raindrum
-name: {full: The Rain-Drum, kiichek: ["Ne'chan Ch'umel"]}
+name: {full: The Rain-Drum, kiichek: {full: "Ne'chan Ch'umel"}}
 type: place
 subType: site
 description: "A gray disc in the floor of a terrace shrine below Ts'alam Ts'ultel, struck at every planting for one flat note, which has gone dull across the last two plantings."

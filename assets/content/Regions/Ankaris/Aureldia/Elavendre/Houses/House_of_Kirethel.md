@@ -1,6 +1,6 @@
 ---
 shortcode: hsekirethel
-name: {full: House of Kírethel, elav: [Kírethel]}
+name: {full: House of Kírethel, elav: {full: Kírethel}}
 type: affiliation
 subType: lineage
 description: "The royal house of Élavendre, chosen by the Bardic Circle when the line of Orethan ended, founded by the king who opened the King's Cut and held the crown since; its queen keeps the Order warm and the Lodge content, and its heir was schooled at the University."

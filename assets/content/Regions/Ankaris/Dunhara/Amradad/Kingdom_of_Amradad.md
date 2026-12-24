@@ -1,6 +1,6 @@
 ---
 shortcode: kngdmmrdd
-name: {full: Kingdom of Amradad, dunh: [amradad], demonym: Amradadi}
+name: {full: Kingdom of Amradad, dunh: {full: amradad}, demonym: Amradadi}
 type: affiliation
 subType: polity
 description: "A settled kingdom on the eastern shore of the Vilérian Sea, in the north-western Dunhara—a realm of oases, walled towns and two cities, and an Ashaian court culture distinct from the nomadic tribes."

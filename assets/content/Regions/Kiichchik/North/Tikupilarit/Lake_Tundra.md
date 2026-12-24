@@ -1,6 +1,6 @@
 ---
 shortcode: taluqnapiqrgn
-name: {full: Lake Tundra, tiku: [taluq napiq], demonym: Taluq Napiqrit}
+name: {full: Lake Tundra, tiku: {full: taluq napiq}, demonym: Taluq Napiqrit}
 type: place
 subType: region
 description: "A flat, wet delta of countless lakes and river channels behind the Ice Coast—the fishing and fowling country of the Ice-Edge People's river villages."

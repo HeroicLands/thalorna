@@ -1,6 +1,6 @@
 ---
 shortcode: lantustal
-name: {full: The Banner Ground, vedy: [lantustal]}
+name: {full: The Banner Ground, vedy: {full: lantustal}}
 type: place
 subType: site
 description: "The fan of stony ground where the Western Descent opens onto the march road and the march kingdom of Marupal died in 235 AF: a dread, the thinnest shorukshetra in Vedyara, and a cursed field whose road is barred at dusk."

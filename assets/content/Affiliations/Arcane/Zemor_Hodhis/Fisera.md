@@ -1,6 +1,6 @@
 ---
 shortcode: fisera
-name: {full: Fisera, helo: [Rhezin Fisera], vyl: [Zulen Fisera]}
+name: {full: Fisera, helo: {full: Rhezin Fisera}, vyl: {full: Zulen Fisera}}
 type: affiliation
 subType: arcanetradition
 tags: [zemor-hodhis]

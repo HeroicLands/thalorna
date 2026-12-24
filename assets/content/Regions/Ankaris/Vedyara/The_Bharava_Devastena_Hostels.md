@@ -1,6 +1,9 @@
 ---
 shortcode: bhrvdvstna
-name: {full: The Bharava-Devastena Hostels, en: [The Bharava-Devastena], vedy: [bharava-devastena]}
+name:
+  full: The Bharava-Devastena Hostels
+  en: [The Bharava-Devastena]
+  vedy: {full: bharava-devastena}
 type: place
 subType: site
 description: "The endowed network of free hostels for traveling priests and ascetics, twenty-three houses on the great pilgrimage roads, paid for out of Suvargeri's gold."

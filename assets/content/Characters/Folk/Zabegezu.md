@@ -1,6 +1,6 @@
 ---
 shortcode: zabegezu2
-name: {full: Zabegezu, khel: [zabe]}
+name: {full: Zabegezu, khel: {full: zabe}}
 type: being
 subType: npc
 description: "The Halzi'a of Gar-Anlaghet, the wealthiest noble in the empire outside the royal house, who has kept the same household in service for over a decade and holds it to exacting standards."

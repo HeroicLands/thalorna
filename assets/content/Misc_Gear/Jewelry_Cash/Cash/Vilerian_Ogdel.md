@@ -1,6 +1,6 @@
 ---
 shortcode: bit
-name: {full: Vilérian Ogdel, en: [Bit], vyl: [Ogdel]}
+name: {full: Vilérian Ogdel, en: [Bit], vyl: {full: Ogdel}}
 type: miscgear
 description: "Physical eighth of an Ardin; the everyday small-denomination imperial coin."
 tags: [jewelry_cash]

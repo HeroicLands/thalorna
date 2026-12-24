@@ -1,6 +1,6 @@
 ---
 shortcode: zetmeryukhe2
-name: {full: Zetmeryu-Khela, khel: [zetme]}
+name: {full: Zetmeryu-Khela, khel: {full: zetme}}
 type: being
 subType: npc
 description: "Chief officer of the Gar-Hálzi, who holds the temple account-houses together across the empire"

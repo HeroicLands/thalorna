@@ -1,6 +1,6 @@
 ---
 shortcode: firstwalking
-name: {full: The First Walking, oske: [achalk pultom]}
+name: {full: The First Walking, oske: {full: achalk pultom}}
 type: lore
 subType: literature
 description: "The Osket store-talk of the first road over the wall, told by a hearth-warden of Oskhelt in the closed months with a lowland guest at the fire: the woman who read the stillness before snow and walked to the col and back, the feet the walking cost her, the man who walked what she opened, the first knot and the first dead in it, the first stranger fed from a short store, the half that lands at the far end, and what was on the col, which a stranger is not told."

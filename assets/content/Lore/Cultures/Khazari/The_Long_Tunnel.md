@@ -1,6 +1,6 @@
 ---
 shortcode: longtunnel
-name: {full: The Long Tunnel, khaz: [narv-butám]}
+name: {full: The Long Tunnel, khaz: {full: narv-butám}}
 type: lore
 subType: literature
 description: "The account of the water-line of Magar-thubád, cut along the grain in a hundred and fifty-eight days after a quake took the hold's water, with the two names the water cost and the claim of work its master spoke over it."

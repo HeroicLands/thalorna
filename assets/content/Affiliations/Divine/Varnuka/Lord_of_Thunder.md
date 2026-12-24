@@ -1,6 +1,6 @@
 ---
 shortcode: meghonata
-name: {full: Lord of Thunder, vedy: [meghonata]}
+name: {full: Lord of Thunder, vedy: {full: meghonata}}
 type: affiliation
 subType: faithtradition
 description: "Religion of the god of storms and of the rain the monsoon brings."

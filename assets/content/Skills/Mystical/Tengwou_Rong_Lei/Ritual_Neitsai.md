@@ -1,6 +1,6 @@
 ---
 shortcode: neitsai
-name: {full: "Ritual: Neitsai", en: [The Minister of Continuity], tant: [Neitsai]}
+name: {full: "Ritual: Neitsai", en: [The Minister of Continuity], tant: {full: Neitsai}}
 type: skill
 subType: mystical
 description: "A petition to Tsai Sei, the Bureau of Creation, which keeps things what they were classified as."

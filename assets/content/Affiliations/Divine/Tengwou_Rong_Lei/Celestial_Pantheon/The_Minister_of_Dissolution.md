@@ -1,6 +1,9 @@
 ---
 shortcode: nuowo
-name: {full: The Minister of Dissolution, en: [The Bureau of Returns], tant: [Nwowo, Nwo Sei]}
+name:
+  full: The Minister of Dissolution
+  en: [The Bureau of Returns]
+  tant: {full: Nwowo, aliases: [Nwo Sei]}
 type: affiliation
 subType: faithtradition
 description: "The Bureau of Returns in the Celestial Order, which breaks down what has finished being one thing and returns its parts for reuse."

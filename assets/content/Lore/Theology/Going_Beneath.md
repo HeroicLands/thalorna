@@ -1,6 +1,6 @@
 ---
 shortcode: akluqun
-name: {full: Going Beneath, tiku: [akluqun]}
+name: {full: Going Beneath, tiku: {full: akluqun}}
 type: lore
 subType: theology
 description: "The faith of the Ice-Edge People: the animals live in houses beneath the sea and the tundra and follow their meat from house to house, and the shaman goes out alone to the ice edge and beneath it to ask what they want and to bring back the breaches the village must answer."

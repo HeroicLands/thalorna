@@ -1,6 +1,6 @@
 ---
 shortcode: sevenhouses
-name: {full: The Seven Houses, kiichek: ["Nuq'el Ch'alish"]}
+name: {full: The Seven Houses, kiichek: {full: "Nuq'el Ch'alish"}}
 type: place
 subType: site
 description: "Seven long houses of fitted gray stone strung across the Ash Country and the Thirst, each with a rule a party must keep inside it and a price it pays to come out."

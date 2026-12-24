@@ -1,6 +1,6 @@
 ---
 shortcode: thethirst
-name: {full: The Thirst, demonym: Ts'ikukalalil, kiichek: ["Ts'ikukal"]}
+name: {full: The Thirst, demonym: Ts'ikukalalil, kiichek: {full: "Ts'ikukal"}}
 type: place
 subType: region
 description: "The kindest country of the waste, a hot desert of gravel, creosote and dry lakes along the western coast, where water lies a week apart and distances lie."

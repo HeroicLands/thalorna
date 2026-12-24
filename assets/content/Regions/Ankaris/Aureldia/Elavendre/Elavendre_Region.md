@@ -1,6 +1,6 @@
 ---
 shortcode: elavendre
-name: {full: Élavendre Region, demonym: Élavendrian, elav: [Élavendre]}
+name: {full: Élavendre Region, demonym: Élavendrian, elav: {full: Élavendre}}
 type: place
 subType: region
 description: "Woodland kingdom of music, prophecy and ancient magic, and the human realm with the longest contact with the Senali, who stay in their groves and answer the crown only through the Áelendan who carry."

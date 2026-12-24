@@ -1,6 +1,6 @@
 ---
 shortcode: imperialoffices
-name: {full: Imperial Offices, en: [The Imperial Offices, The Offices], vyl: [Thizaralon]}
+name: {full: Imperial Offices, en: [The Imperial Offices, The Offices], vyl: {full: Thizaralon}}
 type: affiliation
 subType: governmental
 description: "The bureaucracy of the Vilérian throne, gathered in one walled compound in the Inner City of Orzara: the chancery that seals every act, the desks that keep the census, the dole, the levies and the letters to provinces long lost, and the halls of the treasury, the tax court and the imperial tribunals beside them."

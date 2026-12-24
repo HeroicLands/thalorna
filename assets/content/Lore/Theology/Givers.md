@@ -1,6 +1,6 @@
 ---
 shortcode: ostinak
-name: {full: Givers, kwsk: [ostinak]}
+name: {full: Givers, kwsk: {full: ostinak}}
 type: lore
 subType: theology
 description: "The faith of the Spruce People: the animals give themselves to the hunters who deserve them, every lake and ground has a keeper among them who decides, the band reads the water through a night, and one whom hunger is carrying over to the dead comes back by serving the band, at a serving night, from the food they hid."

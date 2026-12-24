@@ -1,6 +1,6 @@
 ---
 shortcode: tokchihapaka
-name: {full: Fire-Keeping, tokc: [tokchi hapaka]}
+name: {full: Fire-Keeping, tokc: {full: tokchi hapaka}}
 type: lore
 subType: theology
 description: "The faith of the One Fire: the sun and the fire it gave, the carried world between the sun and the river, the Drowned Ground under the river, the Keepers who tend the fire and the knowers who deal with what lies under the river."

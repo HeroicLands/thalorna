@@ -1,6 +1,6 @@
 ---
 shortcode: kiichchik
-name: {full: Kì'ìch'chik Continent, kiichek: [Kiichchik], demonym: Kì'ìch'chik}
+name: {full: Kì'ìch'chik Continent, kiichek: {full: Kiichchik}, demonym: Kì'ìch'chik}
 type: place
 subType: region
 description: "The western continent: five northern nations bound by a compact, a desert that filters the trade between north and south, the Itsani city-states and the southern wastelands."

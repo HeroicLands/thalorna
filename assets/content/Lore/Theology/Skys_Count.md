@@ -1,6 +1,6 @@
 ---
 shortcode: tiyuppilikin
-name: {full: "Sky's Count", shuq: [tiyup pilikin]}
+name: {full: "Sky's Count", shuq: {full: tiyup pilikin}}
 type: lore
 subType: theology
 description: "The faith of the Shell-Bead People: the sky keeps a count of what the world owes, the Sun collects it, the astronomer-priests read the year's balance at the Reckoning and name the tides for the first shell, and they judge the sorcerers who collect debts nobody owed; beside them the shamans, whom the sea or the sky chose, drink the Counting Pod the priests count out."

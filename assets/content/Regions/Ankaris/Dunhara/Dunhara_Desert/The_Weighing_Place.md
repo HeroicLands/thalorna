@@ -1,6 +1,6 @@
 ---
 shortcode: vzhmvd
-name: {full: The Weighing-Place, en: [The Oasis of the Unrecited], dunh: [vazhmavad]}
+name: {full: The Weighing-Place, en: [The Oasis of the Unrecited], dunh: {full: vazhmavad}}
 type: place
 subType: site
 description: "The palm oasis of the tribes' judging poets, held by a poet-sorcerer who takes names and recitations, and whose raiders do not remember their own."

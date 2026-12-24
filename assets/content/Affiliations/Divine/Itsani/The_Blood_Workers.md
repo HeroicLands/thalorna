@@ -1,6 +1,6 @@
 ---
 shortcode: tsumulob
-name: {full: The Blood-Workers, kiichek: [Ts'umul'ob]}
+name: {full: The Blood-Workers, kiichek: {full: Ts'umul'ob}}
 type: affiliation
 subType: order
 description: "The warrior-priests who carry the Itsani workings into the field: they march with copied day-tables and a ledger of their own, and dedicate captives where they are taken."

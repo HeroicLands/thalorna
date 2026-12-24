@@ -1,6 +1,6 @@
 ---
 shortcode: rollupshelf
-name: {full: The Roll of the Upper Shelf, hvar: [geiv rouzen]}
+name: {full: The Roll of the Upper Shelf, hvar: {full: geiv rouzen}}
 type: lore
 subType: literature
 description: "The part of the Hvarn roll of the dead that walks the upper shelf of Jnanadvar, place by place, as the Bone-bringer recites it at the winter council: the shelf before anyone, the dead at each stone, two corrections from the floor and one left standing, the children who answer with a place, and the one name the gorge still has."

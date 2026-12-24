@@ -1,6 +1,9 @@
 ---
 shortcode: naliktzuqal
-name: {full: "Ritual: Nal'ik Ts'uqal", en: [The Dreamer in Moonlight], kiichek: [Nal'ik Ts'uqal]}
+name:
+  full: "Ritual: Nal'ik Ts'uqal"
+  en: [The Dreamer in Moonlight]
+  kiichek: {full: Nal'ik Ts'uqal}
 type: skill
 subType: mystical
 description: "The true dream: a petitioner admitted to a dream-chamber with a stated question dreams an answer to it."

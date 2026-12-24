@@ -1,6 +1,6 @@
 ---
 shortcode: tionhsekargn
-name: {full: Southern Rivers, oset: [tionhseka ohiatse], demonym: Tionhseka Ohiatsekona}
+name: {full: Southern Rivers, oset: {full: tionhseka ohiatse}, demonym: Tionhseka Ohiatsekona}
 type: place
 subType: region
 description: "The River People's valleys, running south from the lakes into Ha'nal Shi'lan: good soil, deep forest and the Grove's only war that never stops."

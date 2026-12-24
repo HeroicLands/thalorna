@@ -2,7 +2,7 @@
 shortcode: nclvtalvst
 name:
   full: Enclave of Talvesto
-  sina: [talvesto]
+  sina: {full: talvesto}
   en: [The Place of the Low Fog]
   demonym: Talvestonu
 type: affiliation

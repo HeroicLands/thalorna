@@ -3,7 +3,7 @@ shortcode: ordrstrmspkrs
 name:
   full: The Order of the Storm-Speakers
   en: [The Speakers of the Thunder, The Hammer Held]
-  nord: [stormmelendir]
+  nord: {full: stormmelendir}
 type: affiliation
 subType: order
 description: "Warrior-shamans of Thrunvald who fight as the storm fights—combat-mages of thunder and weather who ride to where the storm calls them, and answer with hammer when it does."
