@@ -2,7 +2,7 @@
 shortcode: khelathichargen
 name: {full: Creating a Khelathi Character}
 type: doc
-subType: reference
+subType: chargen
 description: Choose or roll a home on the Zumelesh, the household that raised you, a trade, a name and a promise that takes you away.
 tags: []
 data:
