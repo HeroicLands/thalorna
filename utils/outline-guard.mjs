@@ -59,6 +59,8 @@ import { parseAddress } from "@heroiclands/package-build/engine/address";
 import { matchAllOutsideCode } from "@heroiclands/package-build/engine/code-fences";
 import { WIKILINK, parseWikilink } from "@heroiclands/package-build/engine/wikilink-syntax";
 import { scanHeadingAttributes } from "@heroiclands/package-build/engine/heading-attributes";
+import { seatRowOf } from "@heroiclands/package-build/engine/settlement-seat";
+import { referenceValue } from "@heroiclands/package-build/engine/secret-references";
 import YAML from "yaml";
 import { CONTENT_DIR, noteIndex } from "./note-index.mjs";
 import { isEntry } from "./is-entry.mjs";
@@ -292,15 +294,16 @@ export function landsOf(index, fm, lands) {
             return;
         }
         seen.add(identity);
+        const row = seatRowOf(note, index.contentPackage);
         const up = [
             ...(Array.isArray(note.data?.parents) ? note.data.parents : []).map((r) =>
                 resolveRef(index, r, parentTypes(note.type)),
             ),
             ...(note.type === "affiliation" ?
-                (note.data?.seat ? [note.data.seat]
+                (note.data?.seat ? [row ? row.location : note.data.seat]
                 : Array.isArray(note.data?.range) ? note.data.range
                 : []
-                ).map((r) => resolveRef(index, r, ["place"]))
+                ).map((r) => resolveRef(index, referenceValue(r), ["place"]))
             :   []),
             ...(note.type === "lore" ? placesListing(index, note) : []),
             ...(note.type === "being" ?

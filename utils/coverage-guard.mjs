@@ -61,7 +61,7 @@
  * 9. **`coverage.district-parent`** — a `place/district` note none of whose
  *    `data.parents` is a settlement or a region.
  * 10. **`coverage.affiliation-location-*`** — an affiliation needs a place
- *    seat or a nonempty place-valued range. A missing one is
+ *    seat, a polity's own settlement row as its seat, or a nonempty place-valued range. A missing one is
  *    `coverage.affiliation-location-required`, a seat or range entry that
  *    resolves to no place is `coverage.affiliation-location-unresolved`, and
  *    valid places that reach no registered land are
@@ -85,6 +85,11 @@ import { splitFrontmatter } from "@heroiclands/package-build/engine/diagnostics"
 import { createExceptionGuard } from "@heroiclands/package-build/engine/exception-run";
 import { matchAllOutsideCode } from "@heroiclands/package-build/engine/code-fences";
 import { parseWikilink, WIKILINK } from "@heroiclands/package-build/engine/wikilink-syntax";
+import { seatRowOf } from "@heroiclands/package-build/engine/settlement-seat";
+import {
+    hasPrivateMarker,
+    referenceValue,
+} from "@heroiclands/package-build/engine/secret-references";
 import {
     headings,
     landsOf,
@@ -558,12 +563,14 @@ export function check({
         }
         let valid = true;
         for (const place of places) {
-            if (ref(place, ["place"])) continue;
+            const row = key === "seat" ? seatRowOf(n.fm, index.contentPackage) : undefined;
+            const target = row ? row.location : place;
+            if (ref(referenceValue(target), ["place"])) continue;
             valid = false;
             report(
                 n,
                 "coverage.affiliation-location-unresolved",
-                `${key} entry ${JSON.stringify(place)} resolves to no place note`,
+                `${key} entry ${hasPrivateMarker(place) ? "(private)" : JSON.stringify(place)} resolves to no place note`,
                 where(n, key, String(place)),
             );
         }

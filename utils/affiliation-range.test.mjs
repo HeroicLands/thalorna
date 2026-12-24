@@ -65,6 +65,61 @@ test("seat takes priority over range while political parents keep their existing
     assert.deepEqual(f.lands(child), ["east", "west"]);
 });
 
+test("a polity's own seat row supplies its land, including a private location", (t) => {
+    const polity = body("polity", {
+        seat: { ref: "capital", secret: true },
+        settlements: [{ shortcode: "capital", location: { ref: "east", secret: true } }],
+    });
+    polity.subType = "polity";
+    const f = fixture(t, [polity]);
+    assert.deepEqual(f.findings(), []);
+});
+
+test("political descendants inherit lands from a parent's seat row and private note seat", (t) => {
+    const rowParent = body("rowparent", {
+        seat: { ref: "capital", secret: true },
+        settlements: [{ shortcode: "capital", location: { ref: "east", secret: true } }],
+    });
+    rowParent.subType = "polity";
+    const noteParent = body("noteparent", { seat: { ref: "west", secret: true } });
+    const rowChild = body("rowchild", { parents: ["rowparent"] });
+    const noteChild = body("notechild", { parents: ["noteparent"] });
+    const f = fixture(t, [rowParent, noteParent, rowChild, noteChild]);
+    assert.deepEqual(f.lands(rowChild), ["east"]);
+    assert.deepEqual(f.lands(noteChild), ["west"]);
+});
+
+test("seat rows must belong to the polity and reach a place; note seats still resolve", (t) => {
+    const own = body("own", {
+        seat: "unknown",
+        settlements: [{ shortcode: "capital", location: "east" }],
+    });
+    const broken = body("broken", {
+        seat: { ref: "hidden", secret: true },
+        settlements: [{ shortcode: "hidden", location: "absent" }],
+    });
+    const landed = body("landed", {
+        seat: "capital",
+        settlements: [{ shortcode: "capital", location: "sea" }],
+    });
+    const noteSeat = body("note", { seat: { ref: "east", secret: true } });
+    for (const note of [own, broken, landed, noteSeat]) note.subType = "polity";
+    const findings = fixture(t, [
+        body("sea", {}, "place"),
+        own,
+        broken,
+        landed,
+        noteSeat,
+    ]).findings();
+    assert.equal(findings.length, 3);
+    assert.equal(
+        findings.filter((f) => f.rule === "coverage.affiliation-location-unresolved").length,
+        2,
+    );
+    assert.equal(findings.filter((f) => f.rule === "coverage.affiliation-location-land").length, 1);
+    assert.ok(findings.every((f) => !f.message.includes("hidden")));
+});
+
 test("a nonempty wrong-type seat never falls back to range", (t) => {
     const note = body("fleet", { seat: "affiliation-east", range: ["west"] });
     const f = fixture(t, [body("east", { seat: "east" }), note]);
