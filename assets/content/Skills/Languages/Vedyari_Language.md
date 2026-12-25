@@ -9141,9 +9141,9 @@ A woman's name is often a man's word with _-i_ in place of its closing _a_: _sun
 
 ```sql
 WITH named AS (
-  SELECT form AS label, min(slug) AS slug FROM (SELECT unnest(name.vedy) AS form, address.slug AS slug FROM notes WHERE type = 'place' AND NOT list_contains(coalesce(tags, []), 'gm')) GROUP BY form
+  SELECT form AS label, min(slug) AS slug FROM (SELECT unnest(list_filter(list_concat([name.vedy.full], coalesce(name.vedy.aliases, [])), f -> f IS NOT NULL)) AS form, address.slug AS slug FROM notes WHERE type = 'place' AND NOT list_contains(coalesce(tags, []), 'gm')) GROUP BY form
   UNION ALL
-  SELECT name.full, address.slug FROM notes WHERE type = 'place' AND lower(name.full) NOT IN (SELECT lower(unnest(name.vedy)) FROM notes WHERE type = 'place' AND NOT list_contains(coalesce(tags, []), 'gm')) AND NOT list_contains(coalesce(tags, []), 'gm')
+  SELECT name.full, address.slug FROM notes WHERE type = 'place' AND lower(name.full) NOT IN (SELECT lower(unnest(list_filter(list_concat([name.vedy.full], coalesce(name.vedy.aliases, [])), f -> f IS NOT NULL))) FROM notes WHERE type = 'place' AND NOT list_contains(coalesce(tags, []), 'gm')) AND NOT list_contains(coalesce(tags, []), 'gm')
 )
 SELECT '`' || e.form || '`' AS "Last member", e.sense AS "A place that is",
        '[[' || n.slug || '|' || split_part(e.examples[1], ', ', 1) || ']]' || substring(e.examples[1], length(split_part(e.examples[1], ', ', 1)) + 1) AS "Example"
