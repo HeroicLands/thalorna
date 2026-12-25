@@ -285,6 +285,34 @@ The works a Tantsou hears most often, and quotes in a court, a schoolroom or a t
 
 Certain sacred texts and relics, the cosmological treatises and the formulae of the great rites, may be held and read by the Tanchei alone, and possessing one is a crime for anyone of another caste.
 
+### The Sorting and the Register {#sorting-register}
+
+The painting _Inn and Travelers in Snowy Mountains_ carries all nine lines of this recitation. The [[doc-tantsouadvguide#the-eight-and-the-ledger|Tantsou Adventurer's Guide]] shows the painting and quotes the first four lines.
+
+::: {.verse form=recitation lang=en work=sorting-register}
+The world was sorted once, and the sorting is not done./
+Each caste has its column, and each column has its seal./
+A clerk lays down his brush, and the next clerk takes it up;/
+the way-station's register has no gap in four hundred years./
+The wall runs out to the mountains under ten thousand fires./
+At every gate the papers, and at every desk the ledger,/
+and the dead are kept in it, owed and owing, carried forward./
+What comes without a number is not yet in the world./
+Here nobody says no. A thing is only not yet sealed.
+:::
+
+::: {.verse form=recitation lang=tant enc=tanttengchouenc work=sorting-register}
+teng tou kwo chwo shau, chwo shau mong lwen./
+tsi tsi tsou tsei chwo kai, tsi tsi chwo tsei zhau kin kai./
+kwo gwi tei ra, shwi gwi tei dwi,/
+fei gou nye, dou zhong chou tsi nye mong shin./
+rong ho zheng chai rwen./
+tsi tsi sen zhau mou, tsi tsi gan wan,/
+wan kwolei gwin, zhan dwi shwi nye hai./
+wan mong kai nau, teng tou nau mong lwen./
+mong yei ya nong mong dei. zhau kin ra mong lwen.
+:::
+
 ## The Day Kept
 
 Ordinary religion is the upkeep of a working relationship, and it is done in small acts. A Tantsou of any caste keeps [Leichei]{.name data-type="lore/custom"}, the slow meditative exercise performed at dawn in courtyards and village squares, which realigns the body's classifications with the cosmos. The household shrine is swept, the brazier lit and food set before the tablets, and spirit paper is burned for whatever the household owes or wants sent up: a petition to the right bureau, spirit money paid into a celestial account, goods for the dead's use. A family keeps its stock of spirit paper as an Aureldian family keeps grain, and running out is an emergency.

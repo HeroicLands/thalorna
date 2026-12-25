@@ -79,6 +79,8 @@ On the northern marches the soldiers sing it to the beat of a spear-butt against
 
 Second Son of the Ropemaker of the Clan of Reeds at the Ford, of [[place-jenshou|Jenshou]].
 
+For a first evening, read [At a Glance](#at-a-glance) and [The Eight and the Ledger](#the-eight-and-the-ledger). Then [choose a character](#a-character-from-here). Visitors can go straight to [introductions and prices](#before-you-go).
+
 ## At a Glance {#at-a-glance}
 
 At daybreak in the river towns of [[place-tantsouregin|Tantsou]],
@@ -366,16 +368,16 @@ His grandfather has influence.
 
 ![[thalorna-none-image-tantsouguidepoem|Inn and Travelers in Snowy Mountains]]
 
-: _Inn and Travelers in Snowy Mountains_. The first four columns of the inscription read as follows.
+: _Inn and Travelers in Snowy Mountains_. The painting carries all nine lines of [[lore-tantsouclt#sorting-register|The Sorting and the Register]]. The first four columns read as follows.
 
-::: {.verse form=recitation lang=en work=tantsou-guide}
+::: {.verse form=recitation lang=en work=sorting-register}
 The world was sorted once, and the sorting is not done./
 Each caste has its column, and each column has its seal./
 A clerk lays down his brush, and the next clerk takes it up;/
 the way-station's register has no gap in four hundred years./
 :::
 
-::: {.verse form=recitation lang=tant enc=tanttengchouenc work=tantsou-guide}
+::: {.verse form=recitation lang=tant enc=tanttengchouenc work=sorting-register}
 teng tou kwo chwo shau, chwo shau mong lwen./
 tsi tsi tsou tsei chwo kai, tsi tsi chwo tsei zhau kin kai./
 kwo gwi tei ra, shwi gwi tei dwi,/
@@ -3228,7 +3230,7 @@ in a temple stair.
 [[scenario-doornvrexst|A Door That Has Never Existed]]{.show}: the embassy's eastern leg, from the way-station to the Speaker's gate-court
 :::
 
-**For the Game Master** · [[doc-thlgmdesk|Game Master Portal]]
+**For the Game Master** · [[doc-tantsougm|Tantsou (GM)]]
 
 ## Everything in Tantsou {#everything-in-tantsouregin}
 
@@ -3242,12 +3244,12 @@ The empire comes first, then its provinces, the enclaves and the holds.
 WITH RECURSIVE edges(parent, addr) AS (
   SELECT unnest(c.data.parents), c.address.canonical
   FROM notes c
-  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+  WHERE c.type = 'place' AND c.state = 'full' AND c.documents IS NULL AND NOT list_contains(coalesce(c.tags, []), 'gm')
 ),
 lands(addr) AS (
   SELECT r.address.canonical
   FROM notes r
-  WHERE r.type = 'place' AND r.shortcode = 'tantsouregin' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  WHERE r.type = 'place' AND r.shortcode = 'tantsouregin' AND r.state = 'full' AND r.documents IS NULL AND NOT list_contains(coalesce(r.tags, []), 'gm')
   UNION
   SELECT e.addr
   FROM edges e
@@ -3256,14 +3258,14 @@ lands(addr) AS (
 pedges(child, parent) AS (
   SELECT p.address.canonical, unnest(p.data.parents)
   FROM notes p
-  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND NOT list_contains(coalesce(p.tags, []), 'gm')
+  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND p.state = 'full' AND p.documents IS NULL AND NOT list_contains(coalesce(p.tags, []), 'gm')
 ),
 polities(addr, doc, range) AS (
   SELECT p.address.canonical, p.documentation, p.data.range
   FROM notes p
   WHERE p.type = 'affiliation'
     AND p.subType = 'polity'
-    AND NOT list_contains(coalesce(p.tags, []), 'gm')
+    AND p.state = 'full' AND p.documents IS NULL AND NOT list_contains(coalesce(p.tags, []), 'gm')
 ),
 ranges(addr, member) AS (
   SELECT addr, unnest(range)
@@ -3273,7 +3275,7 @@ landnotes(addr, government) AS (
   SELECT l.address.canonical, l.data.government
   FROM notes l
   JOIN lands ON l.address.canonical = lands.addr
-  WHERE NOT list_contains(coalesce(l.tags, []), 'gm')
+  WHERE l.state = 'full' AND l.documents IS NULL AND NOT list_contains(coalesce(l.tags, []), 'gm')
 ),
 touches(addr) AS (
   SELECT p.addr
@@ -3288,7 +3290,8 @@ strays(addr) AS (
   SELECT r.addr
   FROM ranges r
   JOIN notes o ON o.address.canonical = r.member
-  WHERE o.address.canonical NOT IN (SELECT addr FROM lands)
+  WHERE o.state = 'full' AND o.documents IS NULL AND NOT list_contains(coalesce(o.tags, []), 'gm')
+    AND o.address.canonical NOT IN (SELECT addr FROM lands)
 ),
 held(addr) AS (
   SELECT addr FROM touches
@@ -3304,16 +3307,28 @@ inland(addr) AS (
 ),
 tiered AS (
   SELECT p.address.slug AS slug, p.name.full AS pname, p.nameSort AS psort, p.description AS overview,
-         coalesce(p.data.territorial_population.apparent, p.data.territorial_population.actual) AS people,
+         p.data.territorial_population.apparent AS people,
          (SELECT string_agg('[[' || q.address.slug || '|' || q.name.full || ']]', ', ' ORDER BY q.nameSort)
           FROM notes q
-          WHERE list_contains(p.data.parents, q.address.canonical) AND NOT list_contains(coalesce(q.tags, []), 'gm')) AS within,
-         CASE WHEN p.name.full LIKE 'Empire of %' THEN 1 WHEN p.name.full LIKE '% Province' THEN 2 WHEN p.name.full LIKE 'Enclave of %' THEN 3 WHEN p.name.full LIKE '% Hold' THEN 4 ELSE 5 END AS tier
+          WHERE list_contains(p.data.parents, q.address.canonical) AND q.state = 'full' AND q.documents IS NULL AND NOT list_contains(coalesce(q.tags, []), 'gm')) AS within,
+         CASE
+           WHEN p.address.canonical = 'thalorna-note-affiliation-tantsouempr' THEN 1
+           WHEN list_contains(p.tags, 'province') THEN 2
+           WHEN p.address.canonical IN (
+             'thalorna-note-affiliation-nclvrvkkst',
+             'thalorna-note-affiliation-nclvkkst',
+             'thalorna-note-affiliation-nclvnlpst') THEN 3
+           WHEN p.address.canonical IN (
+             'thalorna-note-affiliation-tanvdurakhhld',
+             'thalorna-note-affiliation-garngurazhld',
+             'thalorna-note-affiliation-nalpnugarhld') THEN 4
+           ELSE 5
+         END AS tier
   FROM notes p
   JOIN inland ON p.address.canonical = inland.addr
   WHERE p.type = 'affiliation'
     AND p.subType = 'polity'
-    AND NOT list_contains(coalesce(p.tags, []), 'gm')
+    AND p.state = 'full' AND p.documents IS NULL AND NOT list_contains(coalesce(p.tags, []), 'gm')
 )
 SELECT CASE tier WHEN 1 THEN 'The empire' WHEN 2 THEN 'The provinces' WHEN 3 THEN 'Enclaves' WHEN 4 THEN 'Holds' WHEN 5 THEN 'Other polities' ELSE 'Other polities' END AS _section,
        slug AS _ref,
@@ -3334,12 +3349,12 @@ Compare the households of the imperial heartland, the garrison colonies and the 
 WITH RECURSIVE edges(parent, addr) AS (
   SELECT unnest(c.data.parents), c.address.canonical
   FROM notes c
-  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+  WHERE c.type = 'place' AND c.state = 'full' AND c.documents IS NULL AND NOT list_contains(coalesce(c.tags, []), 'gm')
 ),
 lands(addr) AS (
   SELECT r.address.canonical
   FROM notes r
-  WHERE r.type = 'place' AND r.shortcode = 'tantsouregin' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  WHERE r.type = 'place' AND r.shortcode = 'tantsouregin' AND r.state = 'full' AND r.documents IS NULL AND NOT list_contains(coalesce(r.tags, []), 'gm')
   UNION
   SELECT e.addr
   FROM edges e
@@ -3363,16 +3378,14 @@ SELECT c.address.slug AS _ref,
 FROM notes c
 WHERE c.type = 'lore'
   AND c.subType = 'culture'
-  AND c.state = 'full' AND c.documents IS NULL
-  AND NOT list_contains(coalesce(c.tags, []), 'gm')
+  AND c.state = 'full' AND c.documents IS NULL AND NOT list_contains(coalesce(c.tags, []), 'gm')
   AND c.address.canonical IN (
     SELECT addr FROM local_cultures
     UNION
     SELECT x.data.culture
     FROM notes x
     JOIN lands ON x.address.canonical = lands.addr
-    WHERE x.data.culture IS NOT NULL
-      AND NOT list_contains(coalesce(x.tags, []), 'gm')
+    WHERE x.data.culture IS NOT NULL AND x.state = 'full' AND x.documents IS NULL AND NOT list_contains(coalesce(x.tags, []), 'gm')
   )
 ORDER BY c.nameSort COLLATE NOACCENT.NOCASE
 ```
@@ -3385,12 +3398,12 @@ Each region is listed under the polity that governs it.
 WITH RECURSIVE edges(parent, addr) AS (
   SELECT unnest(c.data.parents), c.address.canonical
   FROM notes c
-  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+  WHERE c.type = 'place' AND c.state = 'full' AND c.documents IS NULL AND NOT list_contains(coalesce(c.tags, []), 'gm')
 ),
 lands(addr) AS (
   SELECT r.address.canonical
   FROM notes r
-  WHERE r.type = 'place' AND r.shortcode = 'tantsouregin' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  WHERE r.type = 'place' AND r.shortcode = 'tantsouregin' AND r.state = 'full' AND r.documents IS NULL AND NOT list_contains(coalesce(r.tags, []), 'gm')
   UNION
   SELECT e.addr
   FROM edges e
@@ -3400,9 +3413,10 @@ grp(addr, label) AS (
   SELECT p.address.canonical,
          coalesce((SELECT q.name.full FROM notes q
                    WHERE q.address.canonical = p.data.parents[1]
+                     AND q.state = 'full' AND q.documents IS NULL AND NOT list_contains(coalesce(q.tags, []), 'gm')
                      AND coalesce(len(q.data.parents), 0) > 0), p.name.full)
   FROM notes p
-  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND NOT list_contains(coalesce(p.tags, []), 'gm')
+  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND p.state = 'full' AND p.documents IS NULL AND NOT list_contains(coalesce(p.tags, []), 'gm')
 )
 SELECT coalesce(grp.label, 'Under no single polity') AS _section,
        r.address.slug AS _ref,
@@ -3411,9 +3425,10 @@ SELECT coalesce(grp.label, 'Under no single polity') AS _section,
 FROM notes r
 JOIN lands ON r.address.canonical = lands.addr
 LEFT JOIN notes g ON r.data.government IN (g.address.canonical, g.documentation)
+  AND g.state = 'full' AND g.documents IS NULL AND NOT list_contains(coalesce(g.tags, []), 'gm')
 LEFT JOIN grp ON grp.addr = g.address.canonical
 WHERE r.type = 'place' AND r.subType = 'region' AND r.shortcode <> 'tantsouregin'
-  AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  AND r.state = 'full' AND r.documents IS NULL AND NOT list_contains(coalesce(r.tags, []), 'gm')
 ORDER BY (grp.label IS NULL), grp.label COLLATE NOACCENT.NOCASE, r.nameSort COLLATE NOACCENT.NOCASE
 ```
 
@@ -3425,12 +3440,12 @@ Each entry is listed under the polity that governs it, largest first. The Within
 WITH RECURSIVE edges(parent, addr) AS (
   SELECT unnest(c.data.parents), c.address.canonical
   FROM notes c
-  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+  WHERE c.type = 'place' AND c.state = 'full' AND c.documents IS NULL AND NOT list_contains(coalesce(c.tags, []), 'gm')
 ),
 lands(addr) AS (
   SELECT r.address.canonical
   FROM notes r
-  WHERE r.type = 'place' AND r.shortcode = 'tantsouregin' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  WHERE r.type = 'place' AND r.shortcode = 'tantsouregin' AND r.state = 'full' AND r.documents IS NULL AND NOT list_contains(coalesce(r.tags, []), 'gm')
   UNION
   SELECT e.addr
   FROM edges e
@@ -3440,9 +3455,10 @@ grp(addr, label) AS (
   SELECT p.address.canonical,
          coalesce((SELECT q.name.full FROM notes q
                    WHERE q.address.canonical = p.data.parents[1]
+                     AND q.state = 'full' AND q.documents IS NULL AND NOT list_contains(coalesce(q.tags, []), 'gm')
                      AND coalesce(len(q.data.parents), 0) > 0), p.name.full)
   FROM notes p
-  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND NOT list_contains(coalesce(p.tags, []), 'gm')
+  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND p.state = 'full' AND p.documents IS NULL AND NOT list_contains(coalesce(p.tags, []), 'gm')
 )
 SELECT coalesce(grp.label, 'Under no single polity') AS _section,
        r.address.slug AS _ref,
@@ -3452,14 +3468,15 @@ SELECT coalesce(grp.label, 'Under no single polity') AS _section,
             ELSE format('{:,}', r.data.population.apparent::BIGINT) END AS "Population",
        (SELECT string_agg('[[' || w.address.slug || '|' || w.name.full || ']]', ', ' ORDER BY w.nameSort)
         FROM notes w
-        WHERE list_contains(r.data.parents, w.address.canonical) AND NOT list_contains(coalesce(w.tags, []), 'gm')) AS "Within",
+        WHERE list_contains(r.data.parents, w.address.canonical) AND w.state = 'full' AND w.documents IS NULL AND NOT list_contains(coalesce(w.tags, []), 'gm')) AS "Within",
        r.description AS "Overview"
 FROM notes r
 JOIN lands ON r.address.canonical = lands.addr
 LEFT JOIN notes g ON r.data.government IN (g.address.canonical, g.documentation)
+  AND g.state = 'full' AND g.documents IS NULL AND NOT list_contains(coalesce(g.tags, []), 'gm')
 LEFT JOIN grp ON grp.addr = g.address.canonical
 WHERE r.type = 'place' AND (r.subType = 'district' OR (r.subType = 'settlement' AND r.data.type IN ('metropolis', 'city', 'town')))
-  AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  AND r.state = 'full' AND r.documents IS NULL AND NOT list_contains(coalesce(r.tags, []), 'gm')
 ORDER BY (grp.label IS NULL), grp.label COLLATE NOACCENT.NOCASE, r.data.population.apparent DESC NULLS LAST, r.nameSort COLLATE NOACCENT.NOCASE
 ```
 
@@ -3471,12 +3488,12 @@ Villages and hamlets are counted under their polity, and each one is named in th
 WITH RECURSIVE edges(parent, addr) AS (
   SELECT unnest(c.data.parents), c.address.canonical
   FROM notes c
-  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+  WHERE c.type = 'place' AND c.state = 'full' AND c.documents IS NULL AND NOT list_contains(coalesce(c.tags, []), 'gm')
 ),
 lands(addr) AS (
   SELECT r.address.canonical
   FROM notes r
-  WHERE r.type = 'place' AND r.shortcode = 'tantsouregin' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  WHERE r.type = 'place' AND r.shortcode = 'tantsouregin' AND r.state = 'full' AND r.documents IS NULL AND NOT list_contains(coalesce(r.tags, []), 'gm')
   UNION
   SELECT e.addr
   FROM edges e
@@ -3491,11 +3508,11 @@ JOIN lands ON r.address.canonical = lands.addr
 LEFT JOIN notes g ON r.data.government IN (g.address.canonical, g.documentation)
   AND g.type = 'affiliation'
   AND g.subType = 'polity'
-  AND NOT list_contains(coalesce(g.tags, []), 'gm')
+  AND g.state = 'full' AND g.documents IS NULL AND NOT list_contains(coalesce(g.tags, []), 'gm')
 WHERE r.type = 'place'
   AND r.subType = 'settlement'
   AND (r.data.type IS NULL OR r.data.type NOT IN ('metropolis', 'city', 'town'))
-  AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  AND r.state = 'full' AND r.documents IS NULL AND NOT list_contains(coalesce(r.tags, []), 'gm')
 GROUP BY g.address.slug, g.name.full, g.nameSort
 ORDER BY (g.name.full IS NULL), g.nameSort COLLATE NOACCENT.NOCASE
 ```
@@ -3508,12 +3525,12 @@ Ruins, landmarks, natural features and buildings of the land, by kind.
 WITH RECURSIVE edges(parent, addr) AS (
   SELECT unnest(c.data.parents), c.address.canonical
   FROM notes c
-  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+  WHERE c.type = 'place' AND c.state = 'full' AND c.documents IS NULL AND NOT list_contains(coalesce(c.tags, []), 'gm')
 ),
 lands(addr) AS (
   SELECT r.address.canonical
   FROM notes r
-  WHERE r.type = 'place' AND r.shortcode = 'tantsouregin' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  WHERE r.type = 'place' AND r.shortcode = 'tantsouregin' AND r.state = 'full' AND r.documents IS NULL AND NOT list_contains(coalesce(r.tags, []), 'gm')
   UNION
   SELECT e.addr
   FROM edges e
@@ -3524,13 +3541,13 @@ SELECT r.address.slug AS _ref,
        r.subType AS "Kind",
        (SELECT string_agg('[[' || w.address.slug || '|' || w.name.full || ']]', ', ' ORDER BY w.nameSort)
         FROM notes w
-        WHERE list_contains(r.data.parents, w.address.canonical) AND NOT list_contains(coalesce(w.tags, []), 'gm')) AS "Within",
+        WHERE list_contains(r.data.parents, w.address.canonical) AND w.state = 'full' AND w.documents IS NULL AND NOT list_contains(coalesce(w.tags, []), 'gm')) AS "Within",
        r.description AS "Overview"
 FROM notes r
 JOIN lands ON r.address.canonical = lands.addr
 WHERE r.type = 'place'
   AND r.subType IN ('site', 'feature', 'structure', 'route')
-  AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  AND r.state = 'full' AND r.documents IS NULL AND NOT list_contains(coalesce(r.tags, []), 'gm')
 ORDER BY r.subType, r.nameSort COLLATE NOACCENT.NOCASE
 ```
 
@@ -3541,13 +3558,13 @@ WITH RECURSIVE local_cultures(addr) AS (
   SELECT c.address.canonical
   FROM notes c
   WHERE c.type = 'lore' AND c.subType = 'culture' AND c.shortcode = 'tantsouclt'
-    AND NOT list_contains(coalesce(c.tags, []), 'gm')
+    AND c.state = 'full' AND c.documents IS NULL AND NOT list_contains(coalesce(c.tags, []), 'gm')
   UNION
   SELECT c.address.canonical
   FROM notes c
   JOIN local_cultures parent ON list_contains(c.data.parents, parent.addr)
   WHERE c.type = 'lore' AND c.subType = 'culture'
-    AND NOT list_contains(coalesce(c.tags, []), 'gm')
+    AND c.state = 'full' AND c.documents IS NULL AND NOT list_contains(coalesce(c.tags, []), 'gm')
 )
 SELECT n.address.slug AS _ref,
        n.name.full AS "Name",
@@ -3574,12 +3591,12 @@ Look for a person by name or description. The last column gives the places they 
 WITH RECURSIVE edges(parent, addr) AS (
   SELECT unnest(c.data.parents), c.address.canonical
   FROM notes c
-  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+  WHERE c.type = 'place' AND c.state = 'full' AND c.documents IS NULL AND NOT list_contains(coalesce(c.tags, []), 'gm')
 ),
 lands(addr) AS (
   SELECT r.address.canonical
   FROM notes r
-  WHERE r.type = 'place' AND r.shortcode = 'tantsouregin' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  WHERE r.type = 'place' AND r.shortcode = 'tantsouregin' AND r.state = 'full' AND r.documents IS NULL AND NOT list_contains(coalesce(r.tags, []), 'gm')
   UNION
   SELECT e.addr
   FROM edges e
@@ -3589,13 +3606,13 @@ local_cultures(addr) AS (
   SELECT c.address.canonical
   FROM notes c
   WHERE c.type = 'lore' AND c.subType = 'culture' AND c.shortcode = 'tantsouclt'
-    AND NOT list_contains(coalesce(c.tags, []), 'gm')
+    AND c.state = 'full' AND c.documents IS NULL AND NOT list_contains(coalesce(c.tags, []), 'gm')
   UNION
   SELECT c.address.canonical
   FROM notes c
   JOIN local_cultures parent ON list_contains(c.data.parents, parent.addr)
   WHERE c.type = 'lore' AND c.subType = 'culture'
-    AND NOT list_contains(coalesce(c.tags, []), 'gm')
+    AND c.state = 'full' AND c.documents IS NULL AND NOT list_contains(coalesce(c.tags, []), 'gm')
 ),
 homes(addr, home) AS (
   SELECT n.address.canonical, unnest(n.data.homes)
@@ -3612,7 +3629,7 @@ SELECT n.address.slug AS _ref,
        (SELECT string_agg('[[' || h.address.slug || '|' || h.name.full || ']]', ', ' ORDER BY h.nameSort)
         FROM notes h
         WHERE h.type = 'place' AND list_contains(n.data.homes, h.address.canonical)
-          AND NOT list_contains(coalesce(h.tags, []), 'gm')) AS "Home"
+          AND h.state = 'full' AND h.documents IS NULL AND NOT list_contains(coalesce(h.tags, []), 'gm')) AS "Home"
 FROM notes n
 WHERE n.type = 'being' AND n.subType IN ('npc', 'character')
   AND n.state = 'full' AND n.documents IS NULL

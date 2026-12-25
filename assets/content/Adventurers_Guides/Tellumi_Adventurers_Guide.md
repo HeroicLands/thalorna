@@ -3,49 +3,186 @@ shortcode: tellumiadvguide
 name: {full: Tellumi Adventurer's Guide}
 type: doc
 subType: settingguide
-description: A player and GM introduction to the Tellumi—the old oasis people at the foot of the Grazian Mountains, their three free oases and four conquered cities, the house records they keep, and the ways a campaign begins among them.
+description: Two families claim the same hours of water. Learn how the Tellumi keep their rights in clay and find a home among the seven oasis cities.
 tags: []
 data: {packFolder: adventurersguides, culture: khazrynclt}
 ---
 
-> You come down to [[place-mehrnagord|Mernagord]] past the salt pans at first light, when the crust underfoot is still cold and the whole dry lake glitters pink and white to the foot of the hills. Ahead the oasis is a dark line of date palms and a mud-brick wall, its lowest courses older and paler than the rest, as though the town had been rebuilt on top of itself many times over. Inside the gate the air is thick with the smell of boiling palm-sugar and wet clay. Salt-cutters stack gray blocks on a donkey's panniers. Two gardeners argue over a sluice in low, exact voices, each holding a clay tablet. At the spring a young mother in a saffron shawl lifts a swaddled baby before a small shrine, and the old woman beside her sprinkles water on its forehead from a copper bowl. Nobody hurries, and nobody raises a voice.
+> The carpenter had promised his daughter the water for her wedding. Now his brother was dead, and his brother's sons had come to ask when they could open the gate.
 >
-> A man in a long gray coat sits under an awning near the gate with a wooden board across his knees, pressing marks into a damp clay tablet with a reed. He finishes the line before he looks up, then studies your face and your boots as if entering both. "_Lirun gaben_," he says, a free day to you, and touches his chest. "[Murelul]{.name ref="#murelul"}. My family's tablets were kept at [[place-kethramir|Kethramír]]. I keep tablets for the house of this oasis." He turns the board so you can see the tablet, sets a fresh one beside it and lifts the reed. "Your name, and the city you come from." He listens with his head tilted, says both back to you in his own soft accent, and presses them into the clay as they sounded to him.
+> "You mean the garden," the priest said.
+>
+> "We know who owns the garden," the eldest boy said. "We want our hours."
+>
+> The carpenter took a clay tablet out of a cloth bag. His nephew took another out of his sleeve. The priest read both aloud. The name of the channel was the same. So was the day. So were the hours.
+>
+> From the shop out front came the sound of a saw working slowly through green wood. The priest sent his clerk to the archive.
+>
+> When the clerk came back he had a third tablet, wrapped in palm fiber. The carpenter's daughter put down the saw and came in to listen.
+>
+> "That's my grandmother's hand," she said.
 
-The [[lore-khazrynclt|Tellumi]] are the oldest people of the [[place-khzryndsrtrgn|Khazrin]], and the one that writes everything down. Their country, [[place-swoasisbelt|Tellumel]], is a strip of springs, canals and gardens along the north foot of [[place-graznmntns|the Grazian Mountains]], forty to eighty miles deep where the snowmelt reaches it and about seven hundred miles long; north of it the black rock of [[place-dkrqrrgn|Diqraqor]] begins within a day's ride. Seven walled cities stand in the strip, and the Tellumi built all seven. Ninety years ago the [[affiliation-tribestrzd|Atarzád]], twelve tribes who had come to them as refugees and been given land under the desert's law of hospitality, turned on their hosts and took the four greatest. The Tellumi call that war [Turem]{.name data-type="lore/history"}, the Breaking.
+_From [[place-oasishirvn|Shirvan]]{lang="telu"}'s channels and [[lore-khazrynclt|Tellumi]]{lang="telu"} household records._
 
-Three oases still answer to Tellumi princes, and four princely houses hold court in exile in [[affiliation-kngdmmrdd|Amradad]]. Most of the eight hundred thousand Tellumi live as craftsmen, clerks, physicians and water-engineers inside cities their grandparents governed, paying a tax nobody else pays for water their own engineers keep running.
+In [Shirvan]{lang="telu"} you can own the right to a few hours of water in a particular channel on a particular day. You can pass those hours on by deed. The garden and the right to water it are two different things to look up in the family records.
 
-**The one thing to understand first: a Tellumi keeps the record.** The exile houses work for revun, the return of their cities, and they keep the case for it ready: genealogies, deeds, temple registers, the boundaries of fields nobody has farmed in three generations. A household that lets its tablets lapse has done what the Breaking could not do by force. A Tellumi who asks which city your family comes from is asking which court kept its records, and the answer tells another Tellumi a great deal.
+The [Tellumi]{lang="telu"} built seven cities on the springs below [[place-graznmntns|the Grazian Mountains]]. Ninety years ago twelve tribes of the [[affiliation-tribestrzd|Atarzád]]{lang="atar"} took the four largest. The [Tellumi]{lang="telu"} call the war [Turem]{.name data-type="lore/history" lang="telu"}, the Breaking. A family that fled with its tablets can still show what it owned.
+
+In exile the House of [Zargandur]{lang="telu"} opens [[lore-turemrecital#recitation|The Recitation of the Breaking]] with a rule for giving evidence.
+
+: The case of the seven cities
+
+::: {.verse form=tsemhat lang=en work=tablets}
+This is the case of the seven cities, and the case is open./
+Stand for it. It is not long. Nothing in it is spoken/
+that is not on a tablet, and the tablet will be named,/
+and where no tablet holds a thing, the thing will not be claimed.
+:::
+
+::: {.verse form=tsemhat lang=telu work=tablets}
+heri veme nerbem nemi nivun gerhen,/
+nerbem veme vartish. tursem peril hudem‼/
+hudem veme durmil. mener narem perni/
+denem shenir tenyut hager hudem virem,/
+lemir mener yumir tenyut. dinel tenyut/
+nesh hager denem, dinir denem nesh veme lemhur.
+:::
+
+## At a Glance {#at-a-glance}
+
+Where
+: [[place-swoasisbelt|Tellumel]]{lang="telu"}, the oasis belt of the [Tellumi]{lang="telu"}, stretches about seven hundred miles along the north foot of the mountains. A day's ride north brings you to the black rock of [[place-dkrqrrgn|Diqraqor]]{lang="sovi"}.
+
+People and power
+: Most of the 800,000 [Tellumi]{lang="telu"} live under [Atarzád]{lang="atar"} rule. Three oases govern themselves. Four princely houses keep courts in exile in [[affiliation-kngdmmrdd|Amradad]]{lang="dunh"}.
+
+Where to start
+: [[place-mehrnagord|Mernagord]]{lang="telu"} for salt, [[place-kethramir|Kethramír]]{lang="telu"} for the caravan road and [Shirvan]{lang="telu"} for the great spring.
+
+Work and worship
+: Water engineers keep the channels running. Priests of [[affiliation-ahurdaen|Ahurdaen]]{lang="dunh"} keep the law and calendar. At home families speak [[skill-tellumilng|Tellumi]]{lang="telu"}.
+
+The year
+: The [[lore-khzrnclndr|Tellumi]]{lang="telu"} year ends with five days of festival at the spring equinox. The held cities also observe [Atarzád]{lang="atar"} festivals. Check both dates on a contract.
 
 ## Down from the Mountains
 
-The Tellumi tell a stranger early that they came down from the mountains, because it is the one fact about them that no conqueror has been able to revise. About 2300 BF the first lineages came down and settled the great springs one by one, and how they came down is the oldest quarrel the Tellumi have. The old houses, [shirvan]{.name data-type="affiliation/lineage" lang=telu} first among them, hold that the ancestors came through [[place-vurdil|Vurdish]], a labyrinth of cut passages that climbs into the north face from a plain doorway forty feet high. The houses of the west, Mernagord first, hold that they came down the [[place-wstrndscnt|Western Descent]], the last three hundred miles of the range, where the wall breaks into brown foothills. The Council keeps both accounts and has never ruled between them. Every old house roots its genealogy in a named peak along the range, and most of those peaks no living member of the house has seen. Both sides agree that a house whose peak is lost has lost its claim.
+The first families came down from the mountains about 2300 BF. The old houses, [Shirvan]{lang="telu"} first among them, trace their descent through [[place-vurdil|Vurdish]]{lang="telu"}, a maze of passages cut into the rock. The western houses favor the [[place-wstrndscnt|Western Descent]], where the mountains give way to brown foothills. The Council keeps both accounts. Each old house names a peak in its genealogy. Losing the peak means losing the claim.
 
-That makes the mountains a place of business. A family with a dispute over precedence pays climbers to prove a peak, and an exile house pays a party to find its ancestral passage in Vurdish while a rival house pays to stop it. In the first mile of Vurdish crag lurkers drop from the ceiling onto whoever carries the lamp.
-
-Travelers reach the Tellumel by three roads. The Descent brings them from [[place-dunharargn|Dunhara]] and Amradad, the one stretch of the range that needs no guide. The southern spur of [[lore-celestialroad|the Celestial Road]] brings them down from [[place-qisomrktcmp|Qiiso]] after about twenty days on the stone plateau, buying passage from each dovaq along it. A Grazian pass brings them from [[place-vedyarargn|Vedyara]], under hereditary guides, in a few weeks of late summer.
+**From the west**, the Descent brings you from [[place-dunharargn|Dunhara]]{lang="dunh"} and [Amradad]{lang="dunh"} without a guide. **From [[place-qisomrktcmp|Qiiso]]{lang="sovi"}**, allow about twenty days on the southern spur of [[lore-celestialroad|the Celestial Road]]. Pay each tribal chief, or [dovaq]{lang="sovi"}, for passage. **From [[place-vedyarargn|Vedyara]]{lang="vedy"}**, travel with the mountain guides during the few weeks the passes open in late summer.
 
 ## Three Free Oases
 
-Mernagord, at the western end by the salt pans, is the largest oasis still ruled by a Tellumi relvan (prince), with thirty thousand people in the city and a hundred and ten thousand more in the gardens, salt-works and villages round it. Every household clears the buried channels before the melt by turns, and the turns are recorded on tablets. Its prince, [Hemvanai]{.name data-type="being/npc"}, is in his sixties and cautious, and Atarzád merchants have sounded him out about a trade compact that the exile houses call treason. The [Ozhmarod]{.name data-type="affiliation/polity"} who hold [[place-oasishirvn|Shirvan]] could take his city in a season, and they leave it alone because its prince is a channel to the Kingdom and its salt reaches markets they cannot.
+At [Mernagord]{lang="telu"} every household takes a turn clearing buried channels before the melt. Someone records each turn on a tablet. About thirty thousand people live in the city and another hundred and ten thousand around it. On festival days the city washes in the pool beside the walls. The [relvan]{lang="telu"} (prince), [Hemvanai]{.name data-type="being/npc" lang="telu"}, has heard an offer of trade from [Atarzád]{lang="atar"} merchants. The exiled houses call the offer treason.
 
-[[place-ushtraber|Ushtra-ber]], at the far eastern end under [[place-estrnreach|the Eastern Reach]], is the last founded and the most austere. Its streets are swept every dawn, and its terraced fields climb a thousand feet up a glacier valley. Its relvan, [Nartemai]{.name data-type="being/npc"}, keeps court forms forgotten everywhere else. A petitioner kneels at a marked place on the floor and waits while the Keeper of the Tablets reads the petition aloud, and a stranger who presents himself as he would in Amradad is made to begin again. Learn the forms before you go, because the house has no other hospitality.
+At [[place-ushtraber|Ushtra-ber]]{lang="telu"} kneel at the mark on the floor. Wait while the Keeper of the Tablets reads your petition aloud. Get the form wrong and you must start again. The prince, [Nartemai]{.name data-type="being/npc" lang="telu"}, keeps court forms forgotten elsewhere. Outside, the swept streets give way to terraces that climb a thousand feet toward the glaciers of [[place-estrnreach|the Eastern Reach]].
 
-[[place-vahurdash|Vahurdash]], on the dry northern rim where the streams fail, is the poorest of the three and the proudest. Four thousand settlers live among the roofless streets of [[place-velkunar|Veshkun]], the old city a drought emptied, and drink from two wells they found again by copying the city's plans from tablets in other cities' archives. Its head holds his title by the settlers' acclamation, and the tablets that would prove his house's descent lie somewhere under the old city.
+Drink from either well at [[place-vahurdash|Vahurdash]]{lang="telu"} and you owe the water to a copyist. Drought emptied the old city of [[place-velkunar|Veshkun]]{lang="telu"}. Settlers copied plans from other cities' archives and found the wells again. Four thousand people live among the roofless streets. They chose a leader whose house has no tablets to prove its descent.
 
 ## Four Held Cities
 
-> In the lower town of Shirvan you wait with the Tellumi at the basin gate for the hour their quarter is given. The great spring breaks from the foot of a pale cliff into a basin the size of a market square, and on its far side an Atarzád fire-temple, built from the stones of Tellumi temples, keeps a flame burning over the water. Nobody in your line looks at it. At the gate an assessor in a fire-warden's sash writes down each household's name before it draws, and the woman ahead of you pays her water-tax, counts her change twice and folds the receipt into her sleeve.
+A different tribe governs each city.
 
-The Atarzád hold the four greatest cities, a tribe to each.
+- [Shirvan]{lang="telu"}, the first and holiest, sixty thousand people under the [[place-vurinkarvem|Vurinkarvem]]{.name lang="telu"} cliff, belongs to the [Ozhmarod]{lang="atar"}, the strictest of the twelve tribes. [Tellumi]{lang="telu"} priests hold no temple there and hear cases in back rooms. The quarter swears that a Hidden [shekhul]{lang="atar"} keeps the old rite somewhere near the spring, and the [Ozhmarod]{lang="atar"} fire-wardens have searched for him for ninety years.
+- [[place-ashkarad|Ashkarad]]{lang="telu"}, the craft city, belongs to the [Teghumod]{.name data-type="affiliation/polity" lang="atar"}, the merchant tribe, who buy what the workshops make and leave the craft councils alone. Each shaft of its deep water-tunnels is a family possession.
+- [[place-zargandur|Zargandur]]{lang="telu"}, once the [Tellumi]{lang="telu"} war-city, is the garrison of the [Zhoqarod]{.name data-type="affiliation/polity" lang="atar"}, with the highest walls in the belt and a picket at every weir. A [Tellumi]{lang="telu"} caught with a blade after dark is beaten and fined. The [Tellumi]{lang="telu"} quarter keeps a lamp burning at every door until dawn in memory of the war-house that died at [[place-henhulpedin|Henhutpedin]]{lang="telu"}. The names of its dead went unread. The quarter quotes [[lore-turemrecital|the Recitation of the Breaking]]. [And this is why there is a lamp at every door in the Tellumi quarter from dusk to dawn:/they are the lamps that were not lit that night. We light them every night instead.]{.verse}
+- [Kethramír]{lang="telu"}, where the southern spur comes down to the belt, belongs to the [Tozhirod]{.name data-type="affiliation/polity" lang="atar"}, the scholar tribe, who rule by precedent and keep a small garrison. Its hospitality is stricter than its law: a merchant who cheats there finds that no guide will lead his caravan.
 
-- Shirvan, the first and holiest, sixty thousand people under the [[place-vurinkarvem|Vurinkarvem]]{.name} cliff, belongs to the Ozhmarod, the strictest of the twelve tribes. Tellumi Delkoshekhs hold no temple there and hear cases in back rooms. The quarter swears that a Hidden Shekhul keeps the old rite somewhere near the spring, and the Ozhmarod fire-wardens have searched for him for ninety years.
-- [[place-ashkarad|Ashkarad]], the craft city, belongs to the [Teghumod]{.name data-type="affiliation/polity"}, the merchant tribe, who buy what the workshops make and leave the craft councils alone. Each shaft of its deep water-tunnels is a family possession.
-- [[place-zargandur|Zargandur]], once the Tellumi war-city, is the garrison of the [Zhoqarod]{.name data-type="affiliation/polity"}, with the highest walls in the belt and a picket at every weir. A Tellumi caught with a blade after dark is beaten and fined. The Tellumi quarter keeps a lamp burning at every door until dawn for the war-house that was never read, as [[lore-turemrecital|the Recitation of the Breaking]] says of them: [they are the lamps that were not lit that night. We light them every night instead.]{.verse} Beyond the north wall lies [[place-henhulpedin|Henhutpedin]], the blood-field where the war-house died.
-- Kethramír, where the southern spur comes down to the belt, belongs to the [Tozhirod]{.name data-type="affiliation/polity"}, the scholar tribe, who rule by precedent and keep a small garrison. Its hospitality is stricter than its law: a merchant who cheats there finds that no guide will lead his caravan.
+[[place-caldar|Kaldar]]{lang="telu"}, a later city grown round a university, is also under [Atarzád]{lang="atar"} rule, and the seven-city record does not count it.
 
-[[place-caldar|Kaldar]], a later city grown round a university, is Atárzád-held too, and the seven-city record does not count it.
+## Under the Conquerors
+
+In the four cities [Tellumi]{lang="telu"} families must live in their own quarters and cannot own land outside them. They may carry arms only in approved militias. Only [[lore-atarosdty|Ataros]]{lang="dunh"}, the Sacred Flame, may receive public worship. [Tellumi]{lang="telu"} heads of household alone pay a tax on the city's water.
+
+The assessor in [Shirvan]{lang="telu"} records your name at the basin gate. Keep the receipt. If the family next door has no paper to prove payment, what can its members do when asked to pay again?
+
+## The House Records
+
+A household keeps genealogies, deeds and temple records on clay tablets. Some of the tablets that survived the burning of [Shirvan]{lang="telu"}'s archive are in the exile courts. A clerk who reads the old hand can compare documents from before the Breaking with the claims people make today.
+
+The [[affiliation-cnclprinces|Council of the Princes]] brings all seven houses together once a year in [[affiliation-kngdmmrdd|Amradad]]{lang="dunh"}. The High [shekhul]{lang="atar"}, senior priest of [Ahurdaen]{lang="dunh"}, convenes the meeting. The Council can agree on funding for schools and shrines. It cannot make law for an oasis.
+
+Where no [Tellumi]{lang="telu"} court sits, take a marriage or inheritance case to a [delkoshekh]{lang="telu"}, a priest and community judge. Families send their ablest child to the [shekhulukhem]{lang="atar"}, the priesthood, before considering a trade. Training takes fifteen to twenty years and includes law, mathematics, astronomy, theology and at least three languages.
+
+## Water, Faith and Trade
+
+In [Zargandur]{lang="telu"} the weirs supply the horses and the fields. In a dry year the [Zhoqarod]{lang="atar"} shut off the [Tellumi]{lang="telu"} plots first. At home a family still asks [[affiliation-zurathra|Zúrathra]]{lang="dunh"}, Mother of the Oasis, to bless a marriage. Parents present a child to her within forty days of birth. Weekly worship belongs to [Ahurdaen]{lang="dunh"}.
+
+An oasis lives on dates, palm-sugar, grain, wool and hides, and [Mernagord]{lang="telu"} on salt as well. The great cities add metalwork, glazed pottery, books and a date wine the Kingdom prizes. Caravans come down the spur to [Kethramír]{lang="telu"} with silk, spices, tea and steel, and argue prices for days in three tongues. The [Tellumi]{lang="telu"} strike no coin of their own, and weighed silver and foreign pieces pass by their metal. The steppe tribes raid the outer gardens when they dare. The [Tellumi]{lang="telu"} keep their hospitality all the same. A [neyin]{lang="telu"} (guest) in extremity is fed, housed and asked nothing, and the [Tellumi]{lang="telu"} took the [Atarzád]{lang="atar"} in under exactly that rule and have never amended it. [[lore-turemrecital|The Recitation of the Breaking]] says so in the middle of the case against them.
+
+::: {.verse form=tsemhat lang=en}
+We gave the neyin's right to twelve tribes. We have not taken it back./
+A stranger in extremity is fed. That is what we are. That is the track/
+the case runs on, and the Atarzád know it, and it is why they were inside the belt.
+:::
+
+## A Character from Here {#a-character-from-here}
+
+**From the oases.** You copy old deeds for the priest who taught you the script. Your cousin wants to sell the family's hours. Which relatives do you consult before you read the terms aloud?
+
+**With a caravan.** You came from [[affiliation-kngdmmrdd|Amradad]]{lang="dunh"} to buy salt for your employer. You can weigh silver and bargain in two languages. How long can you afford to wait for a better price?
+
+Choose the court that kept your family's records in the [[affiliation-khzrncnfdrtn|Tellumi Confederation]]. Jump to [travel and manners](#before-you-go) or [the directory](#everything-in-swoasisbelt).
+
+## Before You Go {#before-you-go}
+
+**Greetings.** Say [lirun gaben]{lang="telu"} for hello, literally a free day. A host says [venem neyin]{lang="telu"} to welcome you. Give thanks with [miver danver tiver]{lang="telu"}. The reply is [nesh dushmen]{lang="telu"}.
+
+**Names.** Give your own name and the city that kept your family's records. Say [Tellumi]{lang="telu"} (tehl-LOO-mee). See [[skill-tellumilng|the language guide]], [[doc-prnncthlrn|Pronouncing Thalorna]] and the [[doc-titlelexcn|Title Lexicon]].
+
+**Money.** Weigh foreign silver before agreeing on a price. A traveler in distress can ask for a meal and a roof without explaining what went wrong.
+
+- **Keep every receipt.** A subject with imperfect paperwork can be robbed legally, and the assessor at the basin gate writes down every name.
+- **Do not drink on the fire-temple's side of [Shirvan]{lang="telu"}'s basin**, and do not ask a [Tellumi]{lang="telu"} why.
+- **Carry no blade after dark in [Zargandur]{lang="telu"}**, and no copy of [[being-narvunakethr|Narvuna of Kethramír]]'s [On the Ungrantable Land]{.name data-type="lore/literature"} anywhere the [Atarzád]{lang="atar"} rule.
+- **Never talk politics with a [Tellumi]{lang="telu"} in front of an [Atarzád]{lang="atar"}**, or the other way round.
+- **Learn the forms before you petition the court of [Ushtra-ber]{lang="telu"}.**
+- **Stay behind the whitewashed stakes north of [Zargandur]{lang="telu"}.** They mark [[place-henhulpedin|Henhutpedin]]{lang="telu"}, the field where the war-house died. The [Zhoqarod]{lang="atar"} object to hearing the field named.
+- **Give your true name and city.** A [Tellumi]{lang="telu"} records both, and a false one is a lie entered in clay.
+
+## The [Tellumi]{lang="telu"} in Their Own Tellings {#the-tellumi-in-their-own-tellings}
+
+Four works carry the lines a [Tellumi]{lang="telu"} quotes without thinking:
+
+- [[lore-turemrecital|The Recitation of the Breaking]] is the fixed text of the war, recited standing at every festival and princely funeral, and behind closed doors in the held cities; a reciter who departs from its words is corrected from the floor.
+- [[lore-comingdown|The Coming Down]] is the foundation legend told to a child at the Mother's shrine, with the roll of the seven peaks at its heart, and it keeps both accounts of the descent side by side, as the Council does.
+- [[lore-velkunsong|The Song of the Lost Town]] is the cloth-tellers' epic of old [Vahurdash]{lang="telu"} in the caravan yards of [Kethramír]{lang="telu"}, of a prince who turned a stranger from his gate and a champion who kept his oath past sense.
+- [[lore-roadnights|The Nights of the Road]] follows a caravan master from [Kethramír]{lang="telu"}. Together the tales make a list of prices that shows what the work demands.
+
+## Glossary {#glossary}
+
+A **[delkoshekh]{lang="telu"}** is a priest and judge. The **[shekhulukhem]{lang="atar"}** is the priesthood. A [[lore-sowidesclt#glossary|dovaq]]{lang="sovi"} is a [Sovidur]{lang="sovi"} tribal chief.
+
+```sql {layout=glossary section-level=3}
+SELECT * FROM terms WHERE owner = 'thalorna-note-lore-khazrynclt' AND common
+```
+
+See the [[lore-khazrynclt#glossary|cultural glossary]] and the [[skill-tellumilng#lexicon|language dictionary]].
+
+## Read On {#read-on}
+
+Who remembers the years before the war?
+: In [[lore-turemrecital#recitation|The Recitation of the Breaking]] twelve tribes arrive as guests. The [[affiliation-tribestrzd#history|Tribes of Atarzád]] remember nine years of bondage. Read [[lore-zargandfall|The Fall of Zargandur]] for the last morning of the war-house and [[affiliation-khzrncnfdrtn#present|the claims the exiled princes still press]].
+
+Can a family prove which way its ancestors came down?
+: In [[lore-comingdown|The Coming Down]] each house names its mountain. Compare [[place-vurdil|Vurdish]]{lang="telu"} with [[place-grazruins#overview|the other labyrinths under the peaks]]. The [[place-swoasisbelt#history|history of the oasis belt]] gives the western account too.
+
+What does a guest cost a town?
+: In [[lore-velkunsong|The Song of the Lost Town]] a prince turns away a stranger in a dry year. The springs fail one by one. Compare [[lore-khazrynclt|what a household owes a traveler]] with the advice for [[doc-khazrynadvguide|crossing the desert beyond the last garden]].
+
+When does a child first visit a shrine?
+: Within forty days the family takes the child to the [[affiliation-zurathra|Mother of the Oasis]]. The [[affiliation-ahurdaen|Keeper of Harmony]] receives the weekly observance. Find the five days outside the months in [[lore-khzrnclndr|the festival calendar]].
+
+How old a deed can a clerk read?
+: Clerks can read [[skill-tellumilng|the signs on tablets]] two thousand years old. Look up [tenyut]{lang="telu"}, a tablet, in the [[skill-tellumilng#lexicon|Tellumi Lexicon]].
+
+**For the Game Master** · [[doc-tellumigm|Tellumi (GM)]]
+
+## Everything in [Tellumel]{lang="telu"} {#everything-in-swoasisbelt}
+
+Find [an oasis](#swoasisbelt-towns), [a house](#swoasisbelt-groups) or [a person](#swoasisbelt-people). For the surrounding country use [[doc-khazrynadvguide|the Khazrin Desert guide]].
+
+### Oasis settlements {#swoasisbelt-towns}
 
 ```sql
 SELECT address.slug AS _ref,
@@ -55,98 +192,33 @@ FROM notes
 WHERE type = 'place'
   AND subType = 'settlement'
   AND list_contains(data.parents, 'thalorna-note-place-swoasisbelt')
+  AND state = 'full' AND documents IS NULL
   AND NOT list_contains(coalesce(tags, []), 'gm')
 ORDER BY data.population.apparent DESC, name.full COLLATE NOCASE
 ```
 
-## Under the Conquerors
-
-Inside the four cities the Tellumi live in designated quarters, usually the old districts with lanes too narrow for a settler's cart. They have not been bondsmen for two generations, and they remain subjects in concrete ways: no land outside their quarters, no public worship of any god but [[lore-atarosdty|Ataros]] (the Sacred Flame), no arms outside the militias the Atarzád permit, and the water-tax, a levy on city water that falls on Tellumi heads of household alone.
-
-What the Tellumi hold is expertise. They are the water-engineers, palm-grove cultivators, physicians, scribes in three tongues, bankers and astronomers, and the cities do not run without the people who keep their canals. Every Atarzád suppression of a rising, however brutal, has stopped short of emptying a Tellumi quarter for that reason, and neither people finds the arrangement comfortable.
-
-A Tellumi under a magistrate is courteous, exact and reserved. He keeps two calendars, the old Tellumi year of twelve thirty-day months closed by a five-day festival at the spring equinox, and whatever the city uses. He pays what is assessed on time and keeps the receipt, because a subject with imperfect paperwork can be robbed legally. He does not discuss politics with an Atarzád and discusses little else with another Tellumi. In Shirvan someone in the quarter reports to the Ozhmarod, and nobody knows who.
-
-## The House Records
-
-> Behind a carpenter's shop in Kethramír, a Delkoshekh in a plain brown coat hears a dispute over a dead man's hours of water. Each family has brought a tablet in a cloth bag. He reads both aloud, lays them side by side and sends for a third from the quarter's archive. It comes out of a niche in the wall, wrapped in palm fiber and older than either family. He reads it twice, gives his ruling, and has his clerk press the ruling into fresh clay while everyone waits.
-
-Every Tellumi ninesh (household) keeps records the way other households keep silver: genealogies, deeds, water-rights and temple registers. A tenyut (clay tablet) does not burn well, which is the only reason anything survived the fall of Shirvan, when the great temple's archive went up and the fleeing households carried out what they could. That clay is scattered across the exile courts now, and every house wants the tablets another holds. Literacy is expected of anyone above a laborer, and reading the hand written before the Breaking marks a serious person.
-
-The seven princely houses are the spine of all of it. Every Tellumi knows which house his family stood to, which is to say which court kept its records, and a man who says he is from Kethramír tells another Tellumi "priest-house, theologically serious, took the worst of the killing of the clergy" without a further word. The three ruling houses govern their oases. The four balem (exile) houses keep full courts of a few hundred souls each in Amradad, where a prince can recite every ancestor back to the founding of his line. Once a year all seven meet as the [[affiliation-cnclprinces|Council of the Princes]]{.name} under the High Shekhul of [[affiliation-ahurdaen|Ahurdaen]], and coordinate without governing anyone. [Gureshai]{.name data-type="being/npc"} of Zargandur, twenty-seven, trains with the Kingdom's soldiers, and the Council has neither endorsed nor forbidden what he is preparing.
-
-Where there is no Tellumi court, the Delkoshekh is the government. He studies fifteen to twenty years before ordination, in astronomy, mathematics, theology, law and at least three tongues, and he registers marriages, judges inheritance and keeps the nartem (law and custom) of his community under a foreign magistrate who cares only that the taxes arrive. A family sends its ablest child to the Shekhulukhem ahead of any trade.
-
-## Water, Faith and Trade
-
-Water is wealth and law at once. In Shirvan a household owns the right to a few hours in a named channel on a given day, the right passes by deed, and the ledgers of those deeds are the most valuable documents in the city; the Tellumi water-masters who keep them know which ones the tax assessors have never seen. In Zargandur whoever holds the weirs holds the horses, the grain and the dates, and in a dry year the Zhoqarod cut the Tellumi plots off first.
-
-The faith runs through the water. Every oasis and every Tellumi quarter keeps a shrine to [[lore-zurathradty|Zúrathra]], the Mother of the Oasis, at its principal spring; every wedding takes her blessing, and every child is presented to her within forty days of birth. Formal worship belongs to [[lore-ahurdaendty|Ahurdaen]], the Keeper of Harmony, and no other god, the Sacred Flame included, may take the weekly observance owed to him. The Atarzád worship the Flame alone, and when they took Shirvan they pulled down Zúrathra's great shrine and built fires over the holy spring.
-
-An oasis lives on dates, palm-sugar, grain, wool and hides, and Mernagord on salt as well. The great cities add metalwork, glazed pottery, books and a date wine the Kingdom prizes. Caravans come down the spur to Kethramír with silk, spices, tea and steel, and argue prices for days in three tongues. The Tellumi strike no coin of their own, and weighed silver and foreign pieces pass by their metal. The steppe tribes raid the outer gardens when they dare. The Tellumi keep their hospitality all the same. A neyin (guest) in extremity is fed, housed and asked nothing, and the Tellumi took the Atarzád in under exactly that rule and have never amended it. [[lore-turemrecital|The Recitation of the Breaking]] says so in the middle of the case against them: [We gave the neyin's right to twelve tribes. We have not taken it back./A stranger in extremity is fed. That is what we are.]{.verse}
-
-## People to Meet
-
-The clerk who writes your name by ear, the Delkoshekh who rules in a back room and the chandler who keeps a lamp lit all night in Zargandur all have lives beyond a party's errand:
+### Organizations and lineages {#swoasisbelt-groups}
 
 ```sql
-SELECT address.slug AS _ref,
-       name.full AS "Person",
-       data.occupation AS "Occupation"
-FROM notes
-WHERE type = 'being'
-  AND data.culture = 'thalorna-note-lore-khazrynclt'
-  AND subType IN ('npc', 'character')
-  AND state = 'full'
-  AND NOT list_contains(coalesce(tags, []), 'gm')
-ORDER BY name.full COLLATE NOCASE
+SELECT n.address.slug AS _ref,
+       n.name.full AS "Name", n.subType AS "Kind"
+FROM notes n
+WHERE n.type = 'affiliation' AND n.subType IN ('guild', 'order', 'fellowship', 'lineage')
+  AND n.data.culture = 'thalorna-note-lore-khazrynclt'
+  AND n.state = 'full' AND n.documents IS NULL
+  AND NOT list_contains(coalesce(n.tags, []), 'gm')
+ORDER BY n.subType, n.nameSort COLLATE NOACCENT.NOCASE
 ```
 
-## What Gets a Newcomer into Trouble
+### People {#swoasisbelt-people}
 
-- **Do not drink on the fire-temple's side of Shirvan's basin**, and do not ask a Tellumi why.
-- **Keep every receipt.** A subject with imperfect paperwork can be robbed legally, and the assessor at the basin gate writes down every name.
-- **Carry no blade after dark in Zargandur**, and no copy of [[being-narvunakethr|Narvuna of Kethramír]]{.name}'s [On the Ungrantable Land]{.name data-type="lore/literature"} anywhere the Atarzád rule.
-- **Never talk politics with a Tellumi in front of an Atarzád**, or the other way round.
-- **Learn the forms before you petition the court of Ushtra-ber.**
-- **Stay behind the whitewashed stakes north of Zargandur**, and never name the field in Zhoqarod hearing.
-- **Give your true name and city.** A Tellumi records both, and a false one is a lie entered in clay.
-
-## Ways In
-
-A party can come down the spur with a caravan to Kethramír, over the Descent to Mernagord, or up from Amradad in an exile house's service. A Tellumi character might be a water-engineer's apprentice in Zargandur's quarter, a Delkoshekh's clerk who reads the old hand, a younger child of an exile court who has never seen the city the house claims, or a settler's child from Vahurdash who knows every stretch of the channel.
-
-At the first gate, three questions place a character among the Tellumi: **Which house did your family stand to? Where are its tablets? What do you owe the magistrate, and what do you keep from him?**
-
-Campaigns start well from the record. Hemvanai wants an envoy to carry an offer to Amradad, and the exile houses want to be sure it never arrives. The house of Vahurdash needs the old archive found, and a rival needs it lost. A Tozhirod scholar wants a copy of the banned commentary so he can answer it, and a Delkoshekh in the quarter wants the scholar's answer so she can answer back.
-
-:::secret
-**For the GM:** The four held cities run on Tellumi hands, and both peoples know it. A party that learns which water-master keeps which unrecorded deed in Shirvan holds the quarter's real wealth; a party that learns who in the quarter reports to the Ozhmarod holds its life. The Hidden Shekhul may be a person or a useful story, and the quarter's faith in him works either way.
-:::
-
-## The Tellumi in Their Own Tellings
-
-Four works carry the lines a Tellumi quotes without thinking:
-
-- [[lore-turemrecital|The Recitation of the Breaking]] is the fixed text of the war, recited standing at every festival and princely funeral, and behind closed doors in the held cities; a reciter who departs from its words is corrected from the floor.
-- [[lore-comingdown|The Coming Down]] is the foundation legend told to a child at the Mother's shrine, with the roll of the seven peaks at its heart, and it keeps both accounts of the descent side by side, as the Council does.
-- [[lore-velkunsong|The Song of the Lost Town]] is the cloth-tellers' epic of old Vahurdash in the caravan yards of Kethramír, of a prince who turned a stranger from his gate and a champion who kept his oath past sense.
-- [[lore-roadnights|The Nights of the Road]] is a Kethramír caravan-master's tales on the Celestial Road, and the list of prices they make up is the whole of what a master is.
-
-## Where to Read Next
-
-- [[lore-khazrynclt|The Tellumi]] for memory as an office, the two calendars and what a person owes
-- [[affiliation-khzrncnfdrtn|The Tellumi Confederation]] for the seven houses, the Breaking and the exile courts
-- [[place-swoasisbelt|Tellumel]] for the belt and its cities
-- [[affiliation-tribestrzd|The Tribes of Atarzád]] for the conquerors and their own account
-- [[lore-zargandfall|The Fall of Zargandur]] for the morning the war-house died
-- [[lore-turemrecital|The Recitation of the Breaking]], [[lore-comingdown|The Coming Down]] and [[lore-velkunsong|The Song of the Lost Town]] for the Tellumi in their own tellings
-- [[lore-khzrnclndr|The Tellumi Calendar]] for the twelve months and the closing festival
-- [[place-vurdil|Vurdish]] and the [[place-grazruins|ruins and labyrinths of the Grazian Mountains]] for the road the old houses claim
-- [[affiliation-ahurdaen|Ahurdaen]] and [[affiliation-zurathra|Zúrathra]] for the faith at the water
-- [[skill-tellumilng|The Tellumi language]] and the [[skill-tellumilng#lexicon|Khazrin Lexicon]] for the tongue of the tablets
-- [[doc-khazrynadvguide|The Khazrin Desert Adventurer's Guide]] for the waste beyond the belt and the road to Tantsou
-
-## Glossary
-
-Dovaq is a loanword from [[lore-sowidesclt#glossary|the Sovidur]]. Delkoshekh, Shekhulukhem and High Shekhul are words of the [[affiliation-ashanpnthn|Ashaian faith]], shared with Dunhara and Amradad.
+```sql
+SELECT n.address.slug AS _ref,
+       n.name.full AS "Person", n.data.occupation AS "Occupation"
+FROM notes n
+WHERE n.type = 'being' AND n.subType IN ('npc', 'character')
+  AND n.data.culture = 'thalorna-note-lore-khazrynclt'
+  AND n.state = 'full' AND n.documents IS NULL
+  AND NOT list_contains(coalesce(n.tags, []), 'gm')
+ORDER BY n.nameSort COLLATE NOACCENT.NOCASE
+```
