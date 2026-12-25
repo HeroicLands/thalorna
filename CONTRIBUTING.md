@@ -63,7 +63,7 @@ with Claude Code"-style signature. The committed `commit-msg` hook (activated by
 
 Thalorna is **original content**, licensed CC-BY-SA-4.0. Material derived from
 Kelestia Productions' Hârn properties never enters this repository — it lives in
-[`sohl-kethira-basic`](https://github.com/HeroicLands/sohl-kethira-basic) under a
+[`hl-harn`](https://github.com/HeroicLands/hl-harn) under a
 separate licence. Under no circumstances commit copyrighted text, art, maps, or
 trade dress belonging to a third party.
 

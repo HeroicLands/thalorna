@@ -343,7 +343,7 @@ tracker.
 | --------------------------------- | ---------------------------------------------------------------------------- |
 | `Song-of-Heroic-Lands-FoundryVTT` | The Foundry system code, the `sohl` package's content, and the system build  |
 | `thalorna`                        | **This repository** — the `thalorna` package and the `/thalorna` site        |
-| `sohl-kethira-basic`              | The `kethira` package — unofficial Hârn fan material, Foundry packs only     |
+| `hl-harn`                         | The `harn` package — unofficial Hârn fan material, Foundry packs only        |
 | `heroiclands-site`                | heroiclands.org — its content, Cloudflare Pages, the CDN                     |
 | `package-build`                   | The shared site theme this site renders through — layouts, partials, styling |
 
