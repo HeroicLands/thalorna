@@ -18,7 +18,7 @@
  * `[--baseline] [--help]`
  *
  * A note is in scope when any line below its frontmatter is added, changed or
- * deleted against `--base` (default `gitea/main`, else `origin/main`): a
+ * deleted against `--base` (default `origin/main`): a
  * paragraph, a heading, a table row, a definition line, a verse line, a code
  * fence or a comment. A change confined to the frontmatter does not bring a note
  * in, and neither does a changeset. An in-scope note is read whole. `--files`
@@ -568,17 +568,14 @@ function git(args, cwd) {
     return execFileSync("git", args, { cwd, encoding: "utf8", maxBuffer: 1 << 28 });
 }
 
-/** The default base ref: `gitea/main` when it exists, else `origin/main`. */
+/** The default base ref: `origin/main` when it exists. */
 export function defaultBase(cwd) {
-    for (const ref of ["gitea/main", "origin/main"]) {
-        try {
-            git(["rev-parse", "--verify", "--quiet", ref], cwd);
-            return ref;
-        } catch {
-            // try the next ref
-        }
+    try {
+        git(["rev-parse", "--verify", "--quiet", "origin/main"], cwd);
+        return "origin/main";
+    } catch {
+        return null;
     }
-    return null;
 }
 
 /**
@@ -665,8 +662,7 @@ Checks the body prose of content notes against the writing rules.
 Options:
   --base <ref>        Compare HEAD with <ref> to find the notes in scope: any
                       note with a line below its frontmatter added, changed or
-                      deleted. Default: gitea/main when it exists, else
-                      origin/main.
+                      deleted. Default: origin/main.
   --files <file>...   Read the named files whole instead of finding a scope.
   --baseline          Count every rule over every note and never fail.
   --json              Print the result as JSON instead of one line a finding.
