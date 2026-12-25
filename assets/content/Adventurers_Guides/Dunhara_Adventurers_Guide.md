@@ -3,7 +3,7 @@ shortcode: dunharaadvguide
 name: {full: Dunhara Adventurer's Guide}
 type: doc
 subType: settingguide
-description: A short player and GM introduction to Dunhara, the tribes of the open desert and the walled Kingdom of Amradad, salt, feud, poets, storm-readers, tolls, exile courts, and the ways a campaign begins among them.
+description: "Two riders draw swords at a well. Find out what a poet can settle, how long salt protects a guest and where a caravan changes escorts."
 tags: []
 data: {packFolder: adventurersguides, culture: dunhariclt}
 ---
@@ -24,152 +24,156 @@ data: {packFolder: adventurersguides, culture: dunhariclt}
 >
 > He ate. The old rider put up his blade.
 
-_From [[lore-dunhariclt|the Dunhari]], [[affiliation-dunhartrbs|the Dunhara Tribes]] and [[place-ghavulavad|Ghavulavad]]._
+From the [[lore-dunhariclt|Dunhari]]{lang="dunh"}, the [[affiliation-dunhartrbs|Dunhara Tribes]] and [[place-ghavulavad|Ghavulavad]]{lang="dunh"}.
 
-Every oasis in the desert has such a well. Your caravan comes to Ghavulavad, where the tribes' council meets, an hour before dusk.
+The old rider's kinswoman has made his enemy a guest. The law of the well protects both men while they water their herds. The salt protects the young rider even after he leaves. The whole tribe owes him that protection, including the man with the sword.
 
-> The caravan comes into [[place-ghavulavad|Ghavulavad]] an hour before dusk, when the heat lets go of the sand and the dunes to the south turn the color of an old copper pot. Palms crowd a hollow in the gravel plain, and the air under them is cool enough to make you shiver; it smells of wet earth, dung smoke and crushed dates. Black goat-hair tents run out from the water in long rows. Camels kneel and complain while boys haul dripping leather buckets up from the well. A woman in an indigo veil weighs a bolt of red wool against a sack of salt; a herder with sun-cracked hands drives goats through the press; a broad-shouldered warrior with a strip of deep-blue leather bound round his left arm watches the newcomers without seeming to. Behind the tents a man is reciting verse, and everyone within earshot has stopped talking to hear it.
->
-> A lean man in a dust-colored robe steps out of the nearest tent and lifts a hand to you. "_Mehrun parvandar sazadar_," he says, the blessing a Dunhari gives a traveler: the moon guides the truthful one. "I am [Tavishar]{.name data-type="being/npc"}, of the [Afsheran]{.name data-type="affiliation/lineage"}. I am your guide for the next eleven days, and this is Afsheran water." He breaks a flat round of bread, presses a pinch of gray salt into the torn edge, and holds it out, and he does not lower his hand until you have eaten. Two of his kinsmen look up from the camel they are hobbling and nod once, as if a debt had just been entered. Only then does he ask your name, and who sent you.
+In the [[place-dunharargn|Dunhara Region]], herders move between wells their grandparents knew. At [[place-ghavulavad#lodging|Ghavulavad]]{lang="dunh"} you can hire a guide for one stretch of the journey. Your escort changes at the edge of the tribe's territory. The [[lore-dunhariclt#salt|salt pledge]] starts with the meal and runs for a stated number of days after departure. Ask for the count before you leave. And leave your own feud outside the tent.
 
-The [[place-dunharargn|Dunhara]] is a desert the size of an empire with no empire in it. Sand seas, black mesas and dry lakebeds run from the scrub behind the eastern shore of the [[place-vylarianse|Vilérian Sea]] to the marches of [[place-vedyarargn|Vedyara]], and one people lives in it two ways. In the northwest, between the sea and the open sand, a confederation stopped walking about five centuries ago, walled the great oases and became the [[affiliation-kngdmmrdd|Kingdom of Amradad]]; most of the land's people live under its Shebarader, in oasis villages, wadi farms and two walled cities. Across the rest of the desert perhaps a dozen great confederations and many small ones ride their seasonal circuits between the oases their grandfathers used. These are the [[affiliation-dunhartrbs|Dunhara Tribes]]. Each answers to its own sheikh and none to a king, and their caravans carry the southern overland trade from the sea coast to Vedyara. In a country where one well can decide a war, a person's word and a person's welcome are the only securities there are, and the Dunhari have built their whole law on those two.
+: At the edge of the fire
 
-**The one thing to understand first: salt binds.** Tavishar's bread was a contract. A tribe that has fed you salt must protect you for a stated period after you leave, against its own blood if need be and at the cost of open war. The rule has no exceptions, because a desert where shelter depended on the guest's identity would be a desert nobody could cross. The same rule binds you. A guest who brings a feud into a host's tent has shamed the host.
+The poet of [[lore-blackstonesode|The Ode of the Black Stones]] tells how his grandfather, down to his last camel, received a guest.
 
-## Who Speaks for a Tribe
+::: {.verse form=sharvend work=fire lang=en}
+And a man came in at evening from the south, on foot, with no beast at all, and his feet were blistered and his lips were cracked, and he stood/
+at the edge of the firelight, and he did not ask, because a man in that state does not ask. He stood./
+:::
 
-A sheikh holds his place by descent, by his own standing and by the consent of the elders, and he loses it when any one of the three fails. Beneath him are the warriors who ride the raid and the caravan escort, and the poet-scholars who keep the tribe's law, genealogy and treaties in verse. When two tribes dispute a well or a death, each brings its recitation before poets of a third tribe, who judge which version is sound.
+::: {.verse form=sharvend work=fire lang=dunh}
+ev narav pavar mavend ve nemovar vosh sovem pavram ev gholvaz, nev narev zelem, ev pavem re yaz hazvam vorem, ev lavev re yaz qervav vorem, ev yaz seder ve tarvash re nemzar,/
+ev yaz vez sevraz, gharam narav le evor vez sevraz. yaz seder, nevar./
+:::
 
-A blood-feud can run for generations, and it always has known exits: restitution in stock, a marriage, a shared pilgrimage, or a sheikh's formal apology to another sheikh. Once a settlement is recited in public, it binds both sides. Reputation weighs more than any of it. A shamed warrior keeps his life and loses marriage, the raid, the council and every courtesy of the camp.
+## At a Glance {#at-a-glance}
 
-The tribes keep the [[affiliation-ashanpnthn|Ashaian faith]] of fire and light, and an oath sworn at a fire is a legal act and a religious one at once. The god who matters most in camp is [[lore-bazhramisdty|Bazhrámish]] of the storm. A wind-reader or rain-caller of the [[affiliation-strmcltsbzhrms|Storm Cults]] sits in every camp of consequence, and a chieftain asks for a reading before he moves his herds. In the deep desert live the desert mystics, who fast alone in the open sand; one who returns with visions that prove true is followed for life.
+Where
+: From the eastern shore of the [[place-vylarianse|Vilérian Sea]] toward [[place-vedyarargn|Vedyara]]{lang="vedy"}. About three million people live in the region. Two million live in [[place-amradadrgn|Amradad]]{lang="dunh"}, the settled northwest.
 
-A caravan meets the confederations before it meets any single tribe. The [[affiliation-gvndrcnfd|Gavandar]] of the northern circuits eat Amradi bread and want the Kingdom's compact sworn. The [[affiliation-drkrncnfd|Darkaran]] below [[place-tahrodan|Tahrodan]] will not hand a caravan to a troop whose men their tally names. The [[affiliation-shvndcnfd|Shavend]] guide caravans to the toll tent at the [[place-palefloor|Pale Floor]] and tie their sleepers to the tent-pole in the storm season. The [[affiliation-shzdcnfd|Ashazad]] guide Khelathi caravans across the wells of [[place-khuqetmiglet|Khuqet-Miglet]] and argue every word of their peace with the garrison there.
+Who rules
+: Most [Dunhari]{lang="dunh"} live under the king, the [shebarader]{lang="dunh"}, [[being-smrdnsvdr|Samardan Sivadar]]{lang="dunh"}. The [[affiliation-dunhartrbs|Dunhara Tribes]] of the open desert answer to their own sheikhs.
 
-## Places and Dangers
+Where to start
+: [[place-ghavulavad|Ghavulavad]]{lang="dunh"} for a guide, [[place-tahrodan|Tahrodan]]{lang="dunh"} for a caravan, [[place-shebarakhend|Shebarakhend]]{lang="dunh"} for court or study and [[place-valmakhend|Valmakhend]]{lang="dunh"} for a passage by sea.
 
-- The [[place-stoneofranaz|Stone of Ranaz]] is the hill-shrine where three tribal territories meet. [[affiliation-wrrscrcldnhrtrbs|The Warrior's Circle]] gathers there at each of the four season-turns to renew the indigo vazder-bahvar in the vat kept at the shrine, and the elders of the storm cults sit there at the season-turns to recognize a vessel of the god, one in whom he is held to speak. Uninvited foreigners are received with courtesy and sent away with nothing.
-- [[place-ghavulavad|Ghavulavad]], the oasis seat of the tribes, is where a caravan hires its guide.
-- The open sand kills fast. Summer heat is lethal within hours, winter nights freeze, and a windstorm can bury a camp in minutes.
-- [[place-khuqetmiglet|Khuqet-Miglet]], in the southwest, is a desert-march the [[affiliation-empireakhlth|empire of Au'Khelathu]] garrisons and the western clans contest, with toll and well-disputes on both sides.
+Work and pay
+: Herds, gardens, the escort trade and tolls. Carry goods to exchange in camp and [[lore-vylrncrncy|Vilérian Currency]] in town.
 
-## The Walled Country
+Speech and worship
+: Nomads keep law in spoken verse. Clerks write the [[skill-dunharlng|Dunhari Language]] from right to left in [[skill-qalzscrscrpt|Qalezu]]{lang="khel"}. Among worshipers of [[affiliation-ashanpnthn|the Twelve of the Flame]], an oath at a fire binds you in law.
 
-> On the eleventh day Tavishar brings the caravan to a stone well-head a day short of [[place-tahrodan|Tahrodan]], and there he stops. A troop of riders in quilted coats waits at the trough with their lances grounded, and a clerk with a wax tablet walks down the line of camels counting bales. Tavishar takes his fee in sacks of grain and a bundle of iron bars, touches his heart to the troop's captain, and turns his camels back toward the sand without dismounting. From here the Kingdom's riders answer for you, and the salt you ate at Ghavulavad still answers for the days it named.
+The year
+: [[lore-commoncal|640 AF]] by the Vilérian calendar.
 
-[[place-amradadrgn|Amradad]] is the settled country of the Dunhara: walled towns, irrigated oases, a standing army and a court as refined as any on the Vilérian coast. The Shebarader, [[being-smrdnsvdr|Samardan Sivadar]], rules in his own right through a Grand Vashkader, the ministers of his divans and a governor, a _tagemader_, in every city, town and oasis. Every standing in the realm is his grant, given with an appointment and lost by a word, and his rule is close along the coast, at the oases and on the caravan roads and thins with every day's ride inland.
+## Who speaks for a tribe?
 
-**The toll.** The caravan roads from the [[place-byzariargn|Bizaria Region]], from Vedyara by [[place-marchroad|the March Road]] and from the [[place-khzryndsrtrgn|Khazrin Desert Region]] meet under the walls of Tahrodan, the toll fortress at the crossroads and the largest city of the realm. Every load is weighed, counted and sealed at the gate before it goes down to [[place-valmakhend|Valmakhend]], where the ferries of the [[affiliation-balinuni|Balinuni]] cross the strait in a day to [[place-qudumel2|Kudumel]] and [[place-pashinar|Pashinar]]. A load under a fire-temple's seal passes the gate untaxed, by the right of the temples' endowments, and priests lend their seals to bales of silk for a share of the price. The governor wants the seals opened at the gate, and the priests call it sacrilege to search an offering. A caravan-master who asks you to carry a sealed bale has asked you to choose a side.
+A household shares a tent and a herd. Its head speaks for everyone at a meeting. Children learn the names of their kin and the verses of old agreements at the fire. Young warriors learn to ride on raids and escorts from the warriors of their own tent.
 
-**The court.** [[place-shebarakhend|Shebarakhend]], the seat of the court, is a city of gardens behind walls, of libraries and the [[place-shbracadmies|Academies of Shebarakhend]], and of the [[place-grtfiretmpl|Great Fire-Temple of Amradad]], whose flame is never let out. No great house there marries, travels or quarrels without consulting an astrologer. Four princely houses of the [[affiliation-khzrncnfdrtn|Tellumi Confederation]] keep their courts in exile in the city's Tellumi quarter, on the Shebarader's courtesy and nothing they can claim. They outspend the court's great houses, endow the temples and academies more richly, hire away the great houses' astrologers, and petition the throne for three privileges: their own judges for Tellumi cases, their own wardens at the gate of their quarter, and a place for their princes in the order of the court. A party in the service of an exile house lodges in its court and is counted, by everyone watching, as its clients.
+A sheikh needs descent, personal standing and the elders' consent to keep his place. A quarrel over a well can outlast several sheikhs. Each tribe brings its account in verse before poets of a third tribe. The poets judge which account holds up.
 
-**The desert edge.** [[place-qarvelakhend|Qarvelakhend]] is the walled town on the edge of the open desert where the Kingdom buys the tribes' herds, keeps its southern host, and sees grave-goods from the desert change hands. Every compact the Shebarader's envoys bring the tribes goes before the common council at Ghavulavad, where each sitting argues it again and binds nobody, and Qarvelakhend feels a broken herd treaty first. In the far east the walled towns of [[place-threeseas|the Three Seas]] hold the shores of three salt inland seas against Khazrin steppe bands, the kinless of the desert and the warbands of [[affiliation-blackflame|the Black Flame]].
+A public recitation can end a feud. The settlement might be payment in livestock, a marriage, a shared pilgrimage or a formal apology from one sheikh to another. Listen to [[lore-dervunlament|The Lament of Dervun]] for a sister's account of counting the camels paid for her brother.
 
-A few things get a newcomer into trouble here and nowhere in the tents. Pay in [[lore-vylrncrncy|Vilérian Currency]], Solden, Ardin and Bit, in the port, the cities and the towns of the caravan roads; out on the desert roads, trade turns to barter and kin credit. The market inspector, the _nuzgader_, weighs your goods and your manners, and he is the most resented man in any city. A retinue that carries arms for an exile prince is tolerated only while it stays discreet, because the Kingdom's law forbids the houses any military activity.
+At [Ghavulavad]{lang="dunh"}, [[being-shrnzkhnsh|Sharanaz Khonash]]{lang="dunh"} keeps the peace and the speaking order at the common council. The Speaker can't force a decision. The [[affiliation-kngdmmrdd|Kingdom of Amradad]] offers grain and iron in return for escorts. The [[affiliation-gvndrcnfd|Gavandar Confederation]] sells lambs at the kingdom's pens and wants an agreement. Below [Tahrodan]{lang="dunh"} the [[affiliation-drkrncnfd|Darkaran Confederation]] refuses to hand a caravan to men it counts among its blood enemies.
 
-## People to Meet
+### A garden under the palms
 
-The ruler who grants a little and refuses most, the governors who hold his cities, the chieftains who hold the escort trade and the elders who read the storm are the people a party meets first in Dunhara, and most of them want something.
+The garden families of [Ghavulavad]{lang="dunh"} grow barley, onions and fodder under the date palms. Boys draw water from the well all day. Each walled plot gets its turn at the channels. The gardens can't grow enough grain for the town. If you're feeding a household here, the price of a sack of barley matters as much as the terms the envoys offer.
 
-- [[being-smrdnsvdr|Samardan Sivadar]], the Shebarader, needs both the great houses that run his realm and the Tellumi merchant-houses that fill his treasury, and gives neither what it asks.
-- [[being-drmnprvndr|Darmun Parvandar]], the _tagemader_ of Shebarakhend, holds the capital's garrison and revenue apart from the palace, keeps the gate of the Tellumi quarter, and advises the throne against every petition of the exile houses for wardens of their own.
-- [[being-ghzrnmzhn|Ghezrun Mazhen]], the _tagemader_ of Tahrodan, holds the richest governorship in the realm and plays the toll-house against the temples and the great powers against each other.
-- [[being-shrnzkhnsh|Sharanaz Khonash]], the Speaker of the common council at Ghavulavad, keeps the order of speaking and the peace of the meeting, and has no power to end an argument.
-- [[being-shadznkmrz|Shadezan Kamruz]], the towering Kamruz chieftain, is recognized by the storm cults as a vessel of Bazhrámish, and his riders hold the largest share of the escort trade.
-- [[being-trvshshrdr|Torvash Shiradar]], chieftain of the [[affiliation-trbtvrzvd|Tribe of Tevrazavad]], ended his brothers' war by giving the tribe a council, and other sheikhs send their quarrels to his camp to be heard.
-- [[being-mhrv|Mehrava]], the senior elder of the Lightning-Marked lineage of the Storm Cults, tells no lie and softens no reading.
-- [[being-mlkhr|Melkhur]], the poet who holds the Weighing-Place, receives every guest with bread and salt.
-- [[being-firavdprsk|Firavad Paresak]], the aged storm-shaman of Ghavulavad, keeps the rituals, herbs and divinations his tribe and its chieftain rely on.
-- [[being-venradzrdn|Venrad Azardan]], a young pilot of Valmakhend, takes the passages other captains refuse.
-- [[being-rudavahfrd|Rudavah Farrud]], a blunt, burn-scarred ostler outside Tahrodan, trains the cavalry's remounts and refuses clients who mistreat their animals.
+A caravan brings a market. Exchange dates for iron and wool for salt. A guide earns a fee for the tribe, which can spend it before the tents come down. When the poets compete, wait for the end of [[lore-blackstonesode|The Ode of the Black Stones]]. The poet's grandfather kills his last camel to feed the stranger at his fire. The guest belongs to a tribe at feud with his own.
 
-The rest of the Dunhari a party is likely to meet:
+## Who reads the weather?
 
-```sql
-SELECT address.slug AS _ref,
-       name.full AS "Person",
-       data.occupation AS "Occupation"
-FROM notes
-WHERE type = 'being'
-  AND data.culture = 'thalorna-note-lore-dunhariclt'
-  AND subType IN ('npc', 'character')
-  AND state = 'full'
-  AND NOT list_contains(coalesce(tags, []), 'gm')
-ORDER BY name.full COLLATE NOCASE
+Before moving a herd, a chieftain asks a wind-reader of [[affiliation-strmcltsbzhrms|The Storm Cults of Bazhrámish]] to read the sky. An apprentice learns from a lineage of practitioners. At [Ghavulavad]{lang="dunh"}, [[being-firavdprsk|Firavad Paresak]]{lang="dunh"} knows the herbs and the rites his tribe relies on.
+
+At the height of storm season young warriors compete at wrestling, horsemanship and spear throwing. At the turns of the seasons the elders gather at the [[place-stoneofranaz|Stone of Ranaz]] to recognize people through whom they believe the storm god speaks. A recognized speaker can overrule a chieftain on a religious matter.
+
+The same hill shrine draws [[affiliation-wrrscrcldnhrtrbs|The Warrior's Circle]], acclaimed fighters from across the tribes. They renew the indigo of their armbands there. The Circle can ride against an outside enemy. It refuses to judge quarrels between tribes. For the reasons, read [[lore-circlrefusl|the two refusals]].
+
+## A Character from Here {#a-character-from-here}
+
+Who gave you your first place at the fire? Choose a beginning or roll a d4 for an example from the tents, the towns or the caravan road.
+
+| d4  | A beginning                                                                                                   | Your choice                                                             |
+| --- | ------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------- |
+| 1   | Your aunt taught you the wells on her tribe's circuit. Her herd needs water and you have a caravan to lead.   | Who can take her place with the herd while she shows you a safer track? |
+| 2   | You learned the verses of a feud at your grandfather's fire. Your cousin wants the matter settled.            | Which poet from another tribe do you trust to hear both accounts?       |
+| 3   | You tend the king's remounts. Your sister has a gift for calming a frightened horse.                          | Do you ask her to join you or help her find a place with a caravan?     |
+| 4   | You've come over the mountains from abroad. You can read a cargo list and your employer needs an interpreter. | Will you speak for the whole caravan or only for the goods you counted? |
+
+For the household and its duties see [[lore-dunhariclt|Dunhari]]{lang="dunh"} customs. For the road, jump to [greetings and costs](#before-you-go), [the glossary](#glossary) or the [directory](#everything-in-dunhara).
+
+## Before You Go {#before-you-go}
+
+**Names.** Give your own name, then your clan or tribe. Use the office when you meet a governor or a sheikh. See [[skill-dunharlng#naming-traditions|Dunhari]]{lang="dunh"} names and the [[doc-titlelexcn|Title Lexicon]]. Say [Tahrodan]{lang="dunh"} (tah-ROH-dahn) and [Amradad]{lang="dunh"} (ahm-RAH-dahd).
+
+| Occasion          | Say                                  | Meaning               |
+| ----------------- | ------------------------------------ | --------------------- |
+| Meeting           | [gholav ar tesh]{lang="dunh"}        | Safety with you.      |
+| Receiving a guest | [tesh gholmer vorem]{lang="dunh"}    | You are a guest here. |
+| Giving thanks     | [vev ramev varum]{lang="dunh"}       | Thank you.            |
+| Answering thanks  | [vev lamvar varum]{lang="dunh"}      | My pleasure.          |
+| Parting           | [tesh ar gholav ravrez]{lang="dunh"} | Go with safety.       |
+
+See [[doc-prnncthlrn|Pronouncing Thalorna]] for the two sounds at the start of [Ghavulavad]{lang="dunh"} and [Khuqet-Miglet]{lang="khel"}.
+
+**A bed in camp.** [Ghavulavad]{lang="dunh"} has no inn. Stay in the tents of the tribe whose guide you hire. Without a guide, you're the Water-Warden's guest for one night. This council officer decides which herds come to water first. Find a host by morning or camp outside the palms. While you're a guest, don't share a fire with your host's enemies.
+
+**A bed in town.** Eight silver Bits make an [Ardin]{lang="vyl"}. The gold [Solden]{lang="vyl"} is worth 160 [Ardin]{lang="vyl"}. At the standard rates a meal at a common inn costs 4–8 Bits, as much as a day of common labor earns. A bed costs 8–16 Bits. Beyond the towns, rely on barter and credit among kin.
+
+**On the sand.** Plan for killing heat in summer and freezing nights in winter. A windstorm can bury a camp in minutes. At the [[place-palefloor|Pale Floor]], the [[affiliation-shvndcnfd|Shavend Confederation]] ties sleepers to the tent pole during storm season. To the southwest, ask the [[affiliation-shzdcnfd|Ashazad Confederation]] about contested wells at [[place-khuqetmiglet|Khuqet-Miglet]]{lang="khel"}.
+
+## The Walled Country {#the-walled-country}
+
+**Taking a load through [Tahrodan]{lang="dunh"}?** When the king's riders take over, ask the departing guide how many days of salt protection remain. Roads from the [[place-byzariargn|Bizaria Region]], the [[place-khzryndsrtrgn|Khazrin Desert Region]] and [[place-marchroad|the March Road]] meet below the fortress. For a fresh mount, look for [[being-rudavahfrd|Rudavah Farrud]]{lang="dunh"}, who trains cavalry horses outside the city. He refuses customers who mistreat their animals.
+
+Clerks weigh, count and seal the loads at the gate. Goods under a fire-temple's seal pass untaxed. The governor, [[being-ghzrnmzhn|Ghezrun Mazhen]]{lang="dunh"}, wants the seals opened. The priests consider searching an offering sacrilege. A toll clerk suspects a priest has lent the temple seal to an entire caravan. He needs someone to follow the bales to the coast. Before taking responsibility for a bale, find out whose seal it carries.
+
+**Taking ship?** Go down to [Valmakhend]{lang="dunh"}. [[being-venradzrdn|Venrad Azardan]]{lang="dunh"} pilots difficult passages. The ferries of the [[affiliation-balinuni|Balinuni]]{lang="taru"} cross the strait in a day to [[place-qudumel2|Kudumel]]{lang="taru"} and [[place-pashinar|Pashinar]]{lang="taru"}.
+
+**Looking for a teacher?** In [Shebarakhend]{lang="dunh"}, follow the garden walls to the [[place-shbracadmies|Academies of Shebarakhend]] and the [[place-grtfiretmpl|Great Fire-Temple of Amradad]]. The great houses consult astrologers before marriages and journeys. Four princely houses of the [[affiliation-khzrncnfdrtn|Tellumi Confederation]] keep courts in exile here and compete for the best teachers. The kingdom bars the exiles from military action.
+
+**Selling a herd?** Try [[place-qarvelakhend|Qarvelakhend]]{lang="dunh"}, where the kingdom buys livestock from the tribes. Farther east the walled towns of [[place-threeseas|the Three Seas]] guard the shores of the salt lakes against raiders.
+
+## Glossary {#glossary}
+
+[shebarader]{lang="dunh"} means king. A [tagemader]{lang="dunh"} governs a town or oasis for him. The [nuzgader]{lang="dunh"} inspects the markets. After you share salt, the **count** tells you how many days your host promises to protect you.
+
+```sql {layout=glossary section-level=3}
+SELECT * FROM terms WHERE owner = 'thalorna-note-lore-dunhariclt' AND common
 ```
 
-## Ways In
+See the [[lore-dunhariclt#glossary|full cultural glossary]] and [[skill-dunharlng#lexicon|Dunhari Lexicon]].
 
-A party usually arrives as a caravan's escort. Escort duty passes from tribe to tribe as a caravan crosses each territory, and a dispute at a handover can strand the cargo between two sheikhs, as it does when a grain train waits at the last well before [[place-gharzadez|Gharzadez]] and the riders of two chieftains each refuse to let the other take it in.
+## Read On {#read-on}
 
-:::secret {title="Scenarios that begin here"}
-The grain train at the last well runs as the scenario [[scenario-trnbtwnshks|The Train Between Two Sheikhs]]{.show}.
-:::
+Who can hear a petition?
+: Compare [[affiliation-dunhartrbs#how-it-is-ruled|tribal offices]] with [[affiliation-kngdmmrdd#how-it-is-ruled|the royal government]].
 
-Other troubles are already moving in the desert:
+Why does the kingdom need the tribes?
+: Follow [[place-dunharargn#roads-and-trade|the caravan trade]] and [[affiliation-kngdmmrdd#history|the kingdom's history]].
 
-- A clan chieftain and a widow come to the [[place-stoneofranaz|Stone of Ranaz]] to ask the Warrior's Circle to hold one of its own members to the Old Promise.
-- A party crosses the salt to the [[place-twrlghtnmrkd|Tower of the Lightning-Marked]], where [[being-vhrnmrzvn|Vahrun Marzuvan]] is said never to have died and something in the storm is calling Dunhari onto the white.
-- The nameless raiders of the southern circuit lead back to the poet who holds [[place-vzhmvd|Vazhmavad]].
-- The wind bares the vault of [[place-mezhvadez|Mezhvadez]], the Dry Stair.
+What do you hear on a winter night?
+: Try [[lore-hadushantelling|The Telling of Hadushan the Kinless]] or [[lore-lastguestreading|The Last Guest]].
 
-:::secret {title="Scenarios that begin here"}
-The four troubles run as these scenarios, in the order listed:
+**For the Game Master** · [[doc-dunharagm|Dunhara (GM)]]
 
-- [[scenario-thrdpetition|The Third Petition]]{.show}
-- [[scenario-irncrwnstrm|What Walks Above the Pale Floor]]{.show}
-- [[scenario-nrctdvzhmvd|The Riders Who Ask Your Name]]{.show}
-- [[scenario-kprdrystr|A Stair of Veiled Women]]{.show}
-  :::
-- [[affiliation-strmcltsbzhrms|The Storm Cults]] come to the season-turn with the Wind-Readers and the Lightning-Marked at odds, while the northern chieftains want a [[lore-sowidesclt|Sovidur]] storm-shaman who preaches in their camps summoned to the [[place-stoneofranaz|Stone of Ranaz]].
+## Everything in [Dunhara]{lang="dunh"} {#everything-in-dunhara}
 
-A campaign among the cities and the caravan road of Amradad covers one spring in which a steppe dovaq gathers tribes under his banner. It lands at [[place-valmakhend|Valmakhend]] and [[place-tahrodan|Tahrodan]], and the exile houses, whose courts sit in [[place-shebarakhend|Shebarakhend]], take their part in it. At Tahrodan, a caravan comes under a fire-temple's seal and a scribe of the High Shekhul sits in the toll-house.
-
-:::secret {title="Scenarios that begin here"}
-The campaign frame is [[scenario-sprngbfrbnnr|The Spring Before the Banner]]{.show}. The Tahrodan adventure is [[scenario-undrtmplsl|What Passes Under the Seal]]{.show}.
-:::
-
-## Where to Read Next
-
-[[lore-dunhariclt|The Dunhari]]
-: salt, feud, poets, and what a person owes
-
-[[affiliation-dunhartrbs|The Dunhara Tribes]]
-: ranks and offices from the kinless to the Speaker of the Council
-
-[[affiliation-kngdmmrdd|The Kingdom of Amradad]]
-: the Shebarader, his ministers and governors, and the exile courts
-
-[[place-amradadrgn|The Amradad Region]]
-: the oases, the cities and towns, and the roads that meet at Tahrodan
-
-[[affiliation-strmcltsbzhrms|The Storm Cults of Bazhrámish]]
-: the five lineages and the recognition of vessels
-
-[[affiliation-wrrscrcldnhrtrbs|The Warrior's Circle]]
-: the Old Promise and the hundred and eight
-
-[[skill-dunharlng|The Dunhari language]]
-: names, clan suffixes and sample phrases
-
-## Everything in Dunhara {#everything-in-dunhara}
-
-The lists below are built from the notes themselves. Together they name every polity, culture, region, settlement and site of Dunhara, and a note written later joins them without an edit to this guide.
+Go to [polities](#dunhara-polities) · [cultures and peoples](#dunhara-cultures) · [regions](#dunhara-regions) · [cities and towns](#dunhara-towns) · [settlements](#dunhara-villages) · [sites and features](#dunhara-sites) · [associations and houses](#dunhara-associations) · [people](#dunhara-people).
 
 ### Polities {#dunhara-polities}
 
-The Kingdom of Amradad is a walled kingdom. The Dunhara Tribes are the nomadic confederations of the open desert. The confederations, tribes, camps and a bench of judging poets follow.
+The Kingdom of [Amradad]{lang="dunh"} is a walled kingdom. The [Dunhara]{lang="dunh"} Tribes are the nomadic confederations of the open desert. The confederations, tribes, camps and a bench of judging poets follow.
 
 ```sql {section-level=4}
 WITH RECURSIVE edges(parent, addr) AS (
   SELECT unnest(c.data.parents), c.address.canonical
   FROM notes c
-  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+  WHERE c.type = 'place' AND c.state = 'full' AND c.documents IS NULL AND NOT list_contains(coalesce(c.tags, []), 'gm')
 ),
 lands(addr) AS (
   SELECT r.address.canonical
   FROM notes r
-  WHERE r.type = 'place' AND r.shortcode = 'dunharargn' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  WHERE r.type = 'place' AND r.shortcode = 'dunharargn' AND r.state = 'full' AND r.documents IS NULL AND NOT list_contains(coalesce(r.tags, []), 'gm')
   UNION
   SELECT e.addr
   FROM edges e
@@ -178,14 +182,14 @@ lands(addr) AS (
 pedges(child, parent) AS (
   SELECT p.address.canonical, unnest(p.data.parents)
   FROM notes p
-  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND NOT list_contains(coalesce(p.tags, []), 'gm')
+  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND p.state = 'full' AND p.documents IS NULL AND NOT list_contains(coalesce(p.tags, []), 'gm')
 ),
 polities(addr, doc, range) AS (
   SELECT p.address.canonical, p.documentation, p.data.range
   FROM notes p
   WHERE p.type = 'affiliation'
     AND p.subType = 'polity'
-    AND NOT list_contains(coalesce(p.tags, []), 'gm')
+    AND p.state = 'full' AND p.documents IS NULL AND NOT list_contains(coalesce(p.tags, []), 'gm')
 ),
 ranges(addr, member) AS (
   SELECT DISTINCT addr, unnest(range)
@@ -195,7 +199,7 @@ landnotes(addr, government) AS (
   SELECT l.address.canonical, l.data.government
   FROM notes l
   JOIN lands ON l.address.canonical = lands.addr
-  WHERE NOT list_contains(coalesce(l.tags, []), 'gm')
+  WHERE l.state = 'full' AND l.documents IS NULL AND NOT list_contains(coalesce(l.tags, []), 'gm')
 ),
 touches(addr) AS (
   SELECT p.addr
@@ -210,6 +214,7 @@ inside(addr, n) AS (
   SELECT r.addr, count(*)
   FROM ranges r
   JOIN notes o ON o.address.canonical = r.member
+    AND o.state = 'full' AND o.documents IS NULL AND NOT list_contains(coalesce(o.tags, []), 'gm')
   JOIN lands ON o.address.canonical = lands.addr
   GROUP BY r.addr
 ),
@@ -217,6 +222,7 @@ outside(addr, n) AS (
   SELECT r.addr, count(*)
   FROM ranges r
   JOIN notes o ON o.address.canonical = r.member
+    AND o.state = 'full' AND o.documents IS NULL AND NOT list_contains(coalesce(o.tags, []), 'gm')
   WHERE o.address.canonical NOT IN (SELECT addr FROM lands)
   GROUP BY r.addr
 ),
@@ -232,16 +238,16 @@ inland(addr) AS (
 ),
 tiered AS (
   SELECT p.address.slug AS slug, p.name.full AS pname, p.nameSort AS psort, p.description AS overview,
-         coalesce(p.data.territorial_population.apparent, p.data.territorial_population.actual) AS people,
+         p.data.territorial_population.apparent AS people,
          (SELECT string_agg('[[' || q.address.slug || '|' || q.name.full || ']]', ', ' ORDER BY q.nameSort)
           FROM notes q
-          WHERE list_contains(p.data.parents, q.address.canonical) AND NOT list_contains(coalesce(q.tags, []), 'gm')) AS within,
-         CASE WHEN p.name.full = 'Kingdom of Amradad' THEN 1 WHEN p.address.slug = 'affiliation-dunhartrbs' THEN 2 WHEN p.name.full LIKE '% Confederation' THEN 3 ELSE 4 END AS tier
+          WHERE list_contains(p.data.parents, q.address.canonical) AND q.state = 'full' AND q.documents IS NULL AND NOT list_contains(coalesce(q.tags, []), 'gm')) AS within,
+         CASE WHEN p.shortcode = 'kngdmmrdd' THEN 1 WHEN p.address.slug = 'affiliation-dunhartrbs' THEN 2 WHEN p.shortcode IN ('gvndrcnfd','drkrncnfd','shvndcnfd','shzdcnfd') THEN 3 ELSE 4 END AS tier
   FROM notes p
   JOIN inland ON p.address.canonical = inland.addr
   WHERE p.type = 'affiliation'
     AND p.subType = 'polity'
-    AND NOT list_contains(coalesce(p.tags, []), 'gm')
+    AND p.state = 'full' AND p.documents IS NULL AND NOT list_contains(coalesce(p.tags, []), 'gm')
 )
 SELECT CASE tier WHEN 1 THEN 'The kingdom' WHEN 2 THEN 'The tribes of the open desert' WHEN 3 THEN 'Confederations' ELSE 'Tribes, camps and the bench' END AS _section,
        slug AS _ref,
@@ -255,18 +261,16 @@ ORDER BY tier, psort COLLATE NOACCENT.NOCASE
 
 ### Cultures and peoples {#dunhara-cultures}
 
-Each culture listed here has its own note, with its customs and names.
-
 ```sql
 WITH RECURSIVE edges(parent, addr) AS (
   SELECT unnest(c.data.parents), c.address.canonical
   FROM notes c
-  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+  WHERE c.type = 'place' AND c.state = 'full' AND c.documents IS NULL AND NOT list_contains(coalesce(c.tags, []), 'gm')
 ),
 lands(addr) AS (
   SELECT r.address.canonical
   FROM notes r
-  WHERE r.type = 'place' AND r.shortcode = 'dunharargn' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  WHERE r.type = 'place' AND r.shortcode = 'dunharargn' AND r.state = 'full' AND r.documents IS NULL AND NOT list_contains(coalesce(r.tags, []), 'gm')
   UNION
   SELECT e.addr
   FROM edges e
@@ -275,14 +279,14 @@ lands(addr) AS (
 pedges(child, parent) AS (
   SELECT p.address.canonical, unnest(p.data.parents)
   FROM notes p
-  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND NOT list_contains(coalesce(p.tags, []), 'gm')
+  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND p.state = 'full' AND p.documents IS NULL AND NOT list_contains(coalesce(p.tags, []), 'gm')
 ),
 polities(addr, doc, range) AS (
   SELECT p.address.canonical, p.documentation, p.data.range
   FROM notes p
   WHERE p.type = 'affiliation'
     AND p.subType = 'polity'
-    AND NOT list_contains(coalesce(p.tags, []), 'gm')
+    AND p.state = 'full' AND p.documents IS NULL AND NOT list_contains(coalesce(p.tags, []), 'gm')
 ),
 ranges(addr, member) AS (
   SELECT DISTINCT addr, unnest(range)
@@ -292,7 +296,7 @@ landnotes(addr, government) AS (
   SELECT l.address.canonical, l.data.government
   FROM notes l
   JOIN lands ON l.address.canonical = lands.addr
-  WHERE NOT list_contains(coalesce(l.tags, []), 'gm')
+  WHERE l.state = 'full' AND l.documents IS NULL AND NOT list_contains(coalesce(l.tags, []), 'gm')
 ),
 touches(addr) AS (
   SELECT p.addr
@@ -307,6 +311,7 @@ inside(addr, n) AS (
   SELECT r.addr, count(*)
   FROM ranges r
   JOIN notes o ON o.address.canonical = r.member
+    AND o.state = 'full' AND o.documents IS NULL AND NOT list_contains(coalesce(o.tags, []), 'gm')
   JOIN lands ON o.address.canonical = lands.addr
   GROUP BY r.addr
 ),
@@ -314,6 +319,7 @@ outside(addr, n) AS (
   SELECT r.addr, count(*)
   FROM ranges r
   JOIN notes o ON o.address.canonical = r.member
+    AND o.state = 'full' AND o.documents IS NULL AND NOT list_contains(coalesce(o.tags, []), 'gm')
   WHERE o.address.canonical NOT IN (SELECT addr FROM lands)
   GROUP BY r.addr
 ),
@@ -333,17 +339,19 @@ SELECT k.address.slug AS _ref,
 FROM notes k
 WHERE k.type = 'lore'
   AND k.subType = 'culture'
-  AND NOT list_contains(coalesce(k.tags, []), 'gm')
+  AND k.state = 'full' AND k.documents IS NULL AND NOT list_contains(coalesce(k.tags, []), 'gm')
   AND k.address.canonical IN (
     SELECT x.data.culture
     FROM notes x
     JOIN lands ON x.address.canonical = lands.addr
     WHERE x.data.culture IS NOT NULL
+      AND x.state = 'full' AND x.documents IS NULL AND NOT list_contains(coalesce(x.tags, []), 'gm')
     UNION
     SELECT y.data.culture
     FROM notes y
     JOIN inland ON y.address.canonical = inland.addr
     WHERE y.data.culture IS NOT NULL
+      AND y.state = 'full' AND y.documents IS NULL AND NOT list_contains(coalesce(y.tags, []), 'gm')
   )
 ORDER BY k.nameSort COLLATE NOACCENT.NOCASE
 ```
@@ -356,12 +364,12 @@ Each region is listed under the polity that governs it.
 WITH RECURSIVE edges(parent, addr) AS (
   SELECT unnest(c.data.parents), c.address.canonical
   FROM notes c
-  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+  WHERE c.type = 'place' AND c.state = 'full' AND c.documents IS NULL AND NOT list_contains(coalesce(c.tags, []), 'gm')
 ),
 lands(addr) AS (
   SELECT r.address.canonical
   FROM notes r
-  WHERE r.type = 'place' AND r.shortcode = 'dunharargn' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  WHERE r.type = 'place' AND r.shortcode = 'dunharargn' AND r.state = 'full' AND r.documents IS NULL AND NOT list_contains(coalesce(r.tags, []), 'gm')
   UNION
   SELECT e.addr
   FROM edges e
@@ -370,7 +378,7 @@ lands(addr) AS (
 grp(addr, label) AS (
   SELECT p.address.canonical, p.name.full
   FROM notes p
-  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND NOT list_contains(coalesce(p.tags, []), 'gm')
+  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND p.state = 'full' AND p.documents IS NULL AND NOT list_contains(coalesce(p.tags, []), 'gm')
 )
 SELECT coalesce(grp.label, 'Under no single polity') AS _section,
        r.address.slug AS _ref,
@@ -379,9 +387,10 @@ SELECT coalesce(grp.label, 'Under no single polity') AS _section,
 FROM notes r
 JOIN lands ON r.address.canonical = lands.addr
 LEFT JOIN notes g ON r.data.government IN (g.address.canonical, g.documentation)
+  AND g.state = 'full' AND g.documents IS NULL AND NOT list_contains(coalesce(g.tags, []), 'gm')
 LEFT JOIN grp ON grp.addr = g.address.canonical
 WHERE r.type = 'place' AND r.subType = 'region' AND r.shortcode <> 'dunharargn'
-  AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  AND r.state = 'full' AND r.documents IS NULL AND NOT list_contains(coalesce(r.tags, []), 'gm')
 ORDER BY (grp.label IS NULL), grp.label COLLATE NOACCENT.NOCASE, r.nameSort COLLATE NOACCENT.NOCASE
 ```
 
@@ -393,12 +402,12 @@ Each settlement is listed under the polity that governs it, largest first. The W
 WITH RECURSIVE edges(parent, addr) AS (
   SELECT unnest(c.data.parents), c.address.canonical
   FROM notes c
-  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+  WHERE c.type = 'place' AND c.state = 'full' AND c.documents IS NULL AND NOT list_contains(coalesce(c.tags, []), 'gm')
 ),
 lands(addr) AS (
   SELECT r.address.canonical
   FROM notes r
-  WHERE r.type = 'place' AND r.shortcode = 'dunharargn' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  WHERE r.type = 'place' AND r.shortcode = 'dunharargn' AND r.state = 'full' AND r.documents IS NULL AND NOT list_contains(coalesce(r.tags, []), 'gm')
   UNION
   SELECT e.addr
   FROM edges e
@@ -407,7 +416,7 @@ lands(addr) AS (
 grp(addr, label) AS (
   SELECT p.address.canonical, p.name.full
   FROM notes p
-  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND NOT list_contains(coalesce(p.tags, []), 'gm')
+  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND p.state = 'full' AND p.documents IS NULL AND NOT list_contains(coalesce(p.tags, []), 'gm')
 )
 SELECT coalesce(grp.label, 'Under no single polity') AS _section,
        r.address.slug AS _ref,
@@ -417,14 +426,15 @@ SELECT coalesce(grp.label, 'Under no single polity') AS _section,
             ELSE format('{:,}', r.data.population.apparent::BIGINT) END AS "Population",
        (SELECT string_agg('[[' || w.address.slug || '|' || w.name.full || ']]', ', ' ORDER BY w.nameSort)
         FROM notes w
-        WHERE list_contains(r.data.parents, w.address.canonical) AND NOT list_contains(coalesce(w.tags, []), 'gm')) AS "Within",
+        WHERE list_contains(r.data.parents, w.address.canonical) AND w.state = 'full' AND w.documents IS NULL AND NOT list_contains(coalesce(w.tags, []), 'gm')) AS "Within",
        r.description AS "Overview"
 FROM notes r
 JOIN lands ON r.address.canonical = lands.addr
 LEFT JOIN notes g ON r.data.government IN (g.address.canonical, g.documentation)
+  AND g.state = 'full' AND g.documents IS NULL AND NOT list_contains(coalesce(g.tags, []), 'gm')
 LEFT JOIN grp ON grp.addr = g.address.canonical
 WHERE r.type = 'place' AND (r.subType = 'district' OR (r.subType = 'settlement' AND r.data.type IN ('metropolis', 'city', 'town')))
-  AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  AND r.state = 'full' AND r.documents IS NULL AND NOT list_contains(coalesce(r.tags, []), 'gm')
 ORDER BY (grp.label IS NULL), grp.label COLLATE NOACCENT.NOCASE, r.data.population.apparent DESC NULLS LAST, r.nameSort COLLATE NOACCENT.NOCASE
 ```
 
@@ -436,12 +446,12 @@ Settlements are counted under their polity, and each one is named in the last co
 WITH RECURSIVE edges(parent, addr) AS (
   SELECT unnest(c.data.parents), c.address.canonical
   FROM notes c
-  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+  WHERE c.type = 'place' AND c.state = 'full' AND c.documents IS NULL AND NOT list_contains(coalesce(c.tags, []), 'gm')
 ),
 lands(addr) AS (
   SELECT r.address.canonical
   FROM notes r
-  WHERE r.type = 'place' AND r.shortcode = 'dunharargn' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  WHERE r.type = 'place' AND r.shortcode = 'dunharargn' AND r.state = 'full' AND r.documents IS NULL AND NOT list_contains(coalesce(r.tags, []), 'gm')
   UNION
   SELECT e.addr
   FROM edges e
@@ -456,11 +466,11 @@ JOIN lands ON r.address.canonical = lands.addr
 LEFT JOIN notes g ON r.data.government IN (g.address.canonical, g.documentation)
   AND g.type = 'affiliation'
   AND g.subType = 'polity'
-  AND NOT list_contains(coalesce(g.tags, []), 'gm')
+  AND g.state = 'full' AND g.documents IS NULL AND NOT list_contains(coalesce(g.tags, []), 'gm')
 WHERE r.type = 'place'
   AND r.subType = 'settlement'
   AND (r.data.type IS NULL OR r.data.type NOT IN ('metropolis', 'city', 'town'))
-  AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  AND r.state = 'full' AND r.documents IS NULL AND NOT list_contains(coalesce(r.tags, []), 'gm')
 GROUP BY g.address.slug, g.name.full, g.nameSort
 ORDER BY (g.name.full IS NULL), g.nameSort COLLATE NOACCENT.NOCASE
 ```
@@ -473,12 +483,12 @@ Ruins, landmarks, natural features and buildings of the land, by kind.
 WITH RECURSIVE edges(parent, addr) AS (
   SELECT unnest(c.data.parents), c.address.canonical
   FROM notes c
-  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+  WHERE c.type = 'place' AND c.state = 'full' AND c.documents IS NULL AND NOT list_contains(coalesce(c.tags, []), 'gm')
 ),
 lands(addr) AS (
   SELECT r.address.canonical
   FROM notes r
-  WHERE r.type = 'place' AND r.shortcode = 'dunharargn' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  WHERE r.type = 'place' AND r.shortcode = 'dunharargn' AND r.state = 'full' AND r.documents IS NULL AND NOT list_contains(coalesce(r.tags, []), 'gm')
   UNION
   SELECT e.addr
   FROM edges e
@@ -489,12 +499,34 @@ SELECT r.address.slug AS _ref,
        r.subType AS "Kind",
        (SELECT string_agg('[[' || w.address.slug || '|' || w.name.full || ']]', ', ' ORDER BY w.nameSort)
         FROM notes w
-        WHERE list_contains(r.data.parents, w.address.canonical) AND NOT list_contains(coalesce(w.tags, []), 'gm')) AS "Within",
+        WHERE list_contains(r.data.parents, w.address.canonical) AND w.state = 'full' AND w.documents IS NULL AND NOT list_contains(coalesce(w.tags, []), 'gm')) AS "Within",
        r.description AS "Overview"
 FROM notes r
 JOIN lands ON r.address.canonical = lands.addr
 WHERE r.type = 'place'
   AND r.subType IN ('site', 'feature', 'structure', 'route')
-  AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  AND r.state = 'full' AND r.documents IS NULL AND NOT list_contains(coalesce(r.tags, []), 'gm')
 ORDER BY r.subType, r.nameSort COLLATE NOACCENT.NOCASE
+```
+
+### Associations and houses {#dunhara-associations}
+
+```sql
+SELECT n.address.slug AS _ref, n.name.full AS "Association or house", n.subType AS "Kind"
+FROM notes n
+WHERE n.type = 'affiliation' AND n.subType <> 'polity'
+  AND n.data.culture = 'thalorna-note-lore-dunhariclt'
+  AND n.state = 'full' AND n.documents IS NULL AND NOT list_contains(coalesce(n.tags, []), 'gm')
+ORDER BY n.subType, n.nameSort COLLATE NOACCENT.NOCASE
+```
+
+### People {#dunhara-people}
+
+```sql
+SELECT n.address.slug AS _ref, n.name.full AS "Person", n.data.occupation AS "Occupation"
+FROM notes n
+WHERE n.type = 'being' AND n.subType IN ('npc', 'character')
+  AND n.data.culture = 'thalorna-note-lore-dunhariclt'
+  AND n.state = 'full' AND n.documents IS NULL AND NOT list_contains(coalesce(n.tags, []), 'gm')
+ORDER BY n.nameSort COLLATE NOACCENT.NOCASE
 ```

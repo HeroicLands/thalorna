@@ -3,20 +3,20 @@ shortcode: helionisadvguide
 name: {full: Helionis Adventurer's Guide}
 type: doc
 subType: settingguide
-description: A player and GM introduction to the seven city-states of Helionis, their assemblies, academies, games and gods, and the ways a campaign begins there.
+description: "A magistrate offers to row the ship he's accused of putting at risk. Choose a city, find a teacher and learn who gets to speak in the assemblies of Helionis."
 tags: []
 data: {packFolder: adventurersguides, culture: helioniteclt}
 ---
 
 > The jeering began before the herald had finished reading the charge.
 >
-> The hillside above the harbor was packed with citizens, shoulder to shoulder, and every one of them could pull an oar. The man on the speaker's stone was a former arsir of Pelagora, the magistrate who had given his name to a year. He was charged with letting green timber into the keels of two galleys he had paid for. The accuser had spoken. The auditor had read the year aloud against the oath on Árdavon's altar. Olive stones began to land on the arsir's cloak.
+> The hillside above the harbor was packed with citizens, shoulder to shoulder, and every one of them could pull an oar. The man on the speaker's stone was a former [arsir]{lang="helo"} of [Pelagora]{lang="helo"}, the magistrate who had given his name to a year. He was charged with letting green timber into the keels of two galleys he had paid for. The accuser had spoken. The auditor had read the year aloud against the oath at the altar of the Keeper of the Gates. Olive stones began to land on the [arsir]{lang="helo"}'s cloak.
 >
 > He did not wipe them off. He stood with his forearms bare and his palms out, and the callus on them showed from the back of the crowd.
 >
 > "Rotten timber!" someone shouted, and the hill answered. "Sold the fleet!" "Sit down!" A fishmonger with a basket on her hip was stamping in time. Two old men near the front were laughing.
 >
-> The herald banged his staff. The arsir waited until the noise ran down to a mutter, and then he waited a little longer.
+> The herald banged his staff. The [arsir]{lang="helo"} waited until the noise ran down to a mutter, and then he waited a little longer.
 >
 > "Then I will take the first oar in the first of them," he said, "and any man who thinks the keel will fail may take the second."
 >
@@ -24,210 +24,172 @@ data: {packFolder: adventurersguides, culture: helioniteclt}
 >
 > Then a boy at the back began to laugh. A rower from the third bench stood and called, "I will take it!" Another man shouted that he would take the third. The herald raised his staff for the count of hands, and the whole hill went up.
 >
-> The arsir picked an olive stone off his sleeve and set it on the speaker's stone.
+> The [arsir]{lang="helo"} picked an olive stone off his sleeve and set it on the speaker's stone.
 
-_From [[lore-helioniteclt|the Helionites]] and [[affiliation-pelagora|Pelagora]]._
+From [[lore-helioniteclt|the Helionites]] and [[affiliation-pelagora|Pelagora]]{lang="helo"}.
 
-That hill stands above Pelagora, and your galley rounds its headland at first light.
+The people judging the magistrate may have to put to sea in those galleys. In [[affiliation-pelagora|Pelagora]]{lang="helo"} the citizens who vote for a voyage also pull the oars. The magistrate has offered to share their risk.
 
-> The galley rounds the headland at first light, and the oars come in together on a shout from the stern. The bay opens all at once: a great natural harbor between two arms of gray rock, its water so clear in the early sun that you can count the stones on the bottom beside the hull. Masts crowd the waterfront: war-galleys drawn up in their sheds, fat merchantmen, fishing boats nosing in with the night's catch. Above them [[place-pelagora2|Pelagora]] climbs its hill in white walls and red tile, terrace over terrace, with the olive-gray hills behind it and a colonnade along the crest catching the light like a row of teeth. The air is already warm. It smells of pitch, fish, wet rope and woodsmoke from the shipyards, where the adzes have started.
->
-> On the quay, a herald in a bleached wool cloak reads a decree of the assembly to whoever will stop, and a knot of men argue with him about its third clause before he has finished it. A sojourner factor in a dyed Taruzelian robe counts amphorae of oil onto a lighter; two shipwrights with tarred forearms carry a mast-spar past him without breaking stride; a gray-haired woman in a saffron mantle steps around the whole business, followed by a slave with her writing-case. The oarsman who sat two benches in front of you all the way from the islands vaults onto the stones, rope-burned palms still black with tar, turns, and offers you his hand. "_Rhéthasin, dhidakhir!_" he says: speak, teach! "Of Pelagora. [Bákion Khaddaris]{.name data-type="being/npc"}, citizen, stroke oar. Which city is yours?" You name a country. He laughs, loud enough that the men at the herald's elbow look round, and asks what your people think justice is. Before you have finished the first sentence, two of them have come over to listen, and one is already shaking his head. Bákion waves him quiet and lets you finish; then he takes your bag off your shoulder, slings it on his own, and starts up the quay toward the customs shed, where a magistrate's clerk is chalking a seal across half your ship's cargo.
+Even if the vote goes his way, the magistrate still needs the priest's leave to sail. At the start of his term he swore [[affiliation-ctysttshlns|an oath at the altar]] to take charge of a public duty. At the end the auditor checks his accounts against that promise. The [[lore-helioniteclt#what-deeds-earn-and-wrongs-cost|auditor's hold]] keeps him in town until the auditor clears him and the priest takes back the oath. The ship can sail without him. Was he brave, or did he know the safest way to win the vote?
 
-[[place-helionis|Helionis]] is seven city-states in the hills east of [[place-vylariargn|Viléria]], 1.2 million people who share a tongue, a pantheon, a calendar of festivals and games, and an unshakable confidence in their own civilization, and who agree about almost nothing else. The country reaches the [[place-vylarianse|Vilérian Sea]] only along one short coast at its south-western corner, facing the islands of [[place-taruzelrgn|Taruzel]] across the water; everything else is olive terraces, narrow valleys and abrupt ranges, with a road over each pass that joins two city-states and divides them as often. The [Vilérian Republic]{.name data-type="affiliation/polity"} conquered these cities and then spent centuries sending its children to be educated by them. Their academies taught the west to argue, and the [[affiliation-ordoarcanis|Thordimalon]] was born in one of them.
+In [[place-helionis|Helionis]]{lang="helo"} you defend your work where other people can question you. Citizens meet in the [agorin]{lang="helo"}, the market square, to argue about the price of timber and the duties of a magistrate. If you grew up here, you learned early who gets to join the argument. If you came from abroad to settle here, you may have to find a citizen to speak for you.
 
-This guide is what the [[affiliation-cllgofethcs|College of Ethics]] of the [[affiliation-panepistmm|Epistémion]] at [[place-thyrenae2|Thirenae]] gives its foreign students in their first week. They arrive from every corner of [[place-midhalnrgn|Midhalión]], most of them by sea at Pelagora, and the College would rather they made their first mistakes on paper.
+## At a Glance {#at-a-glance}
 
-**The one thing to understand before anything else: in Helionis, you are what you can defend in public.** A Helionite reputation cannot be inherited and cannot be bought. It is performed in the agorin, in the assembly, at the games, in the theater and in court, before people competent to judge it, and it has to be performed again. A rich man's son who cannot argue is told so to his face and then invited to dinner anyway. A foreigner who will not be examined is taken for modest or for a fraud, and pressed until his hosts know which. Come prepared to say something and stand behind it, and every door in the seven city-states opens to the argument.
+Where
+: The hills east of [[place-vylariargn|Viléria]]{lang="vyl"}, in [[place-heladrgn|Hellád]]{lang="helo"}. About 1.2 million people live in the region. Its short southwest coast faces [[place-taruzelrgn|Taruzel]]{lang="taru"} across the [[place-vylarianse|Vilérian Sea]].
 
-## Seven City-States, Seven Constitutions
+Who decides
+: The [[affiliation-ctysttshlns|City-States of Helionis]] cooperate for defense and festivals. Each keeps its own laws. For a market dispute seek the [agóranir]{lang="helo"}, the local market warden.
 
-Each city-state is sovereign, with its own government, laws and customs, and each believes its constitution is the right one. Three lead the seven. Choose the one whose quarrel you want.
+Where to begin
+: [[place-pelagora2|Pelagora]]{lang="helo"} for a ship, [[place-thyrenae2|Thirenae]]{lang="helo"} for a teacher and [[place-kalydria2|Kalidria]]{lang="helo"} for the stage.
 
-Choose Pelagora if you want the sea. Its harbor is one of the finest anchorages on the central sea, its shipwrights build the fastest galleys on it, and its fleet is the largest in the region and controls the sea lanes of the eastern Vilérian Sea. [[affiliation-pelagora|Pelagora]] is a democracy: free citizens vote on war, trade and law, and each of them serves in the fleet or the militia, so every vote is cast by someone who will row or fight for it. Its assembly is the loudest place in the country.
+Work and pay
+: Olive terraces, shipyards, trade and the schools. Local mints strike silver to [[lore-vylrncrncy|Vilérian standards]].
 
-Choose Thirenae if you want the academies. It is the oldest and most prestigious of the seven, the first home of the Epistémion (the Academy of Knowledge), and its credential settles the question of where a scholar was taught. White marble colonnades, shaded courts and terraced gardens are built for contemplation and debate, and the [[place-thyrnelbrry|Library of Thirenae]] is said to hold more manuscripts than any collection outside the [[affiliation-empireakhlth|Empire of Au'Khelathu]]. [[affiliation-thyrenae|Thirenae]] is governed by a philosophical council of senior scholars and the heads of its oldest families, so power there follows a reputation for learning before it follows money. Its keel-stone stands in the agorin before the library, and a stranger is taken to it and told what [[lore-keelburning|the Burning of the Keel]] tells: [this is our first citizen. He burned his ship. He brought you here.]{.verse} Thirenae needs Pelagora's fleet, and Pelagora needs Thirenae's diplomats; the two are rivals and partners at once.
+Speech and worship
+: People write the [[skill-helonclng|Helonik Language]] in [[skill-helnkscrpt|Helónika]]{lang="helo"}. Each city honors a patron among the gods of the [[affiliation-arldnpnthn|Aureldian Pantheon]].
 
-Choose [[place-kalydria2|Kalidria]] if you want the theater. Where Thirenae pursues truth and Pelagora pursues power, Kalidria pursues beauty. Arrive in the weeks of a festival and the inns are full, a crowd waits outside every playhouse an hour before the performance, and the talk in the street is about which family paid for which play. [[affiliation-kalydria|Kalidria]]'s patron families compete by spending, and a Kalidrian prize is the highest honor a dramatist can win. The [[affiliation-slvrvlacdmy|Academy of the Silver Veil]] trains its hetairin there.
+The year
+: [[lore-helladcal|101 of the Free Cities]], or 640 AF. Old families may put both dates on a deed.
 
-The other four have their own reasons to visit. In [[place-theradon2|Theradon]], students argue with their teachers in marble colonnades that climb terraced hillsides, and the libraries hold some of the oldest written texts in the western part of the [[place-ankrscntnnt|Ankaris Continent]]; its oligarchs call everyone beyond the last olive terrace a barbarian, kindly. In [[place-korinthea2|Marthelea]], a quarrel between a merchant and a noble is likelier to end at the [[place-tmplrdvn|Temple of Árdavon]] than before a magistrate, and the temple's honor-trials are famous. [[place-athenikos2|Ghenthos]] names every year for its arsir and keeps its auditors busy. Small [[affiliation-kostaros2|Kostaros]] holds a strip of the coast and the coastal city of [[place-myrtillos|Mirtelos]]; Kostaros and Mirtelos are the two Helionite cities, and the Bizarian port town of the same name is a separate settlement, the city-state's daughter-port.
+## Who gets a hearing?
 
-```sql
-SELECT address.slug AS _ref,
-       name.full AS "Settlement",
-       data.population.apparent AS "People"
-FROM notes
-WHERE type = 'place'
-  AND subType = 'settlement'
-  AND data.culture = 'thalorna-note-lore-helioniteclt'
-  AND data.population.apparent >= 4000
-  AND NOT list_contains(coalesce(tags, []), 'gm')
-ORDER BY data.population.apparent DESC, name.full COLLATE NOCASE
-```
+Citizenship comes by descent through the father's line. A citizen has a vote and owes military service. A council chosen by lot prepares the assembly's business for a year. Nobody serves on it twice. The [strátimor]{lang="helo"} commands the city's forces and can win election again and again.
 
-The roads between the city-states run up valleys and over passes, and the sea runs along one coast; a party moving between them crosses another city-state's land at nearly every step. Summers are hot and dry, winters mild and rainy, and the light has a clarity that Helionite painters have celebrated for as long as anyone has painted.
+A **sojourner** is a foreign resident who pays taxes and can be called up to fight. Sojourners cannot vote or own land. Renew your oath each year at the [Feast of Thresholds]{.name data-type="lore/gathering"} or lose your standing. A freedman can work and trade but can never join the assembly. The household may also include enslaved people.
 
-## Who Holds Power
+Sojourners, freedmen and slaves are barred from the [agorin]{lang="helo"}. Some citizens ask how a city can make public debate a duty and exclude so many of the people who live there. A student from abroad can earn a prized education and spend a lifetime here without a vote.
 
-A foreign envoy who asks to be taken to the government of Helionis has asked for something that does not exist. The [[affiliation-ctysttshlns|City-States of Helionis]] combine for common defense and the shared festivals, and compete in everything else: trade, athletics, intellectual prestige and, now and then, open war.
+A citizen can lose standing too. A court can strip someone of civic honor. That person still lives among the neighbors who passed judgment and can enter neither the assembly, the square nor the temples.
 
-Whatever a city-state calls its constitution, the same forms run inside it. The citizens meet in the assembly, which stays sovereign. A council chosen by lot prepares the assembly's business for one year, and nobody sits on it twice. Magistrates are elected or allotted to the city-state's markets, walls, treasury and courts, and each swears his oath of office on the altar of Árdavon, whose priests witness oaths, naming the purse, wall or court he takes in charge. At the end of the year an auditor reads the year against that oath, with the ledgers as his evidence; until the priest of the altar has received the oath back on the auditor's clearing, the magistrate may not leave the city or town where he served. The strátimor commands the city-state's forces by land and sea and is the one officer elected without a term limit. The arsir presides for a year, gives the year his name and hands the office back.
+### At the dinner table
 
-A stranger meets smaller offices first. The agóranir is warden of the market (its weights, coin, quality and disputes), so a foreigner who buys or sells answers to him before anyone else. The herald speaks for the assembly and the city-state abroad, and beside him goes the warden of crossings, who witnesses each asking on a battlefield and seals a certificate of it: the field, the day, the dead asked for and the dead given. A field with that certificate is entered on the city-state's roll of received fields, and a field without one is not. The ghimarir keeps the gymnasium from his own purse, which is what makes the office an honor. In Thirenae and Theradon a stranger who teaches or studies theory may also meet the Reader of the Line, a magistrate drawn by lot from the colleges' unlicensed teachers, who rules for one act at a time whether it was theory, which the colleges may teach, or practice, which belongs to the Order.
+An argument can end in a public rebuke and an invitation to dinner. Take the invitation. Admitting you can't defend a claim leaves room to hear the other case. Letting an error pass in silence goes against what a citizen owes the city.
 
-> In Thirenae, you go to the agorin for oil and find a crowd in the shade of the colonnade, packed around a trestle table. The marble underfoot is cool and gritty with the morning's sweepings; someone is selling figs from a basket, and the smell of them mixes with lamp oil and sweat. At the table a thin man in a plain brown cloak turns the pages of a ledger with one wet finger, slowly. Across from him stands a magistrate in a white mantle with a purple border, his traveling chest at his feet and a porter waiting beside it. "When the books balance," the auditor says, without looking up, "and not an hour before." He turns another page. The crowd settles in to watch, and a boy runs off to tell the porter's master that the ship will sail without its passenger.
+A family tests a baby's name by calling it across a room. Can it carry in the assembly? Boys train at the gymnasium and serve in the militia. A city's patron of the gymnasium, the [ghimarir]{lang="helo"}, pays for it out of his own pocket.
 
-Standing runs in a short ladder. The citizen, by descent, votes and serves in the militia. Below him are the sojourner, a resident foreigner who pays tax and stands the levy with no vote and no right to own land, and who holds his place by an oath renewed each year at Árdavon's Feast of Thresholds, so that one who misses the renewal is a foreigner again; the freedman, who works and trades but is barred from the assembly for life; and the slave. Below them all is the _átimor_, stripped of civic honor by the courts and barred from the assembly, the agorin and the temples while still living among those who barred him. A foreign student who stays is a sojourner, and can earn the most prestigious education in the west in Thirenae without ever voting there.
+What a daughter can do depends on the city. Some cities restrict women to the household. Others admit women to scholarship and public affairs. [[being-theldnkhldr|Théldina Khalidra]]{lang="helo"} entered the [[affiliation-slvrvlacdmy|Academy of the Silver Veil]] at twelve. Eight years of music, poetry, dance, rhetoric and social training prepare a graduate for work as a [hetairin]{lang="helo"}, an educated companion and adviser. Graduates keep in touch across the borders of rival cities.
 
-```sql
-SELECT address.slug AS _ref,
-       name.full AS "City-state",
-       data.governance.model AS "Government",
-       data.population.apparent AS "People"
-FROM notes
-WHERE type = 'affiliation'
-  AND subType = 'polity'
-  AND data.culture = 'thalorna-note-lore-helioniteclt'
-  AND NOT list_contains(coalesce(tags, []), 'gm')
-ORDER BY data.population.apparent DESC, name.full COLLATE NOCASE
-```
+: The first year at the Academy
 
-The [[affiliation-vylarinmpr|Vilérian Empire]] is the other power in the room. The Republic conquered the cities between 335 and 312 BF ([[lore-helionscnq|The Conquest of Helionis]]), and Helionis still keeps its formal ties to the empire: the city-states spend [[lore-vylrncrncy|Vilérian coin]], Helionite mints strike Ardin and Bit under imperial standards, and [[affiliation-tolvan|the Tolvan]] still claims their taxes on paper, which the city-states do not pay. As the empire declines, the city-states have taken back their practical independence. The College describes the relationship as that of a grown child to an aging parent: respectful, complicated and occasionally resentful.
+At twelve a girl learns her first lines by heart from [[lore-veillessons|The Lessons of the Silver Veil]].
 
-## The Agorin and the Dinner Table
-
-Daily life happens in public. The agorin of every city-state is its political, commercial and intellectual center, and citizens argue there about everything from grain prices to the nature of the gods. The gymnasium is where a young citizen's body and mind are trained together, and the academies are where the city-state reproduces itself. Heralds and criers read public inscriptions aloud, because most people cannot read them.
-
-A Helionite owes the city-state first, plainly and ahead of family, because the city-state is what makes a person capable of anything worth doing. Then he owes his household, then the friends bound to him, which in Helionis is a formal and serious category. Above all of it, he owes the truth an argument: letting a false thing stand unchallenged in public is a failure of the basic civic duty. Dinner with three Helionites takes six hours.
-
-Women's standing changes from one city-state to the next. Some city-states confine women to the household; others let them into intellectual and even political life. The hetairin have a position with no equivalent anywhere else: educated companions trained in music, philosophy, rhetoric and the social arts, and the most socially mobile women in Helionite society. Graduates of the Academy of the Silver Veil serve as companions, advisors and political agents in courts across Midhalión, and they keep in touch with one another. Call a hetairin a courtesan and the conversation is over.
-
-Honor is paid in the open. A Helionite takes risks for a reputation that a foreigner would call unnecessary, and settles a feud in court, occasionally by violence and always with an audience. What he will not tolerate is a wrong done quietly and left unanswered, because the concealment is as much the injury as the act.
-
-## Gods, Games and Mysteries
-
-The [[affiliation-arldnpnthn|Aureldian Pantheon]] runs through every part of Helionite life, and Helionis regards itself as these faiths' spiritual heartland; the interpretations the western kingdoms treat as authoritative were written by Helionite scholars. Three gods stand highest here. [[lore-marendasdty|Marendas]], keeper of wisdom, is Thirenae's patron. [[lore-zunelasdty|Zunelas]], the Veiled Dreamer, belongs to artists and mystics and to Kalidria. Árdavon, god of order and justice, presides over law and civic life and is patron of Pelagora and Marthelea.
-
-Temples are civic property, and priesthoods are civic offices often held by men who also hold magistracies. A Helionite addresses the gods as directly as he addresses his neighbors: he petitions them, bargains with them, and reproaches them when they fail to deliver. In Marthelea the priest-judges of Árdavon sit as Marthelea's court. "The council writes the rules," one of them tells petitioners, "and the temple says what they mean when two men disagree about them."
-
-The shared festivals are the nearest thing Helionis has to a national institution. At the sacred sites the city-states send runners, wrestlers and chariot teams against one another, and taking part is a duty owed to the gods; a season later the same city-states may be at war. Solemn ritual, theater and public feasting share the festival days, and pilgrims come from across the Vilérian Sea.
-
-The [[affiliation-mystrshlns|Mysteries of Helionis]] are a distinctly Helionite institution: the mystery cults, secretive societies that promise their initiates deeper knowledge through revelation in stages. Some are purely spiritual. Several have real political influence, and a party that needs to know who in a city-state answers to whom may have to ask which of its magistrates have been initiated.
-
-## The Academies and the Order
-
-Every city-state has its academies, gymnasia and theaters, and the great academies draw students from across Ankaris. Mathematics, natural philosophy, rhetoric, medicine, ethics, law and the theory of magic are all taught and argued over in public. Around 400 BF the schools of the city-states joined in the Epistémion (the place of knowledge), a federation in which every domain of inquiry stood level with every other. Its College of Arcane Philosophy was one college among many.
-
-When the Republic conquered the cities, the Senate took that college out of the federation in 312 BF and, in 73 BF, chartered it as the Thordimalon (the Arcane Order). The other colleges stayed, diminished but intact, and they are strongest here. Helionites regard the Order as their intellectual offspring: they are proud of the parentage and uneasy about the child.
-
-That unease has a working rule. Several city-states have arrangements that let a Helionite philosopher study arcane theory and debate magical philosophy without joining the Order, so long as he does not practice. "Read what you like and argue what you like," an Order clerk tells students. "Our interest begins the day you do it." The line between theory and practice is blurred, and both sides use the blur. Unlicensed practitioners are more common in Helionis than the Order would like, and its inquisitors of [[affiliation-sekran|The Arcane Inquisition]] (the Sekran) tread more carefully here than anywhere else.
-
-:::secret {title="Why the Order was needed"}
-**For the GM:** The College's account leaves out what Helionites are quieter about. In the war of 335–312 BF the cities' mages became mage-warlords their own cities could not control, and their sorceries poisoned the land and killed on a scale no army could match; Helionite mages made the Order necessary. The Republic broke them with the [Dragon Riders]{.name data-type="affiliation"}, and how it secured the dragons is told in [[lore-dragondead|the Dragon Dead at Theradon]] and [[lore-thebargain|the Bargain]]. Old battlefields and the ruins of the mage-warlords' seats still lie in the hills.
+::: {.verse form=precepts work=listen lang=en}
+Listen to the man who speaks last. He has been waiting./
+Listen to the man who does not speak. He is waiting still./
 :::
 
-## Songs, Legends and Plays
-
-The schools teach these works as the city-states' record, and their lines turn up in the assembly, at the heralds' altar and at dinner:
-
-- [[lore-keelburning|The Burning of the Keel]] is Thirenae's song at the Games, where each city-state's rhapsode sings its founding ship, and it is Thirenae's claim to the first vote, the first dead and the first fire on the shore.
-- [[lore-terracemsrs|The Measures of the Terraces]] is the highland farmer's poem of how the gods voted the world into measure and of the year on the olive terrace, and the schools teach it as the second book.
-- [[lore-firstasking|The Herald Who Asked for the Dead]] is the legend of the first herald to ask for the dead, told at the heralds' altar before every Games, and it holds the words every herald says on the field.
-- [[lore-veillessons|The Lessons of the Silver Veil]] are the sayings a companion learns in her eight years at the Academy, and they are the rules she keeps at every table she sits at.
-- [[lore-unreceived|The Unreceived]] is the Kalidrian tragedy of the levy standing on the Sour Plain, and it says on the stage what Marthelea has not said in its assembly.
-- [[lore-silentdinner|The Dinner of the Silent Passage]] is the College of Ethics' own dialogue on whether glory is the only life the dead have, read on the first night of the [[lore-silentpassage|Silent Passage]].
-
-## What Gets a Newcomer into Trouble
-
-**Declining to be examined.** A stranger who will not defend a claim in public is taken for a fraud until proved modest. Say less, or be ready to argue it.
-
-**Doing a wrong quietly.** A grievance aired before witnesses can be answered in court; one concealed is a second offense.
-
-**Confusing the hetairin with courtesans.** The Academy of the Silver Veil has graduates in rooms where armies do not reach, and they remember what was said at dinner, and by whom.
-
-**Treating a sojourner's rights as a citizen's.** A foreigner cannot own land, cannot vote, and is liable to the levy if the city-state goes to war while he lives there.
-
-**Practicing what you may only study.** Arcane theory is free in Helionis. Casting is the Order's business, and a philosopher who crosses the line answers to the Order.
-
-**Touching a herald.** His person is inviolable, even between city-states at war, and the asking he says on the field opens with it, in the words of [[lore-firstasking|the Herald Who Asked for the Dead]]: [I am the herald of my city, and my person is the gods'.]{.verse}
-
-## People to Meet
-
-The oarsman who asks your city, the auditor who holds a magistrate's ship, the temple judge with a sword and a bench: these Helionites have their own reasons to want a party's help.
-
-```sql
-SELECT address.slug AS _ref,
-       name.full AS "Person",
-       data.occupation AS "Occupation"
-FROM notes
-WHERE type = 'being'
-  AND data.culture = 'thalorna-note-lore-helioniteclt'
-  AND subType IN ('npc', 'character')
-  AND state = 'full'
-  AND NOT list_contains(coalesce(tags, []), 'gm')
-ORDER BY name.full COLLATE NOCASE
-```
-
-## Ways In
-
-A party can arrive by sea at Pelagora, overland from Viléria with students bound for the academies, down from [[place-velanthrgn|Velanthia]], or across the eastern hills from [[place-byzariargn|Bizaria]], the cousin country that took the caravan road where Helionis took philosophy. A Helionite character belongs to a city-state before anything else, then to a household, an academy, a temple office, a patron family, a ship's crew or a cult. A foreign character is most easily a student, a sojourner trader, a sailor, a mercenary hired for a war between city-states, or a scholar come to consult a library.
-
-At the first agorin, ask three questions: **Which city-state's law are you standing under? Who will speak for you in its assembly? What can you defend in public?** The answers give a party its patron, its standing and its first argument.
-
-Campaigns start well from a contest. A city-state needs a team for the games and its best wrestler has broken his arm. A playwright's patron family wants the rival family's production to fail on the night. A magistrate cannot leave his city until his accounts balance, and someone has made sure they never will. An ambassador must reach a city-state its own city-state is at war with, and needs escorts who are not citizens of either. A student of the College of Ethics has found a manuscript that may prove an Order theorem was argued first in a different college, by someone who also argued about justice.
-
-Three adventures begin here, one at the Sanctuary of the Games, one in Kostaros and on the quays of Mirtelos, and one in the Library of Thirenae:
-
-- The herald chosen to speak the season's truce words is found dead at the heralds' altar on the morning the Games open, and the bench of arbiters must name the guilty before the Games close.
-- The last grain ship of the sailing year is three weeks late to Kostaros, and the assembly votes in ten days on taking the grain contract from the house whose ship it is.
-- A codex vanishes from the Library of Thirenae the night before a student's find in it can be witnessed, and in seven days the Epistémion's common assembly hears the loss and the Order's petition to close the library's presses of arcane theory.
-
-:::secret {title="Scenarios that begin here"}
-The three adventures run as these scenarios, in the order listed:
-
-- [[scenario-gmssnsnctry|The Games Season at the Sanctuary]]{.show}
-- [[scenario-mptyhldkstrs|The Empty Hold]]{.show}
-- [[scenario-scndwtnsthrn|The Second Witness]]{.show}
-  :::
-
-:::secret {title="The sharpest tool"}
-**For the GM:** The sharpest tool Helionis offers is that every decision is public and every city-state is sovereign. A party that wins an argument in one agorin has made an enemy who will be in the next one, and a decree that binds one city-state means nothing over the pass. The shared festivals bring rival city-states to one sacred site, where taking part is a duty to the gods, and that duty is the one thing the party can count on both sides to honor.
+::: {.verse form=precepts work=listen lang=helo}
+Akrotharin anerith, heir rhéthasin telesth‼/
+Heir menarin edheth makrir khronin./
+Akrotharin anerith, heir uf rhéthasin‼/
+Heir menarin ethel makrir khronin./
 :::
 
-## Where to Read Next
+## Gods, games and the dead
 
-- [[place-helionis|Helionis]] for the country, its gods, its magic and its history
-- [[affiliation-ctysttshlns|City-States of Helionis]] for the constitutions, the offices and the ladder of standing
-- [[lore-helioniteclt|Helionite]] for what a Helionite holds a person owes
-- [[affiliation-thyrenae|Thirenae]], [[affiliation-pelagora|Pelagora]] and [[affiliation-kalydria|Kalidria]] for the three leading city-states, and [[affiliation-theradon|Theradon]], [[affiliation-athenikos|Ghenthos]], [[affiliation-korinthea|Marthelea]] and [[affiliation-kostaros2|Kostaros]] for the other four
-- [[affiliation-panepistmm|The Epistémion]], [[lore-panepistfnd|its founding]] and [[affiliation-ordoarcanis|the Thordimalon]] for the academies and the order that grew out of them
-- [[lore-helionscnq|The Conquest of Helionis]] for the war that ended the cities' freedom and began the Order
-- [[affiliation-arldnpnthn|The Aureldian Pantheon]] for the gods the city-states share
-- [[skill-helonclng|Helonik]] for the tongue of the theater and its naming traditions
-- [[place-heladrgn|Hellád]] for the wider country, and [[place-byzariargn|Bizaria]] for the cousins to the east
+A priesthood can be a civic office. Priests of the [[affiliation-ardavon|Keeper of the Gates]] witness oaths. In [[place-korinthea2|Marthelea]]{lang="helo"} priest-judges hear cases at the [[place-tmplrdvn|god's temple]]. A merchant and a noble can bring a quarrel over honor there. The temple decides what the city's rules mean in the case before it.
 
-## Glossary
+At [[place-gamessanct|The Sanctuary of the Games]], heralds swear a truce. Cities that fight over a pass can send runners to race together and wrestlers to meet under the same rules. The days of competition include ritual, theater and feasting. A singer from each city tells the story of its founding ship. [Thirenae]{lang="helo"} sends [[lore-keelburning|The Burning of the Keel]].
 
-Ardin, Solden and Bit are loanwords from [[lore-vylarianclt#glossary|Viléria]].
+Even at war a herald is inviolable. After a battle the loser's herald walks onto the field under truce and asks for the dead. The warden of crossings records the field, the day, the bodies requested and the bodies returned. [[lore-firstasking|The Herald Who Asked for the Dead]] gives the words of the request.
 
-## Everything in Helionis {#everything-in-helionis}
+For worship in a smaller company, the [[affiliation-mystrshlns|Mysteries of Helionis]] offer their initiates teachings in stages. Membership in some of these societies carries political influence too.
 
-The lists below are built from the notes themselves. Together they name every polity, culture, region, settlement and site of Helionis, and a note written later joins them without an edit to this guide.
+## Where can I study magic?
+
+The [[affiliation-panepistmm|Epistémion]]{lang="helo"} is a federation of schools with its original seat at [Thirenae]{lang="helo"}. The [[affiliation-cllgofethcs|College of Ethics]] belongs to it. The college that studied magic became the [[affiliation-ordoarcanis|Thordimalon]]{lang="vyl"}, also called the Arcane Order.
+
+**Check the local agreement before you teach or study magic outside the Order.** Several cities allow unlicensed study of theory. Permission to debate a spell gives you no license to cast it. In [Thirenae]{lang="helo"} and [[place-theradon2|Theradon]]{lang="helo"}, a magistrate called the Reader of the Line can rule on a single act. The city draws the Reader's name by lot from teachers who hold no license from the Order.
+
+Suppose a pupil asks you to show that your calculation works. Before you give a demonstration, read [[lore-heladconcordat|the Concordat of Theory]]. A practitioner without a license can face [[affiliation-sekran|The Arcane Inquisition]].
+
+## A Character from Here {#a-character-from-here}
+
+Whose support do you need in the assembly? Choose a beginning or roll a d4 for an example. A visiting student needs a citizen to speak for them.
+
+| d4  | A beginning                                                                                    | Your choice                                                             |
+| --- | ---------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------- |
+| 1   | You row a war galley. Your bench mate wants you to back a war in the assembly.                 | What must the speakers promise before you vote to go?                   |
+| 2   | You learned your letters keeping your uncle's workshop accounts. He's running short of timber. | Will you question the price in public if it costs him a customer?       |
+| 3   | You trained as a companion and can put a difficult question into a dinner song.                | Your old teacher and your patron disagree. Whose case do you sing?      |
+| 4   | You crossed the sea to study medicine. You can copy a damaged manuscript.                      | Your tutor wants you to stay another year. Who at home needs your care? |
+
+For a household and an education see [[lore-helioniteclt#house-clan-and-friends|growing up in a city-state]]. Jump to [greetings and prices](#before-you-go), [local offices](#glossary) or the [directory](#everything-in-helionis).
+
+## Before You Go {#before-you-go}
+
+**Introductions.** Name your city. Give your own name and your family name. Friends shorten the given name to its first two syllables and keep the stress. Use the full name or the office until you're invited to do otherwise. See [[skill-helonclng#naming-traditions|Helonik names]] and the [[doc-titlelexcn|Title Lexicon]].
+
+| Occasion          | Say                               | Meaning         |
+| ----------------- | --------------------------------- | --------------- |
+| Meeting           | [Khaireth]{lang="helo"}           | Hello.          |
+| Receiving a guest | [Kelir hikathin]{lang="helo"}     | Welcome.        |
+| Giving thanks     | [Dorasirarin thu]{lang="helo"}    | Thank you.      |
+| Answering thanks  | [Aneghir dorasin]{lang="helo"}    | You're welcome. |
+| Parting           | [Érkharin in sothin]{lang="helo"} | Go safely.      |
+
+Say [Pelagora]{lang="helo"} (peh-lah-GOH-rah) and [Kalidria]{lang="helo"} (kah-lee-DREE-ah). You can start [Khaireth]{lang="helo"} with the same sound as [Kalidria]{lang="helo"}. See [[doc-prnncthlrn|Pronouncing Thalorna]].
+
+**In company.** Address a [hetairin]{lang="helo"} as a trained companion. Calling her a courtesan is an insult. If you have a grievance, give the other party a chance to answer before witnesses. Concealing an injury compounds the wrong.
+
+**Money.** A common inn meal costs 4–8 silver Bits, the wages of a day of common labor. A bed costs 8–16 Bits. Eight Bits make a silver [Ardin]{lang="vyl"}. One gold [Solden]{lang="vyl"} is worth 160 [Ardin]{lang="vyl"}.
+
+**On the road.** Summers are hot and dry, winters mild and rainy. A valley road over a pass can take you into another city-state's jurisdiction. Check local rules again, especially before teaching magic. Give a herald safe passage even if the city that sent him is at war with yours.
+
+## Seven cities to choose from {#seven-cities}
+
+**For a berth**, sail into [Pelagora]{lang="helo"}. [[affiliation-pelagora|Its citizens]] vote on war and trade and serve in the fleet or militia. In the [[affiliation-kostaros2|City-State of Kostaros]], the coastal strip includes both [[place-kostaros2|Kostaros]]{lang="biza"} and [[place-myrtillos|Mirtelos]]{lang="helo"}. Check a ship's destination carefully. The [Bizarian]{lang="biza"} port also called [[place-kostaros|Kostaros]]{lang="biza"} is a separate town founded by the city-state.
+
+**For a manuscript**, go inland to the [[place-thyrnelbrry|Library of Thirenae]]. A council of senior scholars and heads of old families governs [[affiliation-thyrenae|Thirenae]]{lang="helo"}. The city honors [[lore-marendasdty|Marendas]]{lang="biza"}, keeper of wisdom. In [[affiliation-theradon|Theradon]]{lang="helo"} teachers and pupils debate in hillside colonnades. Its libraries hold some of the oldest texts in the west.
+
+**For a play**, get to [[affiliation-kalydria|Kalidria]]{lang="helo"} before the festival fills the inns. Patron families compete to fund productions. The city honors [[lore-zunelasdty|Zunelas]]{lang="vyl"}, patron of artists. Watch [[lore-unreceived|The Unreceived]] for a quarrel with [[affiliation-korinthea|Marthelea]]{lang="helo"} played out on the stage.
+
+**For public service**, compare the temple courts of [Marthelea]{lang="helo"} with [[place-athenikos2|Ghenthos]]{lang="helo"}. The [[affiliation-athenikos|city-state]] names each year for its presiding officer, the [arsir]{lang="helo"}. Learn whose name to look for before trying to date an account.
+
+## Glossary {#glossary}
+
+A **sojourner** is a resident foreigner with an annual oath. The **auditor's hold** keeps a magistrate in town until the accounts are cleared and the priest takes back the oath.
+
+```sql {layout=glossary section-level=3}
+SELECT * FROM terms WHERE owner = 'thalorna-note-lore-helioniteclt' AND common
+```
+
+See [[lore-helioniteclt#glossary|the full cultural glossary]], [[lore-vylarianclt#glossary|Vilérian money words]] and the [[skill-helonclng#lexicon|Helonik Lexicon]].
+
+## Read On {#read-on}
+
+What do the schools teach about death?
+: Start with [[lore-silentdinner|The Dinner of the Silent Passage]] on the fate of the dead.
+
+Why does a free city strike imperial money?
+: Read [[lore-helionscnq|The Conquest of Helionis]] and [[affiliation-ctysttshlns#history|the history of the cities]]. For the academies see [[lore-panepistfnd|The Founding of the Epistémion]].
+
+Who feeds the towns?
+: Try [[lore-terracemsrs|The Measures of the Terraces]] for the farmer's year and [[place-helionis#hinterland|the country beyond the walls]].
+
+**For the Game Master** · [[doc-helionisgm|Helionis (GM)]]
+
+## Everything in [Helionis]{lang="helo"} {#everything-in-helionis}
+
+Go to [polities](#helionis-polities) · [cultures and peoples](#helionis-cultures) · [regions](#helionis-regions) · [cities and towns](#helionis-towns) · [sites and features](#helionis-sites) · [associations and houses](#helionis-associations) · [people](#helionis-people).
 
 ### Polities {#helionis-polities}
 
-Helionis is a confederation of independent city-states. The confederation is listed first, and the city-states follow in their own section.
+[Helionis]{lang="helo"} is a confederation of independent city-states. The confederation is listed first, and the city-states follow in their own section.
 
 ```sql {section-level=4}
 WITH RECURSIVE edges(parent, addr) AS (
   SELECT unnest(c.data.parents), c.address.canonical
   FROM notes c
-  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+  WHERE c.type = 'place' AND c.state = 'full' AND c.documents IS NULL AND NOT list_contains(coalesce(c.tags, []), 'gm')
 ),
 lands(addr) AS (
   SELECT r.address.canonical
   FROM notes r
-  WHERE r.type = 'place' AND r.shortcode = 'helionis' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  WHERE r.type = 'place' AND r.shortcode = 'helionis' AND r.state = 'full' AND r.documents IS NULL AND NOT list_contains(coalesce(r.tags, []), 'gm')
   UNION
   SELECT e.addr
   FROM edges e
@@ -236,14 +198,14 @@ lands(addr) AS (
 pedges(child, parent) AS (
   SELECT p.address.canonical, unnest(p.data.parents)
   FROM notes p
-  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND NOT list_contains(coalesce(p.tags, []), 'gm')
+  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND p.state = 'full' AND p.documents IS NULL AND NOT list_contains(coalesce(p.tags, []), 'gm')
 ),
 polities(addr, doc, range) AS (
   SELECT p.address.canonical, p.documentation, p.data.range
   FROM notes p
   WHERE p.type = 'affiliation'
     AND p.subType = 'polity'
-    AND NOT list_contains(coalesce(p.tags, []), 'gm')
+    AND p.state = 'full' AND p.documents IS NULL AND NOT list_contains(coalesce(p.tags, []), 'gm')
 ),
 ranges(addr, member) AS (
   SELECT addr, unnest(range)
@@ -253,7 +215,7 @@ landnotes(addr, government) AS (
   SELECT l.address.canonical, l.data.government
   FROM notes l
   JOIN lands ON l.address.canonical = lands.addr
-  WHERE NOT list_contains(coalesce(l.tags, []), 'gm')
+  WHERE l.state = 'full' AND l.documents IS NULL AND NOT list_contains(coalesce(l.tags, []), 'gm')
 ),
 touches(addr) AS (
   SELECT p.addr
@@ -268,6 +230,7 @@ strays(addr) AS (
   SELECT r.addr
   FROM ranges r
   JOIN notes o ON o.address.canonical = r.member
+    AND o.state = 'full' AND o.documents IS NULL AND NOT list_contains(coalesce(o.tags, []), 'gm')
   WHERE o.address.canonical NOT IN (SELECT addr FROM lands)
 ),
 held(addr) AS (
@@ -284,13 +247,13 @@ inland(addr) AS (
 ),
 tiered AS (
   SELECT p.address.slug AS slug, p.name.full AS pname, p.nameSort AS psort, p.description AS overview,
-         coalesce(p.data.territorial_population.apparent, p.data.territorial_population.actual) AS people,
+         p.data.territorial_population.apparent AS people,
          CASE WHEN coalesce(len(p.data.parents), 0) > 0 THEN 2 ELSE 1 END AS tier
   FROM notes p
   JOIN inland ON p.address.canonical = inland.addr
   WHERE p.type = 'affiliation'
     AND p.subType = 'polity'
-    AND NOT list_contains(coalesce(p.tags, []), 'gm')
+    AND p.state = 'full' AND p.documents IS NULL AND NOT list_contains(coalesce(p.tags, []), 'gm')
 )
 SELECT CASE tier WHEN 1 THEN 'The confederation' ELSE 'The city-states' END AS _section,
        slug AS _ref,
@@ -303,18 +266,16 @@ ORDER BY tier, psort COLLATE NOACCENT.NOCASE
 
 ### Cultures and peoples {#helionis-cultures}
 
-Each culture listed here has its own note, with its customs and names.
-
 ```sql
 WITH RECURSIVE edges(parent, addr) AS (
   SELECT unnest(c.data.parents), c.address.canonical
   FROM notes c
-  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+  WHERE c.type = 'place' AND c.state = 'full' AND c.documents IS NULL AND NOT list_contains(coalesce(c.tags, []), 'gm')
 ),
 lands(addr) AS (
   SELECT r.address.canonical
   FROM notes r
-  WHERE r.type = 'place' AND r.shortcode = 'helionis' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  WHERE r.type = 'place' AND r.shortcode = 'helionis' AND r.state = 'full' AND r.documents IS NULL AND NOT list_contains(coalesce(r.tags, []), 'gm')
   UNION
   SELECT e.addr
   FROM edges e
@@ -323,14 +284,14 @@ lands(addr) AS (
 pedges(child, parent) AS (
   SELECT p.address.canonical, unnest(p.data.parents)
   FROM notes p
-  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND NOT list_contains(coalesce(p.tags, []), 'gm')
+  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND p.state = 'full' AND p.documents IS NULL AND NOT list_contains(coalesce(p.tags, []), 'gm')
 ),
 polities(addr, doc, range) AS (
   SELECT p.address.canonical, p.documentation, p.data.range
   FROM notes p
   WHERE p.type = 'affiliation'
     AND p.subType = 'polity'
-    AND NOT list_contains(coalesce(p.tags, []), 'gm')
+    AND p.state = 'full' AND p.documents IS NULL AND NOT list_contains(coalesce(p.tags, []), 'gm')
 ),
 ranges(addr, member) AS (
   SELECT addr, unnest(range)
@@ -340,7 +301,7 @@ landnotes(addr, government) AS (
   SELECT l.address.canonical, l.data.government
   FROM notes l
   JOIN lands ON l.address.canonical = lands.addr
-  WHERE NOT list_contains(coalesce(l.tags, []), 'gm')
+  WHERE l.state = 'full' AND l.documents IS NULL AND NOT list_contains(coalesce(l.tags, []), 'gm')
 ),
 touches(addr) AS (
   SELECT p.addr
@@ -355,6 +316,7 @@ strays(addr) AS (
   SELECT r.addr
   FROM ranges r
   JOIN notes o ON o.address.canonical = r.member
+    AND o.state = 'full' AND o.documents IS NULL AND NOT list_contains(coalesce(o.tags, []), 'gm')
   WHERE o.address.canonical NOT IN (SELECT addr FROM lands)
 ),
 held(addr) AS (
@@ -375,17 +337,19 @@ SELECT k.address.slug AS _ref,
 FROM notes k
 WHERE k.type = 'lore'
   AND k.subType = 'culture'
-  AND NOT list_contains(coalesce(k.tags, []), 'gm')
+  AND k.state = 'full' AND k.documents IS NULL AND NOT list_contains(coalesce(k.tags, []), 'gm')
   AND k.address.canonical IN (
     SELECT x.data.culture
     FROM notes x
     JOIN lands ON x.address.canonical = lands.addr
     WHERE x.data.culture IS NOT NULL
+      AND x.state = 'full' AND x.documents IS NULL AND NOT list_contains(coalesce(x.tags, []), 'gm')
     UNION
     SELECT y.data.culture
     FROM notes y
     JOIN inland ON y.address.canonical = inland.addr
     WHERE y.data.culture IS NOT NULL
+      AND y.state = 'full' AND y.documents IS NULL AND NOT list_contains(coalesce(y.tags, []), 'gm')
   )
 ORDER BY k.nameSort COLLATE NOACCENT.NOCASE
 ```
@@ -398,12 +362,12 @@ Each region is listed under the polity that governs it.
 WITH RECURSIVE edges(parent, addr) AS (
   SELECT unnest(c.data.parents), c.address.canonical
   FROM notes c
-  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+  WHERE c.type = 'place' AND c.state = 'full' AND c.documents IS NULL AND NOT list_contains(coalesce(c.tags, []), 'gm')
 ),
 lands(addr) AS (
   SELECT r.address.canonical
   FROM notes r
-  WHERE r.type = 'place' AND r.shortcode = 'helionis' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  WHERE r.type = 'place' AND r.shortcode = 'helionis' AND r.state = 'full' AND r.documents IS NULL AND NOT list_contains(coalesce(r.tags, []), 'gm')
   UNION
   SELECT e.addr
   FROM edges e
@@ -412,7 +376,7 @@ lands(addr) AS (
 grp(addr, label) AS (
   SELECT p.address.canonical, p.name.full
   FROM notes p
-  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND NOT list_contains(coalesce(p.tags, []), 'gm')
+  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND p.state = 'full' AND p.documents IS NULL AND NOT list_contains(coalesce(p.tags, []), 'gm')
 )
 SELECT coalesce(grp.label, 'Under no single polity') AS _section,
        r.address.slug AS _ref,
@@ -421,9 +385,10 @@ SELECT coalesce(grp.label, 'Under no single polity') AS _section,
 FROM notes r
 JOIN lands ON r.address.canonical = lands.addr
 LEFT JOIN notes g ON r.data.government IN (g.address.canonical, g.documentation)
+  AND g.state = 'full' AND g.documents IS NULL AND NOT list_contains(coalesce(g.tags, []), 'gm')
 LEFT JOIN grp ON grp.addr = g.address.canonical
 WHERE r.type = 'place' AND r.subType = 'region' AND r.shortcode <> 'helionis'
-  AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  AND r.state = 'full' AND r.documents IS NULL AND NOT list_contains(coalesce(r.tags, []), 'gm')
 ORDER BY (grp.label IS NULL), grp.label COLLATE NOACCENT.NOCASE, r.nameSort COLLATE NOACCENT.NOCASE
 ```
 
@@ -435,12 +400,12 @@ Each settlement is listed under the polity that governs it, largest first. The W
 WITH RECURSIVE edges(parent, addr) AS (
   SELECT unnest(c.data.parents), c.address.canonical
   FROM notes c
-  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+  WHERE c.type = 'place' AND c.state = 'full' AND c.documents IS NULL AND NOT list_contains(coalesce(c.tags, []), 'gm')
 ),
 lands(addr) AS (
   SELECT r.address.canonical
   FROM notes r
-  WHERE r.type = 'place' AND r.shortcode = 'helionis' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  WHERE r.type = 'place' AND r.shortcode = 'helionis' AND r.state = 'full' AND r.documents IS NULL AND NOT list_contains(coalesce(r.tags, []), 'gm')
   UNION
   SELECT e.addr
   FROM edges e
@@ -449,7 +414,7 @@ lands(addr) AS (
 grp(addr, label) AS (
   SELECT p.address.canonical, p.name.full
   FROM notes p
-  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND NOT list_contains(coalesce(p.tags, []), 'gm')
+  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND p.state = 'full' AND p.documents IS NULL AND NOT list_contains(coalesce(p.tags, []), 'gm')
 )
 SELECT coalesce(grp.label, 'Under no single polity') AS _section,
        r.address.slug AS _ref,
@@ -459,14 +424,15 @@ SELECT coalesce(grp.label, 'Under no single polity') AS _section,
             ELSE format('{:,}', r.data.population.apparent::BIGINT) END AS "Population",
        (SELECT string_agg('[[' || w.address.slug || '|' || w.name.full || ']]', ', ' ORDER BY w.nameSort)
         FROM notes w
-        WHERE list_contains(r.data.parents, w.address.canonical) AND NOT list_contains(coalesce(w.tags, []), 'gm')) AS "Within",
+        WHERE list_contains(r.data.parents, w.address.canonical) AND w.state = 'full' AND w.documents IS NULL AND NOT list_contains(coalesce(w.tags, []), 'gm')) AS "Within",
        r.description AS "Overview"
 FROM notes r
 JOIN lands ON r.address.canonical = lands.addr
 LEFT JOIN notes g ON r.data.government IN (g.address.canonical, g.documentation)
+  AND g.state = 'full' AND g.documents IS NULL AND NOT list_contains(coalesce(g.tags, []), 'gm')
 LEFT JOIN grp ON grp.addr = g.address.canonical
 WHERE r.type = 'place' AND (r.subType = 'district' OR (r.subType = 'settlement' AND r.data.type IN ('metropolis', 'city', 'town')))
-  AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  AND r.state = 'full' AND r.documents IS NULL AND NOT list_contains(coalesce(r.tags, []), 'gm')
 ORDER BY (grp.label IS NULL), grp.label COLLATE NOACCENT.NOCASE, r.data.population.apparent DESC NULLS LAST, r.nameSort COLLATE NOACCENT.NOCASE
 ```
 
@@ -478,12 +444,12 @@ Ruins, landmarks, natural features and buildings of the land, by kind.
 WITH RECURSIVE edges(parent, addr) AS (
   SELECT unnest(c.data.parents), c.address.canonical
   FROM notes c
-  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+  WHERE c.type = 'place' AND c.state = 'full' AND c.documents IS NULL AND NOT list_contains(coalesce(c.tags, []), 'gm')
 ),
 lands(addr) AS (
   SELECT r.address.canonical
   FROM notes r
-  WHERE r.type = 'place' AND r.shortcode = 'helionis' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  WHERE r.type = 'place' AND r.shortcode = 'helionis' AND r.state = 'full' AND r.documents IS NULL AND NOT list_contains(coalesce(r.tags, []), 'gm')
   UNION
   SELECT e.addr
   FROM edges e
@@ -494,12 +460,34 @@ SELECT r.address.slug AS _ref,
        r.subType AS "Kind",
        (SELECT string_agg('[[' || w.address.slug || '|' || w.name.full || ']]', ', ' ORDER BY w.nameSort)
         FROM notes w
-        WHERE list_contains(r.data.parents, w.address.canonical) AND NOT list_contains(coalesce(w.tags, []), 'gm')) AS "Within",
+        WHERE list_contains(r.data.parents, w.address.canonical) AND w.state = 'full' AND w.documents IS NULL AND NOT list_contains(coalesce(w.tags, []), 'gm')) AS "Within",
        r.description AS "Overview"
 FROM notes r
 JOIN lands ON r.address.canonical = lands.addr
 WHERE r.type = 'place'
   AND r.subType IN ('site', 'feature', 'structure', 'route')
-  AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  AND r.state = 'full' AND r.documents IS NULL AND NOT list_contains(coalesce(r.tags, []), 'gm')
 ORDER BY r.subType, r.nameSort COLLATE NOACCENT.NOCASE
+```
+
+### Associations and houses {#helionis-associations}
+
+```sql
+SELECT n.address.slug AS _ref, n.name.full AS "Association or house", n.subType AS "Kind"
+FROM notes n
+WHERE n.type = 'affiliation' AND n.subType <> 'polity'
+  AND n.data.culture = 'thalorna-note-lore-helioniteclt'
+  AND n.state = 'full' AND n.documents IS NULL AND NOT list_contains(coalesce(n.tags, []), 'gm')
+ORDER BY n.subType, n.nameSort COLLATE NOACCENT.NOCASE
+```
+
+### People {#helionis-people}
+
+```sql
+SELECT n.address.slug AS _ref, n.name.full AS "Person", n.data.occupation AS "Occupation"
+FROM notes n
+WHERE n.type = 'being' AND n.subType IN ('npc', 'character')
+  AND n.data.culture = 'thalorna-note-lore-helioniteclt'
+  AND n.state = 'full' AND n.documents IS NULL AND NOT list_contains(coalesce(n.tags, []), 'gm')
+ORDER BY n.nameSort COLLATE NOACCENT.NOCASE
 ```

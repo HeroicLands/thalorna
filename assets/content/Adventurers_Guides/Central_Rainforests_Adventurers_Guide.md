@@ -3,132 +3,196 @@ shortcode: rainforestadvguide
 name: {full: Central Rainforests Adventurer's Guide}
 type: doc
 subType: settingguide
-description: A short player and GM introduction to the Central Rainforests, the two rivers, ten of its tribes, with nothing above any of them, the Leopard King's gifts and the ways a campaign begins there.
+description: "A girl finds her father's knife on the leader's doorstep. Learn what to offer at the falls, where to hire a guide and when to tell your hosts why you came."
 tags: []
 data: {packFolder: adventurersguides, culture: bikoclt}
 ---
 
-> The two dugouts met at the bend after dark, nose to nose in a channel too narrow for both.
+> The knife on the doorstep was the one her father had carried for three years. She knew the little piece of white bone he had set into the handle where it split.
 >
-> Mist lay on the Old River. The canoe coming down held six paddlers and a load of honey and ivory under leaf covers. A woman sat in the bow with a northern glass bead in her ear. The canoe coming up held five paddlers and a man standing, one hand on the gunwale, who was a Morola. A foreigner rode in the downstream boat. He heard the two bows touch with a dull knock.
+> "You left your knife," she said.
 >
-> Nobody spoke. The frogs along both banks had stopped. Somewhere under the black water between the boats, something large turned over and did not come up.
+> Her father was halfway across the clearing. He turned and waited for her.
 >
-> "Who goes back?" the foreigner whispered.
+> "I left it where I meant to."
 >
-> "Not me," the woman said, without heat. She rested a hand on the leaf covers. "This is Lihola honey. I do not tell the Morola what to do."
+> At the other end of the clearing a woman came out of her house with a string of blue beads. She took her time crossing in the heat. A baby rode on her hip and kept trying to put the beads in his mouth.
 >
-> "And he?"
+> She laid them beside the knife.
 >
-> "He does not tell the Lihola."
+> The girl looked back at the door. The man who had given her father the knife was sitting just inside it.
 >
-> Both crews sat with their paddles across their knees. Eyes shone in the branches overhead and went out.
+> "How are you going to cut the cane?" she asked.
 >
-> Then the woman took a bowl of smoked fish from the bottom of the boat and held it out across the water. The man looked at the bowl for a long time. He took it.
->
-> His canoe slid back and aside, not one hand's breadth farther than it needed to. The honey passed. Nobody had said who gave way, and the mist closed over the place.
+> "I was hoping you'd lend me yours."
 
-_From [[lore-bikoclt|the Biko]], [[affiliation-liholatribe|the Lihola Tribe]] and [[affiliation-morolatribe|the Morola Tribe]]._
+From the [[lore-pewayeclt|Edge-people]] and [[lore-bikoclt|The Forest Peoples]].
 
-The bend in the story is on the Old River, the same river you come down by dugout before sunrise.
+The man in the doorway is losing his place as leader. Among the [Pewaye]{lang="ekpe"}, the people who guard the edge of the forest, a leader buys support with gifts. Keep the knife and you owe him your voice in council. Return it to his door and you withdraw your support. How much would you have to disagree with him to give up the best tool you own?
 
-> The dugout comes around a bend in the gray before sunrise, and the river bank rises on your left like a wall of wet green. Mist lies on the water in rags. Pole-and-thatch houses stand raised a little off the ground along the top of the bank, and below them a man is lifting a basket-trap out of a weir with both arms, the water running off his wrists. A woman beside him is slitting fish with a shell and dropping the first one of the catch back into the current without looking at it. Smoke rises from three fires. Somewhere behind the houses a child laughs and is hushed, and a hornbill goes over with a sound like a rusty gate.
->
-> The man sets the trap down on the bank and comes to the water's edge with his hands open and empty. He is slender, with a northern glass bead in one ear and the dark callus of a paddle across both palms. "_Melibo nudi_," he says, which welcomes an arrival, and then, in the same breath, "_Nimo Kobolu Lihola kedi_": I am Kobolu of the Lihola. He is [[being-kobolulihola|Kobolu Lihola]], the trade-keeper of this camp, and he does not ask what you want. He sets a bowl of smoked fish and a gourd of river water on the bank beside your boat, and waits until you have taken both.
+The [[place-cntrlrnfrsts|Central Rainforests]] stretch across the middle of [[place-xerathia|Zerathia]]. You can travel from one end to the other speaking the same language. Take a gift up the [[place-luwabolu|Old River]] and the question of who owes whom changes at almost every landing.
 
-The [[place-cntrlrnfrsts|Central Rainforests]] are a belt of unbroken equatorial jungle across the middle of [[place-xerathia|Zerathia]], between the fertile north and the savannahs of the south. Two rivers carry what traffic there is: the [[place-luwabolu|Luwa Bolu]], the Old River, runs north through a gorge and out of the forest, and the [[place-luwagbasa|Luwa Gbasa]], the Dark River, runs south through black water into flooded forest. Between them lies country that no outsider has mapped, held by tribes of a few hundred people each.
+The [[affiliation-liholatribe|Lihola Tribe]] sends honey and ivory downstream. The [[affiliation-morolatribe|Morola Tribe]] carries boats and cargo past the falls. At the landing they agree on a share of the load before anyone lifts a boat.
 
-**The one thing to understand first: nothing stands above the tribe.** There is no king in the forest, no council of tribes and no law that runs from one river to the next. A tribe is a few bands that follow one leader, and each leader is made in the tribe's own way. A trader who speaks for a village at the landing is not its leader, and a leader who hands out gifts is not its chief. Alliances, feasts and marriages between tribes are events, and they do not last as institutions.
+At a [Lihola]{lang="ekpe"} landing you're already a guest. The [Lihola]{lang="ekpe"} say [[lore-luwandoclt#what-the-forest-is|the river brought you]], and the river expects its guests to be fed. You get food and shelter for three nights before anyone asks your business.
 
-## What You Meet First
+If you grew up among these river-keepers, you know the first fish of every catch goes back. A child earns [[lore-luwandoclt#the-four-standings-and-the-leader|a voice in the band]] by catching a fish alone and returning it to the river.
 
-The forest peoples are the [[lore-bikoclt|Biko]], and they speak one small tongue, [[skill-ekpelulng|Ekpelu]], in four traditions that look alike from outside and differ greatly from within. The [[lore-luwandoclt|Luwando]] keep the rivers and make you a guest of the river for three nights. The [[lore-yesomaclt|Yesoma]] move through the deep interior and are met by chance, on a trail, before they are gone. The [[lore-kubindoclt|Kubindo]] keep a spirit-court each, and a stranger moves through their country like a guest in a house with many rooms. The [[lore-pewayeclt|Pewaye]] hold the northern and southern edges and trade with everyone. The [[lore-gorgfolkclt|Gorge-folk]] belong to none of the four: they carry canoes around the rapids for a share.
+## At a Glance {#at-a-glance}
 
-Every tribe has the same four standings: dependents, members, elders and one leader. You are a dependent until a tribe takes you in, and a tribe takes you in slowly.
+Where
+: Between the fertile north and the southern grasslands. About 250,000 people live in the region. The [[place-luwabolu|Luwa Bolu]]{lang="ekpe"}, or Old River, flows north through a gorge. The [[place-luwagbasa|Luwa Gbasa]]{lang="ekpe"}, or Dark River, runs south into flooded forest.
 
-## Where to Go
+Who decides
+: A band shares a fire. A few bands make a tribe. No king rules the whole forest. Each tribe settles its own affairs. Ask the trade-keeper for a guide and the local leader about a quarrel over fishing grounds.
 
-The [[affiliation-liholatribe|Lihola Tribe]] hold the upper Old River from [[place-liholacamp|Lihola Camp]], and its trade-keepers move the forest's honey and ivory to the gorge, where the [[affiliation-morolatribe|Morola Tribe]] at [[place-morolalanding|Morola Landing]] carry cargo around the falls for a share and grade every trader by how he paid. On the Dark River the [[affiliation-luwalatribe|Luwala Tribe]] keep the last camp below the drowned plain and turn boats back from [[place-drwndzgrt|the Drowned Ziggurat]]. The northern and southern edges are the [[affiliation-kirolatribe|Kirola Tribe]] and the [[affiliation-balolatribe|Balola Tribe]], where [[lore-okharinclt|Okharik]] herders and the [[affiliation-sengala|Sengala]] of the [[affiliation-nylbtrblntn|Nyáluba Tribal Nation]] bring iron, cloth and salt.
+Where to start
+: [[place-liholacamp|Lihola Camp]] for a fishing household, [[place-morolalanding|Morola Landing]] for work carrying boats and cargo past the rapids.
 
-At the head of the Old River, in a valley no map shows, a tribe fed by its neighbors' fear keeps [[place-lpdkngcrt|the Leopard King's Court]]. The deep interior holds [[place-slntclrng|the Silent Clearing]], where nothing grows.
+Trade
+: Honey, ivory and hides travel out. Iron, salt and cloth come back. Inherited friendships determine who deals with whom.
 
-## What Gets a Newcomer Into Trouble
+Speech and belief
+: People along both rivers speak [[skill-ekpelulng|Ekpelu]]{lang="ekpe"}. People keep memories in songs and spirit-posts. They have no script. The forest peoples agree that spirits live here. They disagree about what the spirits expect.
 
-- **Cutting out the middleman.** The forest trades through inherited friendships, and a merchant who deals past the trade-keeper meets disease, disappearance or a trade that quietly stops.
-- **Months, not years.** Fevers, fluxes and parasites kill outsiders who stay, whatever else they survive.
-- **The fourth day.** A Luwando host asks nothing for three nights, and on the fourth day the guest says what they want. Have an answer.
-- **The wrong river.** A forest person asked the way to the Ziggurat names a different river on purpose.
-- **A gift refused.** A tribe that offers or sends a gift is making a statement, and a refusal is an answer.
+The year
+: [[lore-commoncal|640 AF]] by the Vilérian calendar.
 
-## Crossing the Forest
+## Whose fire do you share?
 
-The forest is run by river stages and a clock, not by hexes. A stage is one reach of river, a day or two by dugout going down and twice that against the current, and each stage ends at a landing where a tribe decides what happens next.
+Among the [[lore-luwandoclt|River-keepers]], or [Luwando]{lang="ekpe"}, you belong to your mother's river even after you move away. You marry someone of another river. A husband comes to live with his wife's band. On the high banks families tend small gardens of plantain and roots, set basket traps and fish from dugouts cut from a single trunk.
 
-**River stages on the Old River, from the north.**
+The elders meet on the landing to name a leader. One objection from one elder sets a name aside. The leader settles disputes about fishing grounds and decides where the bands camp. The trade-keeper deals with visitors. The two jobs rarely fall to the same person.
 
-1. **The northern edge.** Low banks and river-posts, where the [[affiliation-kirolatribe|Kirola]] and the traders wait, and the least danger of the four stages.
-2. **The gorge.** Three falls and a carry around each, with the [[affiliation-morolatribe|Morola]] at the landings. Cargo and boats change hands here, and a crew that lost a load to the white water pays for the carry anyway.
-3. **The Lihola reach.** High banks, weirs of staked cane and plantain gardens behind thorn, safe from the rains and watched from the bank.
-4. **The upper stream.** Clear, fast water under unbroken canopy, with no landing and no host until the gift road.
+A stranger who stays after the third night starts as a dependent. The camp feeds you. To earn a voice in the band, give someone else the welcome that you received.
 
-Each stage takes one roll of the table below on the way in and one on the way out, and a night ashore takes another.
+### Honey season
 
-**The disease clock.** Keep a count of days the party has spent in the forest. The clock advances by one for every day ashore or afloat. A day the party rests inside a tribe's camp as its guest does not advance it, and so does not count toward the next roll. At the end of every tenth day each outsider makes a resistance roll that the Game Master sets for the party's condition. A failed roll starts one illness: [[affliction-malaria|malaria]] or [[affliction-dngfvr|dengue fever]] after nights ashore, [[affliction-typhfvr|typhoid fever]] or [[affliction-rivrblnd|river blindness]] after drinking unboiled river water. When both causes apply the Game Master picks from either pair, and a party that slept aboard and drank only boiled water makes no roll. With a guide who knows the forest the roll comes every twentieth day instead. The clock ends when the party leaves the forest at either edge, and a party past thirty days is a party whose members are being carried.
+The [[lore-yesomaclt|Canopy Foragers]], or [Yesoma]{lang="ekpe"}, keep neither gardens nor stores. Kin are the people eating at your fire. In honey season the bands come together to climb for combs. Couples meet there and decide which fire to share. A couple can go back and forth between their bands.
 
-**Hiring a guide.** A guide comes from the stage's tribe and is asked for through the trade-keeper, never directly. The fee is iron, cloth or salt, paid half at the landing and half on return, and the guide names the day the party must be back. A party that stays past that day is no longer the guide's concern. A guide leads only through the guide's own reach: at the next landing the party asks again, and the answer depends on how the last one went.
+In a hunt, men set a long curve of nets. Women and children beat the branches and shout to drive game into the mesh. The hunter whose net caught the animal divides the meat. Every member gets a share, including the hunter. Hoard food and your companions make fun of you until you give it up.
 
-**Gifts.** The [[affiliation-kirolatribe|Kirola]] and the [[affiliation-morolatribe|Morola]] expect a gift at the landing on the way in and a larger one on the way out. A Luwando host asks nothing for three nights, and on the fourth day the guest says what the party wants; a gift offered then is the party's own. Honey, salt and iron carry weight; coin does not. A gift that is refused is an answer, and the party gets no second chance on that stage until it has been asked a question it can answer.
+A child becomes a member by making a first kill in a net hunt and dividing it fairly. A guest earns a place when the band eats from the stranger's share without anyone remembering whose it was.
 
-**Encounters (d10).**
+The [Yesoma]{lang="ekpe"} think of the forest as a parent. When hunting fails they say the forest has fallen asleep. The men sing through the night to wake it. Those songs stay within the band.
 
-| d10 | Encounter                                                                                                                                      |
-| --- | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| 1   | A [[being-caiman\|caiman]] under the bank where the dugout is pulled up, or an [[being-anaconda\|anaconda]] in the reeds beside the water jar. |
-| 2   | A [[being-hppptms\|hippopotamus]] in the channel, which has not been paid and does not move aside.                                             |
-| 3   | A [[being-hwlrmnky\|howler monkey]] troop that speaks for the whole canopy for an hour and silences the guide.                                 |
-| 4   | A [[being-viper\|viper]] on the path or in the firewood.                                                                                       |
-| 5   | A nest of [[being-gntwsp\|giant wasps]] in a hollow trunk, found by whoever cuts it.                                                           |
-| 6   | A column of [[being-giantant\|giant ants]] across the trail, which the guide waits out and the party must too.                                 |
-| 7   | A [[being-xrthnfrs\|forest elephant]] herd moving through the cane, with a calf.                                                               |
-| 8   | A [[being-leopard\|leopard]] that follows the party for a day and a night and takes nothing.                                                   |
-| 9   | A tribe's gift sign (a knotted cord, a split bowl, a feather in the path) that the guide reads aloud.                                          |
-| 10  | A stranger on the river, who asks the party's business and whose answer to the same question is not the same twice.                            |
+### A gift you can give back
 
-## Ways In
+For the [[lore-pewayeclt|Edge-people]], or [Pewaye]{lang="ekpe"}, a family holds a stretch of the forest boundary. The people who want salt and knives from a neighboring camp also have to keep its cattle out of the gardens. A child earns a voice by going out alone to a camp or trading post and coming home.
 
-Kobolu needs two paddlers to take a load of ivory down to the Morola's gorge landings in the fish run, when no Lihola can be spared, and the iron he brings back is the camp's stock for the year. A salvage crew on the Dark River has sent a woman ashore with iron to buy a guide, and [[being-siniluwala|Sini Luwala]], leader of the Luwala, wants her turned away without a fight. [[being-danokirola|Dano Kirola]], leader of the Kirola, needs someone to carry an answer to a herders' headman whose cattle are on the edge, and [[being-sepobalola|Sepo Balola]], leader of the Balola, needs someone to ride to the Sengala post and learn why the iron is late.
+To compete for leadership, go beyond the forest edge and earn enough to bring back a gift for every member of the tribe. A measure of salt might be enough. Whoever gets the most people to accept a gift leads. You can refuse even if your whole family accepts. A leader whose door fills with returned gifts loses the position.
 
-A gift caravan for [[being-lpdkngldr|the Leopard King]] takes on porters on the gift road, a day short of the Court's valley, and an adventure starts there. At the Court [[being-dagbekpalula|Dagbe Kpalula]], the Speaker, tests each newcomer with small questions; [[being-ndokokpalula|Ndoko Kpalula]], the Court's war-leader, asks visitors what they saw on the Lower Terrace. In a temple drowned beneath the forest, withered hands turn bronze prayer-wheels without rest while the water around them keeps rising. Another adventure starts at the rim of the clearing.
+### At a spirit's court
 
-:::secret {title="Scenarios that begin here"}
-The adventures in this paragraph run as the scenarios [[scenario-trbtlpdkng|The Unseen King of the Spotted Court]]{.show} (the gift caravan), [[scenario-whlsdrwnzgrt|Hands That Never Stop Turning]]{.show} (the drowned temple) and [[scenario-hshcrclslnt|The Hush at the Heart of the Wood]]{.show} (the rim of the clearing).
-:::
+The [[lore-kubindoclt|Court-keepers]], or [Kubindo]{lang="ekpe"}, gather at their spirit's court at each new moon. One court forbids taking river fish. Another forbids lighting a fire in sight of its tree. The elder who keeps the court teaches its members where to step and what to leave alone. Ask before you light a cooking fire.
 
-## Where to Read Next
+People bring the sick to the court for a night. The keeper knows the plants of the place and asks what the visitor may have done to offend the spirit.
 
-- [[place-cntrlrnfrsts|The Central Rainforests]] for the land, its rivers and ten of its tribes
-- [[lore-bikoclt|The forest peoples]] and the four traditions, each with its own account of the others
-- [[affiliation-liholatribe|The Lihola]], [[affiliation-morolatribe|the Morola]] and [[affiliation-kpalulatribe|the Kpalula]] for the river, the gorge and the Court
-- [[skill-ekpelulng|Ekpelu]] for the tongue and its greetings
+## A Character from Here {#a-character-from-here}
+
+Whose fire do you come home to? Choose a household or roll a d4 for an example. The salt carrier comes from outside the forest.
+
+| d4  | Where do you belong?                                                                                                                    | Your choice                                                             |
+| --- | --------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------- |
+| 1   | You mend fish traps on your mother's river. Your husband comes from another one.                                                        | Which of his kin do you trust to guide you past the last familiar bend? |
+| 2   | You can climb for honey. Your sister wants to move her fire to another band at the gathering.                                           | Do you go with her or stay to teach her child to climb?                 |
+| 3   | You know every cattle trail across your family's stretch of forest edge. An elder offers you a fine iron knife in a bid for leadership. | Do you take the knife and give the elder your support?                  |
+| 4   | You carry salt for a trader from the north. Your partner taught you to balance a load on the steep trail past the falls.                | How much of the salt do you keep back for the return journey?           |
+
+Choose your [[lore-bikoclt#the-four-traditions|way of life]] and [[skill-ekpelulng#naming-traditions|personal and band names]]. Jump to [hospitality and hire](#before-you-go), [river travel](#crossing-the-forest), [words](#glossary) or the [directory](#everything-in-central-rainforests).
+
+## Before You Go {#before-you-go}
+
+**At the landing.** Give your personal name first and your band second, as [[being-kobolulihola|Kobolu Lihola]]{lang="ekpe"} does. [Kobolu]{lang="ekpe"} is a trade-keeper. Ask him for an introduction. Going around an inherited trading friendship can bring trade to a halt.
+
+| Occasion          | Say                        | Meaning         |
+| ----------------- | -------------------------- | --------------- |
+| Meeting           | [melibo]{lang="ekpe"}      | Hello.          |
+| Receiving a guest | [melibo nudi]{lang="ekpe"} | Welcome.        |
+| Asking            | [hibo pawa]{lang="ekpe"}   | Please.         |
+| Giving thanks     | [hibo sedu]{lang="ekpe"}   | Thank you.      |
+| Answering thanks  | [hibo hira]{lang="ekpe"}   | You're welcome. |
+| Parting           | [melibo nodi]{lang="ekpe"} | Goodbye.        |
+
+**Offering food.** Compare the [[skill-ekpelulng#a-clause-and-its-participants|words for giving and taking]] in these two examples.
+
+"[nimo nimohe pawa liho hira.]{lang="ekpe"}" _I give you fish._
+
+"[nimo nimohe hewa liho tadi.]{lang="ekpe"}" _I take fish from you._
+
+**Say the last vowel.** Say [Lihola]{lang="ekpe"} (lee-HOH-lah) and [Morola]{lang="ekpe"} (moh-ROH-lah). See [[doc-prnncthlrn|Pronouncing Thalorna]] and [[skill-ekpelulng#everyday-speech|everyday speech]], including how to ask forgiveness.
+
+**Bed and board.** With a [Luwando]{lang="ekpe"} host, say what you need on the fourth day. The camp can take you in, trade with you or send you on. You choose whether to offer a gift. The [[affiliation-kirolatribe|Kirola Tribe]] and [[affiliation-morolatribe|Morola Tribe]] expect a gift on arrival and a larger one on your way out. Bring honey, salt or iron. Coin counts for little.
+
+**Hiring a guide.** Ask through the trade-keeper at the landing. Pay in iron, cloth or salt, half at the start and half on return. Agree on the day you must be back. After that day the guide has no duty to you. A guide covers one stretch of river. Ask again at the next landing.
+
+**Staying well.** Boil river water and sleep aboard when you can. Fever and flux are serious dangers to visitors on a long journey. Check the bank for [[being-caiman|caimans]] before pulling up a dugout. Wait out a column of [[being-giantant|giant ants]] on a trail.
+
+## Crossing the Forest {#crossing-the-forest}
+
+A stage is a stretch of river. Allow one or two days by dugout downstream, or two to four upstream. At a landing, the local tribe decides what happens next. Coming in from the north on the Old River, you're paddling upstream.
+
+1. **The northern edge.** Low banks and river-posts, where the [[affiliation-kirolatribe|Kirola]]{lang="ekpe"} and the traders wait, and the least danger of the four stages.
+2. **The gorge.** Three falls and a carry around each, with the [[affiliation-morolatribe|Morola]]{lang="ekpe"} at the landings. Cargo and boats change hands here, and a crew that lost a load to the white water pays for the carry anyway.
+3. **The [Lihola]{lang="ekpe"} reach.** High banks, weirs of staked cane and plantain gardens behind thorn, safe from the rains and watched from the bank.
+4. **The upper stream.** Clear, fast water under unbroken canopy, with no landing and no host until the gift road. Neighboring tribes carry gifts along this path to [[place-lpdkngcrt|The Leopard King's Court]] so the sorcerer who rules there leaves them alone.
+
+The [[lore-gorgfolkclt|Gorge-folk]] stand outside the four traditions. Word of what you paid the porters travels to the next landing ahead of you.
+
+**Heading south?** The [[affiliation-luwalatribe|Luwala Tribe]] keeps the last camp below the drowned plain on the Dark River. Its people turn boats back from [[place-drwndzgrt|The Drowned Ziggurat]]. On the southern edge, the [[affiliation-balolatribe|Balola Tribe]] trades with the [[affiliation-sengala|Sengala]]{lang="nyal"} of the [[affiliation-nylbtrblntn|Nyáluba Tribal Nation]].
+
+The [[lore-flksenali|Senali]]{lang="sina"} also live between the rivers. See [[affiliation-nclvslmrst|Solmeristo]]{lang="sina"} in [[place-benttrails|the Bent Trails]] and [[affiliation-nclvtalvst|Talvesto]]{lang="sina"} at [[place-foglake|the lake]].
+
+## Glossary {#glossary}
+
+[Biko]{lang="ekpe"}
+: One of the people. Someone who speaks [Ekpelu]{lang="ekpe"} and keeps forest manners belongs.
+
+[tolu]{lang="ekpe"} and [wibo]{lang="ekpe"}
+: A dependent receives care. A member has a voice.
+
+[mbeli]{lang="ekpe"} and [kpaso]{lang="ekpe"}
+: Elders and a tribal leader. A standing describes your place in the tribe. Your children don't inherit it.
+
+[gbenindo]{lang="ekpe"}
+: Keepers of inherited trading friendships.
+
+[dombe]{lang="ekpe"}
+: The three nights of hospitality the river-keepers owe a guest.
+
+For more, see [[lore-bikoclt#the-four-standings|the four standings]], [[lore-luwandoclt#their-own-words|river terms]] and the [[skill-ekpelulng#lexicon|Ekpelu Lexicon]].
+
+## Read On {#read-on}
+
+Where does a trading friendship begin?
+: Read [[lore-bikoclt#trade-through-the-door|how trade passes between families]] and [[lore-pewayeclt|how the edge families meet herders]].
+
+What lies beyond the last landing?
+: Follow [[place-cntrlrnfrsts#places|the rivers and tribes]] to the [[affiliation-kpalulatribe|Kpalula]]{lang="ekpe"} and [[place-lpdkngcrt|The Leopard King's Court]]. For the deep interior see [[place-slntclrng|The Silent Clearing]].
+
+Whose stories explain the forest?
+: Compare [[lore-yesomaclt#what-the-forest-is|the songs of the foragers]] with [[lore-kubindoclt#what-the-forest-is|the manners of the courts]].
+
+**For the Game Master** · [[doc-rainforestgm|Central Rainforests (GM)]]
 
 ## Everything in the Central Rainforests {#everything-in-central-rainforests}
 
-Use these lists to find places, peoples and governments linked to the Central Rainforests. Follow a name to open its entry. The account above covers the tribes. The lists below also include the Senali enclaves of the forest.
+Go to [polities](#central-rainforests-polities) · [cultures and peoples](#central-rainforests-cultures) · [settlements](#central-rainforests-villages) · [sites and features](#central-rainforests-sites) · [people](#central-rainforests-people).
 
 ### Polities {#central-rainforests-polities}
 
-No polity stands above a tribe in the Central Rainforests. The Senali enclaves are listed after the tribes.
+No polity stands above a tribe in the Central Rainforests. The [Senali]{lang="sina"} enclaves are listed after the tribes.
 
 ```sql {section-level=4}
 WITH RECURSIVE edges(parent, addr) AS (
   SELECT unnest(c.data.parents), c.address.canonical
   FROM notes c
-  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+  WHERE c.type = 'place' AND c.state = 'full' AND c.documents IS NULL AND NOT list_contains(coalesce(c.tags, []), 'gm')
 ),
 lands(addr) AS (
   SELECT r.address.canonical
   FROM notes r
-  WHERE r.type = 'place' AND r.shortcode = 'cntrlrnfrsts' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  WHERE r.type = 'place' AND r.shortcode = 'cntrlrnfrsts' AND r.state = 'full' AND r.documents IS NULL AND NOT list_contains(coalesce(r.tags, []), 'gm')
   UNION
   SELECT e.addr
   FROM edges e
@@ -137,14 +201,14 @@ lands(addr) AS (
 pedges(child, parent) AS (
   SELECT p.address.canonical, unnest(p.data.parents)
   FROM notes p
-  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND NOT list_contains(coalesce(p.tags, []), 'gm')
+  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND p.state = 'full' AND p.documents IS NULL AND NOT list_contains(coalesce(p.tags, []), 'gm')
 ),
 polities(addr, doc, range) AS (
   SELECT p.address.canonical, p.documentation, p.data.range
   FROM notes p
   WHERE p.type = 'affiliation'
     AND p.subType = 'polity'
-    AND NOT list_contains(coalesce(p.tags, []), 'gm')
+    AND p.state = 'full' AND p.documents IS NULL AND NOT list_contains(coalesce(p.tags, []), 'gm')
 ),
 ranges(addr, member) AS (
   SELECT addr, unnest(range)
@@ -154,7 +218,7 @@ landnotes(addr, government) AS (
   SELECT l.address.canonical, l.data.government
   FROM notes l
   JOIN lands ON l.address.canonical = lands.addr
-  WHERE NOT list_contains(coalesce(l.tags, []), 'gm')
+  WHERE l.state = 'full' AND l.documents IS NULL AND NOT list_contains(coalesce(l.tags, []), 'gm')
 ),
 touches(addr) AS (
   SELECT p.addr
@@ -169,6 +233,7 @@ strays(addr) AS (
   SELECT r.addr
   FROM ranges r
   JOIN notes o ON o.address.canonical = r.member
+    AND o.state = 'full' AND o.documents IS NULL AND NOT list_contains(coalesce(o.tags, []), 'gm')
   WHERE o.address.canonical NOT IN (SELECT addr FROM lands)
 ),
 held(addr) AS (
@@ -181,13 +246,13 @@ inland(addr) AS (
 ),
 tiered AS (
   SELECT p.address.slug AS slug, p.name.full AS pname, p.nameSort AS psort, p.description AS overview,
-         coalesce(p.data.territorial_population.apparent, p.data.territorial_population.actual) AS people,
-         CASE WHEN p.name.full LIKE 'Enclave of %' THEN 2 ELSE 1 END AS tier
+         p.data.territorial_population.apparent AS people,
+         CASE WHEN p.shortcode IN ('nclvslmrst', 'nclvtalvst') THEN 2 ELSE 1 END AS tier
   FROM notes p
   JOIN inland ON p.address.canonical = inland.addr
   WHERE p.type = 'affiliation'
     AND p.subType = 'polity'
-    AND NOT list_contains(coalesce(p.tags, []), 'gm')
+    AND p.state = 'full' AND p.documents IS NULL AND NOT list_contains(coalesce(p.tags, []), 'gm')
 )
 SELECT CASE tier WHEN 1 THEN 'Tribes' ELSE 'Enclaves' END AS _section,
        slug AS _ref,
@@ -200,18 +265,16 @@ ORDER BY tier, psort COLLATE NOACCENT.NOCASE
 
 ### Cultures and peoples {#central-rainforests-cultures}
 
-Each culture listed here has its own note, with its customs and names.
-
 ```sql
 WITH RECURSIVE edges(parent, addr) AS (
   SELECT unnest(c.data.parents), c.address.canonical
   FROM notes c
-  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+  WHERE c.type = 'place' AND c.state = 'full' AND c.documents IS NULL AND NOT list_contains(coalesce(c.tags, []), 'gm')
 ),
 lands(addr) AS (
   SELECT r.address.canonical
   FROM notes r
-  WHERE r.type = 'place' AND r.shortcode = 'cntrlrnfrsts' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  WHERE r.type = 'place' AND r.shortcode = 'cntrlrnfrsts' AND r.state = 'full' AND r.documents IS NULL AND NOT list_contains(coalesce(r.tags, []), 'gm')
   UNION
   SELECT e.addr
   FROM edges e
@@ -220,14 +283,14 @@ lands(addr) AS (
 pedges(child, parent) AS (
   SELECT p.address.canonical, unnest(p.data.parents)
   FROM notes p
-  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND NOT list_contains(coalesce(p.tags, []), 'gm')
+  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND p.state = 'full' AND p.documents IS NULL AND NOT list_contains(coalesce(p.tags, []), 'gm')
 ),
 polities(addr, doc, range) AS (
   SELECT p.address.canonical, p.documentation, p.data.range
   FROM notes p
   WHERE p.type = 'affiliation'
     AND p.subType = 'polity'
-    AND NOT list_contains(coalesce(p.tags, []), 'gm')
+    AND p.state = 'full' AND p.documents IS NULL AND NOT list_contains(coalesce(p.tags, []), 'gm')
 ),
 ranges(addr, member) AS (
   SELECT addr, unnest(range)
@@ -237,7 +300,7 @@ landnotes(addr, government) AS (
   SELECT l.address.canonical, l.data.government
   FROM notes l
   JOIN lands ON l.address.canonical = lands.addr
-  WHERE NOT list_contains(coalesce(l.tags, []), 'gm')
+  WHERE l.state = 'full' AND l.documents IS NULL AND NOT list_contains(coalesce(l.tags, []), 'gm')
 ),
 touches(addr) AS (
   SELECT p.addr
@@ -252,6 +315,7 @@ strays(addr) AS (
   SELECT r.addr
   FROM ranges r
   JOIN notes o ON o.address.canonical = r.member
+    AND o.state = 'full' AND o.documents IS NULL AND NOT list_contains(coalesce(o.tags, []), 'gm')
   WHERE o.address.canonical NOT IN (SELECT addr FROM lands)
 ),
 held(addr) AS (
@@ -268,17 +332,19 @@ SELECT k.address.slug AS _ref,
 FROM notes k
 WHERE k.type = 'lore'
   AND k.subType = 'culture'
-  AND NOT list_contains(coalesce(k.tags, []), 'gm')
+  AND k.state = 'full' AND k.documents IS NULL AND NOT list_contains(coalesce(k.tags, []), 'gm')
   AND k.address.canonical IN (
     SELECT x.data.culture
     FROM notes x
     JOIN lands ON x.address.canonical = lands.addr
     WHERE x.data.culture IS NOT NULL
+      AND x.state = 'full' AND x.documents IS NULL AND NOT list_contains(coalesce(x.tags, []), 'gm')
     UNION
     SELECT y.data.culture
     FROM notes y
     JOIN inland ON y.address.canonical = inland.addr
     WHERE y.data.culture IS NOT NULL
+      AND y.state = 'full' AND y.documents IS NULL AND NOT list_contains(coalesce(y.tags, []), 'gm')
   )
 ORDER BY k.nameSort COLLATE NOACCENT.NOCASE
 ```
@@ -291,12 +357,12 @@ Settlements are counted under their polity, and each one is named in the last co
 WITH RECURSIVE edges(parent, addr) AS (
   SELECT unnest(c.data.parents), c.address.canonical
   FROM notes c
-  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+  WHERE c.type = 'place' AND c.state = 'full' AND c.documents IS NULL AND NOT list_contains(coalesce(c.tags, []), 'gm')
 ),
 lands(addr) AS (
   SELECT r.address.canonical
   FROM notes r
-  WHERE r.type = 'place' AND r.shortcode = 'cntrlrnfrsts' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  WHERE r.type = 'place' AND r.shortcode = 'cntrlrnfrsts' AND r.state = 'full' AND r.documents IS NULL AND NOT list_contains(coalesce(r.tags, []), 'gm')
   UNION
   SELECT e.addr
   FROM edges e
@@ -311,11 +377,11 @@ JOIN lands ON r.address.canonical = lands.addr
 LEFT JOIN notes g ON r.data.government IN (g.address.canonical, g.documentation)
   AND g.type = 'affiliation'
   AND g.subType = 'polity'
-  AND NOT list_contains(coalesce(g.tags, []), 'gm')
+  AND g.state = 'full' AND g.documents IS NULL AND NOT list_contains(coalesce(g.tags, []), 'gm')
 WHERE r.type = 'place'
   AND r.subType = 'settlement'
   AND (r.data.type IS NULL OR r.data.type NOT IN ('metropolis', 'city', 'town'))
-  AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  AND r.state = 'full' AND r.documents IS NULL AND NOT list_contains(coalesce(r.tags, []), 'gm')
 GROUP BY g.address.slug, g.name.full, g.nameSort
 ORDER BY (g.name.full IS NULL), g.nameSort COLLATE NOACCENT.NOCASE
 ```
@@ -328,12 +394,12 @@ Ruins, landmarks, natural features and buildings of the land, by kind.
 WITH RECURSIVE edges(parent, addr) AS (
   SELECT unnest(c.data.parents), c.address.canonical
   FROM notes c
-  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+  WHERE c.type = 'place' AND c.state = 'full' AND c.documents IS NULL AND NOT list_contains(coalesce(c.tags, []), 'gm')
 ),
 lands(addr) AS (
   SELECT r.address.canonical
   FROM notes r
-  WHERE r.type = 'place' AND r.shortcode = 'cntrlrnfrsts' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  WHERE r.type = 'place' AND r.shortcode = 'cntrlrnfrsts' AND r.state = 'full' AND r.documents IS NULL AND NOT list_contains(coalesce(r.tags, []), 'gm')
   UNION
   SELECT e.addr
   FROM edges e
@@ -344,12 +410,23 @@ SELECT r.address.slug AS _ref,
        r.subType AS "Kind",
        (SELECT string_agg('[[' || w.address.slug || '|' || w.name.full || ']]', ', ' ORDER BY w.nameSort)
         FROM notes w
-        WHERE list_contains(r.data.parents, w.address.canonical) AND NOT list_contains(coalesce(w.tags, []), 'gm')) AS "Within",
+        WHERE list_contains(r.data.parents, w.address.canonical) AND w.state = 'full' AND w.documents IS NULL AND NOT list_contains(coalesce(w.tags, []), 'gm')) AS "Within",
        r.description AS "Overview"
 FROM notes r
 JOIN lands ON r.address.canonical = lands.addr
 WHERE r.type = 'place'
   AND r.subType IN ('site', 'feature', 'structure', 'route')
-  AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  AND r.state = 'full' AND r.documents IS NULL AND NOT list_contains(coalesce(r.tags, []), 'gm')
 ORDER BY r.subType, r.nameSort COLLATE NOACCENT.NOCASE
+```
+
+### People {#central-rainforests-people}
+
+```sql
+SELECT n.address.slug AS _ref, n.name.full AS "Person", n.data.occupation AS "Occupation"
+FROM notes n
+WHERE n.type = 'being' AND n.subType IN ('npc', 'character')
+  AND n.data.culture IN ('thalorna-note-lore-bikoclt', 'thalorna-note-lore-luwandoclt', 'thalorna-note-lore-yesomaclt', 'thalorna-note-lore-kubindoclt', 'thalorna-note-lore-pewayeclt', 'thalorna-note-lore-gorgfolkclt')
+  AND n.state = 'full' AND n.documents IS NULL AND NOT list_contains(coalesce(n.tags, []), 'gm')
+ORDER BY n.nameSort COLLATE NOACCENT.NOCASE
 ```

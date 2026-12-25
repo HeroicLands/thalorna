@@ -34,7 +34,7 @@ Where a character creation companion is available, look for it beside the first 
 : where peoples meet, on the camel road the tribes sell a stretch at a time
 
 [[doc-aelwythadvguide|Eilwìth Adventurer's Guide]]
-: the peoples, on an island where the Grukar who crossed about 20 BF live in the empty third
+: the peoples of the four realms and the Grukar who crossed about 20 BF and live in the island's old forest
 
 ## Every guide {#every-guide}
 

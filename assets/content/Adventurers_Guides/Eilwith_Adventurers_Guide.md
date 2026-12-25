@@ -3,146 +3,186 @@ shortcode: aelwythadvguide
 name: {full: Eilwìth Adventurer's Guide}
 type: doc
 subType: settingguide
-description: A short player and GM introduction to Eilwìth, the island's four realms, the Synod's harbor, the fae country and the ways a campaign begins there.
+description: "A captain tries to slip past the inspection quay in fog. Choose a home among the island’s four realms or follow the reed boats beyond their borders."
 tags: []
 data: {packFolder: adventurersguides, culture: aelwythanclt}
 ---
 
-> The master of the cog had a chest below that he would not name, and he did not mean to stop at Reivònmuur. He ordered the lantern doused and the ship put about toward the open coast.
+> The master of the cog had a chest below that he would not name, and he did not mean to stop at [Reivònmuur]{lang="aelw"}. He ordered the lantern doused and the ship put about toward the open coast.
 >
-> Fog lay on the water so thick that the crew could not see the bowsprit. The sound of the sea against the hull was close and flat. They had run an hour in the dark when a bell began to ring on the starboard bow, small and patient. A boat came out of the mist with a gray lantern in her stern.
+> Fog lay on the water so thick that the crew could not see the bowsprit. The sound of the sea against the hull was close and flat. They had run an hour in the dark when a bell began to ring on the starboard bow, small and patient. A boat lay at anchor in the mist ahead. Someone aboard was ringing for ships lost on the approach. A gray lantern hung in her stern.
 >
-> The officer in her was a woman in a long charcoal coat with a brass chain of office at her throat. She did not raise her voice. "Reivònmuur is the other way, captain."
+> The officer in her was a woman in a long charcoal coat with a brass chain of office at her throat. She did not raise her voice. "[Reivònmuur]{lang="aelw"} is the other way, captain."
 >
-> The master looked at the chain, and at the second man in the boat, who held a tray lined with gray felt. He gave the order to come about.
+> Beside the officer a man held a tray lined with gray felt. The master looked at the chain, then at the tray. He gave the order to come about.
 >
 > Off the east beam, on a shore nobody on board could see, small lights were moving in the heather. They moved in a line at a walking pace. There was no road there.
 >
 > Nobody on the cog looked. The mate stood with his face turned to the boat's lantern. A cabin boy at the rail began to turn his head, and the mate put a hand on his hair and turned it back.
 >
-> The officer did not look either. She watched the cog come round, and when it was steady on its heading she let her boat fall astern. The lights on the moor stopped.
+> The officer did not look either. She watched the cog come round. The anchored boat fell astern as the cog sailed on. The lights on the moor stopped.
 
-_From [[place-eilwith|Eilwìth]], [[affiliation-dunavarsynod|the Synod]] and [[lore-reevesthrees|the Reeve's Threes]]._
+From [[place-eilwith|Eilwìth]]{lang="aelw"}, the [[affiliation-dunavarsynod|Dúnavarre Synod]] and [[lore-reevesthrees|The Reeve's Threes]].
 
-Every ship that crosses calls at Reivònmuur, and yours does too. Your crossing is gray, and the fog has not lifted.
+No one on the boat ordered the captain to turn. The Synod requires ships crossing between [Eilwìth]{lang="aelw"} and the mainland to call at [[place-ravenmoor|Reivònmuur]]{lang="aelw"} in both directions. The Synod sends no ships to enforce the stop. If a realm lets its ships skip the harbor, the Synod can call that realm's court mages home. The ruler who loses those advisers can't hire replacements.
 
-> Dawn on the crossing is gray, and it stays gray. Fog lies on the water so thick that the ship's lantern makes a yellow room around the bow and nothing more; the deck is slick, the rigging drips, and the cold works through your cloak to the skin. Then the fog thins, and a brown moor rises out of it, heather and black peat cut in steps, and below it the sheltered anchorage of [[place-ravenmoor|Reivònmuur]]. Stone houses roofed in gray slate crowd the slope, peat smoke lies flat over the chimneys, and gulls scream over a fishing boat unloading herring in silver baskets. Nobody on the quay is in a hurry. A cooper hoops a barrel with slow taps of his mallet, two women in dun shawls mend a net between them, and a line of ships rides at anchor waiting its turn: Aldorathi cogs riding low under bales of fleece, and an Ondarethan trader with a red mantle painted on her stern.
->
-> A boat brings the harbor officers out to you. The first aboard is a woman in a long coat of charcoal wool with a brass chain of office at her throat, followed by a clerk with a writing board and a young man carrying a tray lined with gray felt. She looks at the ship before she looks at anyone on it, then at you. "Welcome to [[place-eilwith|Eilwìth]], friend, and well met," she says, quietly, in the formal way, and again in the court register of the [[skill-elvndrlng|Élavendri Language]] a ship from the mainland is owed: "_Shalor en kir a thel_," welcome, friend of the light. "I am [Ívelin of Reivònmuur]{.name data-type="being/npc"}, and I serve the [[affiliation-dunavarsynod|Synod]]." Her clerk dips his pen. She nods at the felt tray. "Your lading may bide. Hath your ship aught aboard that ye cannot explain?"
+At the [[place-ravenmoor#the-compulsory-call|inspection quay]], officers examine anything that might be magical, including things a sailor can't explain. They often keep the object and offer compensation. In principle you can refuse to hand it over.
 
-Eilwìth is a large island of some six hundred and seventy thousand people off the western coast of [[place-ankrscntnnt|Ankaris]], north-west of Élavendre, a long and dangerous sail from the mainland. Four realms share its coasts, a third of it is old forest that no plow has touched, and fog is the ordinary weather of the west. The island runs its affairs with the entire seriousness of a continent and almost no news of one: its lords hold court as though their precedence mattered beyond the next valley, and most Eilwìthans have no idea how small the island is.
+If you made the crossing to sell wool, the detour costs time. If you're coming home with a family treasure, decide what you're prepared to leave on the quay. The northern run between [Stormveld]{lang="aelw"} and the [[place-nrdlndsrgn|Nordlands]] is a different voyage. Ships on that run go straight to the north coast.
 
-**The one thing to understand first: every ship that crosses calls at Reivònmuur.** The Synod of [[affiliation-ordoarcanis|Thordimalon]] mages that governs [[affiliation-kingdmdnvr|Dúnavarre]] requires every vessel between Eilwìth and the mainland to put in at Reivònmuur first, inbound and outbound. Its officers look for prohibited goods, and they record and often detain anything magical. The Synod meets every visitor before anyone else on the island does, and it is the only body on Eilwìth that knows how the island compares with the world.
+As for the lights, take your cue from the mate. The fae are strong in the wild country here. Even the borders of the realms bend around some of their haunts.
 
-## What You Meet First
+: A drover in the fog
 
-The realms are [[affiliation-kngdmldrth|Aldorath]], the feudal breadbasket east of the great lake, where four in five people are serfs on manorial estates; Dúnavarre, the smallest and the most powerful, where the Synod rules through stewards and the [[affiliation-justbladeordr|Order of the Just Blade]]; the [[affiliation-repblcndrth|Republic of Ondareth]] in the west and south-west, a senate of mantled senators built in imitation of a Vilérian republic few there have seen, whose offices are for sale; and [[affiliation-jrldmstrmvld|Stormveld]] in the mountainous north, where Nordmen took the plain sixty years ago and work it with thralls. Every court keeps Arcane Order advisors, and every ruler knows the Synod can withdraw them.
+The young drover in [[lore-roadstops|The Ballad of the Road That Stops]] is taking his master's cattle to the fair.
 
-An Eilwìthan attends the [[affiliation-arldnpnthn|Aureldian]] temple and also leaves something at the stone, the crossroads and the lake, and of all his duties those observances are the last he neglects. A farmer may say something naive about the [[affiliation-vylarinmpr|Empire]] and then name exactly which crossroads not to stand at after dark, in the words of [[lore-reevesthrees|the Reeve's Threes]]: "Three things not to be done after dark: to stand where the roads divide, to call the lake by name, and to count the standing stones." The coin is [[lore-vylrncrncy|Vilérian]]: the Solden, the Ardin and the Bit.
+::: {.verse form=ballad work=fog lang=en}
+The fog came up out of the low ground,/
+As it comes up from the west;/
+He could not see the foremost beast,/
+Nor his hand upon his breast./
+:::
 
-## Where to Go, and What to Fear
+::: {.verse form=ballad work=fog lang=aelw}
+Òp fròm dhò bog dhò fog keim forth,/
+Àz fog kòmeth fròm dhò west,/
+Tìl lost wòz dhò formost òv dhò kain,/
+Ànd hìz hànd òpón hìz brest.
+:::
 
-[[place-wraymouth|Reimauth]] is Dúnavarre's working harbor and [[place-dunmere|Dùnmir]] Aldorath's walled seat. [[place-sunnerslade|Sunnersleid]] ripens a wine in the lee of [[place-ironfells|the Aiòrnfells]] that has no business existing. In the high valleys of the Aiòrnfells the [[lore-vardain|Vardain]], free remnant of the conquered north, live under the protection of the [[lore-flkkhazar|Khazari]] of [[place-vorgald|Vorgald]].
+## At a Glance {#at-a-glance}
 
-The island's reputation abroad is wrong about its people and right about its land. There are places where the fae are strong, deep in the forest and in the wild north, and the borders of the realms bend around them. [[lore-grukaraelwyth|Grukar]] have lived in the empty third of the island for seven hundred years. The tribes of the [[place-pshtrwldrns|Peshtar Wilderness]] live outside every realm, and so do the [[affiliation-durrask|Durrask]] of [[place-thornwold|the Thornwold]], the most warlike of the tribes. [[place-hallowwood|Seirasto]] on the south coast is the forest of Eilwìth's [[lore-flksenali|Senali]], and it does not receive visitors.
+Where
+: [[place-eilwith|Eilwìth]]{lang="aelw"} lies about 230 miles northwest of [[place-elavendre|Élavendre]]{lang="elav"}, off the western coast of [[place-ankrscntnnt|Ankaris]]. About 670,000 people live on the island. Old forest covers a third of it.
 
-## People to Meet
+Who rules
+: Four realms share the coasts. The Synod governs the [[affiliation-kingdmdnvr|Kingdom of Dúnavarre]]. The other courts employ advisers from [[affiliation-ordoarcanis|Thordimalon]]{lang="vyl"}, the mages' order. The Synod can withdraw them.
 
-The king who asks his barons for an heir, the Prime who presides over a Synod divided on the cost of its war, the war-leaders who raid three realms at once: these are the people a party meets first on Eilwìth, and most of them want something.
+Where to begin
+: [[place-wraymouth|Reimauth]]{lang="aelw"} for harbor work, [[place-dunmere|Dùnmir]]{lang="aelw"} for the king's court and [[place-koldmere|Koldmir]]{lang="aelw"} for a boat on Lake [[place-eilissa|Eilìssa]]{lang="aelw"}.
 
-- [[being-aldrikdrthng|Aldrik Drething]], King of Aldorath, rules from Dùnmir by the barons' consent and asks the council of barons to accept his young son as king-to-be in his own lifetime.
-- [[being-velisndorrvl|Velisande Orravel]], the Prime Marendos of the Dúnavarre Synod and head of state, presides in the closed session at Reivònmuur while it divides over the cost of the war on the [[affiliation-saelvri|Seilvri]].
-- [[being-taliravenvl|Talira Venavel]], Warden of the Ports of Dúnavarre, keeps the compulsory call at Reivònmuur's inspection quay and decides which relics may cross between Eilwìth and the mainland.
-- [[being-merraddovvrn|Sir Merrad Dovavren]], Knight-Captain of the West in the Order of the Just Blade, commands the war on the Seilvri from [[place-kelivren|Kelivren]] and cuts the Order's road a few miles deeper into [[place-teilvari|Teilvari]] every summer.
-- [[being-neilwa|Neilwa]], the Elder of the Seilvri, keeps the people's gathering and the rites of their dead in Teilvari, and means to reach [[place-hushwood|the Hùshwùd]] to settle the dead the Order killed there.
-- [[being-harwingrymr|Harwin Greimor]], First Senator of the Republic of Ondareth, is in the last year of his term and wants a second.
-- [[being-godstanhrdl|Godstan Hardli]], the Vandraks of Ondareth's frontier legion at [[place-kaermouth|Kaermauth]], wants another legion after the tribes of the Peshtar forest burned two of his watch-burgs.
-- [[being-ulthorvhrnd|Ulthorv Hrindaruk]], High Jarl of Stormveld, faces a call to put his seat to the jarls at Midsomar, and [[being-draskmilglrv|Draskmil Glarvendik]], Jarl of [[place-drasknes|Drasknes]], is the one who has made it.
-- [[being-taskain|Taskain]], War-Leader of the Bradhar of [[place-highwood|the Haiwùd]], burned two of Ondareth's watch-burgs in the autumn and means to meet the legion in the pines.
-- [[being-kadrum|Kadrum]], War-Leader of the Durrask of the Thornwold, sends raiders against Aldorath's lake-shore manors, Dúnavarre's western estates and Ondareth's eastern horse-grazing at once.
-- [[being-oltessalasslnt|Oltessala Esselinto]], the Lonkunno and Keeper of the Wood, was raised by every voice of Seirasto's hearths and holds the wood and nothing beyond it.
-- [[being-davrimhssk|Davrim Hessek]], Reeve of the Vardain Valleys, speaks for the free Vardain at the Weighing Yard below Vorgald's Gate.
-- [[being-leofwldchlwl|Leofwald Chilwell]], Speaker of the Table of Veldareth, keeps Dúnavarre and Ondareth at one table while Ondareth asks whose Speaker he is.
-- [[being-elfithwgdn|Elfith Wigden]], reed-reeve of [[place-koldmere|Koldmir]], sets the village's reed-cutting and keeps its boats, and stands in the quarrel with [[place-brynwold|Brinwold]] over the reed-beds at the lake's northern end.
+Work and pay
+: Grain and wool come from the eastern estates. Fishing, shipping and trade support the ports. Take [[lore-vylrncrncy|Vilérian Currency]].
 
-## Ways In
+Speech and worship
+: Use [[skill-aelwthlng|Eilwìthi]]{lang="aelw"} at home. Educated travelers may know [[skill-elvndrlng|Élavendri]]{lang="elav"} and use [[skill-vylarilng|Vilari]]{lang="vyl"} for lasting records. Temple worship and gifts at local stones can be part of the same day's duties.
 
-- **A kiln that stays hot.** Border farms need the abandoned works of [[place-blackkilnpriory|Blackkiln Priory]] investigated. The adventure begins with the smell of hot iron among dead trees.
-- **Lamps on an empty road.** A free bed beckons from [[place-wenlornestage|Wenlorne Stage]], down the old road from Dùnmir. The adventure asks what a guest owes a host.
-- **A cure with a price.** A war-chief seeks help at [[place-nethermootholw|Nethermuut Hollow]], where the witch names her charges in years. The adventure puts the bargain before the party.
-- **A bell beneath the tide.** The commission wants its chest from [[place-threnhallow|Threnhallow]], and a pilot wants his missing son. The adventure follows the causeway out at low water.
-- **No signal from the pass.** A relief patrol climbs to [[place-sunderwynd|Sùndòrwiind]]. The adventure begins when the road closes behind it.
-- **Three nights in the wood.** [[being-neilwa|Neilwa]] asks for passage to her people’s dead; the Order posts the paths. The adventure can begin among the Seilvri or with a commission from the Order.
-- **A boat and two cutters.** [[being-elfithwgdn|Elfith Wigden]] wants an account of Koldmir’s missing people and equipment. The adventure takes the party onto disputed reed-beds below [[place-reedgill|Riidgill]].
-- **Horses for a name.** The highland breeders want their mares back, and [[being-kadrum|Kadrum]] wants the names of his brother’s killers. The adventure carries those offers between [[place-stonyford|Stoniford]] and the Thornwold.
-- **Service beyond the island.** The Synod needs staff for a diplomatic mission. The mission opens the mainland adventures with a commission at [[place-beravel|Péravel]].
+The year
+: [[lore-commoncal|640 AF]], the same year as on the mainland in [Élavendre]{lang="elav"}.
 
-:::secret {title="Scenarios that begin here"}
-Each hook above runs as a scenario:
+## Whose land do you work?
 
-- A kiln that stays hot. [[scenario-blackfireblkkln|Cinders in the Dead Pines]]{.show}
-- Lamps on an empty road. [[scenario-lampswenlorne|Pale Lamps on the Crown Road]]{.show}
-- A cure with a price. [[scenario-yearsinoaks|Ten Winters in the Bark]]{.show}
-- A bell beneath the tide. [[scenario-bellsgreylvl|The Bells Beneath the Greilevels]]{.show}
-- No signal from the pass. [[scenario-hangingdead|The Hanging Dead of the Aiòrnfells]]{.show}
-- Three nights in the wood. [[scenario-seilvririte|Three Nights for the Hùshwùd]]{.show}
-- A boat and two cutters. [[scenario-reedgillnets|Nets from Both Shores]]{.show}
-- Horses for a name. [[scenario-durraskcount|Forty Mares and One Name]]{.show}
-- Service beyond the island. [[scenario-embsydnvrtantsou|Embassy from Dúnavarre to Tantsou]]{.show}
-  :::
+East of the lake, four in five people in the [[affiliation-kngdmldrth|Kingdom of Aldorath]] are bound to the land and its lord. Your household works the lord's fields and its own strips. You can inherit a holding from your parents. The lord's court decides what you owe for it.
 
-## An Eilwìth Campaign {#campaign}
+If a neighbor disputes a custom, listen to the reeve, the officer who knows the manor's duties by heart. He begins with a saying from [[lore-reevesthrees|The Reeve's Threes]]. At midwinter, listen to [[lore-kingswassail|The Wassail at Kings-hollow]]. The tenants stand at the door of the royal hall and ask for the one tree they're allowed to cut.
 
-A company can begin at Reivònmuur with a commission and a reason to travel: recovering property, carrying petitions, serving an embassy or escorting people whom a court refuses to hear. Agree whose authority the characters accept, what payment they expect and which promises they make in their own names. A sealed letter has a different reach in Aldorath’s manors, the Durrask steads and the Seilvri woods.
+Even a king needs consent. At [Dùnmir]{lang="aelw"}, King [[being-aldrikdrthng|Aldrik Drething]]{lang="aelw"} wants his barons to accept his young son as heir while [Aldrik]{lang="aelw"} still reigns.
 
-The island’s roads and water connect the work. Dùnmir gives access to the old southern road; [[place-greylevels|the Greilevels]] lead out from [[place-greywater|Greiwater]]; [[place-caerwynd|Kaerwiind]] watches the approaches to the Aiòrnfells. Koldmir and Stoniford put the company among people who need boats, grazing and riders while the realms demand service. Let a delivered message, a recovered object or a person brought home establish the next relationship. Each adventure has an outcome worth playing on its own.
+### The autumn fair
 
-The Order wages a crusade against the Seilvri, a people defending their homes. Characters serving the Order can confront what its commission requires; characters entering through Teilvari can help people whose rites and ground the kingdom denies. Choosing an employer does not decide a character’s conscience in advance.
+The drove fair at [[place-ashford|Ashford]]{lang="aelw"} gives a serf a rare right to travel far from the manor. Families bring wool and cattle to sell. Stay for [[lore-hildricplay|the play]] of [Hildrik]{lang="aelw"} and the [Grukar]{lang="varo"} in the inn yards. The drovers act out a war the frontier has little hope of ending.
 
-A company leaving the island still passes through Reivònmuur. Embassy service carries its loyalties into foreign courts, where the Synod’s authority meets other laws and other sacred boundaries. Keep the consequences of the company’s promises with it, alongside the money and equipment it earns.
+A poor harvest reaches beyond the manor too. The same bad weather takes the household's grain and the lord's. The ports of the west and the markets of [Dúnavarre]{lang="aelw"} depend on those crops.
 
-## Songs and Sayings
+### A village outside the realms
 
-The common people of Eilwìth keep their customs in a few works, each tied to a road, a night or an office:
+At [Koldmir]{lang="aelw"} the villagers own their farms and graze animals together on the moor. Reed bundles and fish dry on racks above the beach. The lake supplies both the thatch on your roof and the fish for supper.
 
-- [[lore-reevesthrees|The Reeve's Threes]] hold the custom of the Aldorathi manors in sayings a reeve learns by heart and says first at the manor court.
-- [[lore-roadstops|The Ballad of the Road That Stops]] is the drovers' walking song of the Crown Road that ends at a bank of oaks, and the reason the highlands tell their children not to take it.
-- [[lore-hildricplay|The Play of Hildrik and the Grukar]] is played in the Ashford inn-yards at the autumn fair, a war against the Grukar that the march never expects to end.
-- [[lore-coldfordhead|The Head at Koldford]] is told at [[place-wyndmarch|Wiindmarch]] wakes, and explains the loaf left by the dead and carried to the crossroads stone.
-- [[lore-windownaming|The Naming at the Window]] is the widow's lament said over the black candle at the [[lore-silentpassage|Silent Passage]], for dead the wood took without graves.
-- [[lore-kingswassail|The Wassail at Kings-hollow]] is sung at the royal hall's door at midwinter, and asks the king for the one tree the tenants may cut.
+[[being-elfithwgdn|Elfith Wigden]]{lang="aelw"}, the reed-reeve, keeps the boats and sets the cutting. The village claims the reed beds east of its shore. [[place-brynwold|Brinwold]]{lang="aelw"} disputes the claim. There is no line on the water to tell the cutters where to stop.
 
-## Where to Read Next
+At dusk, if you have something to ask of the lake, leave bread at the four stones by the shore. The faithful of the [[affiliation-arldnpnthn|Aureldian Pantheon]] also tend household shrines and seek a priest's counsel. In late autumn, families who lost someone to the woods without a grave have [[lore-windownaming|The Naming at the Window]], a lament spoken over a black candle.
 
-- [[place-eilwith|Eilwìth]] for the island, its elder kingdom, its peoples and the Synod
-- [[lore-aelwythanclt|The Eilwìthans]] for parochialism, the land and what a person owes
-- [[lore-kelgarclt|The Kelgar]], [[lore-bradharclt|the Bradhar]], [[lore-lonagarclt|the Lonagar]], [[lore-durraskclt|the Durrask]] and [[lore-seilvriclt|the Seilvri]] for the island's tribal peoples, each with a way of life of its own
-- [[place-ravenmoor|Reivònmuur]] and [[affiliation-kingdmdnvr|Dúnavarre]] for the compulsory call and how the Synod enforces it
-- [[affiliation-kngdmldrth|Aldorath]], [[affiliation-repblcndrth|Ondareth]] and [[affiliation-jrldmstrmvld|Stormveld]] for the other realms
-- [[place-vardainvalleys|The Vardain Valleys]] and [[place-hallowwood|Seirasto]] for the island's elder neighbors
+## A Character from Here {#a-character-from-here}
 
-## Glossary
+What would you risk a crossing to keep? Choose a beginning or roll a d4 for an example. The last traveler arrives from the mainland.
 
-Ardin, Solden, Bit and compulsory call are loanwords from [[lore-vylarianclt#glossary|Viléria]]. Jarl is a loanword from [[lore-nordheimnclt#glossary|the Nordlands]].
+| d4  | What brings you here?                                                                            | Your choice                                                              |
+| --- | ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------ |
+| 1   | You drive cattle for a household bound to an estate. Your cousin has a place at the autumn fair. | Whom will you make time to see on your one journey away from the manor?  |
+| 2   | Your mother taught you to cut reeds and mend a roof. Her best reed bed lies on disputed water.   | Where do you take the boat when the other cutters arrive?                |
+| 3   | You copy cargo lists for a harbor clerk. You can read the mainland traders' letters.             | A friend asks you to explain an officer's offer. What would you advise?  |
+| 4   | You're a mainland sailor. Your captain trusts you to bring a ship through fog.                   | Do you take a return berth or go inland with a shipmate looking for kin? |
 
-## Everything in Eilwìth {#everything-in-eilwith}
+Choose a [[lore-aelwythanclt#the-years-of-a-life|household and first post]]. Jump to [the inspection and prices](#before-you-go), [local words](#glossary) or [the directory](#everything-in-eilwith).
 
-The lists below are built from the notes themselves. Together they name every polity, culture, region, settlement and site of Eilwìth, and a note written later joins them without an edit to this guide.
+## Before You Go {#before-you-go}
+
+**On arrival.** Bring your cargo list and tell the officers about anything you can't account for. [[being-taliravenvl|Talira Venavel]]{lang="aelw"}, Warden of the Ports, decides which relics may cross. A ship sailing from the west of the island to the mainland still has to make the detour. Plan the return journey through the same harbor.
+
+| Occasion            | Say                                    | Meaning         |
+| ------------------- | -------------------------------------- | --------------- |
+| Meeting             | [Gùd dei]{lang="aelw"}                 | Hello.          |
+| Receiving a guest   | [Welkòm]{lang="aelw"}                  | Welcome.        |
+| Thanking one person | [Ai thàngk dhii]{lang="aelw"}          | Thank you.      |
+| Answering thanks    | [Ìt ìz not wùrth thàngks]{lang="aelw"} | You're welcome. |
+| Parting             | [Ferwél]{lang="aelw"}                  | Goodbye.        |
+
+**Names.** Give the personal name first. A byname often tells you where a family comes from. The last three letters of [Drething]{lang="aelw"} mark kinship. Use a title before the name, as in "King [Aldrik]{lang="aelw"}," or address a stranger by office. See [[skill-aelwthlng#names|island names]] and the [[doc-titlelexcn|Title Lexicon]].
+
+**Saying it aloud.** Say [Eilwìth]{lang="aelw"} as AYL-with, with the vowel of sit and the last sound of both. See [[skill-aelwthlng#pronunciation|island sounds]] and [[doc-prnncthlrn|Pronouncing Thalorna]].
+
+**At a common inn.** A meal costs 4–8 silver Bits, about a day's common wages. A bed costs 8–16 Bits. Eight Bits make one silver [Ardin]{lang="vyl"}. A gold [Solden]{lang="vyl"} buys 160 [Ardin]{lang="vyl"}.
+
+**After dark.** Local warnings tell you to keep moving where roads divide, leave the lake unnamed and avoid counting the standing stones. The old stone causeway in the drover's ballad ends at a bank of oaks.
+
+## Where to Go, and What to Fear {#where-to-go}
+
+**For a court hearing**, stay at [Reivònmuur]{lang="aelw"}. The Synod makes the laws and hears cases. [[being-velisndorrvl|Velisande Orravel]]{lang="aelw"} presides. In the west and southwest, the [[affiliation-repblcndrth|Republic of Ondareth]] has a senate and sells public offices. Its first senator, [[being-harwingrymr|Harwin Greimor]]{lang="aelw"}, wants another term. For a meeting between the two realms, try [[place-veldareth|Veldareth]]{lang="aelw"}.
+
+**For the high valleys**, start at [[place-sunnerslade|Sunnersleid]]{lang="aelw"}, where the shelter of the [[place-ironfells|Aiòrnfells]]{lang="aelw"} lets grapes ripen for wine. [[place-caerwynd|Kaerwiind]]{lang="aelw"} watches the mountain approaches. In the [[place-vardainvalleys|mountain valleys]], the [[lore-vardain|Holdfolk]] live under the protection of the [[lore-flkkhazar|Khazár Folk]] of [[place-vorgald|Vorgald]]{lang="aelw"}. [[being-davrimhssk|Davrim Hessek]]{lang="aelw"} speaks for the valleys at the weighing yard below the gate.
+
+On the northern plain, the [[affiliation-jrldmstrmvld|Jarldom of Stormveld]] relies on the labor of thralls, people held as property. The Nordmen took the plain sixty years ago. See [[lore-stormveldtkn|The Taking of Stormveld]] for the war that prompted the harbor inspections.
+
+**For the western forests**, find out whose ground you intend to cross. The tribes of the [[place-pshtrwldrns|Peshtar Wilderness]] answer to none of the four realms. The [[affiliation-durrask|Durrask]]{lang="pesh"} of the [[place-thornwold|Thornwold]]{lang="aelw"} raid neighboring estates. The [[lore-grukaraelwyth|Grukar]]{lang="varo"} of [Eilwìth]{lang="aelw"} have lived in the island's old forest for nearly seven centuries. The [[lore-flksenali|Senali]]{lang="sina"} turn away uninvited visitors at [[place-hallowwood|Seirasto]]{lang="sina"} on the south coast.
+
+### Whose orders do you accept? {#campaign}
+
+The [[affiliation-justbladeordr|Order of the Just Blade]] serves as [Dúnavarre]{lang="aelw"}'s army. From [[place-kelivren|Kelivren]]{lang="aelw"} it drives a road into [[place-teilvari|Teilvari]]{lang="pesh"}, home of the [[affiliation-saelvri|Seilvri]]{lang="pesh"}. The Synod calls its war a crusade. The [Seilvri]{lang="pesh"} defend their homes. If you serve the Order, decide which promises you made in your own name and what orders you would refuse.
+
+## Glossary {#glossary}
+
+The **compulsory call** is the stop at [Reivònmuur]{lang="aelw"} on a mainland voyage in either direction. A **jarl** is a lord in the northern tradition. A **thrall** is an enslaved person.
+
+```sql {layout=glossary section-level=3}
+SELECT * FROM terms WHERE owner = 'thalorna-note-lore-aelwythanclt' AND common
+```
+
+See the [[lore-aelwythanclt#glossary|island glossary]], [[lore-vylarianclt#glossary|Vilérian coin names]], [[lore-nordheimnclt#glossary|northern titles]] and [[skill-aelwthlng#lexicon|the dictionary]].
+
+## Read On {#read-on}
+
+Who lives beyond the four realms?
+: Meet the [[lore-kelgarclt|Kelgar]]{lang="pesh"}, [[lore-bradharclt|Bradhar]]{lang="pesh"}, [[lore-lonagarclt|Lonagar]]{lang="pesh"}, [[lore-durraskclt|Durrask]]{lang="pesh"} and [[lore-seilvriclt|Seilvri]]{lang="pesh"}.
+
+What do you owe a neighbor?
+: Compare [[lore-aelwythanclt#when-the-harvest-fails|a bad year on a manor]] with the farms at [[place-koldmere#the-holding|Koldmir]]{lang="aelw"}.
+
+Why leave bread at a crossroads?
+: Read [[lore-coldfordhead|The Head at Koldford]] and the observances of [[lore-silentpassage|the Festival of the Silent Passage]].
+
+Why do the ships come here?
+: Follow [[place-ravenmoor#the-compulsory-call|the inspection at the harbor]] or explore [[place-eilwith|the island's history and geography]].
+
+**For the Game Master** · [[doc-aelwythgm|Eilwìth (GM)]]
+
+## Everything in [Eilwìth]{lang="aelw"} {#everything-in-eilwith}
+
+Go to [polities](#eilwith-polities) · [cultures and peoples](#eilwith-cultures) · [regions](#eilwith-regions) · [cities and towns](#eilwith-towns) · [villages and hamlets](#eilwith-villages) · [sites, features and routes](#eilwith-sites) · [associations and houses](#eilwith-associations) · [people](#eilwith-people).
 
 ### Polities {#eilwith-polities}
 
-Eilwìth holds kingdoms, a republic, a free city and a jarldom. Vorgald Hold is a Khazari polity of the eastern heights. The tribes are listed last.
+[Eilwìth]{lang="aelw"} holds kingdoms, a republic, a free city and a jarldom. [Vorgald]{lang="aelw"} Hold is a [Khazari]{lang="khaz"} polity of the eastern heights. The tribes are listed last.
 
 ```sql {section-level=4}
 WITH RECURSIVE edges(parent, addr) AS (
   SELECT unnest(c.data.parents), c.address.canonical
   FROM notes c
-  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+  WHERE c.type = 'place' AND c.state = 'full' AND c.documents IS NULL AND NOT list_contains(coalesce(c.tags, []), 'gm')
 ),
 lands(addr) AS (
   SELECT r.address.canonical
   FROM notes r
-  WHERE r.type = 'place' AND r.shortcode = 'eilwith' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  WHERE r.type = 'place' AND r.shortcode = 'eilwith' AND r.state = 'full' AND r.documents IS NULL AND NOT list_contains(coalesce(r.tags, []), 'gm')
   UNION
   SELECT e.addr
   FROM edges e
@@ -151,14 +191,14 @@ lands(addr) AS (
 pedges(child, parent) AS (
   SELECT p.address.canonical, unnest(p.data.parents)
   FROM notes p
-  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND NOT list_contains(coalesce(p.tags, []), 'gm')
+  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND p.state = 'full' AND p.documents IS NULL AND NOT list_contains(coalesce(p.tags, []), 'gm')
 ),
 polities(addr, doc, range) AS (
   SELECT p.address.canonical, p.documentation, p.data.range
   FROM notes p
   WHERE p.type = 'affiliation'
     AND p.subType = 'polity'
-    AND NOT list_contains(coalesce(p.tags, []), 'gm')
+    AND p.state = 'full' AND p.documents IS NULL AND NOT list_contains(coalesce(p.tags, []), 'gm')
 ),
 ranges(addr, member) AS (
   SELECT addr, unnest(range)
@@ -168,7 +208,7 @@ landnotes(addr, government) AS (
   SELECT l.address.canonical, l.data.government
   FROM notes l
   JOIN lands ON l.address.canonical = lands.addr
-  WHERE NOT list_contains(coalesce(l.tags, []), 'gm')
+  WHERE l.state = 'full' AND l.documents IS NULL AND NOT list_contains(coalesce(l.tags, []), 'gm')
 ),
 touches(addr) AS (
   SELECT p.addr
@@ -183,6 +223,7 @@ strays(addr) AS (
   SELECT r.addr
   FROM ranges r
   JOIN notes o ON o.address.canonical = r.member
+    AND o.state = 'full' AND o.documents IS NULL AND NOT list_contains(coalesce(o.tags, []), 'gm')
   WHERE o.address.canonical NOT IN (SELECT addr FROM lands)
 ),
 held(addr) AS (
@@ -195,13 +236,13 @@ inland(addr) AS (
 ),
 tiered AS (
   SELECT p.address.slug AS slug, p.name.full AS pname, p.nameSort AS psort, p.description AS overview,
-         coalesce(p.data.territorial_population.apparent, p.data.territorial_population.actual) AS people,
-         CASE WHEN p.name.full LIKE 'Kingdom of %' THEN 1 WHEN p.name.full LIKE 'Republic of %' OR p.name.full LIKE 'Free City of %' OR p.name.full LIKE 'Jarldom of %' THEN 2 WHEN list_contains(coalesce(p.tags, []), 'tribe') THEN 4 ELSE 3 END AS tier
+         p.data.territorial_population.apparent AS people,
+         CASE WHEN p.shortcode IN ('kngdmldrth','kingdmdnvr') THEN 1 WHEN p.shortcode IN ('repblcndrth','freeveldareth','jrldmstrmvld') THEN 2 WHEN list_contains(coalesce(p.tags, []), 'tribe') THEN 4 ELSE 3 END AS tier
   FROM notes p
   JOIN inland ON p.address.canonical = inland.addr
   WHERE p.type = 'affiliation'
     AND p.subType = 'polity'
-    AND NOT list_contains(coalesce(p.tags, []), 'gm')
+    AND p.state = 'full' AND p.documents IS NULL AND NOT list_contains(coalesce(p.tags, []), 'gm')
 )
 SELECT CASE tier WHEN 1 THEN 'Kingdoms' WHEN 2 THEN 'The republic, the free city and the jarldom' WHEN 3 THEN 'The hold, the enclave and the village moot' ELSE 'Tribes' END AS _section,
        slug AS _ref,
@@ -214,18 +255,16 @@ ORDER BY tier, psort COLLATE NOACCENT.NOCASE
 
 ### Cultures and peoples {#eilwith-cultures}
 
-Each culture listed here has its own note, with its customs and names.
-
 ```sql
 WITH RECURSIVE edges(parent, addr) AS (
   SELECT unnest(c.data.parents), c.address.canonical
   FROM notes c
-  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+  WHERE c.type = 'place' AND c.state = 'full' AND c.documents IS NULL AND NOT list_contains(coalesce(c.tags, []), 'gm')
 ),
 lands(addr) AS (
   SELECT r.address.canonical
   FROM notes r
-  WHERE r.type = 'place' AND r.shortcode = 'eilwith' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  WHERE r.type = 'place' AND r.shortcode = 'eilwith' AND r.state = 'full' AND r.documents IS NULL AND NOT list_contains(coalesce(r.tags, []), 'gm')
   UNION
   SELECT e.addr
   FROM edges e
@@ -234,14 +273,14 @@ lands(addr) AS (
 pedges(child, parent) AS (
   SELECT p.address.canonical, unnest(p.data.parents)
   FROM notes p
-  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND NOT list_contains(coalesce(p.tags, []), 'gm')
+  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND p.state = 'full' AND p.documents IS NULL AND NOT list_contains(coalesce(p.tags, []), 'gm')
 ),
 polities(addr, doc, range) AS (
   SELECT p.address.canonical, p.documentation, p.data.range
   FROM notes p
   WHERE p.type = 'affiliation'
     AND p.subType = 'polity'
-    AND NOT list_contains(coalesce(p.tags, []), 'gm')
+    AND p.state = 'full' AND p.documents IS NULL AND NOT list_contains(coalesce(p.tags, []), 'gm')
 ),
 ranges(addr, member) AS (
   SELECT addr, unnest(range)
@@ -251,7 +290,7 @@ landnotes(addr, government) AS (
   SELECT l.address.canonical, l.data.government
   FROM notes l
   JOIN lands ON l.address.canonical = lands.addr
-  WHERE NOT list_contains(coalesce(l.tags, []), 'gm')
+  WHERE l.state = 'full' AND l.documents IS NULL AND NOT list_contains(coalesce(l.tags, []), 'gm')
 ),
 touches(addr) AS (
   SELECT p.addr
@@ -266,6 +305,7 @@ strays(addr) AS (
   SELECT r.addr
   FROM ranges r
   JOIN notes o ON o.address.canonical = r.member
+    AND o.state = 'full' AND o.documents IS NULL AND NOT list_contains(coalesce(o.tags, []), 'gm')
   WHERE o.address.canonical NOT IN (SELECT addr FROM lands)
 ),
 held(addr) AS (
@@ -282,17 +322,19 @@ SELECT k.address.slug AS _ref,
 FROM notes k
 WHERE k.type = 'lore'
   AND k.subType = 'culture'
-  AND NOT list_contains(coalesce(k.tags, []), 'gm')
+  AND k.state = 'full' AND k.documents IS NULL AND NOT list_contains(coalesce(k.tags, []), 'gm')
   AND k.address.canonical IN (
     SELECT x.data.culture
     FROM notes x
     JOIN lands ON x.address.canonical = lands.addr
     WHERE x.data.culture IS NOT NULL
+      AND x.state = 'full' AND x.documents IS NULL AND NOT list_contains(coalesce(x.tags, []), 'gm')
     UNION
     SELECT y.data.culture
     FROM notes y
     JOIN inland ON y.address.canonical = inland.addr
     WHERE y.data.culture IS NOT NULL
+      AND y.state = 'full' AND y.documents IS NULL AND NOT list_contains(coalesce(y.tags, []), 'gm')
   )
 ORDER BY k.nameSort COLLATE NOACCENT.NOCASE
 ```
@@ -305,12 +347,12 @@ Each region is listed under the polity that governs it.
 WITH RECURSIVE edges(parent, addr) AS (
   SELECT unnest(c.data.parents), c.address.canonical
   FROM notes c
-  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+  WHERE c.type = 'place' AND c.state = 'full' AND c.documents IS NULL AND NOT list_contains(coalesce(c.tags, []), 'gm')
 ),
 lands(addr) AS (
   SELECT r.address.canonical
   FROM notes r
-  WHERE r.type = 'place' AND r.shortcode = 'eilwith' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  WHERE r.type = 'place' AND r.shortcode = 'eilwith' AND r.state = 'full' AND r.documents IS NULL AND NOT list_contains(coalesce(r.tags, []), 'gm')
   UNION
   SELECT e.addr
   FROM edges e
@@ -319,7 +361,7 @@ lands(addr) AS (
 grp(addr, label) AS (
   SELECT p.address.canonical, p.name.full
   FROM notes p
-  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND NOT list_contains(coalesce(p.tags, []), 'gm')
+  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND p.state = 'full' AND p.documents IS NULL AND NOT list_contains(coalesce(p.tags, []), 'gm')
 )
 SELECT coalesce(grp.label, 'Under no single polity') AS _section,
        r.address.slug AS _ref,
@@ -328,9 +370,10 @@ SELECT coalesce(grp.label, 'Under no single polity') AS _section,
 FROM notes r
 JOIN lands ON r.address.canonical = lands.addr
 LEFT JOIN notes g ON r.data.government IN (g.address.canonical, g.documentation)
+  AND g.state = 'full' AND g.documents IS NULL AND NOT list_contains(coalesce(g.tags, []), 'gm')
 LEFT JOIN grp ON grp.addr = g.address.canonical
 WHERE r.type = 'place' AND r.subType = 'region' AND r.shortcode <> 'eilwith'
-  AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  AND r.state = 'full' AND r.documents IS NULL AND NOT list_contains(coalesce(r.tags, []), 'gm')
 ORDER BY (grp.label IS NULL), grp.label COLLATE NOACCENT.NOCASE, r.nameSort COLLATE NOACCENT.NOCASE
 ```
 
@@ -342,12 +385,12 @@ Each settlement is listed under the polity that governs it, largest first. The W
 WITH RECURSIVE edges(parent, addr) AS (
   SELECT unnest(c.data.parents), c.address.canonical
   FROM notes c
-  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+  WHERE c.type = 'place' AND c.state = 'full' AND c.documents IS NULL AND NOT list_contains(coalesce(c.tags, []), 'gm')
 ),
 lands(addr) AS (
   SELECT r.address.canonical
   FROM notes r
-  WHERE r.type = 'place' AND r.shortcode = 'eilwith' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  WHERE r.type = 'place' AND r.shortcode = 'eilwith' AND r.state = 'full' AND r.documents IS NULL AND NOT list_contains(coalesce(r.tags, []), 'gm')
   UNION
   SELECT e.addr
   FROM edges e
@@ -356,7 +399,7 @@ lands(addr) AS (
 grp(addr, label) AS (
   SELECT p.address.canonical, p.name.full
   FROM notes p
-  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND NOT list_contains(coalesce(p.tags, []), 'gm')
+  WHERE p.type = 'affiliation' AND p.subType = 'polity' AND p.state = 'full' AND p.documents IS NULL AND NOT list_contains(coalesce(p.tags, []), 'gm')
 )
 SELECT coalesce(grp.label, 'Under no single polity') AS _section,
        r.address.slug AS _ref,
@@ -366,14 +409,15 @@ SELECT coalesce(grp.label, 'Under no single polity') AS _section,
             ELSE format('{:,}', r.data.population.apparent::BIGINT) END AS "Population",
        (SELECT string_agg('[[' || w.address.slug || '|' || w.name.full || ']]', ', ' ORDER BY w.nameSort)
         FROM notes w
-        WHERE list_contains(r.data.parents, w.address.canonical) AND NOT list_contains(coalesce(w.tags, []), 'gm')) AS "Within",
+        WHERE list_contains(r.data.parents, w.address.canonical) AND w.state = 'full' AND w.documents IS NULL AND NOT list_contains(coalesce(w.tags, []), 'gm')) AS "Within",
        r.description AS "Overview"
 FROM notes r
 JOIN lands ON r.address.canonical = lands.addr
 LEFT JOIN notes g ON r.data.government IN (g.address.canonical, g.documentation)
+  AND g.state = 'full' AND g.documents IS NULL AND NOT list_contains(coalesce(g.tags, []), 'gm')
 LEFT JOIN grp ON grp.addr = g.address.canonical
 WHERE r.type = 'place' AND (r.subType = 'district' OR (r.subType = 'settlement' AND r.data.type IN ('metropolis', 'city', 'town')))
-  AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  AND r.state = 'full' AND r.documents IS NULL AND NOT list_contains(coalesce(r.tags, []), 'gm')
 ORDER BY (grp.label IS NULL), grp.label COLLATE NOACCENT.NOCASE, r.data.population.apparent DESC NULLS LAST, r.nameSort COLLATE NOACCENT.NOCASE
 ```
 
@@ -385,12 +429,12 @@ Villages and hamlets are counted under their polity, and each one is named in th
 WITH RECURSIVE edges(parent, addr) AS (
   SELECT unnest(c.data.parents), c.address.canonical
   FROM notes c
-  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+  WHERE c.type = 'place' AND c.state = 'full' AND c.documents IS NULL AND NOT list_contains(coalesce(c.tags, []), 'gm')
 ),
 lands(addr) AS (
   SELECT r.address.canonical
   FROM notes r
-  WHERE r.type = 'place' AND r.shortcode = 'eilwith' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  WHERE r.type = 'place' AND r.shortcode = 'eilwith' AND r.state = 'full' AND r.documents IS NULL AND NOT list_contains(coalesce(r.tags, []), 'gm')
   UNION
   SELECT e.addr
   FROM edges e
@@ -405,11 +449,11 @@ JOIN lands ON r.address.canonical = lands.addr
 LEFT JOIN notes g ON r.data.government IN (g.address.canonical, g.documentation)
   AND g.type = 'affiliation'
   AND g.subType = 'polity'
-  AND NOT list_contains(coalesce(g.tags, []), 'gm')
+  AND g.state = 'full' AND g.documents IS NULL AND NOT list_contains(coalesce(g.tags, []), 'gm')
 WHERE r.type = 'place'
   AND r.subType = 'settlement'
   AND (r.data.type IS NULL OR r.data.type NOT IN ('metropolis', 'city', 'town'))
-  AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  AND r.state = 'full' AND r.documents IS NULL AND NOT list_contains(coalesce(r.tags, []), 'gm')
 GROUP BY g.address.slug, g.name.full, g.nameSort
 ORDER BY (g.name.full IS NULL), g.nameSort COLLATE NOACCENT.NOCASE
 ```
@@ -422,12 +466,12 @@ Ruins, landmarks, natural features, buildings and routes of the land, by kind.
 WITH RECURSIVE edges(parent, addr) AS (
   SELECT unnest(c.data.parents), c.address.canonical
   FROM notes c
-  WHERE c.type = 'place' AND NOT list_contains(coalesce(c.tags, []), 'gm')
+  WHERE c.type = 'place' AND c.state = 'full' AND c.documents IS NULL AND NOT list_contains(coalesce(c.tags, []), 'gm')
 ),
 lands(addr) AS (
   SELECT r.address.canonical
   FROM notes r
-  WHERE r.type = 'place' AND r.shortcode = 'eilwith' AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  WHERE r.type = 'place' AND r.shortcode = 'eilwith' AND r.state = 'full' AND r.documents IS NULL AND NOT list_contains(coalesce(r.tags, []), 'gm')
   UNION
   SELECT e.addr
   FROM edges e
@@ -438,12 +482,34 @@ SELECT r.address.slug AS _ref,
        r.subType AS "Kind",
        (SELECT string_agg('[[' || w.address.slug || '|' || w.name.full || ']]', ', ' ORDER BY w.nameSort)
         FROM notes w
-        WHERE list_contains(r.data.parents, w.address.canonical) AND NOT list_contains(coalesce(w.tags, []), 'gm')) AS "Within",
+        WHERE list_contains(r.data.parents, w.address.canonical) AND w.state = 'full' AND w.documents IS NULL AND NOT list_contains(coalesce(w.tags, []), 'gm')) AS "Within",
        r.description AS "Overview"
 FROM notes r
 JOIN lands ON r.address.canonical = lands.addr
 WHERE r.type = 'place'
   AND r.subType IN ('site', 'feature', 'structure', 'route')
-  AND NOT list_contains(coalesce(r.tags, []), 'gm')
+  AND r.state = 'full' AND r.documents IS NULL AND NOT list_contains(coalesce(r.tags, []), 'gm')
 ORDER BY r.subType, r.nameSort COLLATE NOACCENT.NOCASE
+```
+
+### Associations and houses {#eilwith-associations}
+
+```sql
+SELECT n.address.slug AS _ref, n.name.full AS "Association or house", n.subType AS "Kind"
+FROM notes n
+WHERE n.type = 'affiliation' AND n.subType <> 'polity'
+  AND n.data.culture = 'thalorna-note-lore-aelwythanclt'
+  AND n.state = 'full' AND n.documents IS NULL AND NOT list_contains(coalesce(n.tags, []), 'gm')
+ORDER BY n.subType, n.nameSort COLLATE NOACCENT.NOCASE
+```
+
+### People {#eilwith-people}
+
+```sql
+SELECT n.address.slug AS _ref, n.name.full AS "Person", n.data.occupation AS "Occupation"
+FROM notes n
+WHERE n.type = 'being' AND n.subType IN ('npc', 'character')
+  AND n.data.culture = 'thalorna-note-lore-aelwythanclt'
+  AND n.state = 'full' AND n.documents IS NULL AND NOT list_contains(coalesce(n.tags, []), 'gm')
+ORDER BY n.nameSort COLLATE NOACCENT.NOCASE
 ```
