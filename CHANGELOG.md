@@ -1,5 +1,44 @@
 # thalorna
 
+## 0.2.4
+
+**Peoples and cultures**
+
+- Eleven guides from Bethua to Kalihara give players local and visiting characters to choose from, with everyday customs, travel advice and directories.
+- Each guide has a Game Master's companion with a first session, encounters and a list of adventures set in the region.
+- Eleven guides offer local and visiting characters, greetings, travel advice and directories of people and places.
+- Each guide links to a Game Master's companion with a first session, local disputes and other ways to begin play.
+- The guides from the South Marches to the Wyrmhands open with a story and a choice of local and visiting characters. Each links to a separate companion with a first session for the Game Master.
+
+**Places**
+
+- The Eastern Strait sits directly under Ankaris in the place index.
+
+**Languages and scripts**
+
+- The Vedyari language note shows its table of place-name endings again, with an example place for each ending.
+
+**Literature and verse**
+
+- The Jenchai guide has a wide whirlpool banner. The full lettered image appears in _A Verse of the Eastern Strait_.
+
+**Rules and items**
+
+- Item and being icons use the new SoHL 0.8.12 icon names, which include the name of the Game-Icons artist.
+- The package configuration lists the HL Commons module as a required module whose items are a source for the item catalogue.
+
+**Items**
+
+- The Orelene gear note has the shortcode `orelene` in place of the leftover `mithral`, so its address is `miscgear-orelene`.
+
+**Languages**
+
+- The material-culture note names its stones and metals in Kì'ì'chek, Vilari and Tantsou beside the English name, and the three lexicons hold the coined words.
+
+**Affiliations**
+
+- The Hvarn list Nurvharn as their seat; the Osket lineages list their Vedyara range without a shared seat.
+
 ## 0.2.3
 
 **Rules and items**
